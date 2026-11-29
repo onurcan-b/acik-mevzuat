@@ -13379,6 +13379,12 @@ Cumhurbaşkanı Kararı ile Rektörlüğe bağlı olarak Spor Bilimleri Fakülte
 kurulmuş, Rektörlük bünyesinde yer alan Beden Eğitimi ve Spor Yüksekokulu
 kapatılmıştır.
 
+t) 21/11/2026
+tarihli ve 33437 sayılı Resmî Gazete’de yayımlanan 12016 sayılı Cumhurbaşkanı Kararı
+ile Rektörlüğe bağlı olarak Suriye’de kurulan Cerablus Meslek Yüksekokulu,
+İktisadi ve İdari Bilimler Fakültesi (El-Bab), İslami İlimler Fakültesi (Azez),
+Eğitim Fakültesi (Afrin) kapatılmıştır.
+
 [46]
 
 a) 12/8/1998 tarihli ve 98/11641 sayılı Bakanlar Kurulu Kararı ile Üniversiteye
@@ -19669,8 +19675,8 @@ c)
 bağlı olarak Güzel Sanatlar Fakültesi ile Mimarlık Fakültesi kurulmuştur.
 
 ç)
-5/2/2014 tarihli ve 2014/5927 sayılı Bakanlar Kurulu Kararı ile Rektörlüğe
-bağlı olarak Diş Hekimliği Fakültesi kurulmuştur.
+5/2/2014 tarihli ve 2014/5927 sayılı Bakanlar Kurulu Kararı ile Rektörlüğe bağlı
+olarak Diş Hekimliği Fakültesi kurulmuştur.
 
 d)
 20/8/2015 tarihli ve 2015/8052 sayılı Bakanlar Kurulu Kararı ile Üniversiteye
@@ -19859,10 +19865,10 @@ i)
 bağlı olarak Hemşirelik Fakültesi kurulmuştur.
 
 j)
-30/6/2020 tarihli ve 31171 sayılı Resmî Gazete’de yayımlanan 2704 sayılı
-Cumhurbaşkanı Kararının 1 inci maddesiyle, Rektörlüğe bağlı olarak Ereğli
-Ziraat Fakültesi kurulmuş, Rektörlük bünyesinde bulunan Ereğli Mühendislik ve
-Doğa Bilimleri Fakültesi kapatılmıştır.
+30/6/2020 tarihli ve 31171 sayılı Resmî Gazete’de yayımlanan 2704 sayılı Cumhurbaşkanı
+Kararının 1 inci maddesiyle, Rektörlüğe bağlı olarak Ereğli Ziraat Fakültesi
+kurulmuş, Rektörlük bünyesinde bulunan Ereğli Mühendislik ve Doğa Bilimleri
+Fakültesi kapatılmıştır.
 
 k)
 2/8/2019 tarihli ve 30850 sayılı Resmî Gazete’ de
@@ -20075,8 +20081,8 @@ kurulmuş ve Rektörlük bünyesinde yer alan Uygulamalı Bilimler Yüksekokulu
 kapatılmıştır.
 
 [224]
-a) 14/3/2016 tarihli ve 2016/8700 sayılı Bakanlar Kurulu Kararı ile
-Rektörlüğe bağlı olarak Mimarlık Fakültesi kurulmuştur.
+a) 14/3/2016 tarihli ve 2016/8700 sayılı Bakanlar Kurulu Kararı ile Rektörlüğe
+bağlı olarak Mimarlık Fakültesi kurulmuştur.
 
 b)
 4/6/2018 tarihli ve 2018/11959 sayılı Bakanlar Kurulu Kararı ile Rektörlüğe
@@ -20302,8 +20308,8 @@ c) 28/6/2024 tarihli ve
 Rektörlük bünyesinde yer alan Sosyal Bilimler Enstitüsü kapatılmıştır.
 
 ç) 28/6/2024 tarihli ve
-32586 sayılı Resmî Gazete’de yayımlanan 8653 sayılı Cumhurbaşkanı Kararı ile
-Rektörlük bünyesinde yer alan Fen Bilimleri Enstitüsü kapatılmıştır.
+32586 sayılı Resmî Gazete’de yayımlanan 8653 sayılı Cumhurbaşkanı Kararı ile Rektörlük
+bünyesinde yer alan Fen Bilimleri Enstitüsü kapatılmıştır.
 
 !
 Bu üniversite
@@ -20329,9 +20335,9 @@ kurulmuş, Rektörlük bünyesinde yer alan Sosyal Bilimler Enstitüsü ve Fen
 Bilimleri Enstitüsü kapatılmıştır.
 
 ç)
-21/5/2021 tarihli ve 31487 sayılı Resmî Gazete’ de yayımlanan 4000 sayılı
-Cumhurbaşkanı Kararı ile Rektörlüğe bağlı olarak Diş Hekimliği Fakültesi ve Tıp
-Fakültesi kurulmuştur.
+21/5/2021 tarihli ve 31487 sayılı Resmî Gazete’ de yayımlanan 4000 sayılı Cumhurbaşkanı
+Kararı ile Rektörlüğe bağlı olarak Diş Hekimliği Fakültesi ve Tıp Fakültesi
+kurulmuştur.
 
 d)
 26/7/2022 tarihli ve 31904 sayılı Resmî Gazete’de yayımlanan 5867 sayılı
@@ -20552,8 +20558,8 @@ kurulmuştur.
 
 c)
 16/6/2020 tarihli ve 31157 sayılı Resmî Gazete’de
-yayımlanan 2654 sayılı Cumhurbaşkanı Kararının 2 nci maddesiyle, Rektörlüğe
-bağlı olarak Somali Mogadişu Recep Tayyip Erdoğan Sağlık Bilimleri Fakültesi
+yayımlanan 2654 sayılı Cumhurbaşkanı Kararının 2 nci maddesiyle, Rektörlüğe bağlı
+olarak Somali Mogadişu Recep Tayyip Erdoğan Sağlık Bilimleri Fakültesi
 kurulmuştur.
 
 ç)
@@ -20561,6 +20567,10 @@ kurulmuştur.
 sayılı Resmî Gazete’de yayımlanan 3519 sayılı Cumhurbaşkanı Kararı ile Rektörlüğe
 bağlı olarak Suriye’de (Çobanbey/Halep) Çobanbey Tıp Fakültesi ile Çobanbey
 Sağlık Hizmetleri Meslek Yüksekokulu kurulmuştur.
+Daha sonra 21/11/2026 tarihli ve 33437 sayılı Resmî Gazete’de
+yayımlanan 12016 sayılı Cumhurbaşkanı Kararı ile Rektörlüğe bağlı olarak Suriye’de
+kurulan Çobanbey Tıp Fakültesi ile Çobanbey Sağlık Hizmetleri Meslek
+Yüksekokulu kapatılmıştır.
 
 d) 17/1/2018 tarihli ve 2018/11262 sayılı Bakanlar Kurulu Kararı ile
 Rektörlüğe bağlı olarak, Somali’de Somali Mogadişu Recep Tayyip Erdoğan Sağlık
@@ -20666,10 +20676,9 @@ Cumhurbaşkanı Kararının 1 inci maddesiyle, Rektörlüğe bağlı olarak Tıp
 Fakültesi kurulmuş, Rektörlük bünyesinde yer alan Ziraat Fakültesi
 kapatılmıştır.
 
-d)
-6/2/2021 tarihli ve 31387 sayılı Resmî Gazete’de yayımlanan 3518 sayılı
-Cumhurbaşkanı Kararı ile Rektörlüğe bağlı olarak İslami İlimler Fakültesi
-kurulmuştur.
+d) 6/2/2021
+tarihli ve 31387 sayılı Resmî Gazete’de yayımlanan 3518 sayılı Cumhurbaşkanı
+Kararı ile Rektörlüğe bağlı olarak İslami İlimler Fakültesi kurulmuştur.
 
 e)
 4/8/2023 tarihli ve 32269 sayılı Resmî Gazete’de yayımlanan 7477 sayılı
@@ -20721,10 +20730,10 @@ Cumhurbaşkanı Kararı ile Rektörlüğe bağlı Sivil Havacılık Yüksekokulu
 
 d)
 6/2/2021 tarihli ve 31387 sayılı Resmî Gazete’de yayımlanan 3518 sayılı
-Cumhurbaşkanı Kararı ile Rektörlüğe bağlı olarak Lisansüstü Eğitim Enstitüsü
-kurulmuş, Rektörlük bünyesinde yer alan Bilişim Enstitüsü, Çevre ve Deniz
-Bilimleri Enstitüsü, Demir-Çelik Enstitüsü, Enerji Enstitüsü, Mühendislik ve
-Fen Bilimleri Enstitüsü, Sosyal Bilimler Enstitüsü, Taşımacılık ve Lojistik
+Cumhurbaşkanı Kararı ile Rektörlüğe bağlı olarak Lisansüstü Eğitim Enstitüsü kurulmuş,
+Rektörlük bünyesinde yer alan Bilişim Enstitüsü, Çevre ve Deniz Bilimleri
+Enstitüsü, Demir-Çelik Enstitüsü, Enerji Enstitüsü, Mühendislik ve Fen
+Bilimleri Enstitüsü, Sosyal Bilimler Enstitüsü, Taşımacılık ve Lojistik
 Enstitüsü kapatılmıştır.
 
 [254]
@@ -21114,8 +21123,8 @@ ve Bilişim Bilimleri Fakültesi kurulmuştur.
 a) 18/4/2019 tarihli ve 30749 sayılı Resmî Gazete’de yayımlanan 968 sayılı
 Cumhurbaşkanı Ka
 
-rarı ile Rektörlüğe
-bağlı olarak Sanat, Tasarım ve Mimarlık Fakültesi kurulmuştur.
+rarı ile Rektörlüğe bağlı
+olarak Sanat, Tasarım ve Mimarlık Fakültesi kurulmuştur.
 
 b)
 18/4/2019 tarihli ve 30749 sayılı Resmî Gazete’de yayımlanan 968 sayılı
@@ -21408,8 +21417,8 @@ kurulmuş, Rektörlük bünyesinde yer alan Sağlık Bilimleri Enstitüsü
 kapatılmıştır.
 
 c) 6/2/2021 tarihli ve 31387 sayılı Resmî
-Gazete’de yayımlanan 3518 sayılı Cumhurbaşkanı Kararı ile Rektörlüğe bağlı
-olarak Mühendislik ve Doğa Bilimleri Fakültesi kurulmuştur.
+Gazete’de yayımlanan 3518 sayılı Cumhurbaşkanı Kararı ile Rektörlüğe bağlı olarak
+Mühendislik ve Doğa Bilimleri Fakültesi kurulmuştur.
 
 ç) 6/2/2021 tarihli ve 31387 sayılı Resmî
 Gazete’de yayımlanan 3519 sayılı Cumhurbaşkanı Kararı ile Rektörlüğe bağlı
