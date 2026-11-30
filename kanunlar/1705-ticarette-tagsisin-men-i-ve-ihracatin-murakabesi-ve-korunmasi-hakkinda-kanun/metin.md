@@ -99,8 +99,9 @@ Kararı ile) (Yeniden Düzenleme:19/2/2025-7542/1 md.)
 Bu Kanun uyarınca Resmî
 Gazete’de yayımlanan; hizmet, muayene, bakım, takip ve kontrol faaliyetlerine
 ilişkin düzenleyici işlemlere veya ürün dışı zorunlu standartlara aykırı
-hareket eden gerçek veya tüzel kişilere 12.020 Türk lirasından 482.204 Türk lirasına
-kadar idari para cezası uygulanır.
+hareket eden gerçek veya tüzel kişilere 12.020 Türk lirasından 482.204 Türk
+lirasına kadar idari para cezası uygulanır.
+[3]
 
 Ayrıca, sınai
 veya ticari tesiste ya da ürünlerde, bu Kanun uyarınca ilgili Bakanlıkça alınan
@@ -215,3 +216,9 @@ Bu maddenin başına, 24/6/1995 tarihli ve 560 sayılı KHK'nin 21 inci maddesiy
 "Gıda maddeleri hariç olmak üzere" ibaresi eklenmiş ve bu değişiklik
 27/5/2004 tarihli ve 5179 sayılı Kanunun 33 üncü maddesiyle aynen kabul
 edilerek Kanunlaşmıştır.
+
+[3]
+Anayasa Mahkemesinin 8/9/2026 tarihli ve E.: 2025/112, K.:
+2026/193 sayılı Kararı ile bu fıkra iptal edilmiştir. Kararın Resmî Gazete’de
+yayımlanmasından başlayarak dokuz ay sonra (27/8/2027) yürürlüğe gireceği hüküm
+altına alınmıştır.
