@@ -349,9 +349,11 @@ açılmaması hâlinde, bu Kanunun 8/Ç maddesi hükümleri uygulanır.
 
 (Ek fıkra: 28/10/2020-7255/18 md.)
 Tarım
-arazilerinde; ifraz, hisselendirme, pay temliki, elbirliği mülkiyetinin paylı
-mülkiyete dönüştürülmesi, elbirliği mülkiyetinin devri, paylı mülkiyet olarak
-intikal, taksim ve vasıf değişikliği işlemleri Bakanlığın izni ile yapılır.
+arazilerinde; ifraz, hisselendirme, pay temliki, (…)
+[5]
+,
+elbirliği mülkiyetinin devri, paylı mülkiyet olarak intikal, taksim ve vasıf
+değişikliği işlemleri Bakanlığın izni ile yapılır.
 
 Devrin yapılacağı mirasçı
 
@@ -383,9 +385,9 @@ biri yetkili sulh hukuk mahkemesi nezdinde dava açabilir. Bu durumda sulh hukuk
 hâkimi tarımsal arazi veya yeter gelirli tarımsal arazi mülkiyetinin;
 
 a) Kişisel yetenek ve durumları göz
-önünde tutulmak suretiyle tespit edilen ehil mirasçıya tarımsal gelir değeri
-üzerinden devrine, birden çok ehil mirasçının bulunması hâlinde, öncelikle
-asgari geçimini bu yeter gelirli tarımsal arazilerden sağlayan mirasçıya, bunun
+önünde tutulmak suretiyle tespit edilen ehil mirasçıya tarımsal gelir değeri üzerinden
+devrine, birden çok ehil mirasçının bulunması hâlinde, öncelikle asgari
+geçimini bu yeter gelirli tarımsal arazilerden sağlayan mirasçıya, bunun
 bulunmaması hâlinde bu mirasçılar arasından en yüksek bedeli teklif eden
 mirasçıya devrine, ehil mirasçı olmaması hâlinde, mirasçılar arasından en
 yüksek bedeli teklif eden mirasçıya devrine karar verir.
@@ -431,10 +433,10 @@ sürede devredilmediğinin kamu kurum veya kuruluşları ile finans kurumları
 tarafından öğrenilmesi hâlinde, durum, bu kurum veya kuruluşlar tarafından
 derhâl Bakanlığa bildirilir. Bakanlık bu Kanun hükümlerinin uygulanması için
 mirasçılara üç ay süre verir. Verilen süre sonunda devir olmaması hâlinde,
-Bakanlık resen veya bildirim üzerine bu yerlerin istemde bulunan ehil
-mirasçıya, ehil mirasçı olmaması durumunda en fazla teklifi veren istekli
-mirasçıya devri, aksi hâlde üçüncü kişilere satılması için ilgili sulh hukuk
-mahkemesi nezdinde dava açabilir.
+Bakanlık resen veya bildirim üzerine bu yerlerin istemde bulunan ehil mirasçıya,
+ehil mirasçı olmaması durumunda en fazla teklifi veren istekli mirasçıya devri,
+aksi hâlde üçüncü kişilere satılması için ilgili sulh hukuk mahkemesi nezdinde
+dava açabilir.
 
 Sulh hukuk mahkemeleri nezdinde mirasçılar veya Bakanlıkça bu Kanun
 kapsamında açılacak davalar her türlü resim ve harçtan muaftır.
@@ -464,7 +466,7 @@ toplamından fazla olamaz. Bu fıkra uyarınca verilecek
 kredilere ve yapılacak faiz desteğine ilişkin usul
 ve esaslar
 Cumhurbaşkanı tarafından belirlenir.
-[5]
+[6]
 
 Taşınırların devri
 
@@ -533,10 +535,10 @@ bir bütün olarak istemde bulunan ve ehil görülen mirasçıya gerçek değeri
 
 Mirasçılardan birinin itiraz etmesi
 veya birden çok mirasçının kendilerine devir istemesi hâlinde sulh hukuk hâkimi
-yeter gelirli tarımsal arazi ve yan sınai işletmenin ekonomik gelir ve
-bütünlüğünü sürdürme imkânını ve mirasçıların kişisel durumlarını göz önünde
-bulundurarak yan sınai işletmenin birlikte veya ayrı olarak devrine ya da
-satışına karar verir.
+yeter gelirli tarımsal arazi ve yan sınai işletmenin ekonomik gelir ve bütünlüğünü
+sürdürme imkânını ve mirasçıların kişisel durumlarını göz önünde bulundurarak
+yan sınai işletmenin birlikte veya ayrı olarak devrine ya da satışına karar
+verir.
 
 8/C maddesinin birinci fıkrasının (c) bendi gereğince mirasçılar arasında
 limited şirket kurulması hâlinde yeter gelirli tarımsal arazilere sıkı şekilde
@@ -559,7 +561,7 @@ arazilerin mülkiyetinin devri konusunda mirasın açılmasından itibaren bir y
 içinde anlaşmaları durumunda mirasçılar, bu taşınmazların devri ile ilgili
 yapılacak işlemlere ilişkin harçlardan ve bu işlemlerle ilgili düzenlenecek
 kâğıtlara ilişkin damga vergisinden muaftır.
-[6]
+[7]
 
 (Ek fıkra: 28/10/2020-7255/19 md.)
 Tarım
@@ -632,8 +634,8 @@ da 18/4/2006 tarihli ve 5488 sayılı Tarım Kanununun 3 üncü maddesinde
 belirtilen sivil toplum kuruluşlarına ve meslek odalarına yapılır. Bakanlık
 kiralama işlemlerini genel hükümlere göre taşınmaz ticareti yetki belgesine
 sahip işletme ve sözleşmeli işletmelere de yaptırabilir. Bu maddeye göre
-kiralanan araziler Bakanlıkça belirlenen kayıt sistemlerine kaydedilir ve
-kiracılar bu arazilerle ilgili tarımsal desteklerden yararlandırılır.
+kiralanan araziler Bakanlıkça belirlenen kayıt sistemlerine kaydedilir ve kiracılar
+bu arazilerle ilgili tarımsal desteklerden yararlandırılır.
 
 (Ek:23/3/2023-7442/37 md.)
 Kiralanacak arazilerin rayiç kira
@@ -812,7 +814,7 @@ Bakanlık tarafından değerlendirilerek karara bağlanır.
 
 Tarım arazilerinin korunması ve amaç dışı kullanımına dair uygulamaların
 usûl ve esasları yönetmelikle düzenlenir.
-[7]
+[8]
 
 Tarımsal potansiyeli yüksek büyük ovaların belirlenmesi ve korunması
 
@@ -821,7 +823,7 @@ Tarımsal üretim potansiyeli yüksek, erozyon, kirlenme,
 amaç dışı veya yanlış kullanımlar gibi çeşitli nedenlerle toprak kaybı ve arazi
 bozulmalarının hızlı geliştiği ovalar; kurul veya kurulların görüşü alınarak,
 Cumhurbaşkanı kararı ile büyük ova koruma alanı olarak belirlenir.
-[8]
+[9]
 
 Büyük ovalardaki koruma ve geliştirme amaçlı tarımsal altyapı projeleri
 ve arazi kullanım plânları, kurul veya kurulların görüşleri dikkate alınarak,
@@ -850,7 +852,7 @@ ve E: 2020/103, K: 2023/68 sayılı Kararı ile.)
 Büyük ova
 koruma alanlarının belirlenmesi ve korunmasına ilişkin usûl ve esaslar
 yönetmelikle düzenlenir.
-[9]
+[10]
 
 Erozyona duyarlı alanların belirlenmesi ve korunması
 
@@ -863,7 +865,7 @@ kullanmayı esas alan teknikleri yerleştirmek amacıyla, Cumhurbaşkanı
 
 kararı
 ile erozyona duyarlı alanlar belirlenir.
-[10]
+[11]
 
 Erozyona duyarlı arazilerin belirlenmesi ve korunması amacıyla bu
 arazilerin kullanım plânları ve altyapı projeleri; kurulların görüşleri dikkate
@@ -926,7 +928,7 @@ arazi bozulmaları ve toprak kayıpları ile verilen iznin amacına uygun olmaya
 faaliyetler hakkında valiliklere ihbarda bulunabilir. Valilikler konuyu
 inceleyerek, sonucu en geç bir ay içerisinde Bakanlığa ve ihbarı yapana
 bildirmek zorundadır.
-[11]
+[12]
 
 (Ek fıkra:28/10/2020-7255/23 md.)
 Yapılan
@@ -959,7 +961,7 @@ masrafları Bakanlıkça karşılanmak kaydıyla, bir ay içinde belediyeler vey
 özel idarelerince yıkılır ve taşınmazlar tarımsal üretime uygun hale getirilir.
 Arazinin tarımsal üretime uygun hale getirilmesi için yıkım ve temizleme
 masrafları sorumlulardan Bakanlıkça genel hükümlere göre tahsil edilir.
-[12]
+[13]
 
 Hakkında yıkım kararı alınmış olmasına rağmen bir ay
 içinde belediye veya il özel idarelerince yıkılmayan yapılar, yıkım masrafları
@@ -1013,7 +1015,7 @@ Bakanlıkça karşılanmak kaydıyla, bir ay içinde belediyeler veya il özel
 idarelerince yıkılır ve taşınmazlar tarımsal üretime uygun hale getirilir.
 Arazinin tarımsal üretime uygun hale getirilmesi için yıkım ve temizleme
 masrafları sorumlulardan Bakanlıkça genel hükümlere göre tahsil edilir.
-[13]
+[14]
 
 b) Toprak koruma projelerine aykırı hareket edilmesi
 halinde valilik tarafından bin Türk Lirasından az olmamak kaydıyla, bozulan
@@ -1094,10 +1096,10 @@ BÖLÜM
 
 Yönetmelikler,
 Değiştirilen, Geçici ve Son Hükümler
-[14]
+[15]
 
 Yönetmelikler
-[15]
+[16]
 
 Madde 24-
 
@@ -1221,19 +1223,23 @@ ARAZİ BÜYÜKLÜKLERİ
 
 İl/İlçe
 
-Sulu Arazi
+Sulu
+Arazi
 
 (Da)
 
-Kuru Arazi
+Kuru
+Arazi
 
 (Da)
 
-Dikili Arazi
+Dikili
+Arazi
 
 (Da)
 
-Örtüaltı Arazi
+Örtüaltı
+Arazi
 
 (Da)
 
@@ -10817,6 +10823,13 @@ Anayasa Mahkemesinin 5/4/2023 Tarihli ve E: 2020/103, K:
 
 20/6/2026
 
+Anayasa Mahkemesinin 28/7/2026 tarihli ve E.: 2025/254,
+K.: 2026/178 sayılı Kararı
+
+8/B
+
+1/12/2026
+
 [1]
 30/4/2014 tarihli ve 6537 sayılı Kanunun 4 üncü
 maddesiyle bu maddenin başlığı “Tarım arazilerinin sınıflandırılması ve arazi
@@ -10839,38 +10852,44 @@ başlığından, birinci fıkrasında yer alan “tarımsal arazi ve yeter gelir
 ibaresi madde metninden çıkarılmıştır.
 
 [5]
+
+Anayasa Mahkemesinin 28/7/2026 tarihli ve E.: 2025/254, K.: 2026/178 sayılı
+Kararı ile bu fıkrada yer alan “elbirliği mülkiyetinin paylı mülkiyete
+dönüştürülmesi” ibaresi iptal edilmiştir.
+
+[6]
 2/7/2018 tarihli ve 700 sayılı KHK’nin 170 inci
 maddesiyle, bu fıkrada yer alan “Hazine Müsteşarlığının bağlı olduğu Bakanın ve
 Bakanlığın müşterek teklifi üzerine Bakanlar Kurulu” ibaresi “Cumhurbaşkanı”
 şeklinde değiştirilmiştir.
 
-[6]
+[7]
 28/10/2020 tarihli ve 7255 sayılı Kanunun 19 uncu
 maddesi ile 8/I maddesinin üçüncü fıkrasında yer alan “Yeter gelirli tarımsal
 arazilerin mülkiyetinin devri konusunda anlaşmaları” ibaresi “Tarımsal
 arazilerin mülkiyetinin devri konusunda mirasın açılmasından itibaren bir yıl
 içinde anlaşmaları” şeklinde değiştirilmiştir.
 
-[7]
+[8]
 30/4/2014 tarihli ve 6537 sayılı Kanunun 6 ncı maddesiyle
 bu fıkrada yer alan “tüzükle” ibaresi “yönetmelikle” şeklinde değiştirilmiştir.
 
-[8]
+[9]
 2/7/2018 tarihli ve 700 sayılı KHK’nin 170 inci
 maddesiyle, bu fıkrada yer alan “Bakanlığın teklifi ve Bakanlar Kurulu” ibaresi
 “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 
-[9]
+[10]
 30/4/2014 tarihli ve 6537 sayılı Kanunun 6 ncı
 maddesiyle bu fıkrada yer alan “tüzükle” ibaresi “yönetmelikle” şeklinde
 değiştirilmiştir.
 
-[10]
+[11]
 2/7/2018 tarihli ve 700 sayılı KHK’nin 170 inci
 maddesiyle, bu fıkrada yer alan “kurulların görüşü alınarak, Bakanlığın teklifi
 ve Bakanlar Kurulu” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 
-[11]
+[12]
 28/10/2020 tarihli ve 7255 sayılı Kanunun 23 üncü
 maddesi ile 19 uncu maddesinin birinci fıkrasının ikinci cümlesinde yer alan
 “projelerle ilgili denetim örnekleme yöntemiyle yapılır ve” ibaresi “projeler
@@ -10880,25 +10899,25 @@ alan “ilgili” ibaresi “verilen iznin amacına uygun olmayan” şeklinde, 
 cümlesinde yer alan “üç ay içerisinde,” ibaresi “bir ay içerisinde Bakanlığa
 ve” şeklinde değiştirilmiştir.
 
-[12]
+[13]
 
 11/6/2026 tarihli ve 7584
 sayılı Kanunun 24 üncü maddesiyle bu fıkranın
 birinci cümlesinde yer alan “on” ibaresi
 “iki bin beş yüz” şeklinde değiştirilmiştir.
 
-[13]
+[14]
 
 11/6/2026 tarihli ve 7584 sayılı Kanunun 25 inci
 maddesiyle bu bendin ikinci cümlesinde yer alan “on” ibaresi “iki bin beş yüz”
 şeklinde değiştirilmiştir.
 
-[14]
+[15]
 2/7/2018 tarihli ve 700 sayılı KHK’nin 170 inci
 maddesiyle, bu bölüm başlığında yer alan “Tüzük ve” ibaresi yürürlükten
 kaldırılmıştır.
 
-[15]
+[16]
 Bu madde başlığı “ Tüzük ve yönetmelikler” iken,
 2/7/2018 tarihli ve 700 sayılı KHK’nin 170 inci maddesiyle metne işlendiği
 şekilde değiştirilmiştir.

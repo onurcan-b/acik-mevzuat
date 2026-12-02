@@ -13,6 +13,6 @@
   "tags": [],
   "source_mevzuat_id": "103283",
   "source_type": "KANUN",
-  "content_sha256": "c6aab96d95da76e9925ae36d5703c0baaf4f5c77f8bfff7e5699c6805d3f2bf3",
+  "content_sha256": "066e5b17f9b5465b63285b46bbd3a57487997d6a8715ec82ce7c73f48b20981a",
   "retrieval_api": "https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent"
 }
