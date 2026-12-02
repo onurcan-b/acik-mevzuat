@@ -166,8 +166,8 @@ MADDE 4 –
 (1) İl spor
 güvenlik kurulu, vali veya görevlendireceği vali yardımcısının başkanlığında,
 belediye başkanlığı, il jandarma komutanlığı, il emniyet müdürlüğü, gençlik ve
-spor il müdürlüğü, il sağlık müdürlüğü, il milli eğitim müdürlüğü, ilgili
-federasyon ve amatör spor kulüpleri konfederasyon temsilcileri, vali tarafından
+spor il müdürlüğü, il sağlık müdürlüğü, il milli eğitim müdürlüğü, ilgili federasyon
+ve amatör spor kulüpleri konfederasyon temsilcileri, vali tarafından
 belirlenecek bir hukukçu ile farklı spor kulüplerine mensup stat güvenliğinden
 sorumlu yönetim kurulu üyesi ve gerekli görüldüğünde davet edilecek basın
 kuruluşlarının ve ilgili kamu kuruluşlarının temsilcilerinden oluşur.
@@ -219,12 +219,12 @@ müsabakaları izleyebilmeleri için durumlarına uygun yerler tahsis edilir.
 ç)
 (Değişik:4/7/2019-7182/3 md.)
 Seyir
-alanlarında seyircilerin oturma yerleri numaralandırılır. Bilet satışları
-koltuk numarasıyla ilişkilendirilerek yapılır. Seyircilerin ayakta
-seyredebileceği şekilde düzenlenmiş numaralı alanla ilişkilendirmek suretiyle
-de bilet satışı yapılabilir. Bu uygulamaya, ilgili federasyon ve İçişleri
-Bakanlığının görüşü alınarak Bakanlıkça karar verilir. Seyir alanlarına
-kapasitenin üzerinde veya biletsiz seyirci alınamaz.
+alanlarında seyircilerin oturma yerleri numaralandırılır. Bilet satışları koltuk
+numarasıyla ilişkilendirilerek yapılır. Seyircilerin ayakta seyredebileceği
+şekilde düzenlenmiş numaralı alanla ilişkilendirmek suretiyle de bilet satışı
+yapılabilir. Bu uygulamaya, ilgili federasyon ve İçişleri Bakanlığının görüşü
+alınarak Bakanlıkça karar verilir. Seyir alanlarına kapasitenin üzerinde veya
+biletsiz seyirci alınamaz.
 
 (4)
 (Değişik cümle:4/7/2019-7182/3 md.)
@@ -335,8 +335,8 @@ Federasyonlar bu fıkra kapsamında belirtilen yetkilerini kısmen veya tamamen
 ve teknik hizmet
 satın alabilir.
 
-Müsabaka, antrenman ve seyir alanlarının
-güvenliği
+Müsabaka, antrenman ve seyir
+alanlarının güvenliği
 [6]
 
 MADDE 6 –
@@ -358,11 +358,11 @@ Federasyonlar
 ve spor kulüpleri, bu Kanunda yer alan yükümlülüklerini yerine getirmek
 amacıyla özel güvenlik hizmeti satın alabilir. Müsabakada görevlendirilecek
 özel güvenlik görevlilerinin kimlik bilgileri müsabakanın başlangıç saatinden
-en geç kırk sekiz saat önce ilgili kolluk birimine bildirilir. En üst profesyonel
-futbol ligi kulüplerinin müsabakalarında güvenliğin sağlanması amacıyla genel
-kolluk görevlilerinden, görevde olmayanlar da görevlendirilebilir. Bu
-görevlendirme, ilgili kulübün başvurusu ve federasyonun talebi üzerine,
-müsabakanın yapılacağı yerdeki
+en geç kırk sekiz saat önce ilgili kolluk birimine bildirilir. En üst
+profesyonel futbol ligi kulüplerinin müsabakalarında güvenliğin sağlanması
+amacıyla genel kolluk görevlilerinden, görevde olmayanlar da
+görevlendirilebilir. Bu görevlendirme, ilgili kulübün başvurusu ve federasyonun
+talebi üzerine, müsabakanın yapılacağı yerdeki
 
 yetkili kolluk birimince yapılır. Bu kolluk
 görevlilerine, görevlendirildikleri müsabaka ile sınırlı olarak günlük harcırah
@@ -393,8 +393,8 @@ yardımcısı, spor müsabakalarında alınacak güvenlik önlemlerinin yürüt�
 denetlenmesi konularında, müsabakanın güvenliği ile ilgili tüm kişi ve
 kuruluşlarla gerekli koordinasyonu sağlamakla yetkili ve görevlidir.
 
-(2) Her spor güvenlik birimi amiri, futbolda en üst
-lig ve bir altındaki lig için, her bir kulüple ilgili bir kolluk görevlisini
+(2) Her spor güvenlik birimi amiri, futbolda en üst lig
+ve bir altındaki lig için, her bir kulüple ilgili bir kolluk görevlisini
 gözlemci olarak görevlendirmekle yükümlüdür. Belirlenen kolluk görevlisi,
 deplasman maçları dahil ilgili kulübün bütün maçlarında görevlendirilir.
 
@@ -410,11 +410,10 @@ görevlilerinin sayısını ve görev alacakları yerleri belirlemekle yetkilidi
 
 (5)
 (Ek:4/7/2019-7182/5 md.)
-Spor
-müsabakalarından önce müsabaka güvenlik amirinin başkanlığında müsabakanın
-güvenliğine ilişkin eş güdüm toplantısı yapılır. Bu toplantının yapılacağı
-müsabakalar ile toplantıya katılacaklar ve gerekli diğer hususlar yönetmelikle
-belirlenir.
+Spor müsabakalarından
+önce müsabaka güvenlik amirinin başkanlığında müsabakanın güvenliğine ilişkin
+eş güdüm toplantısı yapılır. Bu toplantının yapılacağı müsabakalar ile
+toplantıya katılacaklar ve gerekli diğer hususlar yönetmelikle belirlenir.
 
 Taraftar derneklerinin yükümlülükleri
 
@@ -438,9 +437,9 @@ kulüp temsilcisine terettüp eden yükümlülükler, kulüp başkan ve yönetim
 üyelerinin tamamı tarafından yerine getirilir.
 
 (2
-) Taraftardan sorumlu
-kulüp temsilcileri, müsabaka güvenliğinin sağlanması konusunda genel kolluk
-görevlileri ile özel güvenlik görevlilerine yardımcı olmakla yükümlüdür.
+) Taraftardan
+sorumlu kulüp temsilcileri, müsabaka güvenliğinin sağlanması konusunda genel
+kolluk görevlileri ile özel güvenlik görevlilerine yardımcı olmakla yükümlüdür.
 
 Seyir güvenliğinin sağlanması
 
@@ -530,10 +529,10 @@ cezası seçenek yaptırımlara çevrilemez ve ertelenemez.
 (10)
 (Ek fıkra:
 10/12/2011-6259/1 md.)
-Bu maddede tanımlanan suçların bir suç işleme
-kararının icrası kapsamında değişik zamanlarda birden fazla işlenmesi halinde,
-bunlardan en ağır cezayı gerektiren fiilden dolayı verilecek ceza dörtte
-birinden dörtte üçüne kadar artırılarak tek cezaya hükmolunur.
+Bu maddede tanımlanan suçların bir suç işleme kararının
+icrası kapsamında değişik zamanlarda birden fazla işlenmesi halinde, bunlardan
+en ağır cezayı gerektiren fiilden dolayı verilecek ceza dörtte birinden dörtte
+üçüne kadar artırılarak tek cezaya hükmolunur.
 
 (11)
 (Ek fıkra:
@@ -674,17 +673,16 @@ MADDE 15 –
 edilmiş bileti olmaksızın spor müsabakalarını izlemek amacıyla müsabaka ve
 seyir alanlarına giren kişi, elli günden az olmamak üzere adli para cezası ile
 cezalandırılır. Suçun spor müsabakalarına seyirci olarak katılmaktan
-yasaklanmış kişi tarafından işlenmesi halinde, verilecek adli para cezasının miktarı
-iki yüz günden az olamaz.
+yasaklanmış kişi tarafından işlenmesi halinde, verilecek adli para cezasının
+miktarı iki yüz günden az olamaz.
 
 (2) Müsabaka ve seyir
 alanlarına bu Kanun hükümlerine aykırı olarak seyirci kabul eden veya kabul
 edilmesini sağlayan kişi, bir yıla kadar hapis
 
 cezası ile
-cezalandırılır. Suçun spor müsabakalarına seyirci olarak katılmaktan
-yasaklanmış kişi lehine işlenmesi halinde, verilecek ceza yarı oranında
-artırılır.
+cezalandırılır. Suçun spor müsabakalarına seyirci olarak katılmaktan yasaklanmış
+kişi lehine işlenmesi halinde, verilecek ceza yarı oranında artırılır.
 
 (3) Spor müsabakalarına seyirci olarak katılmaktan
 yasaklanmış kişiler hariç olmak üzere; Gençlik ve Spor Bakanlığının
@@ -776,13 +774,13 @@ veya yollamada bulunulan ilgili kanunlardaki suçlardan dolayı mahkemece kurula
 hükümde, hakkında güvenlik tedbiri olarak spor müsabakalarını seyirden
 yasaklanmasına karar verilir. Seyirden yasaklanma ibaresinden kişinin
 müsabakaları ve antrenmanları izlemek amacıyla müsabaka, antrenman ve seyir
-alanlarına girişinin yasaklanması anlaşılır. Hükmün kesinleşmesiyle infazına başlanan
-seyirden yasaklanma yaptırımının süresi cezanın infazı tamamlandıktan itibaren
-bir yıl geçmesiyle sona erer. Bu güvenlik tedbirine ceza verilmesine yer
-olmadığı kararı ile birlikte hükmedilmesi halinde, hükmün kesinleştiği tarihten
-itibaren bir yıl geçmesiyle bu güvenlik tedbirinin uygulanmasına son verilir.
-Güvenlik tedbiri olarak spor müsabakalarını seyirden yasaklama kararı 25/5/2005
-tarihli ve 5352 sayılı Adli Sicil Kanunu hükümlerine göre kaydedilir.
+alanlarına girişinin yasaklanması anlaşılır. Hükmün kesinleşmesiyle infazına
+başlanan seyirden yasaklanma yaptırımının süresi cezanın infazı tamamlandıktan
+itibaren bir yıl geçmesiyle sona erer. Bu güvenlik tedbirine ceza verilmesine
+yer olmadığı kararı ile birlikte hükmedilmesi halinde, hükmün kesinleştiği
+tarihten itibaren bir yıl geçmesiyle bu güvenlik tedbirinin uygulanmasına son
+verilir. Güvenlik tedbiri olarak spor müsabakalarını seyirden yasaklama kararı
+25/5/2005 tarihli ve 5352 sayılı Adli Sicil Kanunu hükümlerine göre kaydedilir.
 
 (Ek cümle:4/7/2019-7182/13 md.)
 
@@ -801,6 +799,7 @@ yasaklama tedbiri derhal uygulamaya konulur. Soruşturma evresinde Cumhuriyet
 savcısı, kovuşturma evresinde mahkeme tarafından bu tedbirin kaldırılmasına
 karar verilmediği takdirde bu yasağın uygulanmasına koruma tedbiri olarak devam
 edilir.
+[21]
 
 (4) Koruma tedbiri olarak uygulanan ve güvenlik
 tedbiri olarak hükmedilen spor müsabakalarını seyirden yasaklama tedbirine
@@ -810,8 +809,8 @@ kulüplerinin ve federasyonların erişimi sağlanır. Yasaklanan kişilere ili�
 bilgiler, ilgili spor kulüplerine ve yurt dışında yapılacak müsabaka öncesinde
 müsabakanın yapılacağı ülkenin yetkili mercilerine bildirilir.
 
-(5) Koruma tedbiri olarak uygulanan spor müsabakalarını
-seyirden yasaklanma tedbiri;
+(5) Koruma tedbiri olarak uygulanan spor
+müsabakalarını seyirden yasaklanma tedbiri;
 
 a) Cumhuriyet savcısı veya mahkeme tarafından
 kaldırılmasına karar verilmesi,
@@ -851,6 +850,7 @@ genel kolluk birimine başvurmakla yükümlüdür.
 md.)
 Bu yükümlülüğün takibi amacıyla kolluk birimlerince biyometrik yöntemler
 de kullanılabilir.
+[22]
 
 (9) Sekizinci fıkradaki yükümlülüğe aykırı hareket
 eden kişi, her bir müsabaka için yirmibeş günden az olmamak üzere adli para
@@ -878,14 +878,14 @@ federasyonun yaptırım uygulama yetkisini ortadan kaldırmaz.
 (Ek:4/7/2019-7182/14 md.)
 Federasyon ve
 kulüpler ile ilgili diğer kurum ve kuruluşlar; bu Kanun kapsamına giren
-suçlarla ilgili olarak Gençlik ve Spor Bakanlığınca yapılacak idari inceleme veya
-soruşturmalarda görevlendirilen denetim elemanlarına, herhangi bir kanuni engel
-bulunmadıkça inceleme veya soruşturmanın gerekleri dâhilinde ilgili bilgi ve
-belgeleri ibraz etmek ve bunların incelenmesine yardımcı olmak zorundadır.
+suçlarla ilgili olarak Gençlik ve Spor Bakanlığınca yapılacak idari inceleme
+veya soruşturmalarda görevlendirilen denetim elemanlarına, herhangi bir kanuni
+engel bulunmadıkça inceleme veya soruşturmanın gerekleri dâhilinde ilgili bilgi
+ve belgeleri ibraz etmek ve bunların incelenmesine yardımcı olmak zorundadır.
 
 Hakemler, gözlemciler , saha
 komiserleri ve temsilciler
-[21]
+[23]
 
 MADDE 20 –
 (1) Spor müsabakalarında görev yapan
@@ -893,7 +893,7 @@ hakem, gözlemci , saha komiseri ve temsilciler bu görevleriyle bağlantılı
 olarak kendilerine karşı işlenen suçlar bakımından kamu görevlisi sayılır.
 
 Yükümlülüklerin yerine getirilmemesi
-[22]
+[24]
 
 MADDE 21 –
 (1) Müsabakalarda özel güvenlik
@@ -945,7 +945,7 @@ yasak, kararın verildiği tarihten itibaren bir yıl süreyle uygulanır. Korum
 tedbiri olarak yasak kararının uygulanmasına ilişkin esas ve usuller, bu tedbir
 bakımından da uygulanır.
 (Mülga cümle:4/7/2019-7182/17 md.)
-[23]
+[25]
 
 (4) Birinci fıkra kapsamına giren fiillerin, haber
 verme ve eleştiri hakkının sınırları aşılarak yayımlanması halinde, ilgili
@@ -961,8 +961,8 @@ MADDE 23 –
 suçlardan dolayı yargılama yapmaya Hakimler ve Savcılar Kurulunun ihtisas
 mahkemesi olarak görevlendireceği asliye ceza mahkemeleri yetkilidir.
 
-[24]
-[25]
+[26]
+[27]
 
 (2) Ceza Muhakemesi Kanununun 135 inci maddesi
 hükümleri, 11 inci maddede tanımlanan suç bakımından da uygulanır.
@@ -992,7 +992,7 @@ Geçiş hükümleri
 GEÇİCİ MADDE 1 –
 (1) Bu Kanunun 5 inci maddesinin
 dördüncü, beşinci ve yedinci fıkralarında öngörülen yükümlülükler (…)
-[26]
+[28]
 
 üç yıl içerisinde yerine getirilir. Bu yükümlülüklerin süresinde yerine
 getirilmemesi halinde spor kulüpleri hakkında 21 inci madde uyarınca idari para
@@ -1095,8 +1095,8 @@ az iki yönetici” ibareleri “stat güvenliğinden sorumlu yönetim kurulu ü
 üncü maddesiyle bu madde başlığında, birinci fıkranın (a) bendinde, üçüncü
 fıkranın (a) bendinde ve beşinci fıkrada yer alan “Spor” ibareleri “Müsabaka ve
 seyir” şeklinde, üçüncü fıkranın (c) bendinde yer alan “Spor” ibaresi “Seyir”
-şeklinde ve yedinci fıkrada yer alan “yapıldığı spor” ibareleri “yapıldığı müsabaka”
-şeklinde değiştirilmiştir.
+şeklinde ve yedinci fıkrada yer alan “yapıldığı spor” ibareleri “yapıldığı
+müsabaka” şeklinde değiştirilmiştir.
 
 [5]
 4/7/2019 tarihli ve 7182 sayılı
@@ -1124,11 +1124,11 @@ seyir” şeklinde değiştirilmiştir.
 4/7/2019 tarihli ve 7182 sayılı Kanunun 5
 inci maddesiyle birinci fıkrada yer alan “güvenlik amiri,” ibaresi “güvenlik
 amiri veya yardımcısı,” şeklinde, ikinci fıkrada yer alan “bir kolluk
-görevlisi” ibaresi “bir kolluk görevlisini gözlemci olarak” şeklinde, üçüncü
-fıkrada yer alan “Müsabakanın yapıldığı spor alanında” ibaresi “Müsabaka ve
-seyir alanlarında” şeklinde, “amirinin” ibaresi “amiri ve yardımcısının”
-şeklinde, dördüncü fıkrada yer alan “spor alanında” ibaresi “müsabaka ve seyir
-alanında” şeklinde değiştirilmiştir.
+görevlisi” ibaresi “bir kolluk görevlisini gözlemci olarak” şeklinde, üçüncü fıkrada
+yer alan “Müsabakanın yapıldığı spor alanında” ibaresi “Müsabaka ve seyir
+alanlarında” şeklinde, “amirinin” ibaresi “amiri ve yardımcısının” şeklinde,
+dördüncü fıkrada yer alan “spor alanında” ibaresi “müsabaka ve seyir alanında”
+şeklinde değiştirilmiştir.
 
 [9]
 10/12/2011 tarihli ve 6259 sayılı Kanunun 1
@@ -1223,6 +1223,21 @@ değiştirilmiş ve dokuzuncu fıkraya “kişi,” ibaresinden sonra gelmek üz
 bir müsabaka için” ibaresi eklenmiştir.
 
 [21]
+
+Anayasa
+Mahkemesinin 25/6/2026 tarihli ve E.: 2025/211; K: 2026/146 sayılı Kararı ile
+bu fıkra iptal edilmiştir. Kararın Resmî Gazete’de yayımlanmasından başlayarak
+dokuz ay sonra (26/8/2027) yürürlüğe gireceği hüküm altına alınmıştır.
+
+[22]
+
+Anayasa
+Mahkemesinin 25/6/2026 tarihli ve E.: 2025/211; K: 2026/146 sayılı Kararı ile
+bu fıkranın birinci ve ikinci cümlesi iptal edilmiştir. Kararın Resmî Gazete’de
+yayımlanmasından başlayarak dokuz ay sonra (26/8/2027) yürürlüğe gireceği hüküm
+altına alınmıştır.
+
+[23]
 4/7/2019 tarihli ve 7182 sayılı Kanunun 15
 inci maddesiyle bu madde başlığına “gözlemciler” ibaresinden sonra gelmek üzere
 
@@ -1231,7 +1246,7 @@ inci maddesiyle bu madde başlığına “gözlemciler” ibaresinden sonra gelm
 “gözlemci” ibaresinden sonra gelmek üzere “, saha komiseri” ibaresi
 eklenmiştir.
 
-[22]
+[24]
 4/7/2019 tarihli ve 7182 sayılı Kanunun 16
 ncı maddesiyle birinci fıkrada yer alan “eksik özel güvenlik görevlisi sayısı
 itibarıyla yüz” ibaresi “eksik olan her bir özel güvenlik görevlisi sayısı
@@ -1239,22 +1254,22 @@ itibarıyla üç yüz” şeklinde, üçüncü fıkrada yer alan “spor alanlar
 “seyir alanlarına” şeklinde ve dördüncü fıkrada yer alan “Spor” ibaresi “Seyir”
 şeklinde değiştirilmiştir.
 
-[23]
+[25]
 4/7/2019 tarihli ve 7182
 sayılı Kanunun 17 nci maddesiyle bu fıkrada yer alan “üç ay” ibaresi “bir yıl”
 şeklinde değiştirilmiştir.
 
-[24]
+[26]
 10/12/2011 tarihli ve 6259
 sayılı Kanunun 6 ncı maddesiyle bu fıkrada yer alan “asliye veya ağır” ibaresi
 “sulh veya asliye” şeklinde değiştirilmiştir.
 
-[25]
+[27]
 4/7/2019 tarihli ve 7182
 sayılı Kanunun 18 inci maddesiyle bu fıkrada yer alan “Yüksek” ve “sulh veya”
 ibareleri madde metninden çıkarılmıştır.
 
-[26]
+[28]
 5/4/2012 tarihli ve 6290
 sayılı Kanunun 4 üncü maddesiyle bu
 fıkrada

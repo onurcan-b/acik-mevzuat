@@ -1383,7 +1383,7 @@ md.)
 
 Amme alacağının ödeme müddeti içinde
 ödenmeyen kısmına vadenin bitim tarihinden itibaren her ay için ayrı ayrı %4
-(%3,7)
+(%3,2)
 [26]
 
 oranında gecikme zammı tatbik olunur. Ay kesirlerine isabet eden gecikme zammı
@@ -4201,6 +4201,16 @@ Cum. Kararı
 
 51
 
+Cum. Kararı
+
+12028
+
+27/11/2026
+
+33443
+
+51
+
 [1]
 
 4/6/2008 tarihli ve 5766 sayılı Kanunun 1 inci maddesiyle; burada yer alan
@@ -4380,9 +4390,9 @@ değiştirilmiştir.
 
 [26]
 
-13/11/2025 tarihli ve 33076 sayılı Resmî Gazete’de yayımlanan 10556 sayılı
+27/11/2026 tarihli ve 33443 sayılı Resmî Gazete’de yayımlanan 12028 sayılı
 Cumhurbaşkanı Kararı ile birinci fıkrada yer alan gecikme zammı oranı her
-ay için ayrı ayrı uygulanmak üzere %3,7 olarak belirlenmiştir.
+ay için ayrı ayrı uygulanmak üzere %3,2 olarak belirlenmiştir.
 
 [27]
 2/7/2018 tarihli

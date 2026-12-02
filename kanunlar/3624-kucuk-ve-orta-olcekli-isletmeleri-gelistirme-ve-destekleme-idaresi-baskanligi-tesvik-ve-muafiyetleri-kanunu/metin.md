@@ -319,8 +319,9 @@ faydalanılmak ve sunulan hizmetlerin hızlı, kaliteli, basitleştirilmiş ve d
 maliyetli bir şekilde yerine getirilmesini sağlamak üzere, kamu kurum ve
 kuruluşları ile gerçek ve tüzel kişilerden işletme ve girişimcilere ait
 Başkanlığın görev alanına giren konular kapsamındaki bilgi ve verileri ilgili
-mevzuatı çerçevesinde almaya ve analiz etmeye, raporlamaya, gerçek ve tüzel
-kişilerle paylaşmaya yetkilidir.
+mevzuatı çerçevesinde almaya ve analiz etmeye, raporlamaya, gerçek ve tüzel kişilerle
+paylaşmaya yetkilidir.
+[11]
 
 Geçici
 Madde 1 –
@@ -450,6 +451,7 @@ Madde 2
 
 9/8/2024
 tarihinden geçerli olmak üzere yayımı tarihinde
+[12]
 
 (27/2/2025)
 
@@ -519,3 +521,17 @@ tarihli ve 4684 sayılı Kanunla “14 üncü” olarak değiştirilmiştir.
 2/7/2018 tarihli ve 703 sayılı KHK’nin 77 nci maddesi
 ile bu bentte yer alan “14 üncü maddede sayılan gelirleri” ibaresi “Gelirleri”
 şeklinde değiştirilmiştir.
+
+[11]
+
+Anayasa Mahkemesinin 8/9/2026 tarihli ve E.: 2025/112,
+K.: 2026/193 sayılı Kararı ile bu madde iptal edilmiştir. Kararın Resmî
+Gazete’de yayımlanmasından başlayarak dokuz ay sonra (27/8/2027) yürürlüğe
+gireceği hüküm altına alınmıştır.
+
+[12]
+
+Anayasa Mahkemesinin 8/9/2026 tarihli ve E.: 2025/112,
+K.: 2026/193 sayılı Kararı ile bu hüküm iptal edilmiştir. Kararın Resmî
+Gazete’de yayımlanmasından başlayarak dokuz ay sonra (27/8/2027) yürürlüğe
+gireceği hüküm altına alınmıştır.

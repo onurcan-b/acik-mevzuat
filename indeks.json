@@ -2513,7 +2513,7 @@
       "type": "KANUN",
       "path": "kanunlar/3624-kucuk-ve-orta-olcekli-isletmeleri-gelistirme-ve-destekleme-idaresi-baskanligi-tesvik-ve-muafiyetleri-kanunu",
       "source_mevzuat_id": "104692",
-      "content_sha256": "e6310a784cd17e90f9d20d9074a9992467d424676fe6fa9a29c9d1b3bed3e1e4",
+      "content_sha256": "b86b61e603133ba45a5c5c27ae97ca20c7cc60263b15e8ce67b489ca870eb8ab",
       "fetch_status": "ok"
     },
     {
@@ -5015,7 +5015,7 @@
       "type": "KANUN",
       "path": "kanunlar/5403-toprak-koruma-ve-arazi-kullanimi-kanunu",
       "source_mevzuat_id": "103283",
-      "content_sha256": "c6aab96d95da76e9925ae36d5703c0baaf4f5c77f8bfff7e5699c6805d3f2bf3",
+      "content_sha256": "066e5b17f9b5465b63285b46bbd3a57487997d6a8715ec82ce7c73f48b20981a",
       "fetch_status": "ok"
     },
     {
@@ -6113,7 +6113,7 @@
       "type": "KANUN",
       "path": "kanunlar/6183-amme-alacaklarinin-tahsil-usulu-hakkinda-kanun",
       "source_mevzuat_id": "103337",
-      "content_sha256": "d8eab62676d961370f7e28146aff64d4be753201e2b986239bea035d735d024b",
+      "content_sha256": "86269e0fa86f57dcadabe8c87d84cee8be679a3cfe625692ca081490d36c84f9",
       "fetch_status": "ok"
     },
     {
@@ -6185,7 +6185,7 @@
       "type": "KANUN",
       "path": "kanunlar/6222-sporda-siddet-ve-duzensizligin-onlenmesine-dair-kanun",
       "source_mevzuat_id": "103798",
-      "content_sha256": "da49f65373066627bed5fd09c179e6cfdfd98e33db4c521effbe921023041a18",
+      "content_sha256": "0fb86fd1e3986293f9a71ff62c7e8b6e1befcde4cd6dfc12ef55bf43a5f1bcb4",
       "fetch_status": "ok"
     },
     {
