@@ -166,9 +166,9 @@ bu
 dairelerin gözetim ve denetimlerini yapar, idarî işlerine bakar.
 [5]
 
-İcra yetkisini haiz sulh mahkemelerinin muamelelerine
-karşı vuku bulacak şikayet ve itirazların icra mahkemesi o mahkemenin
-hakimidir.
+İcra yetkisini haiz sulh
+mahkemelerinin muamelelerine karşı vuku bulacak şikayet ve itirazların icra
+mahkemesi o mahkemenin hakimidir.
 
 Sorumluluk:
 
@@ -437,10 +437,11 @@ Bakanlığınca hazırlanacak yönetmelikle tayin ve tesbit olunur.
 (İkinci
 fıkra mülga: 6/6/1985-3222/47 md.)
 
-(Ek fıkra: 17/7/2003-4949/3 md.)
-
-Yargıtay, icra ve iflâs işlerine ait kararların tamamını düzenli olarak yayımlar.
-Buna ilişkin esaslar Yargıtay tarafından yönetmelikle düzenlenir.
+(Ek fıkra:
+17/7/2003-4949/3 md.)
+Yargıtay, icra ve iflâs işlerine ait
+kararların tamamını düzenli olarak yayımlar. Buna ilişkin esaslar Yargıtay
+tarafından yönetmelikle düzenlenir.
 
 Harçlar:
 
@@ -1751,11 +1752,12 @@ a) İtirazın iptali:
 Madde
 67 – (Değişik: 18/2/1965-538/37 md.)
 
-(Değişik birinci fıkra: 17/7/2003-4949/15 md.)
-
-Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir
-sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının
-varlığını ispat suretiyle itirazın iptalini dava edebilir.
+(Değişik birinci fıkra:
+17/7/2003-4949/15 md.)
+Takip talebine itiraz edilen
+alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye
+başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle
+itirazın iptalini dava edebilir.
 
 (Değişik:
 9/11/1988-3494/1 md.)
@@ -1932,23 +1934,23 @@ itirazın kesin olarak kaldırılması:
 Madde
 68/b – (Ek: 9/11/1988-3494/4 md.)
 
-Borçlu cari hesap veya kısa, orta, uzun vadeli kredi
-şeklinde işleyen kredilerde krediyi kullandıran taraf, krediyi kullanan tarafın
-kredi sözleşmesinde belirttiği adresine, borçlu cari hesap sözleşmesinde
-belirtilen dönemleri veya kısa, orta, uzun vadeli kredi sözleşmelerinde yazılı
-faiz tahakkuk dönemlerini takip eden onbeş gün içinde bir hesap özetini noter
-aracılığı ile göndermek zorundadır.
-(Değişik son cümle: 17/7/2003-4949/18
-md.)
-Sözleşmede gösterilen adresin değiştirilmesi, yurt içinde bir adresin
-noter aracılığıyla krediyi kullandıran tarafa bildirilmesi hâlinde sonuç
-doğurur; yeni adresin bu şekilde bildirilmemesi hâlinde hesap özetinin eski
-adrese ulaştığı tarih tebliğ tarihi sayılır.
+Borçlu cari hesap veya kısa, orta,
+uzun vadeli kredi şeklinde işleyen kredilerde krediyi kullandıran taraf, krediyi
+kullanan tarafın kredi sözleşmesinde belirttiği adresine, borçlu cari hesap
+sözleşmesinde belirtilen dönemleri veya kısa, orta, uzun vadeli kredi
+sözleşmelerinde yazılı faiz tahakkuk dönemlerini takip eden onbeş gün içinde
+bir hesap özetini noter aracılığı ile göndermek zorundadır.
+(Değişik son
+cümle: 17/7/2003-4949/18 md.)
+Sözleşmede gösterilen adresin değiştirilmesi,
+yurt içinde bir adresin noter aracılığıyla krediyi kullandıran tarafa
+bildirilmesi hâlinde sonuç doğurur; yeni adresin bu şekilde bildirilmemesi
+hâlinde hesap özetinin eski adrese ulaştığı tarih tebliğ tarihi sayılır.
 
-Süresi içinde gönderilen hesap özetinin muhtevasına,
-alındığından itibaren bir ay içinde itiraz etmeyen krediyi kullanan taraf,
-hesap özetinin gerçeğe aykırılığını ancak borcunu ödedikten sonra dava
-edebilir.
+Süresi içinde gönderilen hesap
+özetinin muhtevasına, alındığından itibaren bir ay içinde itiraz etmeyen
+krediyi kullanan taraf, hesap özetinin gerçeğe aykırılığını ancak borcunu
+ödedikten sonra dava edebilir.
 
 Kredi
 sözleşmeleri ve bunlarla ilgili süresinde itiraz edilmemiş hesap özetleri ile
@@ -2865,9 +2867,10 @@ siciline
 
 haber verilir.
 
-(Ek fıkra: 17/7/2003-4949/23 md.)
-
-Hacizli taşınmazın el değiştirmesi hâlinde 148/a maddesi uygulanır.
+(Ek fıkra:
+17/7/2003-4949/23 md.)
+Hacizli taşınmazın el değiştirmesi
+hâlinde 148/a maddesi uygulanır.
 
 I
 – Taşınmaz haczinin şümulü,
@@ -3606,43 +3609,45 @@ belirtilen usulde yapılır.
 
 (Ek fıkra: 13/10/2022 -7418/25 md.)
 
-Toplam muhammen bedeli beş yüz bin Türk lirasına kadar olan
-satışlar için gazete veya internet haber sitesi ile ilan yapılıp yapılmayacağına
-icra dairesince alakadarların menfaatleri dikkate alınarak karar verilir. Ancak;
+Toplam muhammen bedeli beş yüz bin Türk lirasına
+kadar olan satışlar için gazete veya internet haber sitesi ile ilan yapılıp
+yapılmayacağına icra dairesince alakadarların menfaatleri dikkate alınarak karar
+verilir. Ancak;
 
-1. Toplam muhammen bedeli beş yüz
-bin Türk lirasının üzerinde ve iki milyon Türk lirasının altında olanlar,
-satışın yapılacağı yerde yayınlanan resmî ilan yayınlama hakkını haiz bir yerel
-gazete veya bir internet haber sitesinde ilan edilir. Satışın yapılacağı yerde
-resmî ilan yayınlama hakkını haiz yerel gazete veya internet haber sitesi
-yönetimi bulunmaması hâlinde ilan, icra dairesinin belirleyeceği aynı il mülki
-sınırları içerisinde bulunan başka bir yayın yerinde resmî ilan yayınlama
-hakkını haiz bir yerel gazete veya bir internet haber sitesi aracılığıyla
-duyurulur.
+1. Toplam
+muhammen bedeli beş yüz bin Türk lirasının üzerinde ve iki milyon Türk
+lirasının altında olanlar, satışın yapılacağı yerde yayınlanan resmî ilan
+yayınlama hakkını haiz bir yerel gazete veya bir internet haber sitesinde ilan
+edilir. Satışın yapılacağı yerde resmî ilan yayınlama hakkını haiz yerel gazete
+veya internet haber sitesi yönetimi bulunmaması hâlinde ilan, icra dairesinin
+belirleyeceği aynı il mülki sınırları içerisinde bulunan başka bir yayın
+yerinde resmî ilan yayınlama hakkını haiz bir yerel gazete veya bir internet
+haber sitesi aracılığıyla duyurulur.
 
-2. Toplam muhammen bedeli iki
-milyon Türk lirası ve üzerinde olanlar ise bir internet haber sitesinde veya
-yurt genelinde dağıtılıp satışa sunulan ve ilan talebi tarihinde günlük fiilî
-satışı elli bin adedin üzerinde olan resmî ilan yayınlama hakkını haiz bir
-gazetede yayınlatılır.
+2. Toplam muhammen
+bedeli iki milyon Türk lirası ve üzerinde olanlar ise bir internet haber
+sitesinde veya yurt genelinde dağıtılıp satışa sunulan ve ilan talebi tarihinde
+günlük fiilî satışı elli bin adedin üzerinde olan resmî ilan yayınlama hakkını
+haiz bir gazetede yayınlatılır.
 
-3. Gazete veya internet haber
-sitesinde yayınlanacak ilanlar eş zamanlı olarak Basın İlân Kurumu İlan
+3. Gazete veya
+internet haber sitesinde yayınlanacak ilanlar eş zamanlı olarak Basın İlân
+Kurumu İlan
 Portalında
 da duyurulur.
 
-4. Bu madde kapsamında Basın İlân Kurumu
-İlan
+4. Bu madde kapsamında
+Basın İlân Kurumu İlan
 Portalında
-yayınlanacak ilanlardan
-ücret alınmaz.
+yayınlanacak
+ilanlardan ücret alınmaz.
 
-5. Bu fıkrada yer alan parasal limitler
-bir önceki yılın Aralık ayındaki yıllık Üretici Fiyat Endeksi esas alınarak
-Adalet Bakanlığı tarafından güncellenir ve her yıl 1 Şubat gününden itibaren
-geçerli olmak üzere aynı güne kadar Resmî Gazete’de ilan edilir. Parasal limitler
-olağanüstü hâllerde Adalet Bakanlığının teklifi üzerine Cumhurbaşkanı kararı ile
-güncellenebilir.
+5. Bu fıkrada
+yer alan parasal limitler bir önceki yılın Aralık ayındaki yıllık Üretici Fiyat
+Endeksi esas alınarak Adalet Bakanlığı tarafından güncellenir ve her yıl 1
+Şubat gününden itibaren geçerli olmak üzere aynı güne kadar Resmî Gazete’de
+ilan edilir. Parasal limitler olağanüstü hâllerde Adalet Bakanlığının teklifi
+üzerine Cumhurbaşkanı kararı ile güncellenebilir.
 
 Gazete
 
@@ -4066,23 +4071,24 @@ satışı istenen taşınmaz için kıymet takdirini, aynı Kanunun 22 nci madde
 birinci fıkrasının (r) bendi uyarınca yetki verilmiş kişi veya kurumlara
 yaptırır.
 
-(Ek fıkra: 17/7/2003-4949/33 md.)
+(Ek fıkra:
+17/7/2003-4949/33 md.)
+Satışa çıkarılan taşınmazda eklenti
+niteliğinde teşvikli mal varsa icra müdürlüğü bu malların kıymetini ayrıca
+takdir ettirir. Satıştan önce ilgili kurumlardan bu mallar üzerindeki vergi,
+resim, harç gibi yükümlülükler sorulur. Satış isteyen alacaklının talebi
+üzerine bu mallar satış dışında tutulabileceği gibi, üzerlerindeki vergi,
+resim, harç gibi malın aynından kaynaklanan kamu alacakları dikkate alınarak
+129 uncu madde hükümlerine göre taşınmazla birlikte ihale de edilebilir.
 
-Satışa çıkarılan taşınmazda eklenti niteliğinde teşvikli mal varsa icra
-müdürlüğü bu malların kıymetini ayrıca takdir ettirir. Satıştan önce ilgili
-kurumlardan bu mallar üzerindeki vergi, resim, harç gibi yükümlülükler sorulur.
-Satış isteyen alacaklının talebi üzerine bu mallar satış dışında tutulabileceği
-gibi, üzerlerindeki vergi, resim, harç gibi malın aynından kaynaklanan kamu
-alacakları dikkate alınarak 129 uncu madde hükümlerine göre taşınmazla birlikte
-ihale de edilebilir.
+(Ek fıkra:
+28/2/2018-7101/1 md.)
+Ticari ve ekonomik bütünlük arz eden
+ya da bir bütün hâlinde satıldığı takdirde daha yüksek gelir elde edileceği
+anlaşılan mal ve haklar bir bütün olarak paraya çevrilir.
 
-(Ek fıkra: 28/2/2018-7101/1 md.)
-Ticari
-ve ekonomik bütünlük arz eden ya da bir bütün hâlinde satıldığı takdirde daha
-yüksek gelir elde edileceği anlaşılan mal ve haklar bir bütün olarak paraya
-çevrilir.
-
-Kıymet takdirine ilişkin şikâyet:
+Kıymet takdirine ilişkin
+şikâyet:
 
 Madde 128/a – (Ek :
 17/7/2003-4949/34 md.)
@@ -4189,12 +4195,12 @@ neticesi ve feshi:
 Madde
 134 – (Değişik: 18/2/1965-538/63 md.)
 
-İcra dairesi tarafından taşınmaz kendisine ihale
-edilen alıcı o taşınmazın mülkiyetini iktisap etmiş olur.
-(Ek cümle:
-17/7/2003-4949/38 md.)
-İhale kesinleşinceye kadar taşınmazın ne şekilde
-muhafaza ve idare edileceği icra dairesi tarafından kararlaştırılır.
+İcra dairesi tarafından taşınmaz
+kendisine ihale edilen alıcı o taşınmazın mülkiyetini iktisap etmiş olur.
+
+(Ek cümle: 17/7/2003-4949/38 md.)
+İhale kesinleşinceye kadar taşınmazın ne
+şekilde muhafaza ve idare edileceği icra dairesi tarafından kararlaştırılır.
 (Ek
 cümleler:24/11/2021-7343/27 md.)
 İhale alıcısının
@@ -4494,16 +4500,17 @@ vesikası:
 Madde
 143 – (Değişik: 3/7/1940-3890/1 md.)
 
-(Değişik birinci fıkra: 17/7/2003-4949/40 md.)
-
-Alacaklı alacağının tamamını alamamış ve aciz vesikası düzenlenmesi için
-gerekli şartlar yerine gelmişse, icra dairesi kalan miktar için hemen bir aciz
-vesikası düzenleyip alacaklıya ve bir suretini de borçluya verir; bu belgeler
-hiçbir harç ve vergiye tâbi değildir. Aciz vesikasının bir nüshası da her il
-merkezinde Adalet Bakanlığınca tespit edilen icra dairesi tarafından tutulan
-özel sicile kaydedilmek üzere bu icra dairesine gönderilir. Aciz vesikası sicili
-aleni olup ne şekilde tutulacağı ve hangi hususları içereceği Adalet Bakanlığı
-tarafından hazırlanan yönetmelikle belirlenir.
+(Değişik birinci fıkra:
+17/7/2003-4949/40 md.)
+Alacaklı alacağının tamamını
+alamamış ve aciz vesikası düzenlenmesi için gerekli şartlar yerine gelmişse,
+icra dairesi kalan miktar için hemen bir aciz vesikası düzenleyip alacaklıya ve
+bir suretini de borçluya verir; bu belgeler hiçbir harç ve vergiye tâbi
+değildir. Aciz vesikasının bir nüshası da her il merkezinde Adalet Bakanlığınca
+tespit edilen icra dairesi tarafından tutulan özel sicile kaydedilmek üzere bu
+icra dairesine gönderilir. Aciz vesikası sicili aleni olup ne şekilde
+tutulacağı ve hangi hususları içereceği Adalet Bakanlığı tarafından hazırlanan
+yönetmelikle belirlenir.
 
 Bu
 vesika ile 105 inci maddedeki vesika borcun ikrarını mutazammın senet
@@ -4770,15 +4777,16 @@ haber verme:
 Madde
 150/b – Ek: 18/2/1965-538/72 md.; Değişik: 6/6/1985-3222/18 md.)
 
-Rehin, kiraya verilmiş bir taşınmaz ise icra memuru,
-alacaklının talebi üzerine takibin kesinleşmesini beklemeden kiracıları da
-takipten haberdar eder ve işleyecek kiraların icra dairesine ödenmesini
+Rehin, kiraya verilmiş bir taşınmaz
+ise icra memuru, alacaklının talebi üzerine takibin kesinleşmesini beklemeden kiracıları
+da takipten haberdar eder ve işleyecek kiraların icra dairesine ödenmesini
 emreder. (Ek cümle: 17/7/2003-4949/42 md.) Şu kadar ki, bu şekilde işlem yapılması
 132 ve 135 inci maddelerdeki hakları ortadan kaldırmaz. Kiracı ihtara rağmen
 kira paralarını icra dairesine yatırmazsa hakkında 356 ncı madde hükmü kıyasen
 uygulanır.
 
-Tapu idaresine haber verme:
+Tapu idaresine haber
+verme:
 
 Madde
 150/c – (Ek: 18/2/1965-538/72 md.)
@@ -5341,13 +5349,14 @@ incelenmesi:
 Madde
 169/a – (Ek: 18/2/1965-538/83 md.)
 
-(Değişik birinci fıkra: 17/7/2003-4949/46 md.)
-
-İcra mahkemesi hâkimi, itiraz sebeplerinin tahkiki için iki tarafı en geç otuz
-gün içinde duruşmaya çağırır. Hâkim, duruşma sonucunda borcun olmadığının veya
-itfa veya imhal edildiğinin resmî veya imzası ikrar edilmiş bir belge ile
-ispatı hâlinde itirazı kabul eder. İcra mahkemesi hâkimi yetki itirazının
-incelenmesinde taraflar gelmese de gereken kararı verir.
+(Değişik birinci fıkra:
+17/7/2003-4949/46 md.)
+İcra mahkemesi hâkimi, itiraz
+sebeplerinin tahkiki için iki tarafı en geç otuz gün içinde duruşmaya çağırır.
+Hâkim, duruşma sonucunda borcun olmadığının veya itfa veya imhal edildiğinin
+resmî veya imzası ikrar edilmiş bir belge ile ispatı hâlinde itirazı kabul
+eder. İcra mahkemesi hâkimi yetki itirazının incelenmesinde taraflar gelmese de
+gereken kararı verir.
 
 (Değişik ikinci fıkra:
 17/7/2003-4949/46 md.)
@@ -5427,13 +5436,13 @@ kapsamından veya eklediği belgelerden edindiği kanaata göre itirazı ciddi g
 halinde alacaklıya tebliğe gerek görmeden itirazla ilgili kararına kadar icra
 takibinin geçici olarak durdurulmasına evrak üzerinde karar verebilir.
 
-(Değişik üçüncü fıkra: 17/7/2003-4949/47 md.)
-
-İcra mahkemesi, 68/a maddesinin dördüncü fıkrasına göre yapacağı inceleme
-sonunda, inkâr edilen imzanın borçluya ait olmadığına kanaat getirirse itirazın
-kabulüne karar verir. İtirazın kabulü kararı ile takip durur. Alacaklının genel
-hükümlere göre dava açma hakkı saklıdır. İnkâr edilen imzanın
-borçluya ait olduğu anlaşılırsa ve itiraz ile birlikte takip ikinci fıkraya göre durdurulmuşsa, borçlu
+(Değişik üçüncü fıkra:
+17/7/2003-4949/47 md.)
+İcra mahkemesi, 68/a maddesinin
+dördüncü fıkrasına göre yapacağı inceleme sonunda, inkâr edilen imzanın borçluya
+ait olmadığına kanaat getirirse itirazın kabulüne karar verir. İtirazın kabulü
+kararı ile takip durur. Alacaklının genel hükümlere göre dava açma hakkı saklıdır.
+İnkâr edilen imzanın borçluya ait olduğu anlaşılırsa ve itiraz ile birlikte takip ikinci fıkraya göre durdurulmuşsa, borçlu
 sözü edilen senede dayanan takip konusu alacağın yüzde yirmisinden aşağı
 olmamak üzere inkâr tazminatına ve takip konusu
 alacağın yüzde onu oranında para cezasına
@@ -5481,9 +5490,9 @@ diğer hükümler:
 Madde
 170/b – (Ek: 18/2/1965-538/85 md.; Değişik: 17/7/2003-4949/48 md.)
 
-61 inci maddenin ikinci, üçüncü, dördüncü ve beşinci fıkraları
-ve 62 ilâ 72 nci maddeler bu fasıl hükümlerine aykırı olmadıkça, kambiyo
-senetlerine mahsus haciz yolu ile takip hakkında da uygulanır.
+61 inci maddenin ikinci, üçüncü,
+dördüncü ve beşinci fıkraları ve 62 ilâ 72 nci maddeler bu fasıl hükümlerine aykırı
+olmadıkça, kambiyo senetlerine mahsus haciz yolu ile takip hakkında da uygulanır.
 
 B) İFLAS YOLU İLE TAKİP:
 
@@ -5815,21 +5824,21 @@ Rehinli
 mallar ve üretime yönelik yerler:
 
 Madde 185
+
 –
 
-Üzerinde rehin
-bulunan mallar rehin sahibi alacaklının rüçhan hakkı mahfuz kalmak suretiyle
-masaya girer ve iflas idaresi tarafından en yakın ve münasip zamanda paraya çevrilip
-muhafaza ve satış masrafları çıkarıldıktan sonra rehinli alacaklıya
+Üzerinde rehin bulunan mallar rehin sahibi alacaklının rüçhan
+hakkı mahfuz kalmak suretiyle masaya girer ve iflas idaresi tarafından en yakın
+ve münasip zamanda paraya çevrilip muhafaza ve satış masrafları çıkarıldıktan
+sonra rehinli alacaklıya
 
-hakkı
-verilir
+hakkı verilir
 .
 
-(Ek cümle: 17/7/2003-4949/51 md.)
-Ancak, rehin sahibi
-alacaklı, istediği takdirde iflâstan sonra da masaya karşı rehnin paraya
-çevrilmesi yoluyla takip yapabilir.
+(Ek cümle: 17/7/2003-4949/51
+md.)
+Ancak, rehin sahibi alacaklı, istediği takdirde iflâstan sonra da
+masaya karşı rehnin paraya çevrilmesi yoluyla takip yapabilir.
 
 Rehinin
 kıymeti rehinle temin edilen alacağa kafi gelmiyeceği borsa rayiciyle tahakkuk
@@ -6494,13 +6503,15 @@ Toplantı
 veya karar nisabının oluşmaması:
 [73]
 
-Madde 222- (Değişik: 17/7/2003-3939/53 md.)
+Madde 222- (Değişik:
+17/7/2003-3939/53 md.)
 
-Alacaklılar toplanması mümkün olmazsa veya karar
-nisabı oluşmazsa durum tespit olunur. Bu hâlde daire, ikinci alacaklılar
-toplanmasına kadar masayı idare eder ve tasfiyeye başlar.
+Alacaklılar toplanması mümkün olmazsa
+veya karar nisabı oluşmazsa durum tespit olunur. Bu hâlde daire, ikinci
+alacaklılar toplanmasına kadar masayı idare eder ve tasfiyeye başlar.
 
-İflas idaresi ve iflas dairesinin vazifeleri:
+İflas idaresi ve iflas
+dairesinin vazifeleri:
 
 Madde
 223 – (Değişik: 6/6/1985-3222/26 md.)
@@ -7139,13 +7150,13 @@ mahkemeye kanaat getirecek deliller göstermeğe mecburdur.
 Mahkeme
 iki tarafı dinleyip dinlememekte serbesttir.
 
-(Ek fıkra:17/7/2003-4949/60 md.) (Değişik üçüncü
-fıkra:22/7/2020-7251/50 md.)
-İhtiyati haciz talebinin
-reddi kararı gerekçeli olarak verilir ve bu karara karşı istinaf yoluna
-başvurulabilir. Yüzüne karşı aleyhinde ihtiyati haciz kararı verilen taraf da
-istinaf yoluna başvurabilir. Bölge adliye mahkemesi bu başvuruları öncelikle
-inceler ve verdiği karar kesindir.
+(Ek fıkra:17/7/2003-4949/60
+md.) (Değişik üçüncü fıkra:22/7/2020-7251/50 md.)
+İhtiyati
+haciz talebinin reddi kararı gerekçeli olarak verilir ve bu karara karşı
+istinaf yoluna başvurulabilir. Yüzüne karşı aleyhinde ihtiyati haciz kararı
+verilen taraf da istinaf yoluna başvurabilir. Bölge adliye mahkemesi bu
+başvuruları öncelikle inceler ve verdiği karar kesindir.
 
 İhtiyati hacizde teminat:
 
@@ -7209,12 +7220,13 @@ Aksi halde ihtiyati haciz kararı kendiliğinden kalkar.
 haciz kararları, 79 dan 99 uncuya kadar olan maddelerdeki haczin ne suretle
 yapılacağına dair hükümlere göre icra edilir.
 
-(Ek son fıkra: 17/7/2003-4949/61 md.)
+(Ek son fıkra:
+17/7/2003-4949/61 md.)
+İhtiyati haczin infazı ile ilgili
+şikayetler infazı yapan icra dairesinin bağlı olduğu icra mahkemesine yapılır.
 
-İhtiyati haczin infazı ile ilgili şikayetler infazı yapan icra dairesinin bağlı
-olduğu icra mahkemesine yapılır.
-
-Zabıt tutma ve haciz tutanağının tebliği:
+Zabıt tutma ve haciz
+tutanağının tebliği:
 
 Madde
 262 – (Değişik: 18/2/1965-538/102 md.)
@@ -7261,12 +7273,12 @@ itirazın kaldırılmasını istemeye veya mahkemede dava açmaya mecburdur. İc
 mahkemesi, itirazın kaldırılması talebini reddederse alacaklının kararın tefhim
 veya tebliği tarihinden itibaren yedi gün içinde dava açması lazımdır.
 
-(Değişik üçüncü fıkra: 17/7/2003-4949/62 md.)
-
-İhtiyatî haciz, alacak davasının mahkemede görüldüğü sırada konulmuş veya
-alacaklı birinci fıkraya göre mahkemede dava açmış ise, esas hakkında verilecek
-hükmün mahkemece tebliğinden itibaren bir ay içinde alacaklı takip talebinde
-bulunmaya mecburdur.
+(Değişik üçüncü fıkra:
+17/7/2003-4949/62 md.)
+İhtiyatî haciz, alacak davasının
+mahkemede görüldüğü sırada konulmuş veya alacaklı birinci fıkraya göre mahkemede
+dava açmış ise, esas hakkında verilecek hükmün mahkemece tebliğinden itibaren
+bir ay içinde alacaklı takip talebinde bulunmaya mecburdur.
 
 Alacaklı
 bu müddetleri geçirir veya davasından yahut takip talebinden vazgeçerse veya
@@ -7287,14 +7299,16 @@ haciz kararına itiraz ve temyiz:
 Madde
 265 – (Değişik: 18/2/1965-538/105 md.)
 
-(Değişik birinci fıkra: 17/7/2003-4949/63 md.)
+(Değişik birinci fıkra: 17/7/2003-4949/63
+md.)
 
 Borçlu kendisi dinlenmeden verilen ihtiyatî haczin dayandığı sebeplere, mahkemenin
 yetkisine ve teminata karşı; huzuriyle yapılan hacizlerde haczin tatbiki, aksi
 hâlde haciz tutanağının kendisine tebliği tarihinden itibaren yedi gün içinde
 mahkemeye müracaatla itiraz edebilir.
 
-(Ek ikinci fıkra: 17/7/2003-4949/63 md.)
+(Ek ikinci fıkra: 17/7/2003-4949/63
+md.)
 
 Menfaati ihlâl edilen üçüncü kişiler de ihtiyatî haczi öğrendiği tarihten
 itibaren yedi gün içinde ihtiyatî haczin dayandığı sebeplere veya teminata
@@ -7309,13 +7323,15 @@ itiraz üzerine iki tarafı davet edip gelenleri dinledikten sonra, itirazı var
 görürse kararını değiştirebilir veya kaldırabilir. Şu kadar ki, iki taraf da
 gelmezse evrak üzerinde inceleme yapılarak karar verilir.
 
-(Ek fıkra: 17/7/2003-4949/63 md.; Değişik:2/3/2005-5311/17
-md.)
-İtiraz üzerine verilen karara karşı istinaf yoluna başvurulabilir.
-Bölge adliye mahkemesi bu başvuruyu öncelikle inceler ve verdiği karar
-kesindir. İstinaf yoluna başvuru, ihtiyatî haciz kararının icrasını durdurmaz.
+(Ek fıkra:
+17/7/2003-4949/63 md.; Değişik:2/3/2005-5311/17 md.)
+İtiraz
+üzerine verilen karara karşı istinaf yoluna başvurulabilir. Bölge adliye
+mahkemesi bu başvuruyu öncelikle inceler ve verdiği karar kesindir. İstinaf
+yoluna başvuru, ihtiyatî haciz kararının icrasını durdurmaz.
 
-İhtiyati haczin kaldırılması:
+İhtiyati haczin
+kaldırılması:
 
 Madde
 266 – (Değişik: 18/2/1965-538/106 md.)
@@ -7410,9 +7426,9 @@ etmemenin sonuçları:
 Madde
 269/a – (Ek: 18/2/1965-538/110 md.; Değişik: 17/7/2003-4949/65 md.)
 
-Borçlu itiraz etmez, ihtar müddeti içinde kira borcunu
-da ödemezse ihtar müddetinin bitim tarihini takip eden altı ay içinde
-alacaklının talebi üzerine icra mahkemesince tahliyeye karar verilir.
+Borçlu itiraz etmez, ihtar müddeti
+içinde kira borcunu da ödemezse ihtar müddetinin bitim tarihini takip eden altı
+ay içinde alacaklının talebi üzerine icra mahkemesince tahliyeye karar verilir.
 
 İtiraz ve kaldırılması usulü:
 
@@ -7908,8 +7924,9 @@ denetim raporu ile dayanakları.
 (Mülga fıkra:6/12/2018-7155/13
 md.)
 
-Borçlu, konkordato sürecinde mahkeme veya komiser
-tarafından istenebilecek diğer belge ve kayıtları da ibraz etmek zorundadır.
+Borçlu, konkordato sürecinde mahkeme
+veya komiser tarafından istenebilecek diğer belge ve kayıtları da ibraz etmek
+zorundadır.
 
 (Ek
 fıkra:6/12/2018-7155/13 md.)
@@ -7921,10 +7938,11 @@ hakkında 26/9/2011 tarihli ve 660 sayılı Kamu Gözetimi, Muhasebe ve Denetim 
 Kurumunun Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararname hükümleri
 uygulanır.
 
-(Ek fıkra:6/12/2018-7155/13 md.)
-Bu
-maddenin uygulanmasına ilişkin usul ve esaslar Adalet Bakanlığınca yürürlüğe
-konulan yönetmelikle belirlenir.
+(Ek
+fıkra:6/12/2018-7155/13 md.)
+Bu maddenin uygulanmasına
+ilişkin usul ve esaslar Adalet Bakanlığınca yürürlüğe konulan yönetmelikle
+belirlenir.
 
 Geçici mühlet:
 [87]
@@ -7974,10 +7992,11 @@ maddeler, geçici mühlet hakkında kıyasen uygulanır.
 Geçici mühlet talebinin
 kabulü, geçici komiser görevlendirilmesi, geçici mühletin uzatılması ve
 tedbirlere ilişkin kararlara karşı kanun yoluna başvurulamaz.
+[88]
 
 Geçici mühletin
 sonuçları, ilânı ve bildirimi:
-[88]
+[89]
 
 Madde 288- (Değişik:
 28/2/2018-7101/16 md.)
@@ -8004,7 +8023,7 @@ bildirilir.
 
 Kesin
 mühlet:
-[89]
+[90]
 
 Madde 289- (Değişik:
 28/2/2018-7101/17 md.)
@@ -8053,7 +8072,7 @@ bildirilir.
 
 Konkordato komiseri ve
 alacaklılar kurulu ile bunların görevleri:
-[90]
+[91]
 
 Madde 290- (Değişik:
 28/2/2018-7101/18 md.)
@@ -8125,7 +8144,7 @@ komiseri dinledikten sonra kesin olarak karar verir.
 
 Borçlunun malî durumunun
 düzelmesi nedeniyle kesin mühletin kaldırılması:
-[91]
+[92]
 
 Madde 291- (Değişik:
 28/2/2018-7101/19 md.)
@@ -8143,7 +8162,7 @@ diğer alacaklıları ise gerekli görürse davet eder.
 
 Kesin mühlet içinde
 konkordato talebinin reddi ile iflâsın açılması:
-[92]
+[93]
 
 Madde 292- (Değişik:
 28/2/2018-7101/20 md.)
@@ -8163,7 +8182,7 @@ ulaşamayacağı anlaşılıyorsa.
 c) Borçlu, 297 nci
 maddeye aykırı davranır veya komiserin talimatlarına uymazsa ya da borçlunun
 alacaklıları zarara uğratma amacıyla hareket ettiği anlaşılıyorsa.
-[93]
+[94]
 
 d) Borca batık olduğu
 anlaşılan bir sermaye şirketi veya kooperatif, konkordato talebinden feragat
@@ -8181,7 +8200,7 @@ alacaklılar kurulunu duruşmaya davet eder; diğer alacaklıları ise gerekli g
 davet eder.
 
 Kanun yolları:
-[94]
+[95]
 
 Madde 293- (Değişik:
 28/2/2018-7101/21 md.)
@@ -8198,7 +8217,7 @@ Bölge adliye mahkemesinin kararı kesindir. Bölge adliye mahkemesi tarafından
 ilk derece mahkemesi kararı kaldırılarak mühlet kararı verildiği hâllerde
 dosya, komiserin görevlendirilmesi de dahil olmak üzere müteakip işlemlerin
 yürütülmesi için ilk derece mahkemesine gönderilir.
-[95]
+[96]
 
 Mahkemenin
 veya bölge adliye mahkemesinin konkordato talebinin reddiyle birlikte borçlunun
@@ -8206,7 +8225,7 @@ iflâsına da karar verdiği hâllerde 164 üncü madde hükmü uygulanır.
 
 Kesin
 mühletin alacaklılar bakımından sonuçları:
-[96]
+[97]
 
 Madde 294- (Değişik:
 28/2/2018-7101/22 md.)
@@ -8244,7 +8263,7 @@ aynen ifasını üstlenmekte serbesttir.
 
 Kesin
 mühletin rehinli alacaklılar bakımından sonuçları:
-[97]
+[98]
 
 Madde
 295- (Değişik: 28/2/2018-7101/23 md.)
@@ -8264,7 +8283,7 @@ gelirinden rehinli alacaklıya rehin bedeli kadar ödeme yapılır.
 
 Kesin mühletin
 sözleşmeler bakımından sonuçları:
-[98]
+[99]
 
 Madde 296- (Değişik:
 28/2/2018-7101/24 md.)
@@ -8285,7 +8304,7 @@ md.)
 Bu
 fıkra kapsamında geçici ve kesin mühlet süresince devam eden sözleşmeler
 nedeniyle borçlanılan edimler karşılıklı olarak ifa edilir.
-[99]
+[100]
 
 Borçlu, tarafı olduğu ve
 konkordatonun amacına ulaşmasını engelleyen
@@ -8297,11 +8316,11 @@ izniyle
 herhangi bir zamanda sona erecek şekilde feshedebilir. Bu çerçevede ödenmesi
 gereken tazminat, konkordato projesine tabi olur. Hizmet sözleşmelerinin
 feshine ilişkin özel hükümler saklıdır.
-[100]
+[101]
 
 Kesin mühletin borçlu
 bakımından sonuçları:
-[101]
+[102]
 
 Madde 297- (Değişik:
 28/2/2018-7101/25 md.)
@@ -8319,7 +8338,7 @@ rehin tesis edemez, kefil olamaz ve ivazsız tasarruflarda bulunamaz; taşınmaz
 işletmenin faaliyetinin devamı için önem arz eden taşınırını ve işletmenin
 devamlı tesisatını devredemez ve takyit edemez. Aksi hâlde yapılan işlemler
 hükümsüzdür. Mahkeme bu işlemler hakkında karar vermeden önce komiserin görüşü (…)
-[102]
+[103]
 almak zorundadır.
 
 Borçlu bu hükme yahut
@@ -8332,7 +8351,7 @@ yerlere bildirilir.
 
 Defter tutulması ve
 rehinli malların kıymetinin takdiri:
-[103]
+[104]
 
 Madde 298- (Değişik:
 28/2/2018-7101/26 md.)
@@ -8366,7 +8385,7 @@ Madde 298/a- (Ek:
 
 Alacaklıları alacaklarını
 bildirmeye davet:
-[104]
+[105]
 
 Madde 299- (Değişik:
 28/2/2018-7101/27 md.)
@@ -8664,7 +8683,7 @@ itibaren iki hafta içinde istinaf yoluna başvurabilir. Bölge adliye mahkemesi
 kararına karşı iki hafta içinde temyiz yoluna başvurulabilir. İstinaf ve temyiz
 incelemeleri, Hukuk Muhakemeleri Kanunu hükümlerine göre yapılır
 .
-[105]
+[106]
 
 Çekişmeli alacaklar
 hakkında dava:
@@ -8761,7 +8780,7 @@ Fesih talebi üzerine
 verilecek hükmün tebliğinden itibaren iki hafta içinde istinaf yoluna
 başvurulabilir. Bölge adliye mahkemesi kararına karşı tebliğ tarihinden
 itibaren iki hafta içinde temyiz yoluna başvurulabilir.
-[106]
+[107]
 
 Konkordatonun tamamen
 feshi:
@@ -8815,7 +8834,7 @@ tarihten konkordatonun bağlayıcı hâle geldiği tarihe kadar işlemez.
 
 II. REHİNLİ ALACAKLILARLA
 MÜZAKERE VE BORÇLARIN YAPILANDIRILMASI
-[107]
+[108]
 
 Rehinli alacaklılarla
 müzakere şartları ve yapılandırmanın hükümleri:
@@ -8879,8 +8898,8 @@ teklifinde bulunması hâlinde uygulanır. 285 ilâ 309/l maddeleri, açıkça
 belirtilmedikçe rehinli alacaklılar hakkında uygulanmaz.
 
 III. İFLÂSTAN SONRA KONKORDATO
-[108]
 [109]
+[110]
 
 Şartları ve hükümleri:
 
@@ -8914,8 +8933,8 @@ sonra konkordato iflâs tasfiyesi içinde ancak bir defa istenebilir.
 
 IV.
 MALVARLIĞININ TERKİ SURETİYLE KONKORDATO
-[110]
 [111]
+[112]
 
 Genel olarak:
 
@@ -8933,7 +8952,7 @@ Konkordato tasfiye memurları ve alacaklılar kurulu konkordato talebi hakkında
 karar veren alacaklılar tarafından seçilir. Konkordato tasfiye memuru asliye
 ticaret mahkemesinin seçime ilişkin kararı onaylamasından sonra göreve başlar.
 Konkordato komiseri de tasfiye memuru olabilir.
-[112]
+[113]
 
 Zorunlu içeriği:
 
@@ -9070,7 +9089,7 @@ verebilir. Konkordato tasfiye memurları rehinli alacaklıya, aynı zamanda
 cezayı da hatırlatarak, bu süre içinde paraya çevirme işlemini gerçekleştirmediği
 takdirde rehinli malı kendilerine teslim etmesini, haklı bir sebep olmaksızın
 teslim etmezse rüçhan hakkından mahrum kalacağını ihtar eder.
-[113]
+[114]
 
 Tahsili güç ve ihtilaflı
 hakların alacaklılara devri:
@@ -9181,12 +9200,12 @@ Madde 309/l-
 Niteliğine aykırı
 düşmedikçe 285 ilâ 308/g maddeleri malvarlığının terki suretiyle konkordatoda
 da uygulanır.
-[114]
+[115]
 
 V. SERMAYE ŞİRKETLERİ
 VE KOOPERATİFLERİN UZLAŞMA YOLUYLA YENİDEN YAPILANDIRILMASI
-[115]
 [116]
+[117]
 
 Uzlaşma yoluyla
 yeniden yapılandırma:
@@ -9388,7 +9407,7 @@ tarihinden itibaren iki hafta içinde temyiz yoluna başvurabilir.
 
 Tarafların itirazı ile
 istinaf ve temyiz maktu harca tâbidir.
-[117]
+[118]
 
 Kararın sonuçları:
 
@@ -9430,7 +9449,7 @@ karar verilir ve bu karar kesinleşirse, durum mahkemece 288 inci maddede
 öngörülen usule göre ilânen duyurulur. İlândan itibaren on gün içinde,
 projeden etkilenen alacaklılar tasdik kararını vermiş olan mahkemeden borçlunun
 derhal iflâsına karar verilmesini isteyebilirler.
-[118]
+[119]
 
 Uzlaşma yoluyla
 yeniden yapılandırma projesinin tadili:
@@ -9720,7 +9739,7 @@ I
 – FEVKALADE MÜHLET
 
 Bu babın tatbiki şartları:
-[119]
+[120]
 
 Madde
 317 –
@@ -9739,7 +9758,7 @@ Cumhurbaşkanınca bu suretle tayin edilen mıntakalarda
 edemiyen borçlu mühletin hitamında borçlarını tamamen tediye edebileceğini ahval
 ümit ettiriyorsa icra mahkemesinden nihayet altı ayı geçmemek üzere fevkalade
 bir mühlet istiyebilir.
-[120]
+[121]
 
 Borçlu
 dilekçesine mali vaziyetini gösteren vesikaları, alacaklıların listesini
@@ -9748,14 +9767,16 @@ kendisinden istenebilecek evrakın hepsini göstermeğe mecburdur. Borçlu iflas
 yoliyle takibe tabi ise dilekçesine fazla olarak bilanço ve defterlerini de
 rapteder.
 
-(Ek fıkra: 17/7/2003-4949/85 md.)
-Dilekçenin
-verilmesinden sonra icra mahkemesi, 326 ncı maddede öngörülen alacaklar hariç,
-tedbir yoluyla derdest takipleri durdurabilir. İcra mahkemesi, takiplerin
-durdurulması süresinin fevkalâde mühletten indirilip indirilmeyeceğini ve
-indirilecekse ne ölçüde indirileceğini belirler.
+(Ek fıkra:
+17/7/2003-4949/85 md.)
+Dilekçenin verilmesinden sonra icra
+mahkemesi, 326 ncı maddede öngörülen alacaklar hariç, tedbir yoluyla derdest
+takipleri durdurabilir. İcra mahkemesi, takiplerin durdurulması süresinin
+fevkalâde mühletten indirilip indirilmeyeceğini ve indirilecekse ne ölçüde
+indirileceğini belirler.
 
-İcra mahkemesince yapılacak tetkikler:
+İcra mahkemesince yapılacak
+tetkikler:
 
 Madde
 319 –
@@ -9774,7 +9795,7 @@ veya mütaaddit taksitlerle ödemeğe de mecbur edebilir.
 
 İstinaf
 yoluna başvurma
-[121]
+[122]
 
 Madde 320- (Değişik:
 2/3/2005-5311/20 md.)
@@ -9782,7 +9803,7 @@ Madde 320- (Değişik:
 Karar hakkında tebliğ
 tarihinden itibaren iki hafta içinde borçlu ile alacaklılardan her biri istinaf
 yoluna başvurabilir.
-[122]
+[123]
 
 İcra mahkemesi tarafından
 verilmiş olan fevkalâde mühletin hükmü, bölge adliye mahkemesinin kesin kararına
@@ -9875,7 +9896,7 @@ takibe tabi bulunmuş olsa bile fevkalade mühlet esnasında ancak haciz yoliyle
 yahut rehinin paraya çevrilmesi suretiyle takip olunabilir.
 
 Uzatma:
-[123]
+[124]
 
 Madde
 327 –
@@ -9926,7 +9947,7 @@ dinlenmeğe yahut itirazlarını yazı ile bildirmeğe davet olunur. İcra mahke
 icabı halinde mütemmim malümat elde ettikten sonra dosya üzerine kararını
 verir. Müracaat vukuunda bölge adliye mahkemesi de aynı veçhile hareket eder. Refi
 kararı mühlet kararının tabi olduğu şartlar dairesinde ilan olunur.
-[124]
+[125]
 
 Refi
 kararı ikinci ve üçüncü numaralara göre verilmiş ise borçluya konkordato mühleti
@@ -9955,7 +9976,7 @@ II – FEVKALADE
 HALLERDE TATİL
 
 İcra takiplerinin durdurulması halleri:
-[125]
+[126]
 
 Madde
 330 –
@@ -9971,7 +9992,8 @@ Cezai hükümler
 Alacaklısını zarara sokmak kasdiyle
 mevcudunu eksilten borçluların cezası:
 
-Madde 331- (Değişik: 31/5/2005-5358/1 md.)
+Madde 331- (Değişik:
+31/5/2005-5358/1 md.)
 
 Haciz yolu ile takip talebinden
 sonra veya bu talepten önceki iki yıl içinde borçlu; alacaklısını zarara sokmak
@@ -10004,7 +10026,8 @@ Aczine kendi fiiliyle
 sebebiyet veren veya vaziyetinin fenalığını bilerek ağırlaştıran borçlunun
 cezası:
 
-Madde 332 – (Değişik: 31/5/2005-5358/2 md.)
+Madde 332 – (Değişik:
+31/5/2005-5358/2 md.)
 
 Haciz yolu ile takip talebinden
 sonra veya bu talepten önceki iki yıl içinde borçlu, adet üzere tecviz edilemiyecek
@@ -10028,7 +10051,8 @@ zaafından istifade etmiş olan alacaklıların şikâyet hakkı yoktur.
 İflas ve konkordato
 işlerinde hususi menfaat temin edenlerin cezası:
 
-Madde 333 – (Değişik: 31/5/2005-5358/3 md.)
+Madde 333 – (Değişik:
+31/5/2005-5358/3 md.)
 
 Her kim iflas bürosu veya
 idaresinin yahut bir alacaklının veya alacaklılar toplanmasındaki mümessilinin
@@ -10045,8 +10069,8 @@ idaresi üyesi tarafından işlenmesi halinde, ceza yarı oranında artırılır
 Ticari işletmede
 yöneticinin sorumluluğu:
 
-Madde 333/a- (Ek: 17/7/2003-4949/90 md.; Değişik:
-31/5/2005-5358/4 md.)
+Madde 333/a- (Ek:
+17/7/2003-4949/90 md.; Değişik: 31/5/2005-5358/4 md.)
 
 Ticaret şirketlerinde
 hukuken veya fiilen yönetim yetkisine sahip olanların alacaklıları zarara uğratmak
@@ -10063,9 +10087,10 @@ Konkordatoda veya
 sermaye şirketleri ile kooperatiflerin uzlaşma yoluyla yeniden
 yapılandırılmasında yetkili kimseleri hataya düşüren ya da konkordato veya
 uzlaşma yoluyla yeniden yapılandırma koşullarına uymayan borçlunun cezası:
-[126]
+[127]
 
-Madde 334- (Değişik: 31/5/2005-5358/5 md.)
+Madde 334- (Değişik: 31/5/2005-5358/5
+md.)
 
 Konkordato mühleti elde
 etmek veya konkordato veya sermaye şirketleri ile kooperatiflerin uzlaşma
@@ -10095,7 +10120,8 @@ Türk Ceza Kanununun (276) ncı maddesine göre cezalandırılır.
 Müflisin
 mallarını vermeyenler hakkındaki cezalar:
 
-Madde 336 – (Değişik: 31/5/2005-5358/6 md.)
+Madde 336 – (Değişik:
+31/5/2005-5358/6 md.)
 
 Müflisin
 mallarını ellerinde bulunduran veya müflise borçlu olan üçüncü şahıslar,
@@ -10111,9 +10137,10 @@ Madde 336/a- (Ek:
 
 Yükümlülüklerin yerine
 getirilmemesi:
-[127]
+[128]
 
-Madde 337 – (Değişik: 31/5/2005-5358/7 md.)
+Madde 337 – (Değişik:
+31/5/2005-5358/7 md.)
 
 (İptal birinci fıkra:
 Anayasa Mahkemesi’nin 28/2/2008 tarihli ve E.: 2006/71, K.: 2008/69
@@ -10127,8 +10154,8 @@ yerine getirilmesi hâlinde, verilen ceza düşer.
 Ticareti terk
 edenlerin cezası:
 
-Madde 337/a – (Ek: 18/2/1965-538/133 md.; Değişik:
-31/5/2005-5358/8 md.)
+Madde 337/a – (Ek:
+18/2/1965-538/133 md.; Değişik: 31/5/2005-5358/8 md.)
 
 44 üncü maddeye göre mal
 beyanında bulunmayan veya beyanında mevcudunu eksik gösteren veya aktifinde yer
@@ -10248,7 +10275,7 @@ tahliye edilir.
 Nafakaya
 ilişkin kararlara uymayanların cezası
 :
-[128]
+[129]
 
 Madde
 344 – (Değişik: 31/5/2005-5358/15 md.)
@@ -10304,7 +10331,7 @@ Aracılara da aynı ceza verilir.
 
 Görev ve birleştirilme
 yasağı:
-[129]
+[130]
 
 Madde
 346 – (Değişik: 31/5/2005-5358/18 md.)
@@ -10399,10 +10426,10 @@ Madde
 delillerini ve iddia ve müdafaalarını dinledikten sonra nihayet beş gün içinde
 kararını verir ve hulasasını Cumhuriyet Savcısına bildirir.
 
-(Ek fıkra: 17/7/2003-4949/99 md.)
-Takibi
-şikâyete bağlı suçlarda dava ve cezanın 354 üncü maddede yazılı sebeplerle
-düşeceği kararda belirtilir.
+(Ek fıkra: 17/7/2003-4949/99
+md.)
+Takibi şikâyete bağlı suçlarda dava ve cezanın 354 üncü
+maddede yazılı sebeplerle düşeceği kararda belirtilir.
 
 Ceza kararnamesi:
 
@@ -10413,7 +10440,7 @@ Madde 352/b – (Ek: 6/6/1985-3222/44
 md.; Mülga: 31/5/2005-5358/23 md.)
 
 İtiraz:
-[130]
+[131]
 
 Madde
 353 – (Değişik: 31/5/2005-5358/21 md.)
@@ -10422,7 +10449,7 @@ Madde
 31/3/2011-6217/5 md.)
 İcra mahkemesinin verdiği tazyik ve disiplin hapsine ilişkin kararlara
 karşı, (…)
-131
+132
 
 tebliğ tarihinden itibaren iki hafta içinde itiraz edilebilir. Mahkeme
 itirazı incelemesi için dosyayı o yerde icra mahkemesinin birden fazla dairesinin
@@ -10432,7 +10459,7 @@ asliye ceza mahkemesine, icra mahkemesi hâkimi ile asliye ceza mahkemesi hâkim
 aynı hâkim olması hâlinde ise en yakın asliye ceza mahkemesine gönderir. İtiraz
 incelemesi neticesinde verilen karar kesindir
 .
-[131]
+[132]
 
 İcra mahkemesinin bu
 Bapta yer alan suçlardan dolayı verdiği hükümlerle ilgili olarak 4.12.2004
@@ -10441,7 +10468,7 @@ hükümleri uygulanır.
 
 Davanın ve cezanın
 düşmesi ile ceza verilemeyecek hâller
-[132]
+[133]
 
 Madde
 354 –
@@ -10590,10 +10617,10 @@ Yurtları ve Aşevleri Hakkındaki Kanuna Ek Kanun kapsamında faaliyet göstere
 taşınmaz malları, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanuna
 göre yapılan takipler hariç olmak üzere içinde bulunulan eğitim ve öğretim yılı
 sonunda haczedilir.
-[133]
+[134]
 
 KANUN YOLLARINA BAŞVURMA VE SON MADDELER
-[134]
+[135]
 
 İstinaf yoluna başvurma ve
 incelenmesi
@@ -10615,14 +10642,14 @@ memurunun ücret ve masrafları hakkındaki hesap pusulası ve 36 ncı maddeye g
 icranın geri bırakılmasına ilişkin kararları dışındaki kararlarına karşı, ait
 olduğu alacak, hak veya malın değer veya miktarının yedi bin Türk lirasını
 geçmesi şartıyla istinaf yoluna başvurulabilir. İstinaf yoluna başvuru süresi (…)
-135
+136
 
 tebliğ
 tarihinden itibaren
 iki haftadır.
 
-[135]
 [136]
+[137]
 
 İcra mahkemesi kararları
 aleyhine işlemleri uzatmak gibi kötüniyetle istinaf yoluna başvurulduğu
@@ -10638,7 +10665,7 @@ dosyaya konulur.
 
 Temyiz yoluna başvurma
 ve incelenmesi
-[137]
+[138]
 
 Madde 364- (Değişik:
 2/3/2005-5311/25 md.)
@@ -10646,7 +10673,7 @@ Madde 364- (Değişik:
 Bölge adliye mahkemesi
 hukuk dairelerince verilen ve miktar veya değeri elli sekiz bin sekiz yüz Türk
 lirasını geçen nihaî kararlara karşı temyiz yoluna başvurulabilir.
-[138]
+[139]
 
 (Değişik cümle:2/3/2024-7499/3
 md.)
@@ -10661,7 +10688,7 @@ satıştan başka icra işlemlerini durdurmaz.
 
 İstinaf dilekçesinin
 reddi
-[139]
+[140]
 
 Madde
 365 – (Değişik: 2/3/2005-5311/26 md.)
@@ -10684,7 +10711,7 @@ fıkra kapsamına girdiği hâlde reddine karar verilmemiş başvuruyu geri
 
 Bölge adliye mahkemesi
 ve Yargıtay kararları
-[140]
+[141]
 
 Madde 366- (Değişik:
 2/3/2005-5311/27 md.)
@@ -10730,15 +10757,15 @@ numaralı kanun mülgadır.
 Ek
 Madde 1- (Ek: 17/7/2003-4949/102 md.)
 
-Bu Kanunun 119, 226, 326, 363 ve 364 üncü maddelerindeki
-parasal sınırlar; her takvim yılı başından geçerli olmak üzere, önceki yılda
-uygulanan parasal sınırların, o yıl için 213 sayılı Vergi Usul Kanununun
-mükerrer 298 inci maddesi hükümleri uyarınca Maliye Bakanlığınca her yıl tespit
-ve ilân edilen yeniden değerleme oranında artırılması suretiyle uygulanır. Bu
-şekilde belirlenen sınırların bin Türk lirasını aşmayan kısımları dikkate
-alınmaz.
-[141]
+Bu Kanunun 119, 226, 326, 363 ve 364
+üncü maddelerindeki parasal sınırlar; her takvim yılı başından geçerli olmak
+üzere, önceki yılda uygulanan parasal sınırların, o yıl için 213 sayılı Vergi
+Usul Kanununun mükerrer 298 inci maddesi hükümleri uyarınca Maliye Bakanlığınca
+her yıl tespit ve ilân edilen yeniden değerleme oranında artırılması suretiyle
+uygulanır. Bu şekilde belirlenen sınırların bin Türk lirasını aşmayan kısımları
+dikkate alınmaz.
 [142]
+[143]
 
 (Değişik ikinci fıkra:24/12/2025-7571/3
 md.)
@@ -10847,12 +10874,14 @@ devam ederler.
 Geçici
 Madde 3- (Ek: 17/7/2003-4949/105 md.)
 
-2004 sayılı İcra ve İflâs Kanununda yer alan “icra
-reisi”, “icra hâkim yardımcısı” ve “icra hâkimliği” ibareleri “icra tetkik
-mercii hâkimi”; “ikametgâh”, “menkul”, “gayrimenkul” ve “teferruat” ibareleri
-sırasıyla “yerleşim yeri”, “taşınır”, “taşınmaz” ve “eklenti” olarak değiştirilmiştir.
+2004 sayılı İcra ve İflâs Kanununda
+yer alan “icra reisi”, “icra hâkim yardımcısı” ve “icra hâkimliği” ibareleri
+“icra tetkik mercii hâkimi”; “ikametgâh”, “menkul”, “gayrimenkul” ve
+“teferruat” ibareleri sırasıyla “yerleşim yeri”, “taşınır”, “taşınmaz” ve “eklenti”
+olarak değiştirilmiştir.
 
-Geçici Madde 4- (Ek: 17/7/2003-4949/105 md.)
+Geçici Madde 4- (Ek:
+17/7/2003-4949/105 md.)
 
 Adalet Bakanlığı veya
 Adalet Teşkilâtını Güçlendirme Vakfınca mahcuz malların muhafazası için depo ve
@@ -10931,7 +10960,7 @@ değiştirmelerde,
 16- 111 inci maddesinde
 değişiklik yapan hükmü, Kanunun yürürlüğe girmesinden önce yapılan sözleşmelerde
 de,
-[143]
+[144]
 
 17- 114, 115, 116, 126 ve
 129 uncu maddelerinde değişiklik yapan hükümleri, Kanunun yürürlüğe girmesinden
@@ -11027,7 +11056,7 @@ yürürlüğe girmesinden sonra yapılacak ihtiyatî haciz taleplerinde,
 38- 280 inci maddesinde
 değişiklik yapan hükmü, Kanunun yürürlüğe girmesinden önce açılmış ve derdest olan
 iptal davalarında da,
-[144]
+[145]
 
 39- 285, 286, 287, 288,
 289, 290, 291, 292, 296, 297, 298, 300, 301, 302, 303 ve 309 uncu maddelerinde
@@ -11076,7 +11105,7 @@ yanı sıra diğer uzman bilirkişiler marifetiyle de yapılabilir.
 
 Geçici Madde 9- (Ek:
 2/7/2012-6352/38 md.)
-[145]
+[146]
 
 9 uncu maddenin ikinci
 fıkrası gereği ödeme yapılabilmesi için ilgilisi tarafından, anılan maddenin
@@ -11092,7 +11121,7 @@ hakkında, değişiklikten önceki hükümlerin uygulanmasına devam edilir.
 
 Geçici Madde 11- (Ek:
 2/7/2012-6352/38 md.)
-[146]
+[147]
 
 Adalet Bakanlığı, 88 inci
 maddenin beşinci fıkrası gereğince hukuki ve teknik her türlü altyapıyı anılan
@@ -11644,7 +11673,7 @@ III. Bölüm Başlığı, 167, 168, 169, 169/a, 170, 170/a, 170/b, 171, 172, 173
 Geçici Madde 4, Geçici Madde 5
 
 30/7/2003
-[147]
+[148]
 
 5092
 
@@ -11661,7 +11690,7 @@ Geçici Madde 5, Geçici Madde 6
 21/7/2004
 
 5311
-[148]
+[149]
 
 10/a, 24, 32, 33, 36, 38, 40,69, 97, 149/a, 150/a,
 164, 169/a, 182, 227, 254, 258, 265, 299, 307, 320, 327, 328, 353, 363,364,
@@ -12140,9 +12169,8 @@ sayılı Kanunun 8 inci maddesiyle “karara karşı istinaf yoluna başvuran”
 [35]
 
 2/7/2012 tarihli ve 6352 sayılı Kanunun 15 inci maddesiyle, 72 nci maddenin
-dördüncü fıkrasında yer alan “yüzde kırktan” ibaresi “yüzde yirmiden” ve
-beşinci fıkrasında yer alan “yüzde kırkından” ibaresi “yüzde yirmisinden”
-olarak değiştirilmiştir.
+dördüncü fıkrasında yer alan “yüzde kırktan” ibaresi “yüzde yirmiden” ve beşinci
+fıkrasında yer alan “yüzde kırkından” ibaresi “yüzde yirmisinden” olarak değiştirilmiştir.
 
 [36]
 
@@ -12463,32 +12491,40 @@ inci maddesiyle metne işlendiği şekilde değiştirilmiştir.
 
 [88]
 
+Anayasa Mahkemesinin 25/6/2026 tarihli ve E.: 2026/48,
+K.: 2026/149 sayılı Kararı ile bu fıkrada yer alan “tedbirlere” ve “ve”
+ibareleri iptal edilmiştir. Bu Kararın Resmî Gazete’de yayımlanmasından
+başlayarak dokuz ay sonra (30/8/2027) yürürlüğe gireceği hüküm altına
+alınmıştır.
+
+[89]
+
 Bu maddenin “Mühletin ilanı:” olan başlığı, 28/2/2018 tarihli ve 7101 sayılı Kanunun
 16 ncı maddesiyle metne işlendiği şekilde değiştirilmiştir.
 
-[89]
+[90]
 
 Bu maddenin “Mühletin alacaklılar bakımından sonuçları:” olan başlığı, 28/2/2018
 tarihli ve 7101 sayılı Kanunun 17 nci maddesiyle metne işlendiği şekilde değiştirilmiştir.
 
-[90]
+[91]
 
 Bu maddenin “Mühletin borçlu bakımından sonuçları:” olan başlığı, 28/2/2018
 tarihli ve 7101 sayılı Kanunun 18 inci maddesiyle metne işlendiği şekilde değiştirilmiştir.
 
-[91]
+[92]
 
 Bu maddenin “Defter tutulması ve rehinli malların kıymetinin
 takdiri:” olan başlığı, 28/2/2018 tarihli ve 7101 sayılı Kanunun 19 uncu
 maddesiyle metne işlendiği şekilde değiştirilmiştir.
 
-[92]
+[93]
 
 Bu maddenin “Alacaklıları davet ve alacakların bildirilmesi:”
 olan başlığı, 28/2/2018 tarihli ve 7101 sayılı Kanunun 20 nci maddesiyle metne
 işlendiği şekilde değiştirilmiştir.
 
-[93]
+[94]
 
 6/12/2018 tarihli ve 7155 sayılı Kanunun 16 ncı
 maddesiyle bu bentte yer alan
@@ -12496,7 +12532,7 @@ maddesiyle bu bentte yer alan
 “ya da borçlunun alacaklıları zarara uğratma amacıyla hareket ettiği anlaşılıyorsa”
 ibaresi eklenmiştir.
 
-[94]
+[95]
 
 Bu maddenin “
 Alacaklılar hakkında borçlunun
@@ -12504,49 +12540,49 @@ beyana daveti:
 ” olan başlığı, 28/2/2018 tarihli ve 7101
 sayılı Kanunun 21 inci maddesiyle metne işlendiği şekilde değiştirilmiştir.
 
-[95]
+[96]
 
 2/3/2024 tarihli ve 7499 sayılı Kanunun 37 nci maddesiyle
 bu fıkrada yer alan “on gün” ibaresi “iki hafta” şeklinde değiştirilmiştir.
 
-[96]
+[97]
 
 Bu maddenin “Alacaklıların toplanması:” olan başlığı,
 28/2/2018 tarihli ve 7101 sayılı Kanunun 22 nci maddesiyle metne işlendiği
 şekilde değiştirilmiştir.
 
-[97]
+[98]
 
 Bu maddenin “Müşterek borçlulara karşı haklar:” olan başlığı, 28/2/2018 tarihli
 ve 7101 sayılı Kanunun 23 üncü maddesiyle metne işlendiği şekilde
 değiştirilmiştir.
 
-[98]
+[99]
 
 Bu maddenin “Konkordatonun mahkemede incelenmesi:” olan başlığı, 28/2/2018
 tarihli ve 7101 sayılı Kanunun 24 üncü maddesiyle metne işlendiği şekilde
 değiştirilmiştir.
 
-[99]
+[100]
 
 9/6/2021 tarihli ve 7327 sayılı Kanunun 4 üncü maddesiyle, bu fıkraya
 “arz eden” ibaresinden sonra gelmek üzere “sözleşmelerin devamı esastır.
 Bu” ibaresi eklenmiştir.
 
-[100]
+[101]
 
 9/6/2021 tarihli ve 7327 sayılı Kanunun 4 üncü maddesiyle, bu fıkranın
 birinci cümlesine “engelleyen” ibaresinden sonra gelmek üzere “aşırı
 külfetli” ibaresi eklenmiş ve cümlede yer alan “onayıyla” ibaresi “izniyle”
 şeklinde değiştirilmiştir.
 
-[101]
+[102]
 
 Bu maddenin “Konkordatonun kabulü için lazımgelen ekseriyet:” olan başlığı,
 28/2/2018 tarihli ve 7101 sayılı Kanunun 25 inci maddesiyle metne işlendiği
 şekilde değiştirilmiştir.
 
-[102]
+[103]
 
 Anayasa Mahkemesinin 4/4/2024 Tarihli ve E: 2024/10, K:
 2024/97 Sayılı Kararı ile bu fıkrada yer alan “…
@@ -12555,22 +12591,17 @@ alacaklılar kurulunun…” ve “…muvafakatini…”
 
 ibareleri iptal edilmiştir.
 
-[103]
+[104]
 
 Bu maddenin “Konkordatonun tasdiki” olan başlığı,
 28/2/2018 tarihli ve 7101 sayılı Kanunun 26 ncı maddesiyle metne işlendiği şekilde
 değiştirilmiştir.
 
-[104]
+[105]
 
 Bu maddenin “Kanun yollarına başvurma:” olan başlığı,
 28/2/2018 tarihli ve 7101 sayılı Kanunun 27 nci maddesiyle metne işlendiği
 şekilde değiştirilmiştir.
-
-[105]
-
-2/3/2024 tarihli ve 7499 sayılı Kanunun 37 nci maddesiyle
-bu fıkrada yer alan “on gün” ibareleri “iki hafta” şeklinde değiştirilmiştir.
 
 [106]
 
@@ -12579,156 +12610,161 @@ bu fıkrada yer alan “on gün” ibareleri “iki hafta” şeklinde değişti
 
 [107]
 
+2/3/2024 tarihli ve 7499 sayılı Kanunun 37 nci maddesiyle
+bu fıkrada yer alan “on gün” ibareleri “iki hafta” şeklinde değiştirilmiştir.
+
+[108]
+
 28/2/2018 tarihli ve 7101 sayılı Kanunun 38 inci maddesiyle Onikinci Bap
 Birinci Bölümden sonra gelmek üzere “II. REHİNLİ ALACAKLILARLA MÜZAKERE VE BORÇLARIN
 YAPILANDIRILMASI” başlığıyla İkinci Bölüm eklenmiş, diğer bölümler buna göre
 teselsül ettirilmiştir.
 
-[108]
+[109]
 
 Bu maddenin başlığı “İflâstan sonra konkordato” iken, 17/7/2003 tarihli ve 4949
 sayılı Kanunun 83 üncü maddesiyle, “Şartları ve hükümleri” şeklinde değiştirilmiş,
 üst başlık olarak “II. İFLÂSTAN SONRA KONKORDATO” ibaresi eklenmiştir.
 
-[109]
+[110]
 
 28/2/2018 tarihli ve 7101 sayılı Kanunun 38 inci maddesiyle
 Onikinci Bap Birinci Bölümden sonra gelmek üzere “II. REHİNLİ ALACAKLILARLA MÜZAKERE
 VE BORÇLARIN YAPILANDIRILMASI” başlığıyla İkinci Bölüm eklenmiş, diğer bölümler
 buna göre teselsül ettirilmiştir.
 
-[110]
+[111]
 
 Bu üst başlık altında 17/7/2003 tarihli ve 4949 sayılı Kanunun 83 üncü
 maddesiyle eklenen 309/a ila 309/l maddelerinin uygulanmasına ilişkin usul ve
 esaslar 104 üncü madde gereğince Adalet Bakanlınca çıkarılacak Yönetmelikte
 gösterilir.
 
-[111]
+[112]
 
 28/2/2018 tarihli ve 7101 sayılı Kanunun 38 inci maddesiyle Onikinci Bap Birinci
 Bölümden sonra gelmek üzere “II. REHİNLİ ALACAKLILARLA MÜZAKERE VE BORÇLARIN
 YAPILANDIRILMASI” başlığıyla İkinci Bölüm eklenmiş, diğer bölümler buna göre
 teselsül ettirilmiştir.
 
-[112]
+[113]
 
 28/2/2018 tarihli ve 7101 sayılı Kanunun 40 ıncı maddesiyle bu fıkrada yer alan
 “icra” ibaresi “asliye ticaret” şeklinde değiştirilmiştir.
 
-[113]
+[114]
 
 28/2/2018 tarihli ve 7101 sayılı Kanunun 42 nci maddesiyle bu fıkrada yer alan
 “336/a” ibaresi “26/9/2004 tarihli ve 5237 sayılı Türk Ceza Kanununun 289 uncu”
 şeklinde değiştirilmiştir.
 
-[114]
+[115]
 
 28/2/2018 tarihli ve 7101 sayılı Kanunun 44 üncü maddesiyle bu fıkrada yer alan
 “308 inci maddeler” ibaresi “308/g maddeleri,” şeklinde değiştirilmiştir.
 
-[115]
+[116]
 
 Bu üst başlık, 12/2/2004 tarihli ve 5092 sayılı Kanunun 8 inci maddesiyle eklenmiştir.
 
-[116]
+[117]
 
 28/2/2018 tarihli ve 7101 sayılı Kanunun 38 inci maddesiyle Onikinci Bap
 Birinci Bölümden sonra gelmek üzere “II. REHİNLİ ALACAKLILARLA MÜZAKERE VE
 BORÇLARIN YAPILANDIRILMASI” başlığıyla İkinci Bölüm eklenmiş, diğer bölümler
 buna göre teselsül ettirilmiştir.
 
-[117]
+[118]
 
 2/3/2024 tarihli ve 7499 sayılı Kanunun 2 nci
 maddesiyle bu fıkraya “itirazı” ibaresinden sonra gelmek üzere “ile istinaf” ibaresi
 eklenmiştir.
 
-[118]
+[119]
 
 28/2/2018 tarihli ve 7101 sayılı Kanunun 45 inci maddesiyle bu fıkrada yer alan
 “307 nci madde ile 308 inci maddenin” ibaresi “308/e maddesi ile 308/f
 maddesinin” şeklinde değiştirilmiştir.
 
-[119]
+[120]
 
 2/7/2018 tarihli ve 698 sayılı KHK’nin 8 inci maddesiyle, bu maddede yer alan
 “İcra Vekilleri Heyeti” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 
-[120]
+[121]
 
 2/7/2018 tarihli ve 698 sayılı KHK’nin 8 inci maddesiyle, bu fıkrada yer alan
 “İcra Vekilleri Heyetince” ibaresi “Cumhurbaşkanınca” şeklinde değiştirilmiştir.
 
-[121]
+[122]
 
 Bu madde başlığı “Temyize müracaat:” iken, 2/3/2005 tarihli ve 5311 sayılı
 Kanunun 20 nci maddesiyle
 metne işlendiği şekilde
 değiştirilmiştir.
 
-[122]
+[123]
 
 2/3/2024 tarihli ve 7499 sayılı Kanunun 37 nci maddesiyle
 bu fıkrada yer alan “on gün” ibaresi “iki hafta” şeklinde değiştirilmiştir.
 
-[123]
+[124]
 
 2/3/2005 tarihli ve 5311 sayılı Kanunun 21 inci maddesiyle 327 inci maddenin
 beşinci fıkrasının ikinci cümlesinde geçen “temyize müracaat olunabilir.”
 İbaresi, “istinaf yoluna başvurulabilir.”; altıncı fıkrasında geçen “Temyiz”
 ibaresi, “Bölge adliye mahkemesi” şeklinde değiştirilmiştir.
 
-[124]
+[125]
 
 2/3/2005 tarihli ve 5311 sayılı Kanunun 21 inci maddesiyle bu fıkranın üçüncü
 cümlesinde geçen “temyiz de” ibaresi, “bölge adliye mahkemesi de” şeklinde değiştirilmiştir.
 
-[125]
+[126]
 
 2/7/2018 tarihli ve 698 sayılı KHK’nin 8 inci maddesiyle, bu maddede yer alan
 “İcra Vekilleri Heyetinin” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 
-[126]
+[127]
 
 Bu madde başlığı “Konkordatoda yetkili kimseleri hataya düşüren veya konkordato
 koşullarına uymayan borçlunun cezası:” iken, 12/2/2004 tarihli ve 5092
 sayılı Kanunun 9 uncu maddesiyle metne işlendiği şekilde değiştirilmiştir.
 
-[127]
+[128]
 
 Bu madde başlığı “Mal beyanı için gelmiyenlerin ve beyanda bulunmıyanların ve
 istenen malı teslim etmiyenlerin cezası:” iken, 31/5/2005 tarihli ve 5358
 sayılı Kanunun 7 nci maddesiyle metne işlendiği şekilde değiştirilmiştir.
 
-[128]
+[129]
 
 344 üncü maddenin başlığı “Nafaka hükmüne uymuyanların cezası:” iken, 17/7/2003
 tarihli ve 4949 sayılı Kanunun 97 nci maddesiyle metne işlendiği şekilde değiştirilmiştir.
 
-[129]
+[130]
 
 Bu madde başlığı “Davaların birleştirilmemesi:” iken, 31/5/2005 tarihli ve 5358
 sayılı Kanunun 18 inci maddesiyle metne işlindiği şekilde değiştirilmiştir.
 
-[130]
+[131]
 
 Bu madde başlığı “İstinaf yoluna başvurma” iken, 31/5/2005 tarihli ve 5358
 sayılı Kanunun 21 inci maddesiyle metne işlendiği şekilde değiştirilmiştir.
 
-[131]
+[132]
 
 2/3/2024 tarihli ve 7499 sayılı Kanunun 37 nci maddesiyle
 bu fıkrada yer alan “tefhim veya” ibaresi madde metninden çıkarılmış ve “yedi
 gün” ibaresi “iki hafta” şeklinde değiştirilmiştir.
 
-[132]
+[133]
 
 Bu madde başlığı “Davanın ve cezanın düşmesi :” iken, 31/3/2011 tarihli
 ve 6217 sayılı Kanunun 6 ncı maddesiyle metne işlendiği şekilde
 değiştirilmiştir.
 
-[133]
+[134]
 
 Anayasa Mahkemesinin 22/10/2020 tarihli ve E.:2019/59; K.:2020/61 sayılı Kararı
 ile bu maddenin “
@@ -12738,32 +12774,32 @@ malları,… içinde bulunulan eğitim ve öğretim yılı sonunda haczedilir.�
 “8/2/2007 tarihli ve 5580 sayılı Özel Öğretim Kurumları Kanunu kapsamında
 faaliyet gösteren” yönünden iptal edilmiştir.
 
-[134]
+[135]
 
 2/3/2005 tarihli ve 5311 sayılı Kanunun 24 üncü maddesiyle, 362 inci maddeden
 sonra gelen bölüm başlığı “SON MADDELER”, 363 üncü maddenin başlığı “Temyizi
 kabil kararlar, kötü niyetle temyiz halinde yapılacak işlem:” iken, metne
 işlendiği şekilde değiştirilmiştir.
 
-[135]
+[136]
 
 2/3/2024 tarihli ve 7499 sayılı Kanunun 37 nci maddesiyle
 bu fıkrada yer alan “tefhim veya” ibaresi madde metninden çıkarılmış ve “on
 gündür.” ibaresi “iki haftadır.” şeklinde değiştirilmiştir.
 
-[136]
+[137]
 
 24/11/2016 tarihli ve 6763 sayılı Kanunun 3 üncü maddesiyle, bu fıkrada yer
 alan
 “bin lirayı” ibaresi “yedi bin Türk lirasını”
 şeklinde değiştirilmiştir.
 
-[137]
+[138]
 
 Bu madde başlığı “Temyiz:“ iken, 2/3/2005 tarihli ve 5311 sayılı Kanunun 25
 inci maddesiyle metne işlendiği şekilde değiştirilmiştir.
 
-[138]
+[139]
 
 24/11/2016 tarihli ve 6763 sayılı Kanunun 4 üncü maddesiyle, bu maddenin birinci
 fıkrasında yer alan
@@ -12773,53 +12809,53 @@ Türk lirasını” şeklinde değiştirilmiş daha sonra
 7165 sayılı Kanunun 1 inci maddesiyle bu ibare“elli sekiz bin sekiz yüz”
 şeklinde değiştirilmiştir.
 
-[139]
+[140]
 
 2/3/2005 tarihli ve 5311 sayılı Kanunun 26 ncı maddesiyle bu maddenin başlığı
 “Tetkik merciinin temyiz talebini reddetmesi:” iken, metne işlendiği şekilde
 değiştirilmiştir.
 
-[140]
+[141]
 
 2/3/2005 tarihli ve 5311 sayılı Kanunun 26 ncı maddesiyle bu maddenin
 başlığı “Yargıtay kararları:” iken metne işlendiği şekilde değiştirilmiştir.
 
-[141]
+[142]
 20/2/2019 tarihli ve 7165 sayılı Kanunun 2 nci
 maddesiyle bu fıkrada yer alan 326 ve 363 üncü” ibaresi “326, 363 ve 364 üncü”
 şeklinde, “onmilyon lirayı” ibaresi “on Türk lirasını” şeklinde değiştirilmiştir.
 
-[142]
+[143]
 7/11/2024 tarihli ve 7531 sayılı Kanunun 2 nci
 maddesiyle bu fıkrada yer alan “on” ibaresi “bin” şeklinde değiştirilmiştir.
 
-[143]
+[144]
 
 12/2/2004 tarihli ve 5092 sayılı Kanunun 10 uncu maddesiyle bu bendde
 “sözleşmelerde” ibaresinden sonra gelmek üzere “de” ibaresi eklenmiştir.
 
-[144]
+[145]
 
 12/2/2004 tarihli ve 5092 sayılı Kanunun 10 uncu maddesiyle bu bentte “davalarında”
 ibaresinden sonra gelmek üzere “da” ibaresi eklenmiştir.
 
-[145]
+[146]
 
 2/7/2012 tarihli ve 6352 sayılı Kanunun 106 ncı
 maddesiyle, bu maddenin 5/1/2013 tarihinde yürürlüğe girmesi hüküm altına
 alınmıştır.
 
-[146]
+[147]
 
 2/7/2012 tarihli ve 6352 sayılı Kanunun 106 ncı maddesiyle,
 bu maddenin 5/1/2013 tarihinde yürürlüğe girmesi hüküm altına alınmıştır.
 
-[147]
+[148]
 
 17/7/2003 tarihli ve 4949 sayılı Kanun ile yapılan değişikliklerin farklı
 tarihte yürürlüğe girmesi hususunda Geçici Madde 5’e bakınız.
 
-[148]
+[149]
 
 Bu Kanunun yürürlük tarihi 31/3/2005 tarihli ve 5328 sayılı Kanunun Geçici 1
 inci maddesiyle “1 Haziran 2005” şeklinde değiştirilmiştir.
