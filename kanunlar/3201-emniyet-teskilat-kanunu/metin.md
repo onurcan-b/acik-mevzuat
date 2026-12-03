@@ -33,8 +33,8 @@ umumi emniyet ve asayiş işlerinden Dahiliye Vekili mesuldür.
 Dahiliye
 Vekili bu işleri, kendi kanunları dairesinde hareket eden Emniyet Umum
 Müdürlüğü ile Umum Jandarma Komutanlığı ve icabında diğer bütün zabıta
-teşkilatı vasıtasile ifa ve lüzum halinde Cumhurbaşkanı kararile ordu kuvvetlerinden
-istifade eder.
+teşkilatı vasıtasile ifa ve lüzum halinde Cumhurbaşkanı kararile ordu
+kuvvetlerinden istifade eder.
 [3]
 
 Madde 2 –
@@ -46,8 +46,8 @@ mürekkep bir emniyet komisyonu teşkil edilir.
 Bu
 Komisyon Ankara'da bulunan azaları ile her ay umumi müfettiş ve valilerin
 iştirakile de en az senede bir defa Dahiliye Vekilinin lüzum gördüğü zamanlarda
-toplanır ve memleketin umumi emniyet ve asayiş işlerini tetkik ile istişari mütalaasını
-bildirir.
+toplanır ve memleketin umumi emniyet ve asayiş işlerini tetkik ile istişari
+mütalaasını bildirir.
 
 Dahiliye
 Vekili lüzum gördüğü zamanlarda diğer alakalı vekaletlerden birer mümessil
@@ -162,7 +162,8 @@ Adli polis toplu olarak veya mıntakalara ihtiyaç
 nisbetinde tevzi edilmiş bir halde bulundurulur.
 
 Adli
-polis, adli tahkikat vazifeleri haricindeki hizmetlerde, mafevklerinin emrindedir.
+polis, adli tahkikat vazifeleri haricindeki hizmetlerde, mafevklerinin
+emrindedir.
 
 Madde
 11 –
@@ -241,8 +242,8 @@ Daire Başkanı, Birinci Hukuk Müşaviri, İl Emniyet
 Müdürü, Polis Başmüfettişi, Öğretim Görevlisi, Merkez Emniyet Müdürü, Polis
 Moral Eğitim Merkezi Müdürü, Polis Akademisi Başkan Yardımcısı, Başkan
 Yardımcısı, Polis Amirleri Eğitimi Merkezi Müdürü, Teftiş Kurulu Başkan
-Yardımcısı, Teftiş Kurulu Grup Amiri, Emniyet Müşaviri, Polis Meslek Yüksek
-Okulu Müdürü, Polis Meslek Eğitim Merkezi Müdürü, Polis Eğitim Merkezi
+Yardımcısı, Teftiş Kurulu Grup Amiri, Emniyet Müşaviri, Polis Meslek
+Yüksek Okulu Müdürü, Polis Meslek Eğitim Merkezi Müdürü, Polis Eğitim Merkezi
 Müdürü, Uçuş Kıymetlendirme Kurulu Üyesi, Pilot
 
 İkinci Sınıf Emniyet Müdürü
@@ -256,7 +257,8 @@ Müşaviri, İlçe Emniyet Müdürü, Polis Akademisi Bölüm Başkanı, Polis A
 Eğitimi Merkezi Müdür Yardımcısı, Polis Meslek Yüksek Okulu Müdür Yardımcısı,
 Polis Meslek Eğitim Merkezi Müdür Yardımcısı, Polis Eğitim Merkezi Müdür
 Yardımcısı, Enstitü Sekreteri, Öğretim Görevlisi, Uçuş Kıymetlendirme Kurulu
-Üyesi, Havacılık Müdürü, Özel Harekat Müdürü, Başkanlıklarda Şube Müdürü, Pilot
+Üyesi, Havacılık Müdürü, Özel Harekat Müdürü, Başkanlıklarda Şube Müdürü,
+Pilot
 
 Üçüncü Sınıf
 
@@ -362,8 +364,8 @@ Madde
 Madde
 15 –
 Beşinci, altıncı yedinci ve sekizinci meslek
-derecelerine dahil emniyet teşkilatı mensuplarından yüksek mektep mezunu olanlar
-kaymakamlıklara muadildir.
+derecelerine dahil emniyet teşkilatı mensuplarından yüksek mektep mezunu
+olanlar kaymakamlıklara muadildir.
 
 Bunlar arasında Siyasal Bilgiler Okulu veya lise muadil
 tahsil görmüş hukuk mezunları kaymakamlıklara ve aynı derecedeki kaymakamlar da
@@ -430,8 +432,8 @@ hizmetlerine ilişkin diğer birimlerden oluşur.
 uygun göreceği yerleşim alanlarında, polis teşkilatı birimi kurulabilir.
 
 C)
-(Mülga: 3/10/2016-KHK-676/27
-md.; Aynen kabul: 1/2/2018-7070/25 md.)
+(Mülga:
+3/10/2016-KHK-676/27 md.; Aynen kabul: 1/2/2018-7070/25 md.)
 
 Emniyet teşkilatı
 birimlerinin görev, yetki ve sorumlulukları ile diğer hususlar Bakanlıkça
@@ -454,8 +456,8 @@ aittir.
 
 Vilayet kadrosundan
 muhtelif derecede memur tefrik edilerek Emniyet Umum Müdürlüğü daire ve
-şubelerinde kullanılabileceği gibi, merkez kadrosundaki muhtelif derecede memurlar
-dahi aynı surette vilayetlerde kullanılabilir.
+şubelerinde kullanılabileceği gibi, merkez kadrosundaki muhtelif derecede
+memurlar dahi aynı surette vilayetlerde kullanılabilir.
 
 Madde 21 –
 Emniyet Umum Müdürlüğü büro
@@ -550,7 +552,8 @@ polis ve komiserler orta tahsil kısmı sivil kursuna tedricen gönderilirler.
 Madde
 39 –
 Orta tahsil kısmı ve sivil kursuna iştirak edip de
-muvaffakiyet gösteremiyen sivil memurlar, üniformalı sınıfa nakil ve iade olunurlar.
+muvaffakiyet gösteremiyen sivil memurlar, üniformalı sınıfa nakil ve iade
+olunurlar.
 
 Madde
 40 –
@@ -622,8 +625,8 @@ müfettişliğinden yukarı terfi edemezler.
 Madde
 54 –
 Emniyet polis müfettişleri, emniyet ve polis
-teşkilatını sırf mesleki bakımdan teftiş ederler. Bu hususta Vekalet müfettişlerinin
-hukuk ve salahiyetini haizdirler.
+teşkilatını sırf mesleki bakımdan teftiş ederler. Bu hususta Vekalet
+müfettişlerinin hukuk ve salahiyetini haizdirler.
 
 Terfi ve atama
 [21]
@@ -691,7 +694,8 @@ Müdürü
 
 2
 
-Birinci Sınıf Emniyet Müdürü
+Birinci Sınıf Emniyet
+Müdürü
 
 2
 
@@ -787,11 +791,11 @@ sırası, Emniyet Genel Müdürlüğünce her yıl mart ayında Teşkilata duyur
 
 Komiser
 Yardımcısı, Komiser ve Başkomiserlerin liyakat koşullarını belirlemek ve
-terfilerini önermek üzere Genel Müdürlük Merkez Değerlendirme Kurulu oluşturulur.
-Bu Kurul, Emniyet Genel Müdürlüğü personel işlerinden sorumlu Genel Müdür
-Yardımcısının başkanlığında, Personel Dairesi Başkanı, Birinci Hukuk Müşaviri
-ve Genel Müdürün uygun göreceği iki Daire Başkanı ile Teftiş Kurulu Başkan
-Yardımcılarının birinden teşekkül eder.
+terfilerini önermek üzere Genel Müdürlük Merkez Değerlendirme Kurulu
+oluşturulur. Bu Kurul, Emniyet Genel Müdürlüğü personel işlerinden sorumlu
+Genel Müdür Yardımcısının başkanlığında, Personel Dairesi Başkanı, Birinci
+Hukuk Müşaviri ve Genel Müdürün uygun göreceği iki Daire Başkanı ile Teftiş
+Kurulu Başkan Yardımcılarının birinden teşekkül eder.
 
 Emniyet
 Amirleri ile Dördüncü ve Üçüncü Sınıf Emniyet Müdürlerinin liyakat koşullarını
@@ -805,9 +809,9 @@ Bu Kurulda görev yapacak Polis Başmüfettişi ile İl Emniyet Müdürlerinin
 seçimine ilişkin esaslar yönetmelikle düzenlenir.
 
 Kurullar
-her yıl mayıs ayında toplanır ve kararlar oy çokluğu ile alınır. Ancak Bakanın onayı
-ile kurullar, yıl içinde birden fazla toplanabilir ve terfi değerlendirmesine
-karar verebilirler.
+her yıl mayıs ayında toplanır ve kararlar oy çokluğu ile alınır. Ancak Bakanın
+onayı ile kurullar, yıl içinde birden fazla toplanabilir ve terfi
+değerlendirmesine karar verebilirler.
 
 Terfiler,
 her yıl haziran ayında topluca yapılır. Ancak kurulların yıl içinde birden
@@ -849,8 +853,8 @@ unvanlarına atanabilirler.
 (Değişik
 fıkra:6/12/2019-7196/3 md.)
 İhtiyaç
-hâlinde meslekte fiilen iki yılını dolduran lisans mezunu polis memurları arasında
-yapılacak yazılı ve sözlü sınavda başarılı olanlardan, Polis Akademisi
+hâlinde meslekte fiilen iki yılını dolduran lisans mezunu polis memurları
+arasında yapılacak yazılı ve sözlü sınavda başarılı olanlardan, Polis Akademisi
 Başkanlığınca düzenlenecek ilk derece amirlik eğitimini başarıyla bitirenler
 Komiser Yardımcılığı rütbesine atanır. Adaylarda aranacak diğer nitelikler,
 sınavlara ve ilk derece amirlik eğitimine ilişkin usul ve esaslar yönetmelikle
@@ -868,9 +872,9 @@ içerisinde yapılan yurt dışı misyon koruma, yurt dışı kurs ve diğer gö
 sebebiyle geçirilen süreler ile tedavi ve istirahat süreleri, hangi rütbede ifa
 edilmiş veya geçirilmiş ise o rütbedeki fiili çalışma süresi içinde
 değerlendirilir. Ancak bu şekilde geçirilen sürelerin toplamda üç yılı aşan
-kısmı rütbe terfilerinde değerlendirilmez. Emniyet Teşkilatına girmeden önce
-yapılan askerlik hizmeti, atanılan ilk rütbede ve adaylığın onanmasından sonra
-fiili çalışma süresinden sayılır.
+kısmı rütbe terfilerinde değerlendirilmez. Emniyet Teşkilatına girmeden
+önce yapılan askerlik hizmeti, atanılan ilk rütbede ve adaylığın onanmasından
+sonra fiili çalışma süresinden sayılır.
 [23]
 
 Taksirli
@@ -909,36 +913,36 @@ uzatılmayanlar ise kadrosuzluktan emekliye sevk edilirler.
 Birinci Sınıf
 Emniyet Müdürlerinin bulundukları rütbedeki en fazla bekleme süresi altı
 yıldır. Bu süre sonunda bir üst rütbeye veya meslek derecesindeki göreve
-atanamayanlar, emeklilik veya yaşlılık aylığı bağlanabilmesi için gerekli
-şartları haiz olmaları kaydıyla, kadrosuzluk nedeniyle Yüksek
-Değerlendirme Kurulunun teklifi ve Bakan onayı ile emekliye sevk edilirler. Emniyet
-Genel Müdür Yardımcısı, Teftiş Kurulu Başkanı, Polis Akademisi Başkanı, Başkan,
-Birinci Hukuk Müşaviri, Daire Başkanı, İl Emniyet Müdürü, Emniyet Müşaviri,
-Polis Moral Eğitim Merkezi Müdürü, Akademi Başkan Yardımcısı, Polis Amirleri
-Eğitimi Merkezi Müdürü, Başkan Yardımcısı, Teftiş Kurulu Başkan Yardımcısı,
-Teftiş Kurulu Grup Amiri, Polis Başmüfettişi, Polis Meslek Yüksek Okulu Müdürü,
-Polis Meslek Eğitim Merkezi Müdürü ve Polis Eğitim Merkezi Müdürü olarak fiilen
-görev yapanlardan, hizmet ihtiyacı nedeniyle kadrosuzluktan emekliye sevk
-edilmesi uygun görülmeyenler hizmete devam ettirilirler. Bu şekilde göreve
-devamı uygun görülenlerin durumu, iki yılda bir Yüksek Değerlendirme Kurulu
-tarafından ayrıca karara bağlanır.
+atanamayanlar, emeklilik veya yaşlılık aylığı bağlanabilmesi için
+gerekli şartları haiz olmaları kaydıyla, kadrosuzluk nedeniyle
+Yüksek Değerlendirme Kurulunun teklifi ve Bakan onayı ile emekliye sevk
+edilirler. Emniyet Genel Müdür Yardımcısı, Teftiş Kurulu Başkanı, Polis
+Akademisi Başkanı, Başkan, Birinci Hukuk Müşaviri, Daire Başkanı, İl Emniyet
+Müdürü, Emniyet Müşaviri, Polis Moral Eğitim Merkezi Müdürü, Akademi Başkan
+Yardımcısı, Polis Amirleri Eğitimi Merkezi Müdürü, Başkan Yardımcısı, Teftiş
+Kurulu Başkan Yardımcısı, Teftiş Kurulu Grup Amiri, Polis Başmüfettişi, Polis
+Meslek Yüksek Okulu Müdürü, Polis Meslek Eğitim Merkezi Müdürü ve Polis Eğitim
+Merkezi Müdürü olarak fiilen görev yapanlardan, hizmet ihtiyacı nedeniyle
+kadrosuzluktan emekliye sevk edilmesi uygun görülmeyenler hizmete devam
+ettirilirler. Bu şekilde göreve devamı uygun görülenlerin durumu, iki yılda bir
+Yüksek Değerlendirme Kurulu tarafından ayrıca karara bağlanır.
 [25]
 
-On dokuzuncu ve yirminci fıkra hükümlerine
-göre emekliliğe sevk edilenler ile hizmet ihtiyacı nedeniyle göreve devam
-ettirilenlerden kendi isteği üzerine emekliye ayrılmak isteyenlere, emekliye
-sevk edildikleri tarihi takip eden ay başından itibaren, en yüksek Devlet
-memuru aylığının (ek gösterge dâhil); Emniyet Amirlerine %110’u, Dördüncü Sınıf
-Emniyet Müdürlerine %120’si, Üçüncü Sınıf Emniyet Müdürlerine %130’u, İkinci
-Sınıf Emniyet Müdürlerine %140’ı, Birinci Sınıf Emniyet Müdürlerine %150’si
-oranında kadrosuzluk tazminatı, rütbelerinin ve makamının yaş haddinden az
-olmamak üzere altmış yaşına kadar olan sürede Sosyal Güvenlik Kurumunca ödenir.
-Verilecek emekli aylığı ve kadrosuzluk tazminatı toplamı, Genel Müdürlükte aynı
-kadrodaki emsaline kadrosuna bağlı olarak mali haklar kapsamında yapılan toplam
-ödemeyi geçemez. Bu tazminat, vergiye tabi değildir ve yaş haddinden önce
-ölenlerin varislerine intikal etmez. Kadrosuzluk tazminatı, Sosyal Güvenlik
-Kurumu Başkanlığınca üçer aylık devreler hâlinde faturası karşılığında
-Hazineden tahsil edilir.
+On dokuzuncu ve yirminci fıkra
+hükümlerine göre emekliliğe sevk edilenler ile hizmet ihtiyacı nedeniyle göreve
+devam ettirilenlerden kendi isteği üzerine emekliye ayrılmak isteyenlere,
+emekliye sevk edildikleri tarihi takip eden ay başından itibaren, en yüksek
+Devlet memuru aylığının (ek gösterge dâhil); Emniyet Amirlerine %110’u,
+Dördüncü Sınıf Emniyet Müdürlerine %120’si, Üçüncü Sınıf Emniyet Müdürlerine
+%130’u, İkinci Sınıf Emniyet Müdürlerine %140’ı, Birinci Sınıf Emniyet
+Müdürlerine %150’si oranında kadrosuzluk tazminatı, rütbelerinin ve makamının
+yaş haddinden az olmamak üzere altmış yaşına kadar olan sürede Sosyal Güvenlik
+Kurumunca ödenir. Verilecek emekli aylığı ve kadrosuzluk tazminatı toplamı,
+Genel Müdürlükte aynı kadrodaki emsaline kadrosuna bağlı olarak mali haklar
+kapsamında yapılan toplam ödemeyi geçemez. Bu tazminat, vergiye tabi değildir
+ve yaş haddinden önce ölenlerin varislerine intikal etmez. Kadrosuzluk
+tazminatı, Sosyal Güvenlik Kurumu Başkanlığınca üçer aylık devreler hâlinde
+faturası karşılığında Hazineden tahsil edilir.
 [26]
 
 Meslekten
@@ -948,10 +952,10 @@ Madde
 56 –
 Bulunduğu sınıf dahilinde iki muhtelif amirden iki
 terfi müddeti içinde iki fena sicil alanlar ve bir terfi müddeti içinde terfiin
-bir devre geciktirilmesi cezasına uğradığı halde hareketlerini ıslah ettiklerine
-dair iki muhtelif amirden sicil alamayanlar ve her hangi bir suçtan dolayı altı
-ay veya daha ziyade hapis ve mutlak surette ağır hapis cezasına mahkûm olanlar
-sicillen tekaüde sevkedilirler.
+bir devre geciktirilmesi cezasına uğradığı halde hareketlerini ıslah
+ettiklerine dair iki muhtelif amirden sicil alamayanlar ve her hangi bir suçtan
+dolayı altı ay veya daha ziyade hapis ve mutlak surette ağır hapis cezasına
+mahkûm olanlar sicillen tekaüde sevkedilirler.
 
 (Son
 fıkra Mülga: 8/6/1949 - 5434/135 md.)
@@ -965,14 +969,14 @@ Madde
 Madde
 59 –
 Her ne suretle olursa olsun istifa eden polis ve
-komiserlerden istifasının kabulü tarihinden itibaren üç sene içinde mesleğe dönmeyenler
-bir daha mesleğe alınmazlar. Üç sene zarfında tekrar polis veya komiserlik
-sınıflarına avdet edenler yine istifa ederlerse tekrar meslekte istihdamları
-caiz olamaz.
+komiserlerden istifasının kabulü tarihinden itibaren üç sene içinde mesleğe
+dönmeyenler bir daha mesleğe alınmazlar. Üç sene zarfında tekrar polis veya
+komiserlik sınıflarına avdet edenler yine istifa ederlerse tekrar meslekte
+istihdamları caiz olamaz.
 
 Madde 60 –
-İstifa etmeksizin veya istifasının kabul edildiği cevabını bir
-ay beklemeksizin vazifesini terkettiği için cezalandırılmış olanlar, tekrar
+İstifa etmeksizin veya istifasının kabul edildiği cevabını
+bir ay beklemeksizin vazifesini terkettiği için cezalandırılmış olanlar, tekrar
 emniyet teşkilatı hizmetine kabul edilmezler.
 
 Madde
@@ -1030,7 +1034,8 @@ Bu
 Encümenlerin vazifesi mesleğe girmek istiyenlerin evrakı üzerine kanuni
 vasıfları haiz olup olmadıklarını tetkik etmektir.
 
-İnzibat Komisyonları ve İnzibati Cezalar
+İnzibat Komisyonları ve İnzibati
+Cezalar
 
 Madde
 68 – (Mülga: 27/3/2015-6638/47 md.)
@@ -1138,14 +1143,14 @@ iyileştirilmesi için alınması gerekli görülen tedbirleri görüşerek öne
 bulunmak üzere, merkezde Performans Değerlendirme Kurulu oluşturulur.
 
 Performans
-değerlendirmesi yılda en az bir kez yapılır. Değerlendirme sisteminin oluşturulması
-ve uygulanması, yetersizlik, hizmet içi eğitim, değerlendirme amirleri,
-haklarında performans değerlendirmesi yapılmayacaklar ve yapılamayanlar,
-Performans Değerlendirme Kurulunun oluşumu ve çalışmasına ilişkin usul ve
-esaslar, itiraz başvurusunun yöntemi ve diğer hususlar İçişleri Bakanlığınca
-çıkarılan yönetmelikle düzenlenir. Performans değerlendirme formunda yer alacak
-performans değerlendirme ölçütleri ile ihtiyaç duyulan bilgiler Emniyet Genel
-Müdürlüğünce belirlenir.
+değerlendirmesi yılda en az bir kez yapılır. Değerlendirme sisteminin
+oluşturulması ve uygulanması, yetersizlik, hizmet içi eğitim, değerlendirme
+amirleri, haklarında performans değerlendirmesi yapılmayacaklar ve
+yapılamayanlar, Performans Değerlendirme Kurulunun oluşumu ve çalışmasına
+ilişkin usul ve esaslar, itiraz başvurusunun yöntemi ve diğer hususlar İçişleri
+Bakanlığınca çıkarılan yönetmelikle düzenlenir. Performans değerlendirme
+formunda yer alacak performans değerlendirme ölçütleri ile ihtiyaç duyulan
+bilgiler Emniyet Genel Müdürlüğünce belirlenir.
 
 Madalya ve ödüller
 [28]
@@ -1215,10 +1220,10 @@ nakil vasıtaları bedellerile bunların bilumum sarfiyatı ve mütehassıs ve
 müstahdemlerinin ücretleri ve muhabere, tenvir, teshin, fenni vasıtalar,
 mefruşat, kırtasiye, polis memur ve komiserlik derecelerine dahil olanların ve
 ayrıca yönetmelik ile kendilerine elbise ve teçhizat verilmesi kabul edilen
-emniyet teşkilatı mensuplarının melbusat ve hayvan yem bedelleri, hastalananların
-ilaç ve tedavi masrafları, kullanılacak polis köpek ve muhabere kuşları mübayaa
-ve tedavi ve iaşe ve diğer canlı ve cansız vasıtaların masrafları umumiyetle
-Devlet tarafından verilir.
+emniyet teşkilatı mensuplarının melbusat ve hayvan yem bedelleri,
+hastalananların ilaç ve tedavi masrafları, kullanılacak polis köpek ve muhabere
+kuşları mübayaa ve tedavi ve iaşe ve diğer canlı ve cansız vasıtaların
+masrafları umumiyetle Devlet tarafından verilir.
 [30]
 
 Madde
@@ -1237,30 +1242,29 @@ Bakım ve Yardım Sandığı
 Madde
 90 – (Değişik: 20/1/1960 - 7410/1 md.)
 
-(Değişik birinci fıkra:21/11/2024-7533/6
-md.)
-Bu maddede
-yazılı sosyal yardımları üyelerine sağlamak üzere Polis Bakım ve Yardım Sandığı
-kurulmuştur. Sandık üyeleri, Emniyet Teşkilatı mensupları ile üyelikleri devam
-etmekte iken emekli olup katılım payını Sandıkta bırakanlardan oluşur.
+(Değişik birinci
+fıkra:21/11/2024-7533/6 md.)
+Bu maddede yazılı sosyal yardımları üyelerine sağlamak üzere
+Polis Bakım ve Yardım Sandığı kurulmuştur. Sandık üyeleri, Emniyet Teşkilatı
+mensupları ile üyelikleri devam etmekte iken emekli olup katılım payını
+Sandıkta bırakanlardan oluşur.
 
-(Değişik ikinci fıkra:21/11/2024-7533/6
-md.)
-Sandık, üyeleri
-ile arasındaki ilişkilerde kamu hukuku, diğer tüm iş ve işlemlerinde özel hukuk
-hükümlerine tabi olup mali ve idari bakımdan özerk ve tüzel kişiliği haiz bir
-teşekküldür. Sandığın gelirleri; üyelik aidatları, katılım payı, bu aidat ve
-katılım paylarının nemalandırılması için yapılan her türlü yatırım ve
-faaliyetten elde edilen gelirler ile bağış ve yardımlardan oluşur. Üyelik
-aidatı, emeklilik keseneğine esas aylık tutarının veya prime esas kazanç
-tutarının yüzde dokuzudur. Sandık Genel Kurulu bu oranı beş puana kadar
-artırmaya veya azaltmaya yetkilidir.
+(Değişik ikinci
+fıkra:21/11/2024-7533/6 md.)
+Sandık, üyeleri ile arasındaki ilişkilerde kamu hukuku, diğer
+tüm iş ve işlemlerinde özel hukuk hükümlerine tabi olup mali ve idari bakımdan
+özerk ve tüzel kişiliği haiz bir teşekküldür. Sandığın gelirleri; üyelik
+aidatları, katılım payı, bu aidat ve katılım paylarının nemalandırılması için
+yapılan her türlü yatırım ve faaliyetten elde edilen gelirler ile bağış ve
+yardımlardan oluşur. Üyelik aidatı, emeklilik keseneğine esas aylık tutarının
+veya prime esas kazanç tutarının yüzde dokuzudur. Sandık Genel Kurulu bu oranı
+beş puana kadar artırmaya veya azaltmaya yetkilidir.
 
 (Ek
 fıkra:27/12/2018-7159/1 md.)
 Bu fıkranın yürürlüğe girdiği tarihten sonra Emniyet Genel
-Müdürlüğü kadrosunda göreve başlayan memurlar görevleri süresince Sandığın daimi
-ortağıdır.
+Müdürlüğü kadrosunda göreve başlayan memurlar görevleri süresince Sandığın
+daimi ortağıdır.
 
 Sandığın
 mevcutları ve alacakları Devlet mallarına ait hak ve rüçhanları haizdir.
@@ -1318,8 +1322,8 @@ Madde
 95 –
 Emniyet teşkilatı kadroları bu kanuna bağlı (1) sayılı
 cetvelde gösterilmiştir. İcabında bu kadroda yazılı memuriyetlerden birinde
-daha küçük bir memurun istihdamı caizdir. Bu suretle istihdam olunanlara 1452 sayılı
-kanunun müsait olduğu derecede maaş verilir.
+daha küçük bir memurun istihdamı caizdir. Bu suretle istihdam olunanlara 1452
+sayılı kanunun müsait olduğu derecede maaş verilir.
 [33]
 
 Madde
@@ -1361,8 +1365,9 @@ teselsül ettirilmiştir.)
 
 Emniyet
 Genel Müdürlüğüne bağlı öğretim kurumlarında görev alacak üniversite öğretim
-üyeleri ve görevlilere okutacakları beher ders saati için, profesörlere, doçentlere
-ve öğretim görevlilerine bütçe kanunlarında tespit edilecek ders ücreti ödenir.
+üyeleri ve görevlilere okutacakları beher ders saati için, profesörlere,
+doçentlere ve öğretim görevlilerine bütçe kanunlarında tespit edilecek ders
+ücreti ödenir.
 
 Asli
 görevleri üniversitelerde bulunan öğretim üyeleri ve öğretim görevlilerinden,
@@ -1395,16 +1400,17 @@ Madde 5 – (19/2/1980 - 2261/2 md. ile gelen Ek 2 nci madde hükmü olup madde
 numarası teselsül ettirilmiştir.; Mülga: 2/1/2017-KHK-682/37 md.; Aynen kabul:
 31/1/2018-7068/37 md.)
 
-Ek Madde 6 – (19/2/1980
-- 2261/2 md. ile gelen Ek 3 üncü madde hükmü olup madde numarası teselsül ettirilmiştir.
-; Mülga: 2/1/2017-KHK-682/37 md.;
-Aynen kabul: 31/1/2018-7068/37 md.)
+Ek Madde 6 –
+(19/2/1980 - 2261/2 md. ile gelen Ek 3 üncü madde hükmü olup madde numarası
+teselsül ettirilmiştir. ; Mülga: 2/1/2017-KHK-682/37 md.;
+Aynen kabul:
+31/1/2018-7068/37 md.)
 
 Ek Madde 7 –
 (19/2/1980-2261/2 md. ile gelen Ek 4 üncü madde hükmü olup madde numarası
 teselsül ettirilmiştir.; Mülga: 2/1/2017-KHK-682/37 md.;
-Aynen kabul: 31/1/2018-7068/37
-md.)
+Aynen kabul:
+31/1/2018-7068/37 md.)
 
 Ek Madde 8 –
 (19/2/1980 - 2261/2 md. ile gelen Ek 5 inci madde hükmü olup madde numarası
@@ -1412,10 +1418,11 @@ teselsül ettirilmiştir.; Mülga: 2/1/2017-KHK-682/37 md.;
 Aynen kabul:
 31/1/2018-7068/37 md.)
 
-Ek Madde 9 – (19/2/1980
-- 2261/2 md. ile gelen Ek 6 ncı madde hükmü olup madde numarası teselsül
-ettirilmiştir.; Mülga: 2/1/2017-KHK-682/37 md.;
-Aynen kabul: 31/1/2018-7068/37 md.)
+Ek Madde 9 –
+(19/2/1980 - 2261/2 md. ile gelen Ek 6 ncı madde hükmü olup madde numarası
+teselsül ettirilmiştir.; Mülga: 2/1/2017-KHK-682/37 md.;
+Aynen kabul:
+31/1/2018-7068/37 md.)
 
 Ek
 Madde 10 – (19/2/1980 - 2261/2 md. ile gelen Ek 7 nci madde hükmü olup madde
@@ -1436,8 +1443,9 @@ numarası teselsül ettirilmiştir; Değişik: 6/4/2001 - 4638/2 Md.)
 
 Emniyet
 Teşkilatı mensupları ile çarşı ve mahalle bekçileri dernek kurucusu ve üyesi
-olamazlar. Ancak spor derneklerine üye olabilir. Emniyet Teşkilatı bünyesine spor
-amacıyla kurulmuş derneklerin yönetim ve denetim kurullarında görev alabilirler.
+olamazlar. Ancak spor derneklerine üye olabilir. Emniyet Teşkilatı bünyesine
+spor amacıyla kurulmuş derneklerin yönetim ve denetim kurullarında görev
+alabilirler.
 
 Emniyet
 Teşkilatı mensupları ile çarşı ve mahalle bekçilerinin 17/2/1926 tarihli ve 743
@@ -1465,7 +1473,8 @@ Polis
 çevik kuvvet birimleri:
 
 a)
-Kanuna uygun toplantı ve gösteri yürüyüşlerinin düzeninin ve güvenliğinin sağlanmasında,
+Kanuna uygun toplantı ve gösteri yürüyüşlerinin düzeninin ve güvenliğinin
+sağlanmasında,
 
 b)
 Kamu düzenini bozabilecek nitelikteki toplumsal hareketlerin meydana gelmesi
@@ -1480,13 +1489,14 @@ d)
 Kanuna aykırı sokak ve meydan hareketlerinin önlenmesinde,
 
 e)
-Toplumsal olaylar, grev ve lokavtlar ile kanuna aykırı sokak veya meydan hareketlerinde
-toplumun veya kişilerin maddi ve manevi varlıklarının tecavüzlerden
+Toplumsal olaylar, grev ve lokavtlar ile kanuna aykırı sokak veya meydan
+hareketlerinde toplumun veya kişilerin maddi ve manevi varlıklarının tecavüzlerden
 korunmasında,
 
 f)
 Diğer polis kuvvetlerinin yetersizliği halinde, her türlü tören veya
-gösterilerde gerekli güvenlik önlemlerinin alınmasında ve düzenin sağlanmasında,
+gösterilerde gerekli güvenlik önlemlerinin alınmasında ve düzenin
+sağlanmasında,
 
 g)
 Özel timlerin yer almasını gerektirecek diğer operasyonların yapılmasında,
@@ -1546,9 +1556,9 @@ Ek Madde 17 –
 (11/8/1982 - 2696/1 md. ile gelen Ek 14 üncü madde hükmü olup madde numarası
 teselsül ettirilmiştir.)
 
-Polis çevik kuvvet birimlerinde
-görevli personel, hizmetin gerektirdiği bedeni ve fikri kabiliyetlerinin
-geliştirilmesi amacıyla eğitime tabi tutulur.
+Polis çevik kuvvet
+birimlerinde görevli personel, hizmetin gerektirdiği bedeni ve fikri
+kabiliyetlerinin geliştirilmesi amacıyla eğitime tabi tutulur.
 
 Ek Madde 18 –
 (11/8/1982 - 2696/1 md. ile gelen Ek 15 inci madde hükmü olup madde numarası
@@ -1579,8 +1589,8 @@ dahil);
 a) Emniyet Hizmetleri
 Sınıfına dahil kadrolarda bulunanlardan;
 
-1. Özel harekat ve istihbarat
-birimlerinde görev yapanlara; % 35,
+1. Özel harekat ve
+istihbarat birimlerinde görev yapanlara; % 35,
 
 2. Siyasi hizmet, çevik
 kuvvet birimleri ile köprü ve hassas bölgeleri koruma görevlerinde fiilen
@@ -1599,8 +1609,8 @@ tutarını geçmemek üzere
 (Ek ibare : 12/7/2000 - KHK -611/2 md.; Kabul: 6/4/2001 - 4638/3
 Md.)
 Ayrıca, İçişleri Bakanı, büyük ölçekli yolsuzluk, terör ve benzeri
-faaliyetlere karşı ülke çapında gerçekleştirilen operasyonlara katılanlar ile bunlara
-idari, teknik, lojistik ve sair destek hizmetleri sağlayan personele
+faaliyetlere karşı ülke çapında gerçekleştirilen operasyonlara katılanlar ile
+bunlara idari, teknik, lojistik ve sair destek hizmetleri sağlayan personele
 hizalarında gösterilen oranların en çok yarısına kadar ilave ödeme yapmaya, bu
 ödemeyi; görev yeri ve süresi, görevin zorluk ve risk derecesi, görevlinin
 kıdemi ve sorumluluğu ile benzeri unsurları dikkate alarak farklı miktar veya
@@ -1630,14 +1640,14 @@ eğitim merkezleri açılabilir.
 (Değişik ikinci fıkra:
 27/3/2015-6638/25 md.)
 Lisans mezunlarından Kamu Personeli Seçme Sınavında Bakanlıkça
-belirlenecek taban puanı almış olan erkek ve kadın adaylar arasından yönetmelikle
-belirlenecek şartları taşıyanlar ve sınavda başarılı olanlar polis meslek
-eğitim merkezlerine alınırlar.
-(Ek cümle: 15/8/2017-KHK-694/14 md.; Aynen
-kabul: 1/2/2018-7078/14 md.)
-Toplam kontenjanın %20’sini aşmamak kaydıyla
-Bakanlıkça belirlenecek sayıda önlisans mezunu da bu fıkrada belirtilen usule
-uygun olarak polis meslek eğitim merkezlerine alınabilir.
+belirlenecek taban puanı almış olan erkek ve kadın adaylar arasından
+yönetmelikle belirlenecek şartları taşıyanlar ve sınavda başarılı olanlar polis
+meslek eğitim merkezlerine alınırlar.
+(Ek cümle: 15/8/2017-KHK-694/14 md.;
+Aynen kabul: 1/2/2018-7078/14 md.)
+Toplam kontenjanın %20’sini aşmamak
+kaydıyla Bakanlıkça belirlenecek sayıda önlisans mezunu da bu fıkrada belirtilen
+usule uygun olarak polis meslek eğitim merkezlerine alınabilir.
 [38]
 
 (Ek fıkra :
@@ -1646,9 +1656,9 @@ uygun olarak polis meslek eğitim merkezlerine alınabilir.
 Özel harekat birimlerinde istihdam edilmek üzere, yirmisekiz yaşından gün
 almamış olmak kaydıyla, en az lise veya dengi okul mezunları, Kamu Personel
 Seçme Sınavı şartı aranmaksızın, fiziki yeterlilik ve mülakat sınavları ile
-polis meslek eğitim merkezlerine alınabilir. Bu fıkra kapsamında alınacak olanların
-eğitim süresi ve eğitim şekline ilişkin usul ve esaslar ile diğer hususlar
-Bakanlık tarafından belirlenir.
+polis meslek eğitim merkezlerine alınabilir. Bu fıkra kapsamında alınacak
+olanların eğitim süresi ve eğitim şekline ilişkin usul ve esaslar ile diğer
+hususlar Bakanlık tarafından belirlenir.
 
 Polis meslek eğitim
 merkezlerinde eğitim-öğretim, parasız yatılı ve üniformalı olup, öğrencilerin
@@ -1657,12 +1667,12 @@ Ayrıca, öğrencilere polis meslek yüksek okulu öğrencilerine ödenen miktar
 harçlık ödenir.
 
 Polis meslek eğitim
-merkezlerindeki eğitim-öğretim süresi içerisinde; giriş şartlarını taşımadıkları
-sonradan anlaşılanlar, eğitim ve öğretimini başarı ile tamamlayamayanlar,
-sağlık ve disiplin yönünden polis olamayacağına yetkili kurullarca karar
-verilenlerin polis meslek eğitim merkezleri ile ilişikleri kesilir. Sağlık veya
-ölüm dışındaki nedenlerle ilişiği kesilenlerden, ödenen harçlık ve yapılan masraflar
-kanunî faizi ile birlikte tahsil edilir.
+merkezlerindeki eğitim-öğretim süresi içerisinde; giriş şartlarını
+taşımadıkları sonradan anlaşılanlar, eğitim ve öğretimini başarı ile
+tamamlayamayanlar, sağlık ve disiplin yönünden polis olamayacağına yetkili
+kurullarca karar verilenlerin polis meslek eğitim merkezleri ile ilişikleri
+kesilir. Sağlık veya ölüm dışındaki nedenlerle ilişiği kesilenlerden, ödenen
+harçlık ve yapılan masraflar kanunî faizi ile birlikte tahsil edilir.
 
 Polis meslek eğitim
 merkezlerinde eğitimlerini başarı ile tamamlayanlar, Emniyet Genel Müdürlüğü
@@ -1679,13 +1689,15 @@ zorundadırlar.
 [40]
 
 Polis meslek eğitim
-merkezlerinin kuruluş ve çalışma usûl ve esasları; bu merkezlerde eğitime alınacak
-öğrencilerde aranacak şartlar, (…)
+merkezlerinin kuruluş ve çalışma usûl ve esasları; bu merkezlerde eğitime
+alınacak öğrencilerde aranacak şartlar, (…)
 [41]
 
 yapılacak sınavlar, disiplin ve eğitim-öğretimle ilgili konular, öğrenciliğin
 sona ermesi, tazminat ve yükümlülük esasları ile giyecekleri kıyafetler ve
 diğer hususlar İçişleri Bakanlığınca çıkarılacak yönetmelikle düzenlenir.
+[42]
+[43]
 
 Ek Madde
 25 – (Ek: 26/4/2005 – 5336/2 md.)
@@ -1700,13 +1712,13 @@ Ek Madde
 
 Bomba Uzmanı Yetiştirme
 Kursu görüp, bomba uzmanı sertifikası almaya hak kazanmış ve bomba uzmanı
-olarak görev yapan Emniyet Genel Müdürlüğü merkez ve taşra teşkilatlarında görevli
-personele 13.000 gösterge rakamının memur aylık kat sayısı ile çarpımı sonucu
-bulunacak miktarda bomba imha tazminatı ödenir.
-(Ek cümle: 16/6/2010-5997/4
-md.)
-Bomba imha tazminatı, damga vergisi hariç hiçbir vergi ve benzeri
-kesintiye tâbi değildir.
+olarak görev yapan Emniyet Genel Müdürlüğü merkez ve taşra teşkilatlarında
+görevli personele 13.000 gösterge rakamının memur aylık kat sayısı ile çarpımı
+sonucu bulunacak miktarda bomba imha tazminatı ödenir.
+(Ek cümle:
+16/6/2010-5997/4 md.)
+Bomba imha tazminatı, damga vergisi hariç hiçbir
+vergi ve benzeri kesintiye tâbi değildir.
 
 Bomba imha tazminatının
 hesaplanması, ödeme şekli, kapsamı, uygulamaya ilişkin esas ve usuller İçişleri
@@ -1715,14 +1727,13 @@ yönetmelikle belirlenir.
 
 Ek Madde
 27 – (Ek: 25/6/2009-5917/8 md.)
-[42]
+[44]
 
 Ekli (I) sayılı listede
 gösterilen kadrolar, 13/12/1983 tarihli ve 190 sayılı Genel Kadro ve Usulü
 Hakkında Kanun Hükmünde Kararnamenin eki (I) sayılı cetvelin Emniyet Genel
 Müdürlüğüne ait bölümüne eklenmiş, ekli (II) sayılı listede gösterilen kadrolar
-iptal edilerek anılan cetvelin Emniyet Genel Müdürlüğüne ait bölümünden
-çıkarılmıştır.
+iptal edilerek anılan cetvelin Emniyet Genel Müdürlüğüne ait bölümünden çıkarılmıştır.
 
 Ek Madde 28 – (Ek:
 16/6/2010-5997/5 md.) (Mülga:18/10/2018-7148/2 md.)
@@ -1738,7 +1749,7 @@ ilave olarak sözlü sınav ve/veya uygulamalı sınav puanı ile diğer nitelik
 göre yapılır. Personelin alımı ve ilk atamaya ilişkin sınav, sınav komisyonları
 ve aranacak nitelikler ile diğer hususlar İçişleri Bakanlığınca çıkarılan
 yönetmelikle düzenlenir.
-[43]
+[45]
 
 12/4/1991 tarihli ve 3713
 sayılı Terörle Mücadele Kanunu, 24/5/1983 tarihli ve 2828 sayılı Sosyal
@@ -1773,7 +1784,7 @@ başmüfettişleri, 10/6/2004 tarihli ve 5188 sayılı Özel Güvenlik Hizmetler
 Dair Kanundaki denetimleri İçişleri Bakanlığı adına yapmaya yetkilidir. Bu
 denetimler sonucunda düzenledikleri raporlar yetkili makamlara intikal
 ettirilir.
-[44]
+[46]
 
 (Değişik
 fıkra:6/12/2019-7196/7 md.)
@@ -1789,15 +1800,15 @@ Ek Madde 32-
 
 (Ek: 27/3/2015-6638/27 md.)
 
-Bu maddeyi ihdas eden Kanuna
-ekli (1) sayılı listede yer alan kadrolar ihdas edilerek 190 sayılı Genel Kadro
-ve Usulü Hakkında Kanun Hükmünde Kararnamenin eki (I) sayılı cetvelin Emniyet
-Genel Müdürlüğü bölümüne eklenmiştir.
+Bu maddeyi ihdas eden
+Kanuna ekli (1) sayılı listede yer alan kadrolar ihdas edilerek 190 sayılı
+Genel Kadro ve Usulü Hakkında Kanun Hükmünde Kararnamenin eki (I) sayılı
+cetvelin Emniyet Genel Müdürlüğü bölümüne eklenmiştir.
 
 Ek Madde 33-
 
 (Ek: 27/3/2015-6638/28 md.)
-[45]
+[47]
 
 Emniyet Teşkilatının her
 türlü göreviyle ilgili eylem ve işlemleri İçişleri Bakanlığı, mülki idare
@@ -1805,7 +1816,7 @@ amirleri ve kendi amirleri tarafından denetlenir ve teftiş edilir.
 
 Ek Madde 34- (Ek:
 3/10/2016-KHK-676/29 md.; Aynen kabul: 1/2/2018-7070/26 md.)
-[46]
+[48]
 
 Ekli (2) sayılı listede
 yer alan kadrolar ihdas edilerek 190 sayılı Genel Kadro ve Usulü Hakkında Kanun
@@ -1817,25 +1828,26 @@ Ek Madde 35-
 (Ek: 31/10/2016-KHK-678/22
 md.; Aynen kabul: 1/2/2018-7071/22 md.)
 
-Emniyet Genel Müdürlüğü, adli
-süreçlerin hızlandırılması amacıyla, siber suçlarla mücadele birimlerindeki
-adli bilişim incelemeleri ve siber suç analizlerinde personel yetersizliği nedeniyle
-ihtiyaç duyulan teknik personeli, bu madde kapsamında aynı anda çalıştırılacak
-toplam personel sayısının beşyüzü aşmaması ve sözleşme süresinin 31/12/2020
-tarihini geçmemesi kaydıyla, 4/1/2002 tarihli ve 4734 sayılı Kamu İhale
-Kanununun 21 inci maddesinin birinci fıkrasının (b) bendinde düzenlenen
-pazarlık usulüyle, 10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve
-Kontrol Kanununun 27 nci maddesi, 28 inci maddesinin beşinci fıkrası ve 4734
-sayılı Kanunun 62 nci maddesinde belirtilen sınırlamalar ile aynı Kanunun ek 8
-inci maddesinde öngörülen uygun görüş alma şartına tabi olmaksızın, mali yılla
-sınırlı yüklenme, ertesi yıla geçen yüklenme ve gelecek yıllara yaygın
-yüklenmelere girişmek suretiyle hizmet alımı yoluyla temin edebilir.
+Emniyet Genel Müdürlüğü,
+adli süreçlerin hızlandırılması amacıyla, siber suçlarla mücadele
+birimlerindeki adli bilişim incelemeleri ve siber suç analizlerinde personel
+yetersizliği nedeniyle ihtiyaç duyulan teknik personeli, bu madde kapsamında
+aynı anda çalıştırılacak toplam personel sayısının beşyüzü aşmaması ve sözleşme
+süresinin 31/12/2020 tarihini geçmemesi kaydıyla, 4/1/2002 tarihli ve 4734
+sayılı Kamu İhale Kanununun 21 inci maddesinin birinci fıkrasının (b) bendinde
+düzenlenen pazarlık usulüyle, 10/12/2003 tarihli ve 5018 sayılı Kamu Malî
+Yönetimi ve Kontrol Kanununun 27 nci maddesi, 28 inci maddesinin beşinci
+fıkrası ve 4734 sayılı Kanunun 62 nci maddesinde belirtilen sınırlamalar ile
+aynı Kanunun ek 8 inci maddesinde öngörülen uygun görüş alma şartına tabi
+olmaksızın, mali yılla sınırlı yüklenme, ertesi yıla geçen yüklenme ve gelecek
+yıllara yaygın yüklenmelere girişmek suretiyle hizmet alımı yoluyla temin
+edebilir.
 
 Ek
 Madde 36-
 
 (Ek: 15/8/2017-KHK-694/16 md.; Aynen kabul: 1/2/2018-7078/16 md.)
-[47]
+[49]
 
 Ekli (1) ve (2) sayılı
 listelerde yer alan kadrolar ihdas edilerek 190 sayılı Kanun Hükmünde
@@ -1859,12 +1871,12 @@ kesilir. Ancak Sosyal Güvenlik Kurumu tarafından bağlanan aylığın başlang
 tarihine kadar yapılan ödemeler ilgililerden tahsil edilmez.
 
 22/11/2001 tarihli ve
-4721 sayılı Türk Medeni Kanununun gaipler hakkındaki hükümleri saklı kalmakla birlikte,
-gaiplik kararı için asgari bekleme süresi geçmesinden itibaren bir aylık süre
-içinde ilgilinin ailesi tarafından gaiplik kararı için mahkemeye başvurulmaması
-durumunda, personelin en son görev yaptığı birim tarafından da mahkemeden
-gaiplik kararı talep edilebilir. Bu karar alınana kadar personelin terfi ve
-özlük hakları dondurulur.
+4721 sayılı Türk Medeni Kanununun gaipler hakkındaki hükümleri saklı kalmakla
+birlikte, gaiplik kararı için asgari bekleme süresi geçmesinden itibaren bir
+aylık süre içinde ilgilinin ailesi tarafından gaiplik kararı için mahkemeye
+başvurulmaması durumunda, personelin en son görev yaptığı birim tarafından
+da mahkemeden gaiplik kararı talep edilebilir. Bu karar alınana kadar
+personelin terfi ve özlük hakları dondurulur.
 
 Hakkında gaiplik kararı
 verilenlerden, sonradan dönenlerin durumları en son görev yaptıkları birim
@@ -1874,8 +1886,8 @@ tarafından ödenmiş aylıklar mahsup edilmek suretiyle geriye dönük olarak
 ödenir.
 
 Alıkonulma ya da kaybolma
-ile ilgili olarak kusurlu görülenler hakkında soruşturma dosyası tanzim edilerek
-yetkili makamlara intikal ettirilir. Bu kişilerin terfi ve diğer özlük
+ile ilgili olarak kusurlu görülenler hakkında soruşturma dosyası tanzim
+edilerek yetkili makamlara intikal ettirilir. Bu kişilerin terfi ve diğer özlük
 işlemleri adli birimlerce verilecek karar sonrası idarece ayrıca
 değerlendirilir.
 
@@ -1889,13 +1901,13 @@ edilir. Bu kanuna bağlı (2) sayılı cetvelde derece, adet ve maaşları göst
 memuriyetler 1937 mali yılı Muvazenei Umumiye Kanuna bağlı (L) cetveline ve (3)
 sayılı cetvelde adet ve ücretleri yazılı hizmetler mezkur kanunun (D)
 cetvelinin Emniyet İşleri Umum Müdürlüğü kısmına ilave edilmiştir.
-[48]
+[50]
 
 Geçici
 Madde 2 –
 Bu kanunun mer'iyeti tarihinde vilayetlerde mevcut
-olan emniyet memurlukları, o vilayette emniyet müdürlüğü teşkilatı yapılıncaya
-kadar emniyet amiri tarafından idare olunur.
+olan emniyet memurlukları, o vilayette emniyet müdürlüğü teşkilatı yapılıncaya kadar
+emniyet amiri tarafından idare olunur.
 
 Geçici
 Madde 3 –
@@ -1957,13 +1969,13 @@ müstahdem bulundukları derece maaşı arasındaki fark müktesep bir hak teşk
 etmemek şartile kendilerine ücret olarak verilir.
 
 Geçici Madde 5 –
-Emniyet Umum Müdürlüğü ile Ankara, İstanbul Emniyet Müdürlükleri
-ve diğer vilayet emniyet müdürlüklerinde ve kaza emniyet amirliklerinde yazı,
-hesap, fen ve muhabere işlerinde halen müstahdem bulunan memurlarla bu kanunun
-mer'iyeti tarihinde ilk defa olarak alınacak muamelat memurlarının bir defaya
-mahsus olmak üzere meslek derecelerini ve maaşlarını tesbit etmek ve bunları
-tayin etmek Emniyet Umum Müdürlüğüne aittir. Bunlar tayin edildikleri
-derece maaşlarını alırlar.
+Emniyet Umum Müdürlüğü ile Ankara, İstanbul Emniyet
+Müdürlükleri ve diğer vilayet emniyet müdürlüklerinde ve kaza emniyet amirliklerinde
+yazı, hesap, fen ve muhabere işlerinde halen müstahdem bulunan memurlarla bu
+kanunun mer'iyeti tarihinde ilk defa olarak alınacak muamelat memurlarının bir
+defaya mahsus olmak üzere meslek derecelerini ve maaşlarını tesbit etmek ve
+bunları tayin etmek Emniyet Umum Müdürlüğüne aittir. Bunlar
+tayin edildikleri derece maaşlarını alırlar.
 
 Geçici Madde 6 –
 (8/8/1961 - 342/1 md. ile gelen geçici 1 inci madde hükmü
@@ -1980,7 +1992,8 @@ Madde 7 – (8/8/1961 - 342/1 md. ile gelen geçici 2 nci md. hükmü olup madde
 numarası teselsül ettirilmiştir.)
 
 Bu
-suretle hizmete alınanlar Emniyet Teşkilatı mensupları hakkındaki hükümlere tabidirler.
+suretle hizmete alınanlar Emniyet Teşkilatı mensupları hakkındaki hükümlere
+tabidirler.
 
 Geçici
 Madde 8 – (8/8/1961 - 342/1 md. ile gelen geçici 3 üncü md. hükmü olup madde
@@ -2016,7 +2029,7 @@ madde hükmü gözönüne alınarak atanırlar.
 Atanma
 işlemleri, bu kanunun yürürlüğe girdiği tarihten itibaren üç ay içinde
 tamamlanır.
-[49]
+[51]
 
 Geçici
 Madde 10 – (28/12/1972 - 1649/5 md. ile gelen geçici 2 nci md. hükmü olup madde
@@ -2028,16 +2041,17 @@ emniyet hizmetleri sınıfında atanacakları kadronun kanunla tespit edilen ya�
 haddini aşmış olanların da atanmaları yapılır. Bunlar hakkında 5434 sayılı
 Emekli Sandığı Kanununun 40 ıncı maddesinin birinci fıkrasında belirtilen genel
 yaş haddi uygulanır.
-[50]
+[52]
 
 Geçici
 Madde 11 – (19/2/1980 - 2261/2 md. ile gelen geçici 1 inci md. hükmü olup madde
 numarası teselsül ettirilmiştir.)
 
 Bu
-Kanunun yürürlüğe girdiği tarihte, daha önce yürürlükte bulunan hükümler gereğince,
-doğrudan doğruya veya yetkili disiplin kurullarının görüşü alınarak merkeze
-gönderilen ve henüz karara bağlanmamış olan disiplin soruşturması dosyalarından;
+Kanunun yürürlüğe girdiği tarihte, daha önce yürürlükte bulunan hükümler
+gereğince, doğrudan doğruya veya yetkili disiplin kurullarının görüşü alınarak
+merkeze gönderilen ve henüz karara bağlanmamış olan disiplin soruşturması
+dosyalarından;
 
 Bu maddede atıfta bulunulan Ek Madde
 7 nin numarası teselsül nedeniyle Ek Madde 10 olmuştur
@@ -2064,9 +2078,8 @@ numarası teselsül ettirilmiştir.)
 3201 sayılı Emniyet
 Teşkilat Kanununa bu Kanunla eklenen ek madde 7 de belirtilen yasaklara aykırı
 olarak yayımlanmakta olan dergilerin, Kanunun yürürlüğe girdiği tarihi izleyen
-bir ay içinde, durumlarının bu Kanun hükümlerine uygun duruma getirilmesi
-zorunludur.
-[51]
+bir ay içinde, durumlarının bu Kanun hükümlerine uygun duruma getirilmesi zorunludur.
+[53]
 
 Geçici
 Madde 13 – (19/2/1980 - 2261/2 md. ile gelen geçici 3 üncü md. hükmü olup madde
@@ -2077,7 +2090,7 @@ sayılı Emniyet Teşkilat Kanununa, bu Kanunun 2 nci maddesiyle eklenen ek madd
 8'in kapsamına giren dernekler, bu Kanunun yürürlüğe girdiği tarihte infisah
 etmiş sayılırlar. Bu derneklerin mal varlıklarının tasfiyesi tüzüklerindeki
 hükümlere göre yapılır.
-[52]
+[54]
 
 Geçici
 Madde 14 – (19/2/1980 - 2261/2 md. ile gelen geçici 4 üncü md. hükmü olup madde
@@ -2120,10 +2133,10 @@ yıldan fazla hizmeti olanlar "Dernek Denetçisi", üç yıldan az hizmeti
 olanlar ise "Dernek Denetçi Yardımcısı" kadrolarına atanırlar.
 
 "Dernek
-Denetçisi" ve "Dernek Denetçi Yardımcısı" kadrolarına geçirilemeyenler,
-durumlarına uygun diğer kadrolara atanırlar. Bu süre içinde kadroları iptal
-edilenler, eski kadrolarına ait aylık, ek gösterge ve her türlü haklarını bu
-görevlerinde bulundukları sürece almaya devam ederler.
+Denetçisi" ve "Dernek Denetçi Yardımcısı" kadrolarına
+geçirilemeyenler, durumlarına uygun diğer kadrolara atanırlar. Bu süre içinde
+kadroları iptal edilenler, eski kadrolarına ait aylık, ek gösterge ve her türlü
+haklarını bu görevlerinde bulundukları sürece almaya devam ederler.
 
 Yapılan
 sözlü sınavda başarılı olarak "Dernek Denetçisi" unvanını alanlar, 657
@@ -2160,10 +2173,10 @@ md.)
 
 Bu
 Kanun Hükmünde Kararnamenin yürürlüğe girdiği tarihten önce, (…)
-[53]
+[55]
 
 (…)
-[54]
+[56]
 
 (B) grubundan (A) grubuna geçen polis amirleri, (A) grubunda değerlendirilir.
 
@@ -2184,11 +2197,12 @@ Geçici Madde 22-
 
 Ek 30 uncu maddenin
 yayımı tarihinden itibaren üç yıllık süre içerisinde, bir üst rütbeye yükselmek
-için en az bekleme süresini tamamlayacak olan Üçüncü Sınıf Emniyet Müdürü rütbesinde
-bulunan personelden, en az bir kez zorunlu ikinci bölge hizmetini yapmamış veya
-ikinci bölgeye atanmak ile birlikte göreve başlamamış olanlar hakkında, Emniyet
-Genel Müdürlüğü Yüksek Değerlendirme Kurulunca verilecek bir üst rütbeye terfie
-ilişkin kararlar, bu bölgede fiilen çalışmaya başlaması kaydıyla uygulanır.
+için en az bekleme süresini tamamlayacak olan Üçüncü Sınıf Emniyet Müdürü
+rütbesinde bulunan personelden, en az bir kez zorunlu ikinci bölge hizmetini
+yapmamış veya ikinci bölgeye atanmak ile birlikte göreve başlamamış olanlar
+hakkında, Emniyet Genel Müdürlüğü Yüksek Değerlendirme Kurulunca verilecek bir
+üst rütbeye terfie ilişkin kararlar, bu bölgede fiilen çalışmaya başlaması
+kaydıyla uygulanır.
 
 (İptal: Anayasa
 Mahkemesi’nin 17/1/2013 tarihli ve E.: 2011/143, K.: 2013/18 sayılı Kararı
@@ -2206,18 +2220,18 @@ halinde durumlarına uygun boş kadro bulunmak ve atanmak için gerekli olan di�
 statüye uygun bir göreve atanabilirler.
 
 Bu madde kapsamında
-yeniden memuriyete alınanların meslekten ilişiklerinin kesildiği tarih ile göreve
-başladıkları tarih arasında geçen süre rütbe kıdeminde değerlendirilir ve bu
-kişiler idarece resen emekliye sevk edilemez.
-[55]
+yeniden memuriyete alınanların meslekten ilişiklerinin kesildiği tarih ile
+göreve başladıkları tarih arasında geçen süre rütbe kıdeminde değerlendirilir
+ve bu kişiler idarece resen emekliye sevk edilemez.
+[57]
 
 Geçici
 Madde 24- (Ek: 27/3/2015-6638/29 md.)
 
 Polis
-kolejinde öğrenime devam eden öğrenciler, Millî Eğitim Bakanlığınca polis koleji
-giriş sınavının yapıldığı tarihte aldıkları Ortaöğretim Yerleştirme Puanları
-dikkate alınarak durumlarına uygun okullara naklen kaydedilirler.
+kolejinde öğrenime devam eden öğrenciler, Millî Eğitim Bakanlığınca polis
+koleji giriş sınavının yapıldığı tarihte aldıkları Ortaöğretim Yerleştirme
+Puanları dikkate alınarak durumlarına uygun okullara naklen kaydedilirler.
 
 Polis
 kolejinde görev yapan eğitim öğretim hizmetleri sınıfında yer alan personel,
@@ -2249,7 +2263,7 @@ fıkrası
 çerçevesinde yapılacak hesaplamaya göre
 fazla ödeme yapmış olanlar ile bu maddenin yürürlüğe girdiği tarihten önce
 ödemesini tamamlamış olanlara geri ödeme yapılmaz.
-[56]
+[58]
 
 Geçici
 Madde 26- (Ek: 27/3/2015-6638/31 md.)
@@ -2323,7 +2337,7 @@ Dördüncü Sınıf Emniyet Müdürü
 2
 
 İkinci Sınıf Emniyet Müdürü
-[57]
+[59]
 
 3
 
@@ -2366,20 +2380,20 @@ Geçici
 Madde 27- (Ek: 27/3/2015-6638/32 md.)
 
 01/01/2015 tarihi
-itibarıyla, Birinci Sınıf Emniyet Müdürü rütbesini ihraz edenlerden Emniyet Genel
-Müdür Yardımcısı, Teftiş Kurulu Başkanı, Polis Akademisi Başkanı, Özel Güvenlik
-Denetleme Başkanı, Birinci Hukuk Müşaviri, Daire Başkanı, İl Emniyet Müdürü,
-Emniyet Müşaviri, Polis Moral Eğitim Merkezi Müdürü, Akademi Başkan Yardımcısı,
-Polis Amirleri Eğitimi Merkezi Müdürü, Teftiş Kurulu Başkan Yardımcısı, Teftiş
-Kurulu Grup Amiri, Polis Meslek Yüksek Okulu Müdürü, Polis Meslek Eğitim
-Merkezi Müdürü ve Polis Eğitim Merkezi Müdürü kadrolarında bulunanlar dışında
-kalanlar ile 01/01/2015 tarihi itibarıyla İkinci, Üçüncü ve Dördüncü Sınıf
-Emniyet Müdürü rütbesini ihraz edenlerden emeklilik veya yaşlılık aylığı bağlanabilmesi
-için gerekli şartları haiz olanlar; bu maddenin yürürlüğe girdiği tarihten
-itibaren altı ay içinde Yüksek Değerlendirme Kurulunun teklifi ve İçişleri
-Bakanının onayı ile resen emekliye sevk edilebilir. Bu şekilde emekliye sevk
-edilenler hakkında da 55 inci maddenin yirmi birinci fıkrası hükümleri
-uygulanır.
+itibarıyla, Birinci Sınıf Emniyet Müdürü rütbesini ihraz edenlerden Emniyet
+Genel Müdür Yardımcısı, Teftiş Kurulu Başkanı, Polis Akademisi Başkanı, Özel
+Güvenlik Denetleme Başkanı, Birinci Hukuk Müşaviri, Daire Başkanı, İl Emniyet
+Müdürü, Emniyet Müşaviri, Polis Moral Eğitim Merkezi Müdürü, Akademi Başkan
+Yardımcısı, Polis Amirleri Eğitimi Merkezi Müdürü, Teftiş Kurulu Başkan
+Yardımcısı, Teftiş Kurulu Grup Amiri, Polis Meslek Yüksek Okulu Müdürü, Polis
+Meslek Eğitim Merkezi Müdürü ve Polis Eğitim Merkezi Müdürü kadrolarında
+bulunanlar dışında kalanlar ile 01/01/2015 tarihi itibarıyla İkinci, Üçüncü ve
+Dördüncü Sınıf Emniyet Müdürü rütbesini ihraz edenlerden emeklilik veya
+yaşlılık aylığı bağlanabilmesi için gerekli şartları haiz olanlar; bu maddenin
+yürürlüğe girdiği tarihten itibaren altı ay içinde Yüksek Değerlendirme
+Kurulunun teklifi ve İçişleri Bakanının onayı ile resen emekliye sevk
+edilebilir. Bu şekilde emekliye sevk edilenler hakkında da 55 inci maddenin
+yirmi birinci fıkrası hükümleri uygulanır.
 
 Geçici
 Madde 28- (Ek: 27/3/2015-6638/33 md.)
@@ -2440,14 +2454,15 @@ Geçici Madde
 (Ek: 23/11/2022-7422/4 md.)
 
 Emniyet Genel
-Müdürlüğü eğitim ve öğretim kurumlarına girişte aranan sağlık şartlarını taşımadıkları
-gerekçesiyle eğitim ve öğretim kurumlarından ilişiği kesilenlerden, yargı kararına
-istinaden eğitim ve öğretime devam ederek mezun olan ve polis memuru veya polis
-amiri rütbesiyle Emniyet Hizmetleri Sınıfına atanan ancak bilahare sağlık sebeplerine
-dayanan yargı kararı gereğince Devlet memurluğundan ilişiği kesilmiş olanların,
-bu maddenin yürürlüğe girdiği tarihten itibaren altı ay içerisinde Emniyet
-Genel Müdürlüğüne başvurmaları halinde Genel İdare Hizmetleri Sınıfında
-durumlarına uygun unvana atamaları yapılır.
+Müdürlüğü eğitim ve öğretim kurumlarına girişte aranan sağlık şartlarını
+taşımadıkları gerekçesiyle eğitim ve öğretim kurumlarından ilişiği
+kesilenlerden, yargı kararına istinaden eğitim ve öğretime devam ederek mezun
+olan ve polis memuru veya polis amiri rütbesiyle Emniyet Hizmetleri Sınıfına
+atanan ancak bilahare sağlık sebeplerine dayanan yargı kararı gereğince Devlet
+memurluğundan ilişiği kesilmiş olanların, bu maddenin yürürlüğe girdiği
+tarihten itibaren altı ay içerisinde Emniyet Genel Müdürlüğüne başvurmaları
+halinde Genel İdare Hizmetleri Sınıfında durumlarına uygun unvana atamaları
+yapılır.
 
 Bu madde kapsamında yapılacak olan
 atamalarda
@@ -2458,8 +2473,8 @@ Sınıfı dışında kalan diğer hizmet sınıflarına açıktan yapılacak ata
 belirlenmiş olan sağlık şartlarına uygunluk aranır.
 
 Bu madde kapsamında yapılacak olan
-Devlet memurluğuna açıktan atama işlemleri ile ilgili diğer usul ve esaslar Emniyet
-Genel Müdürlüğünce belirlenir.
+Devlet memurluğuna açıktan atama işlemleri ile ilgili diğer usul ve esaslar
+Emniyet Genel Müdürlüğünce belirlenir.
 
 Geçici Madde 32-
 (Ek:24/6/2026-7587/3 md.)
@@ -2560,8 +2575,8 @@ Madde 1 –
 Bu Kanun Hükmünde Kararnamenin 17, 18 ve19 maddeleri
 hükümle-rine göre ödenecek tazminatlar; 31/12/1993 tarihine kadar 1993 Mali
 Yılı Bütçe Kanununa ekli (K) işaretli cetvelde öngörülen "Aylık Maktu
-Fazla Çalışma Ücreti" ile "Muhtelif Ücret Ödemeleri"nin net tutarı
-kadar eksik ödenir.
+Fazla Çalışma Ücreti" ile "Muhtelif Ücret Ödemeleri"nin net
+tutarı kadar eksik ödenir.
 
 6- 31/7/2003 tarih ve 4970 sayılı
 Kanunun 6 ncı maddesi:
@@ -2575,7 +2590,7 @@ geçerli sayılır.
 
 7-
 16/6/2010 tarihli ve 5997 sayılı Kanunun 18 inci maddesi:
-[58]
+[60]
 
 Madde 18 –
 Ekli (1) ve (2) sayılı listede yer
@@ -2668,9 +2683,9 @@ Geçici Madde 1, Geçici Madde 2
 
 2261
 
-82, 85, 86, Ek Madde
-1, Ek Madde 2, Ek Madde 3, Ek Madde 4, Ek Madde 5, Ek Madde 6, Ek Madde 7, Ek
-Madde 8, Geçici Madde 1, Geçici Madde 2, Geçici Madde 3, Geçici Madde 4
+82, 85, 86, Ek
+Madde 1, Ek Madde 2, Ek Madde 3, Ek Madde 4, Ek Madde 5, Ek Madde 6, Ek Madde
+7, Ek Madde 8, Geçici Madde 1, Geçici Madde 2, Geçici Madde 3, Geçici Madde 4
 
 23/2/1980
 
@@ -2895,8 +2910,8 @@ Mahkemesi’nin 10/10/2013 tarihli ve E.: 2013/32, K.: 2013/112 sayılı Kararı
 
 Ek Madde 24
 
-31/12/2013 tarihinden
-başlayarak altı ay sonra (30/6/2014)
+31/12/2013
+tarihinden başlayarak altı ay sonra (30/6/2014)
 
 6638
 
@@ -2914,7 +2929,8 @@ Mahkemesi’nin 13/1/2016 tarihli ve E:2015/85, K:2016/3 sayılı Kararı
 29/1/2016
 tarihinden
 
-başlayarak bir yıl sonra
+başlayarak bir yıl
+sonra
 
 (29/1/2017)
 
@@ -3010,8 +3026,8 @@ Madde 28, Geçici Madde 29
 7196
 
 13, 16, 55, 86, Ek
-Madde 16, Ek Madde 22, Ek Madde 31, Ek Madde 37, Geçici Madde 26, Geçici Madde
-29, Geçici Madde 30
+Madde 16, Ek Madde 22, Ek Madde 31, Ek Madde 37, Geçici Madde 26, Geçici
+Madde 29, Geçici Madde 30
 
 24/12/2019
 
@@ -3042,8 +3058,8 @@ Geçici Madde 32
 1/7/2026
 
 [1]
-Bu
-kanunun;
+
+Bu kanunun;
 
 a) Polis Enstitüsünün yüksek öğrenimine ilişkin bütün
 hükümleri 28/11/1984 tarih ve 3087 sayılı Kanunun 38 inci maddesi ile
@@ -3060,16 +3076,17 @@ hükümleri, anılan kanunun 25 inci maddesinin b/3. fıkrası gereğince Jandar
 Teşkilatı için uygulanmaz.
 
 [2]
-a)
 
+a)
 Bu kanunda düzenlenen atama usulüne dair
 konularda, 23/4/1981 tarih ve 2451 sayılı Kanunun
 2 - 5 inci maddelerine
 bakınız.
 
-b) Bu kanunda geçen “Tetkik Başmemuru ve Tetkik Memuru”
-ibareleri 24/2/1954 tarih ve 6276 sayılı Kanunun 1 inci maddesi ile "sivil
-başmemur (Dedektif)" ve "sivil memur (Dedektif)” olarak değiştirilmiştir.
+b) Bu kanunda geçen “Tetkik Başmemuru ve Tetkik
+Memuru” ibareleri 24/2/1954 tarih ve 6276 sayılı Kanunun 1 inci maddesi ile
+"sivil başmemur (Dedektif)" ve "sivil memur (Dedektif)” olarak
+değiştirilmiştir.
 
 [3]
 
@@ -3097,7 +3114,8 @@ değiştirilmiştir.
 [7]
 
 Madde başlığı "Emniyet Teşkilatının Meslek Dereceleri" iken,
-10/3/1993 tarih ve 3870 sayılı Kanun ile metne işlendiği şekilde değiştirilmiştir.
+10/3/1993 tarih ve 3870 sayılı Kanun ile metne işlendiği şekilde
+değiştirilmiştir.
 
 [8]
 
@@ -3109,15 +3127,15 @@ metinde korunmuştur.
 
 25/6/2009 tarihli ve 5917 sayılı Kanunun 8 inci maddesiyle, 2 ve 3 üncü meslek
 derecelerine “Uçuş Kıymetlendirme Kurulu Üyesi”, 3 üncü meslek derecesine
-“Havacılık Müdürü” ile 2, 3, 4, 5, 6, 7, 8 ve 9 uncu meslek derecelerine “Pilot”
-unvanları eklenmiştir.
+“Havacılık Müdürü” ile 2, 3, 4, 5, 6, 7, 8 ve 9 uncu meslek derecelerine
+“Pilot” unvanları eklenmiştir.
 
 [10]
 
 24/10/2011 tarihli ve 661 sayılı KHK’nın 14 üncü maddesi ile 1 inci meslek
 derecesine “, Özel Güvenlik Denetleme Başkanı”, 5 inci meslek derecesine “,
-İlçe Emniyet Müdürü” ve 6 ncı meslek derecesine “, İlçe Emniyet Müdür Yardımcısı”
-unvanları eklenmiştir.
+İlçe Emniyet Müdürü” ve 6 ncı meslek derecesine “, İlçe Emniyet Müdür
+Yardımcısı” unvanları eklenmiştir.
 
 [11]
 
@@ -3165,10 +3183,10 @@ Bu hükmün uygulanmasında Ek 1 inci maddeye bakınız.
 
 22/12/2005 tarihli ve 5436 sayılı Kanunun 17 nci maddesiyle Araştırma Planlama
 Koordinasyon Dairesi Başkanlığı kurulması ve bunun görevlerine ilişkin hükümler
-yürürlükten kaldırılmış olup, yine aynı Kanunun 15 inci maddesiyle; Emniyet Genel
-Müdürlüğünün teşkilat kanununda düzenleme yapılıncaya kadar, 5436 sayılı Kanun
-ve diğer kanunlar ile verilen görevleri yapmak üzere Strateji Geliştirme
-Daire Başkanlığı kurulmuştur.
+yürürlükten kaldırılmış olup, yine aynı Kanunun 15 inci maddesiyle; Emniyet
+Genel Müdürlüğünün teşkilat kanununda düzenleme yapılıncaya kadar, 5436
+sayılı Kanun ve diğer kanunlar ile verilen görevleri yapmak üzere
+Strateji Geliştirme Daire Başkanlığı kurulmuştur.
 
 [17]
 
@@ -3179,9 +3197,10 @@ Kanunun 25 inci maddesiyle aynen kabul edilmek suretiyle kanunlaşmıştır.
 
 [18]
 
-24/10/2011 tarihli ve 661 sayılı KHK’nın 15 inci maddesiyle bu bende (a)
-alt bendinden sonra gelmek üzere (b) alt bendi eklenmiş ve mevcut (b) ve (c)
-alt bentleri (c) ve (d) alt bentleri olarak teselsül ettirilmiştir.
+24/10/2011 tarihli ve 661 sayılı KHK’nın 15 inci
+maddesiyle bu bende (a) alt bendinden sonra gelmek üzere (b) alt
+bendi eklenmiş ve mevcut (b) ve (c) alt bentleri (c) ve (d) alt bentleri olarak
+teselsül ettirilmiştir.
 
 [19]
 
@@ -3217,8 +3236,8 @@ misyon koruma,…” ibaresi yönünden iptal edilmiştir.
 [24]
 
 6/12/2019 tarihli ve 7196 sayılı Kanunun 3 üncü maddesiyle, bu fıkrada yer alan
-“kadrosuzluk nedeniyle” ibaresi “hizmet ihtiyacı sebebiyle kadrosuzluktan” şeklinde
-değiştirilmiştir.
+“kadrosuzluk nedeniyle” ibaresi “hizmet ihtiyacı sebebiyle kadrosuzluktan”
+şeklinde değiştirilmiştir.
 
 [25]
 
@@ -3236,9 +3255,10 @@ ihtiyacı nedeniyle göreve devam ettirilenlerden kendi isteği üzerine emekliy
 ayrılmak isteyenlere” şeklinde değiştirilmiştir.
 
 [27]
-24/10/2011
-tarihli ve 661 sayılı KHK’nın 16 ncı maddesiyle bu madde başlığı “Emniyet teşkilatı
-memurlarının sicilleri” iken metne işlendiği şekilde değiştirilmiştir.
+
+24/10/2011 tarihli ve 661 sayılı KHK’nın 16 ncı maddesiyle bu madde başlığı
+“Emniyet teşkilatı memurlarının sicilleri” iken metne işlendiği şekilde
+değiştirilmiştir.
 
 [28]
 
@@ -3249,8 +3269,8 @@ memurlarının sicilleri” iken metne işlendiği şekilde değiştirilmiştir.
 
 21/11/2024 tarihli ve 7533 sayılı Kanunun 5 inci maddesi ile bu maddenin birinci
 fıkrasında yer alan “1475 sayılı Nakdi Tazminat Kanunu” ibaresi “2330 sayılı
-Kanun” şeklinde değiştirilmiş ve mevcut dördüncü fıkrasında yer alan “verilen”
-ibaresinden sonra gelmek üzere “madalya ve” ibaresi eklenmiştir.
+Kanun” şeklinde değiştirilmiş ve mevcut dördüncü fıkrasında yer alan “verilen” ibaresinden
+sonra gelmek üzere “madalya ve” ibaresi eklenmiştir.
 
 [30]
 
@@ -3307,14 +3327,15 @@ olan erkek ve kadın” şeklinde değiştirilmiştir.
 [39]
 
 Anayasa Mahkemesi’nin 10/10/2013 tarihli ve E:2013/32, K:2013/112 sayılı Kararı
-ile bu fıkrada yer alan “…mecburi hizmet sürelerinin kalan her yılı için,…”
-ibaresi, iptal edilmiştir.
+ile bu fıkrada yer alan “…mecburi hizmet sürelerinin kalan her yılı
+için,…” ibaresi, iptal edilmiştir.
 
 [40]
 
 27/3/2015 tarihli ve 6638 sayılı Kanunun 25 inci maddesiyle, bu fıkrada yer
-alan “öğretim masraflarını” ibaresinden sonra gelmek üzere “kanuni faizi ile birlikte,
-bu sürenin eksik kalan kısmı ile orantılı miktarı” ibaresi eklenmiştir.
+alan “öğretim masraflarını” ibaresinden sonra gelmek üzere “kanuni faizi ile
+birlikte, bu sürenin eksik kalan kısmı ile orantılı miktarı” ibaresi
+eklenmiştir.
 
 [41]
 
@@ -3324,63 +3345,80 @@ iptal edilmiştir.
 
 [42]
 
-Bu maddede yer alan kadrolarla ilgili olarak 10/7/2009 tarihli ve 27284 sayılı
-Resmi Gazete’ye bakınız.
+Anayasa Mahkemesi’nin 16/7/2026 tarihli ve E:2025/153,
+K:2026/160 sayılı Kararı ile bu fıkrada yer alan “bu merkezlerde eğitime
+alınacak öğrencilerde aranacak şartlar” ve “öğrenciliğin sona ermesi”
+ibareleri iptal edilmiştir. Bu Kararın Resmî Gazete’de yayımlanmasından
+başlayarak dokuz ay sonra (30/8/2027) yürürlüğe gireceği hüküm altına
+alınmıştır.
 
 [43]
 
-12/7/2013 tarihli ve 6495 sayılı Kanunun 73 üncü maddesiyle, bu fıkrada yer
-alan “dışında kalan kadrolu veya sözleşmeli personelin” ibaresi “haricindeki kadrolu
-veya sözleşmeli personelin” şeklinde değiştirilmiştir.
+Anayasa Mahkemesinin 21/10/2026 tarihli ve
+E: 2026/163, K: 2026/234 sayılı Kararı ile bu fıkrada yer alan “disiplin”
+ibaresi iptal edilmiştir. Bu Kararın Resmî Gazete’de yayımlanmasından
+başlayarak dokuz ay sonra (1/9/2027) yürürlüğe gireceği hüküm altına
+alınmıştır.
 
 [44]
 
-6/12/2019 tarihli ve 7196 sayılı Kanunun 7 nci maddesiyle bu fıkrada yer alan
-“Özel Güvenlik Denetleme Başkanlığı emrine atanan polis müfettiş” ibaresi
-“Polis müfettiş” şeklinde değiştirilmiştir.
+Bu maddede yer alan kadrolarla ilgili olarak 10/7/2009 tarihli ve 27284 sayılı
+Resmi Gazete’ye bakınız.
 
 [45]
+
+12/7/2013 tarihli ve 6495 sayılı Kanunun 73 üncü maddesiyle, bu fıkrada yer alan
+“dışında kalan kadrolu veya sözleşmeli personelin” ibaresi “haricindeki kadrolu
+veya sözleşmeli personelin” şeklinde değiştirilmiştir.
+
+[46]
+
+6/12/2019 tarihli ve 7196 sayılı Kanunun 7 nci maddesiyle bu fıkrada yer alan “Özel
+Güvenlik Denetleme Başkanlığı emrine atanan polis müfettiş” ibaresi “Polis
+müfettiş” şeklinde değiştirilmiştir.
+
+[47]
 
 Bu maddede yer alan kadrolarla ilgili olarak 4/4/2015 tarihli ve 29316 sayılı Resmî
 Gazete’ye bakınız.
 
-[46]
+[48]
 
 Bu maddede yer alan kadrolarla ilgili olarak 29/10/2016 tarihli ve 29872 sayılı
 Resmî Gazete’ye ve 8/3/2018 tarihli ve 30354 (Mükerrer) sayılı Resmî Gazete’ye
 bakınız.
 
-[47]
+[49]
 
 Bu maddede yer alan kadrolarla ilgili olarak 25/8/2017 tarihli ve 30165 sayılı Resmî
 Gazete’ye ve 8/3/2018 tarihli ve 30354 (Mükerrer) sayılı Resmî Gazete’ye
 bakınız.
 
-[48]
+[50]
 
 95 inci maddenin dipnotuna bakınız.
 
-[49]
+[51]
 
 Bu maddede atıfta bulunulan Geçici 2 nci maddenin numarası teselsül nedeniyle
 Geçici Madde 10 olmuştur.
 
-[50]
+[52]
 
 Bu maddede atıfta bulunulan Geçici 1 inci maddenin numarası teselsül nedeniyle
 Geçici madde 9 olmuştur.
 
-[51]
+[53]
 
 Bu maddede atıfta bulunulan Ek Madde 7 nin numarası teselsül nedeniyle Ek Madde
 10 olmuştur.
 
-[52]
+[54]
 
 Bu maddede atıfta bulunulan Ek Madde 8 in numarası teselsül nedeniyle Ek Madde
 11 olmuştur.
 
-[53]
+[55]
 
 Anayasa Mahkemesi’nin 7/2/2008 tarihli ve E.: 2005/38, K.: 2008/53 sayılı
 Kararı ile bu maddede yer alan
@@ -3388,7 +3426,7 @@ Kararı ile bu maddede yer alan
 öğretim kurumlarından mezun olarak komiser yardımcılığı kursunu bitirenler ile
 ...” ibaresi iptal edildiğinden madde metninden çıkarılmıştır.
 
-[54]
+[56]
 
 Anayasa Mahkemesi’nin 17/3/2011 tarihli ve E.: 2010/106, K.: 2011/55 sayılı
 Kararı ile bu maddede yer alan
@@ -3396,7 +3434,7 @@ Kararı ile bu maddede yer alan
 dört yıllık yükseköğretim kurumlarından mezun olup ...” ibaresi iptal
 edildiğinden madde metninden çıkarılmıştır.
 
-[55]
+[57]
 
 27/3/2015 tarihli ve 6638 sayılı Kanunun 26 ncı
 maddesiyle, bu fıkrada yer alan
@@ -3404,7 +3442,7 @@ maddesiyle, bu fıkrada yer alan
 “değerlendirilir ve bu kişiler idarece resen emekliye sevk edilemez.” şeklinde
 değiştirilmiştir.
 
-[56]
+[58]
 
 15/8/2016
 tarihli ve 671 sayılı KHK’nin 26 ncı maddesiyle bu fıkrada yer alan “beşinci
@@ -3412,7 +3450,7 @@ fıkrası” ibareleri “altıncı fıkrası” şeklinde değiştirilmiş olup
 hüküm 9/11/2016 tarihli ve 6757 sayılı Kanunun 23 üncü maddesiyle aynen kabul
 edilerek kanunlaşmıştır.
 
-[57]
+[59]
 
 6/12/2019
 tarihli ve 7196 sayılı Kanunun 9 uncu maddesiyle,
@@ -3420,7 +3458,7 @@ tablonun (A) grubu sütununda İkinci Sınıf Emniyet
 Müdürü rütbesi için “1” olarak düzenlenen en az bekleme süresi “2” şeklinde
 değiştirilmiştir.
 
-[58]
+[60]
 
 Bu maddede yer alan kadrolarla ilgili olarak 19/6/2010 tarihli ve 27616 sayılı Resmî
 Gazete’ye bakınız.

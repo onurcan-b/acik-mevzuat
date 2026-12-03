@@ -30,16 +30,19 @@ takip ve tahkikle, trafik ve yol güvenliğini veya tutuklu ve hükümlülerin s
 nakillerini sağlamakla görevli olanların; Türk Silahlı Kuvvetleri, Jandarma Genel
 Komutanlığı, Sahil Güvenlik Komutanlığı ve Emniyet Teşkilatında bulunan patlayıcı
 maddelerin incelenmesi, muhafazası, nakli, imha edilmesi ve zararsız hâle getirilmesi
-işlemlerinde görevlendirilenler, orman yangınlarını söndürme çalışmalarında fiilen
-görevli olanlar ile yetkililerce kendilerine bu kapsamda görev verilen kamu görevlileri
-ve gönüllüler bu görevlerinden dolayı ya da görevleri sona ermiş olsa bile yaptıkları
-hizmet nedeniyle derhal veya bu yüzden maruz kaldıkları yaralanma veya hastalık
-sonucu ölmeleri veya engelli hâle gelmeleri hâlinde ödenecek nakdi tazminat ile
-birlikte bağlanacak aylığın ve bu yüzden yaralanmaları hâlinde ödenecek nakdi tazminatın
-esas ve yöntemlerinin düzenlenmesidir.
+işlemlerinde görevlendirilenler, olağanüstü dönemler ile afet, savaş ve çatışma
+zamanlarında Türkiye Kızılay Derneğinin faaliyetlerini gerçekleştirmek üzere
+faaliyet bölgesinde bilfiil görev alan personeli, orman yangınlarını söndürme çalışmalarında
+fiilen görevli olanlar ile yetkililerce kendilerine bu kapsamda görev verilen kamu
+görevlileri ve gönüllüler bu görevlerinden dolayı ya da görevleri sona ermiş olsa
+bile yaptıkları hizmet nedeniyle derhal veya bu yüzden maruz kaldıkları yaralanma
+veya hastalık sonucu ölmeleri veya engelli hâle gelmeleri hâlinde ödenecek nakdi
+tazminat ile birlikte bağlanacak aylığın ve bu yüzden yaralanmaları hâlinde ödenecek
+nakdi tazminatın esas ve yöntemlerinin düzenlenmesidir.
+[1]
 
 Kapsam
-[1]
+[2]
 
 Madde 2 –
 Bu kanun;
@@ -108,7 +111,7 @@ ve 24/2/2000 tarihli ve 4536 sayılı Denizlerde ve Yurt Yüzeyinde Görülen Pa
 Madde ve Şüpheli Cisimlere Uygulanacak Esaslara İlişkin Kanunda tanımlanan patlayıcı
 maddelerin incelenmesi, muhafazası, nakli, imha edilmesi ve zararsız hâle getirilmesi
 işlemlerinde görevlendirilenleri;
-[2]
+[3]
 
 ı)
 (Ek:23/3/2023-7442/34
@@ -116,9 +119,16 @@ md.)
 Orman
 yangınlarını söndürme çalışmalarında Orman Genel Müdürlüğü tarafından fiilen görevlendirilen
 personel ve gönüllüler ile bu kapsamda görev verilen diğer kamu görevlilerini;
-[3]
+[4]
 
 i)
+(Ek:18/11/2026-7598/7 md.)
+Olağanüstü dönemler ile afet,
+savaş ve çatışma zamanlarında Türkiye Kızılay Derneğinin faaliyetlerini
+gerçekleştirmek üzere faaliyet bölgesinde bilfiil görev alan personeli;
+[5]
+
+j)
 
 (Ek: 7/6/1990 - 3658/1 md.)
 Yukarıdaki bentlerde sayılanların yaptıkları
@@ -145,7 +155,7 @@ hareketleri yapmaktan aciz ve hayatını başkasının yardım ve desteği ile s
 şekilde malül olanlara 200 katı, diğer engelli hâle gelenlere (a) bendinde belirtilen
 tutarın % 25'inden % 75'ine kadar, yaralananlara ise % 20'sini geçmemek üzere engellilik
 ve yaralanma derecesine göre,
-[4]
+[6]
 
 Nakdi
 tazminat ödenir.
@@ -176,10 +186,10 @@ veya nakdi tazminata ilişkin hükümlerin uygulanmamasına
 Cumhurbaşkanı
 
 yetkilidir.
-[5]
+[7]
 
 Aylık bağlanması
-[6]
+[8]
 
 Madde 4 –
 Bu Kanun
@@ -199,7 +209,7 @@ aylığı, dul ve yetimlerine intikal ettirilir.
 Bu
 madde gereğince ilgili sosyal güvenlik kurumlarınca kendi mevzuatlarına göre bağlanan
 aylıklar, (…)
-[7]
+[9]
 
 % 25 artırılarak ödenir.
 
@@ -257,8 +267,8 @@ Bu madde hükümleri 5434 sayılı Kanunun 56 ncı maddesi kapsamındakiler
 ve harp malulleri hakkında da uygulanır.
 
 Sonradan meydana gelen yaralanma, engelli hâle gelme ve ölüm
-[8]
-[9]
+[10]
+[11]
 
 Madde 5 – (Değişik: 7/6/1990 - 3658/3 md.)
 
@@ -274,7 +284,7 @@ Madde 6 –
 Bu Kanun
 hükümlerine göre ödenecek nakdi tazminat ile bağlanacak emekli aylığı uğranılan
 maddi (…)
-[10]
+[12]
 
 zararların karşılığıdır.
 
@@ -286,8 +296,8 @@ yükümlü tutulacakları tazminatın hesabında bu kanun hükümlerine göre ö
 tazminat ile bağlanmış bulunan aylıklar gözönünde tutulur.
 
 Öğretim ve sağlık yardımı
-[11]
-[12]
+[13]
+[14]
 
 Madde 7 –
 
@@ -327,7 +337,7 @@ vasıtalarla hastahanelere gitmesi resmi tabip raporuyla belirlenenlerin ambulan
 veya özel vasıta ücretlerinin ödenmesinde yerel rayiçler esas alınır. Ödenen yol
 ücretleri, gündelikler, ambulans veya özel vasıta ücretleri Milli Savunma Bakanlığı
 bütçesinden karşılanır.
-[13]
+[15]
 
 Hazineden tahsil
 
@@ -346,7 +356,7 @@ mensupları,
 6 Temmuz 1965
 tarih ve 644 sayılı Kanunun 22 nci Maddesindeki yaralanma, engelli hâle gelme ve
 ölüm tazminatlarından ayrıca yararlanamazlar.
-[14]
+[16]
 
 Yönetmelik
 
@@ -362,7 +372,7 @@ hazırlanacak bir yönetmelikle düzenlenir.
 Nakdi tazminat ödenmesine ilişkin işlemler,
 ilgili Bakan veya yetkili kılınan kişiler tarafından onaylandıktan sonra olayın
 bu Kanun kapsamına girmediği gerekçesiyle saymanlıklarca ödeme işlemi geciktirilemez.
-[15]
+[17]
 
 Ancak bu yönetmelikte; engellilik tazminatı, 5434 sayılı kanun
 uyarınca vazife malulü olanlar hakkında esas alınan 13/7/1953 gün ve 1053 sayılı
@@ -370,7 +380,7 @@ uyarınca vazife malulü olanlar hakkında esas alınan 13/7/1953 gün ve 1053 s
 gösterilen 6 derece üzerinden ve engellilik derecelerine göre, her derece için %
 10 oranında indirim yapılmak suretiyle düzenlenir.
 
-[16]
+[18]
 
 Yürürlükten kaldırılan hükümler
 
@@ -465,33 +475,32 @@ girdiği tarihten önceki dönem için geriye dönük olarak herhangi bir ödeme
 üncü maddenin bu Kanunla değiştirilen son fıkrası ile aynı maddeye eklenen fıkra
 kapsamına girenlere, geriye dönük olarak herhangi bir ödeme yapılmaz.
 
-Geçici Madde
-5
+Geçici Madde 5
 -
 (Ek:23/3/2023-7442/35 md.)
 
 31/8/1956
-tarihli ve 6831 sayılı Orman Kanununun 69 uncu maddesi kapsamında
-görevlendirilen gönüllüler yönünden 19/4/2018 tarihinden itibaren, diğer hak sahipleri
-yönünden ise 2330 sayılı Kanunun yürürlüğe girdiği tarihten itibaren meydana gelen
-ölüm, malullük veya yaralanma sebepleri, bu maddeyi ihdas eden Kanunla bu Kanunun
-1 inci ve 2
+tarihli
+ve 6831 sayılı Orman Kanununun 69 uncu maddesi kapsamında görevlendirilen gönüllüler
+yönünden 19/4/2018 tarihinden itibaren, diğer hak sahipleri yönünden ise 2330 sayılı
+Kanunun yürürlüğe girdiği tarihten itibaren meydana gelen ölüm, malullük veya yaralanma
+sebepleri, bu maddeyi ihdas eden Kanunla bu Kanunun 1 inci ve 2
 nci
-maddelerinde yapılan değişikliğin kapsamına
-girenler, müracaatları üzerine durumlarına uygun olarak bu Kanunda düzenlenen haklardan
-aynı usul ve esaslar çerçevesinde yararlanırlar. Ancak, bunlara nakdi tazminat hakları
-saklı kalmak kaydıyla bu maddenin yürürlüğe girdiği tarihten önceki dönem için geriye
-dönük olarak herhangi bir ödeme yapılmaz.
+maddelerinde yapılan değişikliğin kapsamına girenler, müracaatları
+üzerine durumlarına uygun olarak bu Kanunda düzenlenen haklardan aynı usul ve esaslar
+çerçevesinde yararlanırlar. Ancak, bunlara nakdi tazminat hakları saklı kalmak kaydıyla
+bu maddenin yürürlüğe girdiği tarihten önceki dönem için geriye dönük olarak herhangi
+bir ödeme yapılmaz.
 
-Orman Kanununun 71 inci maddesi kapsamında tazminat alanlara bu Kanun kapsamında
-ödeme yapılmaz.
+Orman Kanununun
+71 inci maddesi kapsamında tazminat alanlara bu Kanun kapsamında ödeme yapılmaz.
 
-Bu maddeyi ihdas
-eden Kanunla bu Kanunun 2
+Bu maddeyi ihdas eden Kanunla bu Kanunun
+2
 nci
-maddesinde yapılan değişiklik
-kapsamına girenlere değişiklik öncesinde bağlanmış olan aylıklar, ilgili mevzuatına
-uygun olarak bağlanmış sayılır ve bunlarda bir eksiltme yapılmaz.
+maddesinde yapılan değişiklik kapsamına girenlere
+değişiklik öncesinde bağlanmış olan aylıklar, ilgili mevzuatına uygun olarak bağlanmış
+sayılır ve bunlarda bir eksiltme yapılmaz.
 
 Yürürlük
 
@@ -618,97 +627,116 @@ tarihinden dokuz ay sonra
 
 (21/8/2025)
 
+7598
+
+1, 2
+
+28/11/2026
+
 [1]
+
+18/11/2026 tarihli ve 7598 sayılı Kanunun 7 nci maddesi ile bu fıkraya “görevlendirilenler,”
+ibaresinden sonra gelmek üzere “olağanüstü dönemler ile afet, savaş ve çatışma
+zamanlarında Türkiye Kızılay Derneğinin faaliyetlerini gerçekleştirmek üzere
+faaliyet bölgesinde bilfiil görev alan personeli,” ibaresi eklenmiştir.
+
+[2]
 4/7/2012 tarihli ve 6353 sayılı Kanunun 72 nci maddesiyle, bu maddenin
 birinci fıkrasının (a) bendine “tahkiki” ibaresinden sonra gelmek üzere “veya
 trafik ve yol güvenliğini sağlamak” ibaresi eklenmiş, (d) bendinde yer alan
 “Ceza” ibaresi “Tutuklu ve hükümlülerin sevk ve nakilleri ile ceza” ibaresi
 şeklinde değiştirilmiştir.
 
-[2]
+[3]
 
 12/7/2013 tarihli ve 6495 sayılı Kanunun 79 uncu maddesiyle, bu fıkraya (g)
 bendinden sonra gelmek üzere (h) ve mevcut (h) bendi (ı) bendi olarak teselsül
 ettirilmiştir.
 
-[3]
+[4]
 
 23/3/2023 tarihli ve 7442 sayılı Kanunun 34 üncü maddesiyle, bu fıkraya (h)
 bendinden sonra gelmek üzere (ı) bendi eklenmiş ve sonraki bent buna göre
 teselsül ettirilmiştir.
 
-[4]
+[5]
+
+18/11/2026 tarihli ve 7598 sayılı Kanunun 7 nci maddesi ile bu fıkraya (ı)
+bendinden sonra gelmek üzere (i) bendi eklenmiş ve diğer bent buna göre
+teselsül ettirilmiştir.
+
+[6]
 25/4/2013 tarihli ve 6462 sayılı Kanunun 1 inci maddesiyle, bu maddenin
 birinci fıkrasının (b) bendinde yer alan “sakatlananlara” ve “sakatlık”
 ibareleri sırasıyla “engelli hâle gelenlere” ve “engellilik” şeklinde
 değiştirilmiştir.
 
-[5]
+[7]
 
 2/7/2018 tarihli ve 698 sayılı Kanun Hükmünde Kararnamenin 34 üncü maddesi
 ile bu fıkrada yer alan “Sıkıyönetim veya olağanüstü hallerin” ibaresi
 “Olağanüstü halin” şeklinde ve “Bakanlar Kurulu” ibaresi “Cumhurbaşkanı”
 şeklinde değiştirilmiştir.
 
-[6]
+[8]
 25/4/2013 tarihli ve 6462 sayılı Kanunun 1 inci maddesiyle, bu maddenin
 birinci fıkrasının (a) bendinde yer alan “Sakatlanarak” ibaresi “Engelli hâle
 gelerek”, (b) bendinde yer alan “sakatlananların” ibaresi “engelli hâle
 gelenlerin” ve (d) bendinde yer alan “sakat kalmaları” ibaresi “engelli hâle
 gelmeleri”, şeklinde değiştirilmiştir.
 
-[7]
+[9]
 
 12/7/2013 tarihli ve 6495 sayılı Kanunun 80 inci maddesiyle, bu bentte yer alan
 “(5434 sayılı Kanunun 18/1/1979 gün ve 2177 sayılı Kanunla değişik 64 üncü
 maddesinden yararlananlar hariç)” ibaresi çıkarılmıştır.
 
-[8]
+[10]
 
 Bu maddenin madde başlığı 7/6/1990 tarih ve 3658 sayılı Kanunla
 değiştirilmiştir.
 
-[9]
+[11]
 
 25/4/2013 tarihli ve 6462 sayılı Kanunun 1 inci maddesiyle, bu maddenin
 başlığında yer alan “sakatlanma” ibaresi “engelli hâle gelme”, birinci
 fıkrasında yer alan “sakatlanmaları” ibaresi “engelli hâle gelmeleri” şeklinde
 değiştirilmiştir.
 
-[10]
+[12]
 
 Anayasa Mahkemesinin 24/9/2024 Tarihli ve E: 2024/15, K: 2024/159 Sayılı
 Kararı ile bu fıkralarda yer alan “ve manevi” ibareleri iptal edilmiştir.
 
-[11]
+[13]
 
 Bu maddenin madde başlığı 7/6/1990 tarih ve 3658 sayılı Kanunla değiştirilmiştir.
 
-[12]
+[14]
 
 25/4/2013 tarihli ve 6462 sayılı Kanunun 1 inci maddesiyle, bu maddenin birinci
 fıkrasında yer alan “sakat kalanların” ibaresi “engelli hâle gelenlerin”,
 beşinci fıkrasında yer alan “sakatlanmalardan” ibaresi “engelli hâle
 gelmelerden” şeklinde değiştirilmiştir.
 
-[13]
+[15]
 
 25/6/2019 tarihli ve 7179 sayılı Kanunun 62 nci maddesiyle bu fıkranın birinci
 cümlesine “yedek subay,” ibaresinden sonra gelmek üzere “yedek astsubay,”
 ibaresi eklenmiştir.
 
-[14]
+[16]
 
 25/4/2013 tarihli ve 6462 sayılı Kanunun 1 inci maddesiyle, bu fıkrada yer alan
 “sakatlanma” ibaresi “engelli hâle gelme” şeklinde değiştirilmiştir.
 
-[15]
+[17]
 
 2/7/2018 tarihli ve 698 sayılı Kanun Hükmünde Kararnamenin 34 üncü maddesi ile
 bu fıkrada yer alan “kanunun yürürlüğe girdiği tarihten itibaren 3 ay içinde
 Bakanlar Kurulunca” ibaresi “Cumhurbaşkanınca” şeklinde değiştirilmiştir.
 
-[16]
+[18]
 
 25/4/2013 tarihli ve 6462 sayılı Kanunun 1 inci maddesiyle, bu fıkrada yer alan
 “sakatlık” ibareleri “engellilik” şeklinde değiştirilmiştir.
