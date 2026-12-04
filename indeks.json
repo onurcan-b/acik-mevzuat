@@ -1910,7 +1910,7 @@
       "type": "KANUN",
       "path": "kanunlar/3194-imar-kanunu",
       "source_mevzuat_id": "103150",
-      "content_sha256": "7f36b10bb7b3e35175df8b8152265b05c1c7eb9caa582628bbea4a6ca621e8f3",
+      "content_sha256": "f1b88d386b602315732a49dc8f90389e811331ca3c32d96b0eb5b4f7e71c49d6",
       "fetch_status": "ok"
     },
     {
@@ -3962,7 +3962,7 @@
       "type": "KANUN",
       "path": "kanunlar/4760-ozel-tuketim-vergisi-kanunu",
       "source_mevzuat_id": "103107",
-      "content_sha256": "2cc5bd3457567a46a46e652f5abd3e27be6de39c9af0b7a005aa8c831a532441",
+      "content_sha256": "2d327bd54fe3e12ca09620c0ba5d38e7d7b3f5d965eb076861206bd7d7894fc6",
       "fetch_status": "ok"
     },
     {
