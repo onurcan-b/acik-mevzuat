@@ -1068,7 +1068,6 @@ tarihli ve 2521 sayılı Avda ve Sporda Kullanılan Tüfekler, Nişan Tabancalar
 Av Bıçaklarının Yapımı, Alımı, Satımı ve Bulundurulmasına Dair Kanuna göre
 ruhsatlandırılan yerler ile ilgili yönetmeliğe göre ruhsatlandırılan işyerleri
 dışında satışı ve sergilenmesi,
-[11]
 
 b) Onsekiz
 yaşından küçük çocuklara satılması ve çocuklar tarafından satın alınması veya
@@ -1121,7 +1120,7 @@ sonra yürürlüğe giren diğer kanunlardaki idarî para cezaları ile ilgili o
 sayılı Türkiye Cumhuriyeti Devletinin Para Birimi Hakkında Kanun hükümlerine göre
 ülkede tedavülde bulunan para "Yeni Türk Lirası" olarak adlandırıldığı
 sürece bu ibare kullanılır.
-[12]
+[11]
 
 Geçici Madde 2-
 (1) Bu Kanun hükümleri, yürürlüğe girdiği
@@ -1139,7 +1138,7 @@ Yürürlük
 Madde 44
 - (1) Bu Kanun 1 Haziran 2005 tarihinde
 yürürlüğe girer.
-[13]
+[12]
 
 Yürütme
 
@@ -1339,17 +1338,12 @@ sayılı Kanunun 26 ncı maddesiyle bu fıkrada yer alan
 ibaresi “bir tüzel kişinin” şeklinde değiştirilmiştir.
 
 [11]
-
-Bu bent 1/12/2026 tarihinde yürürlüğe
-girecektir.
-
-[12]
 6/12/2006 tarihli ve 5560 sayılı Kanunun 36 ncı
 maddesiyle bu maddede yer alan "Bu Kanunda" ibaresinden sonra gelmek
 üzere "ve 1 Haziran 2005 tarihinden sonra yürürlüğe giren diğer
 kanunlardaki idarî para cezaları ile ilgili olarak" ibaresi eklenmiştir.
 
-[13]
+[12]
 Bu maddede yer alan "1 Nisan 2005“ ibaresi,
 31/3/2005 tarihli ve 5328 sayılı Kanunun Geçici 1 inci maddesiyle "1
 Haziran 2005“ şeklinde değiştirilmiştir.
