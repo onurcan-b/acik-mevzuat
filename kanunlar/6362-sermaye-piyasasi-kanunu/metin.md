@@ -3318,6 +3318,8 @@ talebi üzerine ya da resen gerekli görülen hâllerde Statüde değişiklik ya
 ilgili Bakanlığa teklif edebilir.
 [7]
 
+[8]
+
 (4) 74 üncü maddede belirlenen
 tüm Birlik üyelerinin, Birlik yönetim kurulunda temsil edilmeleri esastır. Bu esası
 teminen izlenmesi gereken aday olma ve aday gösterme usulleri Birlik Statüsünde
@@ -3373,6 +3375,7 @@ konularda düzenlemeler yapmak, yürütmek, denetlemek, Türkiye Değerleme Uzma
 Birliği Statüsünde öngörülen disiplin cezalarını vermek, ilgili konularda üyeleri
 temsilen ilgili kuruluşlarla iş birliği yapmak, mesleki gelişmeleri, idari ve yasal
 düzenlemeleri izleyerek bu konuda üyeleri aydınlatmakla görevli ve yetkilidir.
+[9]
 
 (5) Konut finansmanı kapsamında
 yapılan değerlemelere ilişkin bilgilerin, Türkiye Değerleme Uzmanları Birliği tarafından
@@ -3807,7 +3810,7 @@ sayısı, türü ve para birimine bakılmaksızın, bir yatırımcının aynı k
 taleplerinin tümünü kapsar. YTM tarafından ödenecek azami tutarın üzerinde kalan
 tutarın başka bir yatırımcıya ödenmesi amacıyla devredilmiş olması hâlinde devralana
 YTM tarafından ödeme yapılmaz.
-[8]
+[10]
 
 Tazmin süreci
 
@@ -4063,7 +4066,7 @@ Tedbirler
 
 Kanuna aykırı ihraçlar ile
 izahnamede yer alan bilgi ve açıklamalara aykırılık hâlinde uygulanacak tedbirler
-[9]
+[11]
 
 MADDE 91 –
 (1)
@@ -4089,7 +4092,7 @@ haciz kaldırılamaz.
 (3)
 (Ek:20/2/2020-7222/36
 md.)
-[10]
+[12]
 
 İzahnamede yer alan yatırımcıların yatırım kararını etkileyecek nitelikteki
 taahhüt ve açıklamalara aykırı davranılması veya taahhütlerin makul süre içerisinde
@@ -4332,7 +4335,7 @@ yaptırıldığına ilişkin bilgi edinilmesi halinde, internet aracılığıyla
 yayınlarla ilgili olarak içeriğin çıkarılmasına ve/veya erişimin engellenmesine
 Kurul tarafından karar verilir. Karar uygulanmak üzere Erişim Sağlayıcıları
 Birliğine gönderilir.
-[11]
+[13]
 
 Kripto varlık hizmet
 sağlayıcıların faaliyetlerinde uygulanacak tedbirler
@@ -4453,13 +4456,13 @@ olarak bu Kanunun 110/B maddesi uygulanır.
 sağlayıcıları bilişim sistemlerinin işletilmesi, her türlü siber saldırı, bilgi
 güvenliği ihlalleri gibi fiillerden veya personelin her türlü davranışından
 kaynaklanan kripto varlık kayıplarından 6098 sayılı Kanunun 71 inci
-maddesi kapsamında sorumludur. Kayıpların kripto varlık hizmet sağlayıcılarından
-tazmin edilememesi veya edilemeyeceğinin açıkça belli olması hâlinde; kripto
-varlık hizmet sağlayıcı mensupları kusurlarına ve durumun gereklerine göre
-kayıplar kendilerine yükletilebildiği ölçüde sorumlu olup, şahsi sorumlulukla
-ilgili olarak bu Kanunun 110/B maddesi hükümleri uygulanır. Kripto varlık
-hizmet sağlayıcıların kusuru olmaksızın sunulan hizmetlerde yaşanan
-kesintilerden kaynaklanan, geçici bir süre emir iletilememesi ya da
+maddesi kapsamında sorumludur. Kayıpların kripto varlık hizmet
+sağlayıcılarından tazmin edilememesi veya edilemeyeceğinin açıkça belli olması
+hâlinde; kripto varlık hizmet sağlayıcı mensupları kusurlarına ve durumun
+gereklerine göre kayıplar kendilerine yükletilebildiği ölçüde sorumlu olup,
+şahsi sorumlulukla ilgili olarak bu Kanunun 110/B maddesi hükümleri uygulanır.
+Kripto varlık hizmet sağlayıcıların kusuru olmaksızın sunulan hizmetlerde
+yaşanan kesintilerden kaynaklanan, geçici bir süre emir iletilememesi ya da
 işlem/transfer yapılamaması hâlleri ve benzeri hâllerde ortaya çıkan zararlar
 bu fıkra kapsamında değerlendirilmez.
 
@@ -4480,11 +4483,11 @@ yaptırımlar uygulanır.
 (7) Müşterilere ait nakit
 ve kripto varlıklara ilişkin tedbir, haciz ve benzeri her türlü idari
 ve adli talepler münhasıran kripto varlık hizmet sağlayıcıları tarafından
-yerine getirilir. Nakit ve kripto varlıkların bilişim sistemleri vasıtasıyla
-sorgulanması ve elektronik ortamda haczi hakkında 2004 sayılı Kanunun 78 inci
-maddesi uygulanır. 6183 sayılı Kanun hükümlerine göre takip edilecek alacaklar
-için de bilişim sistemleri vasıtasıyla sorgulama yapılabilir ve elektronik
-ortamda haciz tatbik edilebilir. Müşterilere ait nakit
+yerine getirilir. Nakit ve kripto varlıkların bilişim sistemleri
+vasıtasıyla sorgulanması ve elektronik ortamda haczi hakkında 2004 sayılı
+Kanunun 78 inci maddesi uygulanır. 6183 sayılı Kanun hükümlerine göre takip
+edilecek alacaklar için de bilişim sistemleri vasıtasıyla sorgulama yapılabilir
+ve elektronik ortamda haciz tatbik edilebilir. Müşterilere ait nakit
 ve kripto varlıklara adli makamlarca el konulması hâlinde, el konulan
 varlıkların Kurulca yetkilendirilmiş saklama hizmeti sağlayan kuruluşlar
 nezdinde oluşturulan cüzdanlarda muhafazası için gerekli tüm işlemler adli
@@ -4512,14 +4515,14 @@ Piyasa bozucu eylemler,
 bilgi suistimali ve piyasa dolandırıcılığı incelemelerinde
 uygulanacak tedbirler
 
-[12]
+[14]
 
 MADDE 101 –
 (1)
 Kurul, 104 üncü, 106 ncı ve 107 nci maddelerde sayılan fiilleri işlediğine dair
 makul şüphe bulunan gerçek veya tüzel kişiler ile tüzel kişilerin yetkilileri ile
 ilgili sermaye piyasası araçlarına ilişkin olarak;
-12
+14
 
 a) Borsalarda geçici veya
 sürekli olarak işlem yapılmasının yasaklanması,
@@ -4608,7 +4611,7 @@ ile vergi öncesi kârının %20’sinden yüksek olanına kadar idari para ceza
 Tüzel kişiliğin niteliğine göre, brüt
 satış hasılatı ile vergi öncesi kârın belirlenmesine ilişkin usul ve
 esaslar Kurulca düzenlenir.
-[13]
+[15]
 
 (2) Birinci fıkradaki yükümlülüklere
 aykırı hareket eden kişinin bir özel hukuk tüzel kişisinin organ veya temsilcisi
@@ -4745,7 +4748,7 @@ gereken kişiler,
 üç yıldan beş yıla kadar hapis
 veya adli para cezası ile cezalandırılırlar. Ancak, bu suçtan dolayı adli para cezasına
 hükmedilmesi hâlinde verilecek ceza elde edilen menfaatin iki katından az olamaz.
-[14]
+[16]
 
 Piyasa dolandırıcılığı
 
@@ -4757,7 +4760,7 @@ yapanlar, emir verenler, emir iptal edenler, emir değiştirenler veya hesap har
 gerçekleştirenler üç yıldan beş yıla kadar hapis ve beş bin günden on bin güne kadar
 adli para cezası ile cezalandırılırlar. Ancak, bu suçtan dolayı verilecek olan adli
 para cezasının miktarı, suçun işlenmesi ile elde edilen menfaatten az olamaz.
-[15]
+[17]
 
 (2)
 (Değişik: 27/3/2015-6637/11
@@ -4767,7 +4770,7 @@ kararlarını etkilemek amacıyla yalan, yanlış veya yanıltıcı bilgi veren,
 çıkaran, haber veren, yorum yapan veya rapor hazırlayan ya da bunları yayan ve bu
 suretle menfaat sağlayanlar üç yıldan beş yıla kadar hapis ve beş bin güne kadar
 adli para cezası ile cezalandırılırlar.
-15
+17
 
 (3) Birinci fıkrada tanımlanan
 suçu işleyen kişi pişmanlık göstererek, beş yüz bin Türk Lirasından az olmamak üzere,
@@ -4856,7 +4859,7 @@ inkâr etmek
 b) Yönetim, denetim veya sermaye
 bakımından dolaylı veya dolaysız olarak ilişkili bulunduğu diğer bir teşebbüs veya
 şahısla emsallerine göre bariz şekilde farklı fiyat, ücret ve bedel uygulamak (…)
-[16]
+[18]
 örtülü işlemlerde
 bulunarak halka açık ortaklıkların kârını veya mal varlığını azaltmak
 
@@ -4963,8 +4966,8 @@ geçirildiği tespit edilen tutardan öncelikli olarak karşılanmasını sağla
 amacıyla şahsi sorumlulukları yoluna gidilerek, Kurulun talebi üzerine doğrudan
 şahsen iflaslarına mahkemece karar verilebilir. Bu karar ve işlemler,
 üçüncü kişilere menfaat temini amacıyla yapıldığı takdirde, menfaat temin eden
-kişiler hakkında da temin ettikleri menfaat üzerinden uygulanır. Haklarında
-şahsi iflas kararı verilenlerin aktiflerinden nakit olanlar doğrudan doğruya,
+kişiler hakkında da temin ettikleri menfaat üzerinden uygulanır. Haklarında şahsi
+iflas kararı verilenlerin aktiflerinden nakit olanlar doğrudan doğruya,
 olmayanlar ise paraya çevrilmek suretiyle, müşterilerin zararlarının
 ödenmesinde kullanılır. Aktiflerden öncelikle müşteri zararları ödenir. Müşteri
 zararlarının tamamının karşılanamaması hâlinde garameten ödeme
@@ -5078,21 +5081,20 @@ suçuna özel soruşturma usulü
 MADDE 115/A- (Ek:26/6/2024-7518/15
 md.)
 
-(1) Bu Kanunun 110/A
-maddesinin üçüncü fıkrasında belirtilen suçtan dolayı soruşturma ve
-kovuşturmalar Kurulun yazılı bildirimi üzerine veya gecikmesinde sakınca
-görülen hâllerde resen Cumhuriyet savcılarınca yapılır ve Kurul haberdar
-edilir. Başvuru üzerine kamu davası açılması hâlinde iddianamenin kabulü ile
-birlikte, bir örneği Kurula tebliğ edilir ve Kurul aynı zamanda katılan
-sıfatını kazanır.
+(1) Bu Kanunun 110/A maddesinin
+üçüncü fıkrasında belirtilen suçtan dolayı soruşturma ve kovuşturmalar Kurulun
+yazılı bildirimi üzerine veya gecikmesinde sakınca görülen hâllerde resen
+Cumhuriyet savcılarınca yapılır ve Kurul haberdar edilir. Başvuru üzerine kamu
+davası açılması hâlinde iddianamenin kabulü ile birlikte, bir örneği Kurula
+tebliğ edilir ve Kurul aynı zamanda katılan sıfatını kazanır.
 
 (2) Bu maddenin birinci
 fıkrası uyarınca başlatılan soruşturmalar neticesinde kovuşturmaya yer
 olmadığına karar verilirse, bu karar ilgisine göre Kurula ve soruşturmanın
 tarafı ilgililere tebliğ edilir. Kurul ve ilgililer kendisine tebliğ edilen bu
 kararlara karşı 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi
-Kanununa göre itiraza yetkilidir. Kamu davası açılması hâlinde, iddianamenin bir
-örneği Kurula tebliğ edilir.
+Kanununa göre itiraza yetkilidir. Kamu davası açılması hâlinde, iddianamenin
+bir örneği Kurula tebliğ edilir.
 
 (3) Bu Kanunda tanımlanan
 zimmet suçuna ait davalar, fiilin işlendiği yerin bağlı olduğu ilin adıyla
@@ -5214,8 +5216,8 @@ suçlardan dolayı haklarında verilen mahkûmiyet kararı kesinleşen Kurul Ba�
 üyeleri, süreleri dolmadan Cumhurbaşkanının onayı ile görevden alınırlar. Ayrıca,
 geçici iş göremezlik hâlinin altı aydan fazla sürmesi hâlinde, bu durumda olan üyelerin
 üyelikleri düşer.
-[17]
-[18]
+[19]
+[20]
 
 Yasaklar
 
@@ -5430,7 +5432,7 @@ Hizmet birimleri, bu Kanunda belirtilen faaliyet alanı, görev ve yetkilere uyg
 olarak Kurul Karar Organının teklifi ve Cumhurbaşkanınca yürürlüğe konulan yönetmelikle
 belirlenir.
 
-[19]
+[21]
 
 (2) Yurt
 içinde gerekli görülen yerlerde Kurul Karar Organının kararıyla, sermaye piyasaları
@@ -5440,7 +5442,7 @@ açılabilir. Yurt dışı temsilciliklerin açılacağı yerler ve süresi ile 
 sayısı, görev süresi ve bunlara ödenecek ücretlerin belirlenmesi, personele yapılacak
 ödemeler dışında kalan diğer harcamaların neler olacağı ve harcamaya ilişkin usul
 ve esaslar Cumhurbaşkanınca belirlenir.
-[20]
+[22]
 
 (3) Kurul Karar Organı 128
 inci maddenin birinci fıkrasının (ı) bendinde düzenlenen bilimsel araştırmaların
@@ -5606,7 +5608,7 @@ Plan ve Bütçe Komisyonuna bilgi verir.
 
 (2) Kurul, ilgili Bakanlığın
 gerekli gördüğü hâllerde Cumhurbaşkanlığına bilgi verir.
-[21]
+[23]
 
 (3) Kurul tarafından yapılan
 düzenlemeler, değişiklikleri de içerecek şekilde sürekli olarak güncellenmek suretiyle
@@ -5617,7 +5619,7 @@ raporların biçim ve içerikleri ile usul ve esasları Kurulca belirlenir.
 
 Kurulun bütçesi, harcama ve
 işlemlerinin denetimi
-[22]
+[24]
 
 MADDE 130 –
 (1)
@@ -5638,7 +5640,7 @@ Bu fıkrada belirtilen oranları aşmamak kaydıyla, sermaye piyasası aracını
 vadesi veya ihraççısı dikkate alınmak suretiyle Kurul Karar Organı tarafından farklı
 oranlar belirlenebilir. Cumhurbaşkanı alınacak ücretleri kanuni oranlarının iki
 katını aşmamak üzere artırmaya veya kanuni oranlarına indirmeye yetkilidir.
-[23]
+[25]
 
 (4)
 (Değişik: 27/3/2015-6637/12
@@ -5663,7 +5665,7 @@ yıllarda ödenecek tutara eklenir ve Kurul tarafından aynı usul ile talep edi
 (5)
 (Ek:26/6/2024-7518/16
 md.)
-22
+24
 Her yıl
 platformların bir önceki yıl faiz gelirleri hariç tüm gelirlerinin yüzde biri
 Kurul, yüzde biri de blokzincir ve ilgili bilişim teknolojilerinin
@@ -5862,7 +5864,7 @@ MADDE
 (1) 47 nci madde, Cumhurbaşkanı kararı
 ile MKK nezdinde kayden izlenmeyen tüm veya bazı sermaye piyasası araçlarını konu
 alan teminat sözleşmelerine de uygulanabilir.
-[24]
+[26]
 
 (2) Bu Kanun uyarınca kurulan
 ve faaliyet gösteren borsalar ve teşkilatlanmış diğer pazar yerleri, merkezî takas
@@ -5969,7 +5971,7 @@ bu paylar bedelsiz olarak Hazineye intikal eder.
 (7) Borsa İstanbul Anonim
 Şirketinin kamuya ait paylarının bu Kanun çerçevesinde halka arzı veya sair yöntemlerle
 satışı, Cumhurbaşkanınca belirlenecek usul ve esaslar çerçevesinde gerçekleştirilir.
-[25]
+[27]
 
 (8) Borsa İstanbul Anonim
 Şirketi esas sözleşmesi uyarınca yönetim kurulu başkanı ve üyeleri seçilinceye kadar
@@ -6017,7 +6019,7 @@ uygulama ve kısıtlamalara tabi değildir. Hazine Müsteşarlığı ve 4749 say
 uyarınca kurulan varlık kiralama şirketleri, ihraç etmiş oldukları menkul kıymetlere
 ilişkin, ihraççıların tabi olduğu Borsa İstanbul Anonim Şirketine ödenmesi gereken
 kayıt ücreti ve kotasyon ücretinden muaftır.
-[26]
+[28]
 
 (13) 233 sayılı Kanun Hükmünde
 Kararname, 22/1/1990 tarihli ve 399 sayılı Kamu İktisadi Teşebbüsleri Personel Rejiminin
@@ -6180,7 +6182,7 @@ ek kaynak, Hazine tarafından karşılanır. Bu Kanunun yayımı tarihinde İsta
 Kıymetler Borsası bünyesinde bulunan Özel Fon mal varlığı, alacak, borçlar ve hakların
 Yatırımcıları Koruma Fonundan YTM’ye intikal ettiği tarihten itibaren üç ay içinde
 devredilir.
-[27]
+[29]
 
 (6) İflas idarelerinin ibraz
 ettiği borç ödemeden aciz belgelerine bağlanmış olan alacaklar için yapılacak ödemeler,
@@ -6437,9 +6439,9 @@ belirtilen yükümlülükleri yerine getirmeyenler hakkında Kanunun 99/A ve 109
 maddeleri hükümleri uygulanabilir. Tasfiyeye gitmeyi tercih eden ya da
 belirlenen süre içinde Kurula başvuru yapmayan kuruluşlarda hesapları bulunan
 müşterilerin transfer taleplerinin yerine getirilmemesi 109/A maddesi
-kapsamında izinsiz kripto varlık hizmet sağlayıcılığı faaliyeti suçunu
-oluşturur. Bu transfer talepleriyle ilgili ortaya çıkacak uyuşmazlıklarda genel
-hükümler uygulanır.
+kapsamında izinsiz kripto varlık hizmet sağlayıcılığı faaliyeti
+suçunu oluşturur. Bu transfer talepleriyle ilgili ortaya çıkacak
+uyuşmazlıklarda genel hükümler uygulanır.
 
 (3) Bu Kanun uyarınca
 Kurulca çıkarılacak ikincil düzenlemeler yürürlüğe girdikten sonra, birinci
@@ -7767,21 +7769,37 @@ KHK’nin 165 inci maddesiyle, bu fıkrada yer alan “uygun görüşü” ibare
 değiştirilmiştir.
 
 [8]
+
+Anayasa Mahkemesinin 13/5/2026 tarihli ve E.: 2026/111, K.: 2026/104
+sayılı Kararı ile bu fıkrada yer alan “üyelikten geçici ve sürekli çıkarma
+esasları” ibaresi iptal edilmiştir. Bu Kararın Resmî Gazete’de yayımlanmasından
+başlayarak dokuz ay sonra (27/8/2027) yürürlüğe gireceği hüküm altına
+alınmıştır.
+
+[9]
+
+Anayasa Mahkemesinin 13/5/2026 tarihli ve E.: 2026/111, K.: 2026/104
+sayılı Kararı ile bu fıkrada yer alan “Türkiye Değerleme Uzmanları Birliği
+Statüsünde öngörülen disiplin cezalarını vermek” ibaresi iptal edilmiştir. Bu
+Kararın Resmî Gazete’de yayımlanmasından başlayarak dokuz ay sonra (27/8/2027)
+yürürlüğe gireceği hüküm altına alınmıştır.
+
+[10]
 2/7/2018 tarihli ve 703 sayılı
 KHK’nin 165 inci maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu” ibaresi
 “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 
-[9]
+[11]
 20/2/2020 tarihli ve 7222 sayılı
 Kanunun 35 inci maddesiyle, bu madde başlığı “Kanuna aykırı ihraçlarda
 uygulanacak tedbirler” iken metne işlendiği şekilde değiştirilmiştir.
 
-[10]
+[12]
 20/2/2020 tarihli ve 7222 sayılı
 Kanunun 35 inci maddesiyle, maddeye ikinci fıkradan sonra gelmek üzere fıkra
 eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiştir.
 
-[11]
+[13]
 26/6/2024 tarihli ve 7518 sayılı
 Kanunun 7 nci maddesi ile bu fıkrada yer alan “Kurulun başvurusu üzerine Bilgi
 Teknolojileri ve İletişim Kurumu, ilgili internet sitesine erişimi engeller”
@@ -7790,88 +7808,88 @@ ibaresi “internet aracılığıyla yapılan yayınlarla ilgili olarak içeriğ
 Karar uygulanmak üzere Erişim Sağlayıcıları Birliğine gönderilir” şeklinde
 değiştirilmiştir.
 
-[12]
+[14]
 26/6/2024 tarihli ve 7518 sayılı
 Kanunun 10 uncu maddesi ile bu madde başlığı “Bilgi suistimali ve piyasa
 dolandırıcılığı incelemelerinde uygulanacak tedbirler” iken metne işlendiği
 şekilde değiştirilmiş, birinci fıkraya “Kurul,” ibaresinden sonra gelmek üzere
 “104 üncü,” ibaresi eklenmiştir.
 
-[13]
+[15]
 
-26/6/2024 tarihli ve 7518 sayılı
-Kanunun 11 inci maddesi ile bu fıkraya “bu fıkranın birinci cümlesinde yer alan
-asgari miktardan az olmamak üzere” ibaresinden sonra gelmek üzere “aykırılık
-tarihinden önceki son” ibaresi eklenmiştir.
+26/6/2024 tarihli ve 7518
+sayılı Kanunun 11 inci maddesi ile bu fıkraya “bu fıkranın birinci cümlesinde
+yer alan asgari miktardan az olmamak üzere” ibaresinden sonra gelmek üzere
+“aykırılık tarihinden önceki son” ibaresi eklenmiştir.
 
-[14]
+[16]
 20/2/2020 tarihli ve 7222 sayılı
 Kanunun 37 nci maddesiyle, bu fıkrada yer alan “iki yıldan” ibaresi “üç yıldan”
 şeklinde değiştirilmiştir.
 
-[15]
+[17]
 20/2/2020 tarihli ve 7222 sayılı
 Kanunun 38 inci maddesiyle, bu fıkralarda yer alan “iki” ibareleri “üç”
 şeklinde değiştirilmiştir.
 
-[16]
+[18]
 Bu bentte yer alan “…gibi...”
 ibaresi, Anayasa Mahkemesi’nin 14/11/2013 tarihli ve E.: 2013/24, K.: 2013/133
 sayılı Kararı ile iptal edilmiştir.
 
-[17]
+[19]
 2/7/2018 tarihli ve 703 sayılı
 KHK’nin 165 inci maddesiyle, bu fıkrada yer alan “Başbakanın” ibaresi
 “Cumhurbaşkanının” şeklinde değiştirilmiştir.
 
-[18]
+[20]
 25/4/2013 tarihli ve 6462 sayılı
 Kanunun 1 inci maddesi ile bu fıkrada yer alan “sakatlık” ibaresi “engellilik”
 şeklinde değiştirilmiştir.
 
-[19]
+[21]
 2/7/2018 tarihli ve 703 sayılı
 KHK’nin 165 inci maddesiyle, bu maddenin birinci fıkrasında yer alan “Bakanlar
 Kurulu kararıyla” ibaresi “Cumhurbaşkanınca” şeklinde değiştirilmiştir.
 
-[20]
+[22]
 2/7/2018 tarihli ve 703 sayılı
 KHK’nin 165 inci maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu” ibaresi
 “Cumhurbaşkanı” şeklinde ve aynı fıkrada yer alan “Bakanlar Kurulunca” ibaresi
 “Cumhurbaşkanınca” şeklinde değiştirilmiştir.
 
-[21]
+[23]
 2/7/2018 tarihli ve 703 sayılı
 KHK’nin 165 inci maddesiyle, bu fıkrada yer alan “Bakanlar Kuruluna” ibaresi
 “Cumhurbaşkanlığına” şeklinde değiştirilmiştir.
 
-[22]
+[24]
 26/6/2024 tarihli ve 7518 sayılı
 Kanunun 16 ncı maddesi ile bu maddeye dördüncü fıkradan sonra gelmek üzere
 fikra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiştir.
 
-[23]
-2/7/2018 tarihli ve 703 sayılı
-KHK’nin 165 inci maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu” ibaresi
-“Cumhurbaşkanı” şeklinde değiştirilmiştir.
-
-[24]
-2/7/2018 tarihli ve 703 sayılı
-KHK’nin 165 inci maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu” ibaresi
-“Cumhurbaşkanı” şeklinde değiştirilmiştir.
-
 [25]
+2/7/2018 tarihli ve 703 sayılı
+KHK’nin 165 inci maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu” ibaresi
+“Cumhurbaşkanı” şeklinde değiştirilmiştir.
+
+[26]
+2/7/2018 tarihli ve 703 sayılı
+KHK’nin 165 inci maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu” ibaresi
+“Cumhurbaşkanı” şeklinde değiştirilmiştir.
+
+[27]
 2/7/2018
 tarihli ve 703 sayılı KHK’nin 165 inci maddesiyle, bu fıkrada yer alan “Hazine
 Müsteşarlığının bağlı olduğu Bakanın önerisi üzerine Bakanlar Kurulunca”
 ibaresi “Cumhurbaşkanınca” şeklinde değiştirilmiştir.
 
-[26]
+[28]
 2/7/2018 tarihli ve 703 sayılı
-KHK’nin 165 inci maddesiyle, bu fıkrada yer alan “özel kanunla” ibaresinden sonra
-gelmek üzere “veya Cumhurbaşkanlığı Kararnamesiyle” ibaresi eklenmiştir.
+KHK’nin 165 inci maddesiyle, bu fıkrada yer alan “özel kanunla” ibaresinden
+sonra gelmek üzere “veya Cumhurbaşkanlığı Kararnamesiyle” ibaresi eklenmiştir.
 
-[27]
-2/7/2018 tarihli ve 703 sayılı
-KHK’nin 165 inci maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu” ibaresi
+[29]
+2/7/2018 tarihli ve 703 sayılı KHK’nin
+165 inci maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu” ibaresi
 “Cumhurbaşkanı” şeklinde değiştirilmiştir.
