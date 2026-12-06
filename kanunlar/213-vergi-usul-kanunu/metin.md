@@ -8282,6 +8282,7 @@ Bakanlığınca Resmî Gazete ile ilân edilir.
 [102]
 [103]
 [104]
+[105]
 
 C)
 (Ek: 30/3/2006-5479/11 md.)
@@ -8647,7 +8648,7 @@ BİRİNCİ BÖLÜM
 Mevcutlarda Amortisman
 
 Amortisman mevzuu:
-[105]
+[106]
 
 Madde
 313 – (Değişik birinci fıkra: 21/1/1983-2791/6 md.)
@@ -8717,7 +8718,7 @@ iktisadî kıymetlerini
 Maliye Bakanlığının tespit ve ilân
 edeceği oranlar üzerinden itfa ederler. İlân edilecek oranların tespitinde
 iktisadî kıymetlerin faydalı ömürleri dikkate alınır.
-[106]
+[107]
 
 Azalan bakiyeler usulüyle
 amortisman:
@@ -8747,7 +8748,7 @@ değerleri indirilmek suretiyle tespit edilir.
 (Değişik: 17/12/2003-5024/4 md.)
 Bu usulde uygulanacak amortisman oranı
 % 50'yi geçmemek üzere normal amortisman oranının iki katıdır.
-[107]
+[108]
 
 3.
 Bu usulde amortisman süresi normal amortisman nispetlerine göre hesaplanır.
@@ -8954,8 +8955,8 @@ ve 3.000
 
 Türk lirasını aşmayan
 alacaklar;
-[108]
 [109]
+[110]
 
 Şüpheli alacak sayılır.
 
@@ -9203,7 +9204,7 @@ Vergi
 kanunları hükümlerine aykırı hareket edenler, bu kitapta yazılı vergi cezaları
 (vergi ziyaı cezası ve usulsüzlük cezaları) ve diğer cezalar ile
 cezalandırılırlar.
-[110]
+[111]
 
 Küçüklerin
 ve kısıtlıların ceza muhatabı olmadığı haller:
@@ -9252,7 +9253,7 @@ fiil ve çeşitli suç işlenmesi:
 
 a)
 Muhtelif vergi ziyaına sebebiyet verilmesi:
-[111]
+[112]
 
 Madde
 335 – (Değişik: 30/12/1980-2365/61 md.)
@@ -9263,7 +9264,7 @@ birkaç vergi ziyaa uğramış olursa her vergi bakımından ayrı ayrı ceza ke
 
 b)
 Muhtelif cezayı istilzam etmesi:
-[112]
+[113]
 
 Madde
 336 – (Değişik : 30/12/1980-2365/62 md.)
@@ -9288,7 +9289,7 @@ ayrı yapılmış olan vergi ziyaı veya usulsüzlükten dolayı ayrı ayrı cez
 kesilir. Şu kadarki, 352 nci maddede yazılı usulsüzlüklerden, aynı takvim yılı
 içinde aynı neviden birden fazla yapıldığı takdirde birden fazlasının herbiri
 için, birincisine ait cezanın dörtte biri kesilir.
-[113]
+[114]
 
 Aynı
 nevi usulsüzlükten maksat, fiillerin 352 nci maddede gösterilen derece ve
@@ -9370,7 +9371,7 @@ hususta da yukarıdaki hüküm cari olur.
 
 En
 az ceza haddi:
-[114]
+[115]
 
 Madde
 343 – (Değişik: 30/12/1980-2365/67 md.)
@@ -9395,7 +9396,7 @@ Vergi Cezaları
 BİRİNCİ BÖLÜM
 
 Vergi Ziyaı Cezası
-[115]
+[116]
 
 Vergi ziyaı cezası
 
@@ -9475,13 +9476,13 @@ Mükerrer madde 349 – (Ek: 30/12/1980-2365/75 md.; Mülga:
 Tahrire
 dayanan vergiler ile kanuni süresi geçtikten sonra kendiliğinden verilen
 beyannameler için kusur cezası
-[116]
+[117]
 
 Madde
 350 – (Mülga: 22/7/1998-4369/82 md.)
 
 İKİNCİ BÖLÜM
-[117]
+[118]
 
 Usulsüzlük
 
@@ -9494,11 +9495,11 @@ hükümlerine riayet edilmemesidir.
 
 Usulsüzlük
 dereceleri ve cezaları:
-[118]
+[119]
 
 Madde
 352 – (Değişik: 30/12/1980-2365/76 md.)
-[119]
+[120]
 
 Usulsüzlükler,
 aşağıda yazılı derecelere ve bu kanuna bağlı 1 sayılı cetvele göre
@@ -9537,7 +9538,7 @@ Bu Kanunun kayıt nizamına ait hükümlerine
 uyulmamış olması (Her
 incelemede inceleme tarihine kadar aynı takvim yılı için tespit edilen
 usulsüzlükler tek fiil sayılır);
-[120]
+[121]
 
 7.
 İşe başlamanın zamanında bildirilmemesi;
@@ -9550,7 +9551,7 @@ ettirilenler, tasdik ettirilmemiş sayılır.);
 9.
 Diğer ücretler üzerinden alınan Gelir Vergisinde, tarh zamanı geçtiği halde
 verginin tarh ettirilmemiş olması;
-[121]
+[122]
 
 10.
 
@@ -9616,9 +9617,9 @@ hükümlerine uyulmaması
 
 Madde
 353 – (Değişik: 24/6/1994-4008/17 md.)
-[122]
 [123]
 [124]
+[125]
 
 1.
 (Değişik:
@@ -9661,7 +9662,7 @@ düzenlendiğinin belgeyi almak zorunda olanlar tarafından beş iş günü içe
 idareye bildirildiği durumlarda, söz konusu belgeleri düzenleyenler adına bu
 bentte yer alan cezalar altı kat olarak uygulanır.
 
-[125]
+[126]
 
 Bir takvim yılı içinde
 her bir belge nevine ilişkin olarak tespit olunan yukarıda yazılı özel
@@ -9878,17 +9879,17 @@ usulsüzlük cezaları her bir kâğıt için 40
 (70,00 TL)
 Türk lirasından az
 olamaz.
-[126]
 [127]
+[128]
 
 Bilgi vermekten
 çekinenler ile 107/A, 152/A, 153/A, mükerrer 242, 256, 257, mükerrer 257 nci
 madde ve Gelir Vergisi Kanununun 98/A maddesi hükmüne uymayanlar için ceza:
-[128]
 [129]
 [130]
 [131]
 [132]
+[133]
 
 Mükerrer Madde 355 – (Ek: 30/12/1980-2365/80 md; Değişik:
 22/7/1998-4369/13 md.)
@@ -9901,7 +9902,7 @@ mükerrer 242, 256 ve
 Gelir Vergisi Kanununun 98/A maddesi uyarınca getirilen zorunluluklara uymayan
 (Kamu idare ve müesseselerinde bilgi verme görevini yerine getirmeyen
 yöneticiler dahil);
-[133]
+[134]
 
 1.
 Birinci sınıf tüccarlar ile serbest meslek erbabı hakkında 20.000
@@ -9968,7 +9969,7 @@ cümle:1/7/2022-7417/28 md.)
 152/A maddesi veya mükerrer 257 nci maddenin
 birinci fıkrasının (9) numaralı bendi ile getirilen zorunluluklara uymayanlara
 (1) numaralı bentte yer alan özel usulsüzlük cezasının 3 katı uygulanır.
-[134]
+[135]
 
 Bu
 hükmün uygulanması için, bilgi ve ibraz ödevinin yerine getirilmesiyle ilgili
@@ -10056,7 +10057,7 @@ mecburiyetine uyulmaması halinde kesilmesi gereken özel usûlsüzlük cezası,
 beyannamenin kanuni süresinin sonundan başlayarak elektronik ortamda 30 gün
 içinde verilmesi halinde 1/10 oranında, bu sürenin dolmasını takip eden 30 gün
 içinde verilmesi halinde ise 1/5 oranında uygulanır.
-[135]
+[136]
 
 (Ek fıkra:
 16/6/2009-5904/22 md.) (Ek cümle:15/7/2016-6728/21 md.)
@@ -10071,7 +10072,7 @@ süresinden sonra düzeltme amacıyla verilen bildirim ve formların, belirlenen
 sürelerin sonundan itibaren 10 gün içinde verilmesi halinde özel usulsüzlük
 cezası kesilmez, takip eden 15 gün içinde verilmesi halinde ise kesilmesi gereken
 özel usulsüzlük cezası 1/5 oranında uygulanır.
-135
+136
 
 (Ek fıkra:
 16/6/2009-5904/22 md.)
@@ -10147,12 +10148,12 @@ Madde 358 – (Mülga:
 22/7/1998-4369/82 md.)
 
 ÜÇÜNCÜ BÖLÜM
-[136]
+[137]
 
 Suçlar ve Cezaları
 
 Kaçakçılık Suçları ve Cezaları
-[137]
+[138]
 
 Madde
 359 – (Değişik: 23/1/2008-5728/276 md.)
@@ -10181,7 +10182,7 @@ fıkra hükmünün uygulanmasında gizleme olarak kabul edilir. Gerçek bir muam
 veya duruma dayanmakla birlikte bu muamele veya durumu mahiyet veya miktar
 itibariyle gerçeğe aykırı şekilde yansıtan belge ise, muhteviyatı itibariyle
 yanıltıcı belgedir.
-[138]
+[139]
 
 b) Vergi
 kanunları uyarınca tutulan veya düzenlenen ve saklama ve ibraz mecburiyeti
@@ -10266,7 +10267,7 @@ suçlarını işleyenler hakkında bu maddede yazılı cezaların uygulanması 3
 maddede yazılı vergi ziyaı cezasının ayrıca uygulanmasına engel teşkil etmez.
 
 Cezadan indirim
-[139]
+[140]
 
 Madde
 360 – (Değişik: 23/1/2008-5728/277 md.)
@@ -10389,7 +10390,7 @@ gerektiren olayın tesbitine dair tutanak sureti ile inceleme raporunun birer
 
 Bazı
 kaçakçılık suçlarının cezalandırılmasında usül:
-[140]
+[141]
 
 Madde
 367 – (Değişik: 23/1/2008-5728/280 md.)
@@ -10404,7 +10405,7 @@ mütalaasıyla doğrudan doğruya ve vergi incelemesine yetkili olan diğer memu
 tarafından ilgili rapor değerlendirme komisyonunun mütalaasıyla vergi dairesi
 başkanlığı veya defterdarlık tarafından keyfiyetin Cumhuriyet başsavcılığına
 bildirilmesi mecburidir.
-[141]
+[142]
 
 359 uncu
 maddede yazılı suçların işlendiğine sair suretlerle ıttıla hasıl eden
@@ -10424,7 +10425,7 @@ Müfettişleri ve Vergi Müfettiş Yardımcıları tarafından bu tespitlere ili
 rapor düzenlenir ve rapor değerlendirme komisyonunun mütalaasıyla birlikte
 keyfiyet Cumhuriyet başsavcılığına bildirilir. Kamu davasının açılması için
 incelemenin tamamlanması şartı aranmaz.
-[142]
+[143]
 
 (Ek
 beşinci fıkra:8/4/2022-7394/5 md.)
@@ -10466,10 +10467,10 @@ bir ay içinde ödenir.
 
 (Ek
 fıkra: 22/7/1998-4369/16 md.; Mülga: 11/8/1999-4444/14 md.)
-[143]
+[144]
 
 Yanılma ve görüş değişikliği:
-[144]
+[145]
 
 Madde
 369 – (Değişik: 23/7/2010-6009/14 md.)
@@ -10488,8 +10489,8 @@ yargı mercileri tarafından iptal edilen genel tebliğ ve sirküler hakkında
 uygulanmaz.
 
 İzaha davet:
-[145]
 [146]
+[147]
 
 Madde
 370 – (Mülga: 30/12/1980-2365/89 md.; Yeniden düzenleme: 15/7/2016-6728/22 md.)
@@ -10594,7 +10595,7 @@ olayın ilgili olduğu vergi türüne ilişkin bir vergi incelemesine başlandı
 veya olayın ve ilgili olduğu vergi türünün takdir komisyonuna intikal
 ettirildiği günden evvel (Kaçakçılık suçu teşkil eden fiillerin işlendiğinin
 tespitinden önce) verilmiş ve resmi kayıtlara geçirilmiş olması.
-[147]
+[148]
 
 3. Hiç
 verilmemiş olan vergi beyannamelerinin mükellefin haber verme dilekçesinin
@@ -10708,15 +10709,15 @@ uygulanır.
 ÜÇÜNCÜ BÖLÜM
 
 Uzlaşma
-[148]
+[149]
 
 Uzlaşmanın konusu, kapsamı,
 komisyonlar ve şekli
 
 Ek
 Madde 1 – (Ek: 19/2/1963-205/22 md.; Değişik: 22/7/1998-4369/18 md.)
-[149]
 [150]
+[151]
 
 Mükellef tarafından,
 ikmalen, re'sen veya idarece tarh edilen vergilere ilişkin vergi ziyaı cezaları
@@ -10725,7 +10726,7 @@ ile 5.000
 Türk lirasını aşan usulsüzlük ve özel
 usulsüzlük cezalarının (359 uncu maddede yazılı fiillerle vergi ziyaına
 sebebiyet verilmesi halinde (…)
-150
+151
 kesilen ceza ile bu fiillere iştirak
 edenlere kesilen ceza ve 370 inci maddenin (b) fıkrası kapsamında kendilerine
 ön tespite ilişkin yazı tebliğ edilen mükelleflere mezkur maddeye
@@ -10752,15 +10753,15 @@ tebliğ tarihinden itibaren otuz gün içinde yapılır. Uzlaşmanın vaki olmam
 veya temin edilememesi halinde yeniden uzlaşma talebinde bulunulamaz.
 Uzlaşmanın vaki olmadığına dair tutanağa idarenin nihai teklifi yazılır.
 Mükellef dava açma süresinin sonuna kadar teklif edilen (…)
-150
+151
 cezayı kabul ettiğini yazılı olarak bildirirse bu takdirde uzlaşma
 sağlanmış sayılır. Mükellef, uzlaşma görüşmelerinde, bağlı olduğu meslek
 odasından bir temsilci ve 3568 sayılı Kanuna göre kurulan meslek odasından bir
 meslek mensubu bulundurabilir.
-[151]
 [152]
 [153]
 [154]
+[155]
 
 Sürekli,
 geçici ve merkezi uzlaşma komisyonlarının teşkili, uzlaşmaya müracaat etmeye
@@ -10773,7 +10774,7 @@ ve belediyelere ait vergi, resim ve harçlar için bu yönetmelik
 Bakanlığının görüşü alınarak Çevre ve Şehircilik Bakanlığınca
 
 hazırlanır.
-[155]
+[156]
 
 Maliye Bakanlığı vergi
 incelemesine dayanılarak kesilecek cezalarda tarhiyat öncesi uzlaşma
@@ -10811,7 +10812,7 @@ Madde 6 – (Ek: 19/2/1963-205/22 md.)
 Uzlaşma
 komisyonlarının tutacakları uzlaşma tutanakları kesin olup gereği vergi
 dairelerince derhal yerine getirilir.
-[156]
+[157]
 
 (Değişik:
 23/6/1982-2686/46 md.)
@@ -10824,18 +10825,18 @@ ve vergi mahkemesinde dava açma:
 
 Ek
 Madde 7 - (Ek: 19/2/1963-205/22 md.; Değişik: 23/6/1982-2686/47 md.)
-[157]
+[158]
 
 Müddeti
 içinde uzlaşma talebinde bulunan mükellef veya ceza muhatabı uzlaşma talep ettiği
 (…)
-157
+158
 ceza için, ancak uzlaşma vaki
 olmadığı takdirde dava açma yoluna gidebilir.
 
 Mükellef
 veya ceza muhatabı aynı (…)
-157
+158
 ceza için uzlaşma talebinden önce
 dava açmışsa dava, uzlaşma işleminin sonuca bağlanmasından önce vergi
 mahkemelerince incelenmez; herhangi bir sebeple incelenir ve karara bağlanırsa
@@ -10846,7 +10847,7 @@ fıkra:28/7/2024-7524/14 md.)
 
 Uzlaşmanın
 vaki olmaması halinde mükellef veya ceza muhatabı; (…)
-157
+158
 kesilen cezaya, uzlaşmanın vaki
 olmadığına dair tutanağın kendisine tebliğinden itibaren genel hükümler
 dairesinde ve yetkili vergi mahkemesi nezdinde dava açabilir. Bu takdirde, dava
@@ -10862,15 +10863,15 @@ mahkemesinde devam olunur.
 
 Ek
 Madde 8 – (Ek: 19/2/1963-205/22 md.)
-[158]
+[159]
 
 Uzlaşma konusu yapılan (…)
-158
+159
 cezalar;
 
 1.
 Uzlaşma vakı olduğu takdirde, uzlaşma tutanağı (…)
-158
+159
 cezaların ödeme
 zamanlarından önce ilgiliye tebliğ edilmişse kanuni ödeme zamanlarında; ödeme
 zamanları kısmen veya tamamen geçtikten sonra tebliğ edilmişse ödeme süreleri
@@ -10890,7 +10891,7 @@ ve cezalarda indirme:
 
 Ek
 Madde 9 – (Ek: 19/2/1963-205/22 md.) (Değişik:5/12/2019-7194/29 md.)
-[159]
+[160]
 
 Bu
 bölüm uyarınca üzerinde
@@ -10900,7 +10901,7 @@ indirim uygulanmaz
 
 Hakkında
 376 ncı maddenin birinci fıkrasının (1) numaralı bendi hükümleri uygulanan (…)
-159
+160
 cezalar için bu bölüm
 hükümleri uygulanmaz. Mükellefin uzlaşma tutanağını imzalayıncaya kadar uzlaşma
 talebinden vazgeçtiğini beyanla hadiseye 376 ncı maddenin birinci fıkrasının
@@ -10916,8 +10917,8 @@ Tarhiyat
 
 Ek
 Madde 11 – (Ek: 4/12/1985-3239/33 md.)
-[160]
 [161]
+[162]
 
 (Değişik
 birinci fıkra: 11/8/1999-4444/7 md.)
@@ -10929,7 +10930,7 @@ vergi ziyaı cezaları ile 5.000
 Türk
 lirasını aşan usulsüzlük ve özel usulsüzlük cezalarında (359 uncu maddede
 yazılı fiillerle vergi ziyaına sebebiyet verilmesi halinde (…)
-161
+162
 kesilecek ceza ile bu fiillere
 iştirak edenlere kesilecek ceza hariç) tarhiyat öncesi uzlaşma yapılmasına izin
 verebilir.
@@ -10937,9 +10938,9 @@ verebilir.
 Uzlaşmaya konu edilebilecek
 usulsüzlük ve özel usulsüzlük cezalarının tespitinde, cezayı gerektiren fiil
 bazında kesilecek toplam ceza tutarı dikkate alınır.
-[162]
 [163]
 [164]
+[165]
 
 Tarhiyattan önce
 uzlaşmaya varılması halinde tutanakla tespit edilen bu husus hakkında dava
@@ -10951,7 +10952,7 @@ açılamaz ve hiçbir mercie şikayette bulunulamaz.
 Tarhiyat
 öncesi uzlaşmanın temini edilememiş veya uzlaşma müzakeresinde uzlaşmaya
 varılamamış olması halinde mükellefler veya ceza muhatabı olanlar (…)
-161
+162
 cezanın kesilmesinden sonra uzlaşma
 talep edemezler.
 
@@ -10994,11 +10995,11 @@ fazla çalışma ücreti ödenebilecek personel sayısı ise Gelir İdaresi Baş
 taşra teşkilatı kadro ve pozisyonlarında bulunan toplam memur ve sözleşmeli
 personel sayısının %40’ını geçemez. Bu maddenin uygulanmasına ilişkin usul ve
 esasları belirlemeye Gelir İdaresi Başkanlığı yetkilidir.
-[165]
+[166]
 
 DÖRDÜNCÜ
 BÖLÜM
-[166]
+[167]
 
 Karşılıklı
 Anlaşma Usulü
@@ -11161,7 +11162,7 @@ Maliye Bakanlığı yetkilidir.
 BEŞİNCİ KİTAP
 
 Vergi Davaları
-[167]
+[168]
 
 Vergi mahkemesinde dava açmaya
 yetkili olanlar:
@@ -11198,7 +11199,7 @@ vergi dairesi başkanlıklarına ve/veya defterdarlıklara devredebilir.
 
 Dava
 konusu:
-[168]
+[169]
 
 Madde
 378 – (Değişik: 23/6/1982-2686/51 md.)
@@ -11287,7 +11288,7 @@ ve 2577 sayılı Kanunun 63 üncü maddesi gereğince bu Kanuna göre kurulan ve
 mahkemelerinin göreve başladıkları tarihten itibaren mülgadır.)
 
 Mükelleflerin izahat talebi:
-[169]
+[170]
 
 Madde
 413 – (Değişik: 23/7/2010-6009/15 md.)
@@ -11329,7 +11330,7 @@ Mükerrer
 Madde 413-
 (Ek:27/12/2023-7491/15
 md.)
-[170]
+[171]
 
 Gelir İdaresi
 Başkanlığı sistemlerinde yer alan ve bu Kanunun 5 inci maddesi kapsamında
@@ -11406,7 +11407,7 @@ miktarların yüzde beşini aşmayan kesirler dikkate alınmaz. Cumhurbaşkanı,
 suretle tespit edilen had ve miktarları yarısına kadar artırmaya veya
 indirmeye, nispi hadleri ise iki katına kadar artırmaya veya yarısına kadar
 indirmeye veya tekrar kanuni seviyesine getirmeye yetkilidir.
-[171]
+[172]
 
 Kaldırılan hükümler:
 
@@ -11482,7 +11483,7 @@ alış emsal bedeli değerlemeye esas tutulur.
 Vergi
 incelemesi neticesinde alış emsal bedelinin fazla hesap edildiğinin anlaşılması
 halinde mükellef hakkında vergi ziyaı veya usulsüzlük cezaları uygulanmaz.
-[172]
+[173]
 
 Amortismana
 tabi iktisadi kıymetlerin değerlenmesi:
@@ -11500,7 +11501,7 @@ tarihindeki rayice göre tahmin olunacak bedeli ile değerlenir. Şu kadar ki, b
 kıymetlerin alış tarihleri ile mükellefiyete giriş veya gerçek usule geçiş
 tarihi arasındaki yıllara ait amortismanlar tutarı bu değerden düşülür ve
 bakiyesinin amortismanına devam olunur.
-[173]
+[174]
 
 Mükellefçe
 tahmin olunacak bedelin fazla hesaplandığının tesbiti halinde bundan dolayı
@@ -11695,7 +11696,7 @@ cezalarda, bu fiillerin işlendiği tarihte 213 sayılı Vergi Usul Kanununun
 yürürlükte bulunan vergi cezalarına ait hükümleri; hükmolunacak cezalar
 hakkında ise, bu fiillerin işlendiği tarihte yürürlükte bulunan hükümler ile bu
 Kanun hükümlerinden lehe olanı uygulanır. (...)
-[174]
+[175]
 
 Geçici
 Madde 22 – (Ek: 22/7/1998-4369/20 md.)
@@ -11909,8 +11910,8 @@ Geçici Madde 30
 –
 
 (Ek: 21/3/2018-7103/16 md.)
-[175]
 [176]
+[177]
 
 Bu maddenin yürürlüğe girdiği
 tarihten sonra, 17/4/1957 tarihli ve 6948 sayılı Sanayi Sicili Kanununa göre
@@ -11940,7 +11941,7 @@ Bu fıkranın yürürlüğe girdiği tarihten 31/12/2024 tarihine
 dâhilinde iktisap edilen yeni makina ve teçhizat için aynı fıkra
 uygulamasından yararlanılabilir. Bu fıkranın uygulamasına ilişkin usul ve
 esasları belirlemeye Hazine ve Maliye Bakanlığı yetkilidir.
-[177]
+[178]
 
 Geçici Madde 31 – (Ek:
 16/5/2018-7144/5 md.)
@@ -12203,7 +12204,7 @@ Geçici Madde 33
 
 Geçici vergi dönemleri
 de dahil olmak üzere (…)
-[178]
+[179]
 
 ve 2022 hesap dönemleri (kendilerine özel hesap dönemi tayin
 edilenlerde 2022 ve 2023 yılında biten hesap dönemleri itibarıyla) ile 2023
@@ -12253,7 +12254,7 @@ dikkate alınmayan tutarlar tasfiyeden vazgeçildiği veya iflasın kaldırıld�
 dönem kazancının tespitinde dikkate alınır. Bu fıkra kapsamında belirlenen
 dönemleri geçici vergi dönemleri de dahil olmak üzere bir hesap dönemi kadar
 uzatmaya Cumhurbaşkanı yetkilidir.
-[179]
+[180]
 
 Bu maddenin birinci,
 ikinci ve üçüncü fıkrası hükümleri, mükerrer 298 inci maddenin (A) fıkrasının
@@ -12279,7 +12280,7 @@ yapılan etkin pişmanlık düzenlemesinden faydalanabilir. Bu fıkrada belirtil
 ceza indiriminden faydalanabilmek için vergi mahkemesinde dava açılmaması, açılmışsa
 feragat edilmesi, kanun yollarına başvurulmaması veya başvurulmuşsa
 vazgeçilmesi şarttır.
-[180]
+[181]
 
 Birinci fıkra
 hükümleri bu maddeyi ihdas eden Kanunun yayımı tarihinde soruşturma ve
@@ -12519,8 +12520,8 @@ Bu kanun hükümlerini Bakanlar Kurulu yürütür.
 
 1 Sayılı Usulsüzlük
 Cezalarına Ait Cetvel
-[181]
 [182]
+[183]
 
 (Değişik : 30/12/1980 -
 2365/98 md.)
@@ -12598,7 +12599,7 @@ TL
 
 Kazancı
 basit usulde tespit edilenler
-[183]
+[184]
 
 2.250
 
@@ -12661,7 +12662,7 @@ Sayılı Cetvel
 
 (Ek:28/7/2024-7524/11
 md.)
-[184]
+[185]
 
 353 üncü Maddenin Birinci
 
@@ -12825,7 +12826,7 @@ ayni sermaye olarak konulması halinde bunların şirket adına tapuya tescili,
 ve bu işlemlerle ilgili olarak düzenlenen kağıtlar, 31.12.2003 tarihine kadar
 488 sayılı Kanuna göre damga vergisinden ve 492 sayılı Kanuna göre harçlardan
 istisna edilir.
-[185]
+[186]
 
 Kredilerin
 amaç dışı kullanılması, taahhüt edilen ihracatın gerçekleştirilmemesi veya
@@ -12946,7 +12947,7 @@ zammı uygulanır.
 
 6-17/12/2003
 tarihli ve 5024 sayılı Kanunun Geçici Maddesi:
-[186]
+[187]
 
 Geçici
 Madde 1-
@@ -13798,6 +13799,17 @@ Mükerrer Madde 115, 153/A, 177, 232, 252, Mükerrer Madde 257, 313, 323, 343,
 352, 353, 355, Mükerrer Madde 355,370, Ek Madde 1, Ek Madde 11, Mükerrer
 Madde 413
 
+Tebliğ
+
+599
+
+24/11/2026
+
+33440
+
+Mükerrer
+Madde 298
+
 213 SAYILI KANUNA EK VE DEĞİŞİKLİK GETİREN MEVZUATIN
 VEYA
 
@@ -13978,7 +13990,7 @@ Ek Bölüm Ek Madde 11, Ek Bölüm Ek Madde 12, 377, 414, 415, Geçici Madde 12,
 Geçici Madde 13, Geçici Madde 14, Geçici Madde 15
 
 1/1/1986
-[187]
+[188]
 
 3332
 
@@ -14342,7 +14354,7 @@ Ek Madde 13
 
 1/7/2010 tarihinden geçerli olmak
 üzere 1/8/2010
-[188]
+[189]
 
 140, 367
 
@@ -14894,10 +14906,10 @@ teselsül ettirilmiştir.
 Bu maddeye kanunla getirilen miktarlar aynen korunmuş olup, daha sonra
 30/12/2025 tarihli ve 33124 (5. Mükerrer) sayılı Resmî Gazete'de yayımlanan
 Hazine ve Maliye Bakanlığının (Gelir İdaresi Başkanlığı) 588 Sıra No.’lu
-Tebliği ile 1/1/2026 tarihinden geçerli olmak üzere tespit edilen miktarlar
-metne parantez içinde siyah punto ile işlenmiştir. Daha önce yapılan
-değişiklikler için bu Kanunun sonundaki "ÇEŞİTLİ MEVZUAT İLE YAPILAN
-DEĞİŞİKLİKLER CETVELİ" ne bakınız.
+Tebliği ile 1/1/2026 tarihinden geçerli olmak üzere tespit edilen miktarlar metne
+parantez içinde siyah punto ile işlenmiştir. Daha önce yapılan değişiklikler
+için bu Kanunun sonundaki "ÇEŞİTLİ MEVZUAT İLE YAPILAN DEĞİŞİKLİKLER
+CETVELİ" ne bakınız.
 
 [31]
 
@@ -14938,8 +14950,8 @@ değiştirilmiştir.
 
 [37]
 
-2/7/2018 tarihli ve 700 sayılı KHK’nin 46 ncı maddesiyle, bu fıkrada yer alan
-“kararname, tüzük” ibareleri “Cumhurbaşkanı kararı” şeklinde değiştirilmiştir.
+2/7/2018 tarihli ve 700 sayılı KHK’nin 46 ncı maddesiyle, bu fıkrada yer alan “kararname,
+tüzük” ibareleri “Cumhurbaşkanı kararı” şeklinde değiştirilmiştir.
 
 [38]
 
@@ -14991,8 +15003,8 @@ maddesi ile bu fıkranın birinci cümlesinde yer alan “girdiği tarihten itib
 bir ay içinde” ibaresi “girmesini müteakiben yazıyla” şeklinde, “ve
 düzenlenmiş olan sahte belgelerde yer alan toplam tutarın % 10’undan az olmamak
 üzere yazıyla otuz” ibaresi “az ve 10 milyon Türk lirasından fazla olmamak
-üzere düzenlenmiş olan sahte belgelerde yer alan toplam tutarın % 10’u
-tutarında, altmış” şeklinde değiştirilmiştir.
+üzere düzenlenmiş olan sahte belgelerde yer alan toplam tutarın % 10’u tutarında,
+altmış” şeklinde değiştirilmiştir.
 
 [45]
 Bu fıkrada yer alan 28/3/2013 tarihli ve 6455 sayılı
@@ -15008,8 +15020,8 @@ bakınız.
 
 28/7/2024 tarihli ve 7524 sayılı Kanunun 5 inci
 maddesi ile bu fıkranın üçüncü cümlesinde yer alan “ve düzenlenmiş olan sahte
-belgelerde yer alan toplam tutarın % 10’undan az olmamak üzere” ibaresi “az ve
-10 milyon Türk lirasından fazla olmamak üzere düzenlenmiş olan sahte belgelerde
+belgelerde yer alan toplam tutarın % 10’undan az olmamak üzere” ibaresi “az ve 10
+milyon Türk lirasından fazla olmamak üzere düzenlenmiş olan sahte belgelerde
 yer alan toplam tutarın % 10’u tutarında” şeklinde değiştirilmiştir.
 
 [47]
@@ -15183,9 +15195,9 @@ eklenmiştir.
 [72]
 
 Bu maddede yeralan, "Zirai işletmeleri, Gelir Vergisi Kanununun 12 nci
-maddesine göre hasılat bildirimine esas alınan ölçülerin üstünde bulunan
-çitfçiler,..." ibaresi, 11/8/1999 tarih ve 4444 sayılı Kanunun 13 üncü
-maddesiyle metne işlendiği şekilde değiştirilmiştir.
+maddesine göre hasılat bildirimine esas alınan ölçülerin üstünde bulunan çitfçiler,..."
+ibaresi, 11/8/1999 tarih ve 4444 sayılı Kanunun 13 üncü maddesiyle metne
+işlendiği şekilde değiştirilmiştir.
 
 [73]
 
@@ -15386,8 +15398,7 @@ Bakanlığı (Gelir İdaresi Başkanlığı)’nın 521 Sıra Nolu Vergi Usul Ka
 Tebliği ile 2020 yılı için yeniden değerleme oranı % 9,11 (dokuz virgül on bir)
 olarak tespit edilmiştir. Aynı Tebliğ ile bu oranın, aynı zamanda 2020 yılına
 ait son geçici vergi dönemi için de uygulanacağı hüküm altına alınmıştır. Öte
-yandan, bu konuda daha önce yayımlanmış olan tebliğler de yürürlükte
-bulunmaktadır.
+yandan, bu konuda daha önce yayımlanmış olan tebliğler de yürürlükte bulunmaktadır.
 
 [100]
 
@@ -15426,13 +15437,22 @@ bu konuda daha önce yayımlanmış olan tebliğler de yürürlükte bulunmaktad
 [104]
 
 27/11/2025 tarihli ve 33090
-sayılı Resmî Gazete’de yayımlanan Hazine ve
-Maliye Bakanlığı (Gelir İdaresi Başkanlığı)’nın 585 Sıra Nolu Vergi Usul Kanunu
-Genel Tebliği ile 2025 yılı için yeniden değerleme oranı % 25,49 (yirmi beş
-virgül kırk dokuz) olarak tespit edilmiştir. Öte yandan, bu konuda daha önce
-yayımlanmış olan tebliğler de yürürlükte bulunmaktadır.
+sayılı Resmî
+Gazete’de yayımlanan Hazine ve Maliye Bakanlığı (Gelir İdaresi Başkanlığı)’nın
+585 Sıra Nolu Vergi Usul Kanunu Genel Tebliği ile 2025 yılı için yeniden
+değerleme oranı % 25,49 (yirmi beş virgül kırk dokuz) olarak tespit edilmiştir.
+Öte yandan, bu konuda daha önce yayımlanmış olan tebliğler de yürürlükte
+bulunmaktadır.
 
 [105]
+
+24/11/2026 tarihli ve 33440 sayılı Resmî Gazete’de yayımlanan Hazine ve
+Maliye Bakanlığı (Gelir İdaresi Başkanlığı)’nın 599 Sıra Nolu Vergi Usul Kanunu
+Genel Tebliği ile 2026 yılı için yeniden değerleme oranı % 27,83 (yirmi yedi
+virgül seksen üç) olarak tespit edilmiştir. Öte yandan, bu konuda daha önce
+yayımlanmış olan tebliğler de yürürlükte bulunmaktadır.
+
+[106]
 
 Bu maddeye kanunla getirilen miktarlar aynen korunmuş olup, daha sonra
 30/12/2025 tarihli ve 33124 (5. Mükerrer) sayılı Resmî Gazete'de yayımlanan
@@ -15442,26 +15462,26 @@ metne parantez içinde siyah punto ile işlenmiştir. Daha önce yapılan deği�
 için bu Kanunun sonundaki "ÇEŞİTLİ MEVZUAT İLE YAPILAN DEĞİŞİKLİKLER
 CETVELİ" ne bakınız.
 
-[106]
+[107]
 
 14/10/2021 tarihli ve 7338 sayılı Kanunun 32 nci maddesiyle bu fıkraya
 “kıymetlerini” ibaresinden sonra gelmek üzere “, 320 nci maddenin
 dördüncü fıkrası saklı kalmak üzere,” ibaresi eklenmiştir.
 
-[107]
+[108]
 
 Bu bentte yer alan "amortisman oranı normal amortisman oranının iki
 katıdır." ibaresi, 16/7/2004 tarihli ve 5228 sayılı Kanunun 59 uncu
 maddesiyle"amortisman oranı % 50'yi geçmemek üzere normal amortisman oranının
 iki katıdır."olarak değiştirilmiştir.
 
-[108]
+[109]
 
 14/10/2021 tarihli ve 7338 sayılı Kanunun 35 inci maddesiyle bu bentte
 yer alan “dava ve icra takibine değmeyecek derecede küçük” ibaresi
 “ve 3.000 Türk lirasını aşmayan” şeklinde değiştirilmiştir.
 
-[109]
+[110]
 
 Bu maddeye kanunla getirilen miktarlar aynen korunmuş olup, daha sonra
 30/12/2025 tarihli ve 33124 (5. Mükerrer) sayılı Resmî Gazete'de yayımlanan
@@ -15471,19 +15491,19 @@ metne parantez içinde siyah punto ile işlenmiştir. Daha önce yapılan
 değişiklikler için bu Kanunun sonundaki "ÇEŞİTLİ MEVZUAT İLE YAPILAN
 DEĞİŞİKLİKLER CETVELİ" ne bakınız.
 
-[110]
+[111]
 
 Bu maddenin parantez içi hükmünde yeralan “kaçakçılık, ağır kusur, kusur”
 ibaresi, 22/7/1998 tarihli ve 4369 sayılı Kanunun 81 inci maddesiyle “vergi
 ziyaı cezası...” şeklinde değiştirilmiştir.
 
-[111]
+[112]
 
 Bu maddede yer alan "Kaçakçılık, ağır kusur veya kusurda" ibaresi,
 22/7/1998 tarih ve 4369 sayılı Kanunun 81 inci maddesiyle “Vergi ziyaı
 cezasında” şeklinde değiştirilmiştir.
 
-[112]
+[113]
 
 22/7/1998 tarih ve 4369 sayılı Kanunun 81 inci maddesiyle, bu maddenin birinci
 fıkrasında yer alan "... kaçakçılık ve usulsüzlük veya ağır kusur ve
@@ -15492,23 +15512,23 @@ ve usulsüzlük ..." şeklinde, ikinci fıkrasında yer alan "...
 kaçakçılık, ağır kusur veya kusur ..." ibaresi "... vergi
 ziyaı..." şeklinde değiştirilmiştir.
 
-[113]
+[114]
 
 Bu fıkrada yeralan "kaçakçılık, ağır kusur, kusur" ibaresi, 22/7/1998
 tarih ve 4369 sayılı Kanunun 81 inci maddesiyle "...vergi ziyaı…” şeklinde
 değiştirilmiştir.
 
-[114]
+[115]
 
 Bu maddeye kanunla getirilen miktarlar aynen korunmuş olup, daha sonra
-30/12/2025 tarihli ve 33124 (5. Mükerrer) sayılı Resmî Gazete'de yayımlanan
-Hazine ve Maliye Bakanlığının (Gelir İdaresi Başkanlığı) 588 Sıra No.’lu
-Tebliği ile 1/1/2026 tarihinden geçerli olmak üzere tespit edilen miktarlar
-metne parantez içinde siyah punto ile işlenmiştir. Daha önce yapılan
-değişiklikler için bu Kanunun sonundaki "ÇEŞİTLİ MEVZUAT İLE YAPILAN
-DEĞİŞİKLİKLER CETVELİ" ne bakınız.
+30/12/2025 tarihli ve 33124 (5. Mükerrer) sayılı Resmî Gazete'de yayımlanan Hazine
+ve Maliye Bakanlığının (Gelir İdaresi Başkanlığı) 588 Sıra No.’lu Tebliği ile
+1/1/2026 tarihinden geçerli olmak üzere tespit edilen miktarlar metne parantez
+içinde siyah punto ile işlenmiştir. Daha önce yapılan değişiklikler için bu
+Kanunun sonundaki "ÇEŞİTLİ MEVZUAT İLE YAPILAN DEĞİŞİKLİKLER CETVELİ"
+ne bakınız.
 
-[115]
+[116]
 
 "Kaçakçılık" olan birinci bölüm başlığı, "Kaçakçılığın
 tarifi:" olan madde kenar başlığı ve "Kaçakçılık Suçunun
@@ -15517,43 +15537,43 @@ inci maddesiyle metne işlendikleri şekilde değiştirilmiştir. Daha sonra
 23/1/2008 tarihli ve 5728 sayılı Kanunun 275 inci maddesiyle, “Vergi ziyaı suçu
 ve cezası” iken, metne işlendiği şekilde değiştirilmiştir.
 
-[116]
+[117]
 
 Bu madde başlığı 24/6/1994 tarih ve 4008 sayılı Kanunun 16 ncı maddesi ile
 metne işlendiği şekilde değiştirilmiştir.
 
-[117]
+[118]
 
 Bu bölüm başlığı "üçüncü Bölüm" iken, 22/7/1998 tarih ve 4369 sayılı
 Kanunun 81 inci maddesiyle metne işlendiği şekilde değiştirilmiştir.
 
-[118]
+[119]
 
 Bu maddede yer alan miktarların 1/1/2026 tarihinden itibaren
 uygulanması ile ilgili olarak 30/12/2026 tarihli ve 33124 5. Mükerrer sayılı
 Resmî Gazete’de yayımlanan Hazine ve Maliye Bakanlığının (Gelir İdaresi
 Başkanlığı) 588 Sıra No.’lu Tebliğ ekine bakınız.
 
-[119]
+[120]
 
 28/7/2024 tarihli ve 7524 sayılı Kanunun 10 uncu maddesi ile bu maddenin birinci
 fıkrasının birinci cümlesinde yer alan “bağlı cetvele” ibaresi “bağlı 1 sayılı
 cetvele” şeklinde, ikinci cümlesinde yer alan “bağlı cetvelde” ibaresi “bağlı 1
 sayılı cetvelde” şeklinde değiştirilmiştir.
 
-[120]
+[121]
 
 14/10/2021 tarihli ve 7338 sayılı Kanunun 39 uncu maddesiyle bu bentte yer alan
 “(Madde 215 - 219)” ibaresi “(Madde 215 - 219 ile mükerrer madde 242)” şeklinde
 değiştirilmiştir.
 
-[121]
+[122]
 
 Bu bentte yer alan "Götürü matrahlar" ibaresi, 22/7/1998 tarihli ve
 4369 sayılı Kanunun 81 inci maddesiyle metne işlendiği şekilde
 değiştirilmiştir.
 
-[122]
+[123]
 
 Bu maddeye kanunla getirilen miktarlar aynen korunmuş olup, daha sonra
 30/12/2025 tarihli ve 33124 (5. Mükerrer) sayılı Resmî Gazete'de yayımlanan
@@ -15563,14 +15583,14 @@ metne parantez içinde siyah punto ile işlenmiştir. Daha önce yapılan
 değişiklikler için bu Kanunun sonundaki "ÇEŞİTLİ MEVZUAT İLE YAPILAN
 DEĞİŞİKLİKLER CETVELİ" ne bakınız.
 
-[123]
+[124]
 
 1/7/2022 tarihli ve 7417 sayılı Kanunun 27 nci maddesiyle bu maddenin birinci
 fıkrasının;(1) ve (2) numaralı bentlerinde yer alan “240” ibareleri “1.000”
 şeklinde, “120.000” ibareleri “500.000” şeklinde, “12.000” ibaresi “50.000”
 şeklinde değiştirilmiştir.
 
-[124]
+[125]
 
 28/7/2024 tarihli ve 7524 sayılı Kanunun 11 inci maddesi ile birinci fıkranın
 (1) numaralı bendinde yer alan “1.000 Türk lirasından aşağı olmamak üzere”
@@ -15585,18 +15605,18 @@ ibaresi “10 milyon” şeklinde değiştirilmiş, (6) numaralı bendinde yer a
 bendinde yer alan “75.000.000 lira” ibaresi “15.000 Türk lirası” şeklinde
 değiştirilmiştir.
 
-[125]
+[126]
 
 14/10/2021 tarihli ve 7338 sayılı Kanunun 40 ıncı maddesiyle bu bentte yer alan
 “227 nci ve 231 inci” ibaresi “227, 231 ve 234 üncü” şeklinde değiştirilmiştir.
 
-[126]
+[127]
 
 28/7/2024 tarihli ve 7524 sayılı Kanunun 12 nci maddesi ile bu fıkrada yer
 alan “1 Yeni Türk Lirasından” ibaresi “40 Türk lirasından” şeklinde
 değiştirilmiştir.
 
-[127]
+[128]
 
 Bu maddeye kanunla getirilen miktarlar aynen korunmuş olup, daha sonra 30/12/2025
 tarihli ve 33124 (5. Mükerrer) ) sayılı Resmî Gazete'de yayımlanan Hazine ve
@@ -15606,7 +15626,7 @@ içinde siyah punto ile işlenmiştir. Daha önce yapılan değişiklikler için
 Kanunun sonundaki "ÇEŞİTLİ MEVZUAT İLE YAPILAN DEĞİŞİKLİKLER CETVELİ"
 ne bakınız.
 
-[128]
+[129]
 
 Bu madde başlığı “d) Bilgi vermekten çekinenler ile 257 nci madde hükmüne
 uymayanlar için:” iken 22/7/1998 tarih ve 4369 Sayılı Kanun ile “Bilgi
@@ -15614,21 +15634,21 @@ vermekten çekinenler ile 256,257 ve mükerrer 257 nci madde hükmüne uymayanla
 için ceza” şeklinde, bu madde başlığı daha sonra 15/7/2016 tarihli ve 6728
 sayılı Kanunun 21 inci maddesiyle metne işlendiği şekilde değiştirilmiştir.
 
-[129]
+[130]
 
 Bu maddenin “Bilgi vermekten çekinenler ile 256, 257, mükerrer 257 nci madde ve
 Gelir Vergisi Kanununun 98/A maddesi hükmüne uymayanlar için ceza:” olan
 başlığı 21/3/2018 tarihli ve 7103 sayılı Kanunun 13 üncü maddesiyle metne
 işlendiği şekilde değiştirilmiştir.
 
-[130]
+[131]
 
 14/10/2021 tarihli ve 7338 sayılı Kanunun 41 inci maddesiyle bu madde başlığına
 “107/A,” ibaresinden sonra gelmek üzere “mükerrer 242,” ibaresi ve maddenin
 birinci fıkrasına “150,” ibaresinden sonra gelmek üzere “mükerrer 242,” ibaresi
 eklenmiştir.
 
-[131]
+[132]
 
 Bu maddeye kanunla getirilen miktarlar aynen korunmuş olup, daha sonra
 30/12/2025 tarihli ve 33124 (5. Mükerrer) sayılı Resmî Gazete'de yayımlanan
@@ -15638,7 +15658,7 @@ metne parantez içinde siyah punto ile işlenmiştir. Daha önce yapılan
 değişiklikler için bu Kanunun sonundaki "ÇEŞİTLİ MEVZUAT İLE YAPILAN
 DEĞİŞİKLİKLER CETVELİ" ne bakınız.
 
-[132]
+[133]
 
 28/7/2024 tarihli ve 7524 sayılı Kanunun 13 üncü maddesi ile bu madde
 başlığına “107/A,” ibaresinden sonra gelmek üzere “152/A, 153/A,” ibaresi
@@ -15653,20 +15673,20 @@ son cümlesinde yer alan “Mükerrer” ibaresi “152/A maddesi veya mükerrer
 “kesilenler” şeklinde, üçüncü cümlesinde yer alan “770.000 TL’yi” ibaresi “20
 milyon Türk lirasını” şeklinde değiştirilmiştir.
 
-[133]
+[134]
 
 15/7/2016 tarihli ve 6728 sayılı Kanunun 21 inci maddesiyle, bu maddenin
 birinci fıkrasında yer alan “mükerrer 257 nci madde uyarınca getirilen
 zorunluluklara” ibaresi “mükerrer 257 nci maddesi ve Gelir Vergisi Kanununun
 98/A maddesi uyarınca getirilen zorunluluklara” şeklinde değiştirilmiştir.
 
-[134]
+[135]
 
 16/11/2022 tarihli ve 7421 sayılı Kanunun 2 nci maddesiyle, bu maddenin birinci
 fıkrasınının dördüncü cümlesinde yer alan “(8) numaralı bendi” ibaresi “(8) ve
 (10) numaralı bentleri” şeklinde değiştirilmiştir.
 
-[135]
+[136]
 
 23/7/2010 tarihli ve 6009 sayılı Kanunun 12 nci maddesiyle, bu maddenin beşinci
 fıkrasında yer alan
@@ -15674,7 +15694,7 @@ fıkrasında yer alan
 “1/4” ibaresi “1/10”, “1/2” ibaresi “1/5”, altıncı fıkrasında yer alan “1/2”
 ibaresi “1/5” şeklinde değiştirilmiştir.
 
-[136]
+[137]
 
 Bu bölüm başlığı "Dördüncü Bölüm" ve "ceza mahkemelerince
 yargılanacak Suçlar ve Cezaları" iken, 22/7/1998 tarih ve 4369 sayılı
@@ -15683,80 +15703,80 @@ bu başlık “Hürriyeti Bağlayıcı Ceza İle Cezalandırılacak Suçlar ve C
 iken; 23/1/2008 tarihli ve 5728 sayılı Kanunun 276 ncı maddesiyle metne
 işlendiği şekilde değiştirilmiştir.
 
-[137]
+[138]
 
 8/4/2022 tarihli ve 7394 sayılı Kanunun 4 üncü maddesiyle
 (a) fıkrasında yer alan “üç” ibaresi “beş” şeklinde, (b), (c) ve (ç)
 fıkralarında yer alan “beş” ibareleri “sekiz” şeklinde değiştirilmiştir.
 
-[138]
+[139]
 
 16/6/2009 tarihli ve 5904 sayılı Kanunun 23 üncü maddesiyle; bu maddenin (a)
 fıkrasında yer alan “bir yıldan” ibaresi “on sekiz aydan” şeklinde
 değiştirilmiştir.
 
-[139]
+[140]
 
 Bu madde başlığı “İştirak”iken, 23/1/2008 tarihli ve 5728 sayılı Kanunun 277
 nci maddesiyle metne işlendiği şekilde değiştirilmiştir.
 
-[140]
+[141]
 
 30/12/1980 tarih ve 2365 sayılı Kanunun 86 ncı maddesi ile değişik şeklidir.
 
-[141]
+[142]
 
 7/7/2011 tarihli ve 646 sayılı KHK’nin 4 üncü maddesiyle, bu maddenin birinci
 fıkrasında yer alan “maliye müfettişleri, hesap uzmanları ile bunların
 yardımcıları ve gelirler kontrolörleri ile stajyer gelirler kontrolörleri” ibaresi
 “Vergi Müfettişleri ve Vergi Müfettiş Yardımcıları” şeklinde değiştirilmiştir.
 
-[142]
+[143]
 
 30/11/2022
 tarihli ve 7423 sayılı Kanunun 2 nci maddesiyle bu fıkranın
 birinci cümlesinde yer alan “(ç)
 fıkrasında” ibaresi “(ç) ve (d) fıkralarında” şeklinde değiştirilmiştir.
 
-[143]
+[144]
 
 Bu fıkra, 22/7/1998 tarih ve 4369 sayılı Kanunun 16 ncı maddesiyle eklenmiş,
 ancak 1/1/2003 tarihinde yürürlüğe gireceği için metne işlenmeden, 11/8/1999
 tarih ve 4444 sayılı Kanunun 14 üncü maddesiyle yürürlükten kaldırılmıştır.
 (Sözkonusu fıkra için bakınız: Kanunlar külliyatı 6 ncı cilt sayfa 7598)
 
-[144]
+[145]
 
 Bu madde başlığı “Yanılma:” iken 23/7/2010 tarihli ve 6009 sayılı Kanunun
 14 üncü maddesiyle metne işlendiği şekilde değiştirilmiştir.
 
-[145]
+[146]
 
 15/7/2016 tarihli ve 6728 sayılı Kanunun 20 nci maddesiyle, bu madde başlığı
 metne işlendiği şekilde yeniden düzenlenmiştir.
 
-[146]
+[147]
 
 Bu maddeye kanunla getirilen miktarlar aynen korunmuş olup, daha sonra
 30/12/2025 tarihli ve 33124 (5. Mükerrer) sayılı Resmî Gazete'de yayımlanan
 Hazine ve Maliye Bakanlığının (Gelir İdaresi Başkanlığı) 588 Sıra No.’lu
 Tebliği ile 1/1/2026 tarihinden geçerli olmak üzere tespit edilen miktarlar
 metne parantez içinde siyah punto ile işlenmiştir. Daha önce yapılan
-değişiklikler için bu Kanunun sonundaki "ÇEŞİTLİ MEVZUAT İLE YAPILAN
-DEĞİŞİKLİKLER CETVELİ" ne bakınız.
+değişiklikler için bu Kanunun sonundaki "ÇEŞİTLİ MEVZUAT İLE YAPILAN DEĞİŞİKLİKLER
+CETVELİ" ne bakınız.
 
-[147]
+[148]
 
 14/10/2021 tarihli ve 7338 sayılı Kanunun 42 nci maddesiyle bu bentte yer alan
 “her hangi bir vergi incelemesine başlandığı veya olayın” ibaresi “haber
 verilen olayın ilgili olduğu vergi türüne ilişkin bir vergi incelemesine başlandığı
 veya olayın ve ilgili olduğu vergi türünün” şeklinde değiştirilmiştir.
 
-[148]
+[149]
 Bu bölüm ve başlığı, 19/2/1963 tarih ve 205 sayılı
 Kanunun 22 nci maddesi ile eklenmiştir.
 
-[149]
+[150]
 Bu maddeye kanunla getirilen miktarlar aynen korunmuş
 olup, daha sonra 30/12/2025 tarihli ve 33124 (5. Mükerrer) sayılı Resmî
 Gazete'de yayımlanan Hazine ve Maliye Bakanlığının (Gelir İdaresi Başkanlığı)
@@ -15765,7 +15785,7 @@ edilen miktarlar metne parantez içinde siyah punto ile işlenmiştir. Daha önc
 yapılan değişiklikler için bu Kanunun sonundaki "ÇEŞİTLİ MEVZUAT İLE
 YAPILAN DEĞİŞİKLİKLER CETVELİ" ne bakınız.
 
-[150]
+[151]
 
 28/7/2024 tarihli ve 7524 sayılı Kanunun 14 üncü
 maddesi ile bu maddenin birinci fıkrasının birinci cümlesinde yer alan “vergilerle
@@ -15776,13 +15796,13 @@ alan “harçların” ibaresi “harçlara ilişkin cezaların” şeklinde ve 
 fıkrasında yer alan “tarh edilecek vergilerde” ibaresi “kesilecek cezalarda”
 şeklinde değiştirilmiştir.
 
-[151]
+[152]
 
 Bu fıkrada yer alan, “Mükellef tarafından, ikmalen, re'sen veya idarece
 yapılacak tarhiyatta...” ibaresi, 11/8/1999 tarih ve 4444 sayılı Kanunun 7 nci
 maddesiyle, metne işlendiği şekilde değiştirilmiştir.
 
-[152]
+[153]
 
 20/2/2008 tarihli ve 5736 sayılı Kanunun 6 ncı maddesiyle; bu fıkrada bulunan
 “(344 üncü maddenin üçüncü fıkrası uyarınca vergi ziyaı cezası kesilen tarhiyata
@@ -15791,7 +15811,7 @@ vergi ziyaına sebebiyet verilmesi halinde tarh edilen vergi ve kesilen ceza ile
 bu fiillere iştirak edenlere kesilen ceza hariç)” şeklinde değiştirilmiş ve
 metne işlenmiştir.
 
-[153]
+[154]
 
 5/12/2019 tarihli ve 7194 sayılı Kanunun 28 inci maddesiyle, bu parantez içi
 hükümde yer alan “kesilen ceza hariç” ibaresi “kesilen ceza ve 370 inci
@@ -15799,39 +15819,39 @@ maddenin (b) fıkrası kapsamında kendilerine ön tespite ilişkin yazı tebli�
 edilen mükelleflere mezkur maddeye göre kesilen ceza hariç” şeklinde
 değiştirilmiştir.
 
-[154]
+[155]
 
 14/10/2021 tarihli ve 7338 sayılı Kanunun 44 üncü maddesiyle bu fıkranın
 birinci cümlesine “cezalarının” ibaresinden önce gelmek üzere “cezaları ile
 5.000 Türk lirasını aşan usulsüzlük ve özel usulsüzlük” ibaresi eklenmiştir.
 
-[155]
+[156]
 
 29/11/2018 tarihli ve 7153 sayılı Kanunun 28 nci maddesiyle bu fıkrada yer alan
 “İçişleri Bakanlığınca” ibaresi “İçişleri Bakanlığının görüşü alınarak Çevre ve
 Şehircilik Bakanlığınca” şeklinde değiştirilmiştir.
 
-[156]
+[157]
 
 22/7/1998 tarihli ve 4369 sayılı Kanunun 18 inci maddesiyle bu fıkrada yer alan
 "uzlaşma komisyonlarının ek 5 inci maddeye göre tutacakları" ibaresi,
 “Uzlaşma komisyonlarının tutacakları” şeklinde değiştirilmiştir.
 
-[157]
+[158]
 
 28/7/2024 tarihli ve 7524 sayılı Kanunun 14 üncü maddesi ile bu maddenin birinci
 ve ikinci fıkralarında yer alan “vergi veya” ibareleri madde metninden
 çıkarılmış ve dördüncü fıkrasında yer alan “tarhedilen vergiye veya”
 ibaresi madde metninden çıkarılmıştır.
 
-[158]
+[159]
 
 28/7/2024 tarihli ve 7524 sayılı Kanunun 14 üncü maddesi ile bu maddede yer
 alan “vergi ve” ibareleri madde metninden çıkarılmış, “112 ve 368 inci
 maddeleri hükümleri” ibaresi “368 inci madde hükmü” şeklinde, “8 numaralı
 bendi” ibaresi “dördüncü fıkrası” şeklinde değiştirilmiştir.
 
-[159]
+[160]
 
 28/7/2024 tarihli ve 7524 sayılı Kanunun 14 üncü maddesi ile bu maddenin birinci
 fıkrasında yer alan “uzlaşılan vergi ve cezalar hakkında
@@ -15840,25 +15860,25 @@ indirim uygulanmaz.” ibaresi “uzlaşılan cezalar hakkında başkaca bir ind
 uygulanmaz.” şeklinde değiştirilmiş ve ikinci fıkrasında yer alan “vergi ve”
 ibaresi madde metninden çıkarılmıştır.
 
-[160]
+[161]
 
 Bu maddeye kanunla getirilen miktarlar aynen korunmuş olup, daha sonra
 30/12/2025 tarihli ve 33124 (5. Mükerrer) sayılı Resmî Gazete'de yayımlanan
 Hazine ve Maliye Bakanlığının (Gelir İdaresi Başkanlığı) 588 Sıra No.’lu
 Tebliği ile 1/1/2026 tarihinden geçerli olmak üzere tespit edilen miktarlar
-metne parantez içinde siyah punto ile işlenmiştir. Daha önce yapılan
-değişiklikler için bu Kanunun sonundaki "ÇEŞİTLİ MEVZUAT İLE YAPILAN
-DEĞİŞİKLİKLER CETVELİ" ne bakınız.
-
-[161]
-
-28/7/2024 tarihli ve 7524 sayılı Kanunun 14 üncü maddesi ile bu maddenin birinci
-fıkrasının birinci cümlesinde yer alan “vergiler ve bunlara” ibaresi
-“vergilere” şeklinde değiştirilmiş, “tarh edilecek vergi ve” ibaresi madde
-metninden çıkarılmış ve üçüncü fıkrasında yer alan “verginin tarhından ve”
-ibaresi madde metninden çıkarılmıştır.
+metne parantez içinde siyah punto ile işlenmiştir. Daha önce yapılan değişiklikler
+için bu Kanunun sonundaki "ÇEŞİTLİ MEVZUAT İLE YAPILAN DEĞİŞİKLİKLER
+CETVELİ" ne bakınız.
 
 [162]
+
+28/7/2024 tarihli ve 7524 sayılı Kanunun 14 üncü maddesi ile bu maddenin birinci
+fıkrasının birinci cümlesinde yer alan “vergiler ve bunlara” ibaresi “vergilere”
+şeklinde değiştirilmiş, “tarh edilecek vergi ve” ibaresi madde metninden
+çıkarılmış ve üçüncü fıkrasında yer alan “verginin tarhından ve” ibaresi madde
+metninden çıkarılmıştır.
+
+[163]
 
 20/2/2008 tarihli ve 5736 sayılı Kanunun 6 ncı maddesiyle; bu fıkrada bulunan
 "(344 üncü maddenin üçüncü fıkrası uyarınca vergi ziyaı cezası kesilecek
@@ -15867,7 +15887,7 @@ yazılı fiillerle vergi ziyaına sebebiyet verilmesi halinde tarh edilecek verg
 ve kesilecek ceza ile bu fiillere iştirak edenlere kesilecek ceza hariç)"
 şeklinde değiştirilmiştir.
 
-[163]
+[164]
 
 21/3/2018 tarihli ve 7103 sayılı Kanunun 15 inci maddesiyle bu fıkrada yer alan
 “vergilerle kesilecek cezalarda” ibaresi “vergiler ile bunlara ilişkin
@@ -15876,61 +15896,61 @@ Kanunun 93 üncü maddesi uyarınca bu değişiklik yayım tarihi olan 27/3/2018
 tarihinden önce tarhiyat öncesi uzlaşma talep edilenler hariç olmak üzere
 yayımı tarihinde yürürlüğe girer.
 
-[164]
+[165]
 
 14/10/2021 tarihli ve 7338 sayılı Kanunun 45 inci maddesiyle bu fıkrada yer
 alan “ile bunlara ilişkin kesilecek vergi ziyaı cezalarında” ibaresi
 “ve bunlara ilişkin kesilecek vergi ziyaı cezaları ile 5.000 Türk
 lirasını aşan usulsüzlük ve özel usulsüzlük cezalarında” şeklinde değiştirilmiştir.
 
-[165]
+[166]
 20/7/2025 tarihli ve 7555 sayılı Kanunun 5 inci
 maddesiyle bu fıkrada yer alan “160” ibaresi “300” şeklinde ve “%20’sini”
 ibaresi “%40’ını” şeklinde değiştirilmiştir.
 
-[166]
+[167]
 14/10/2021 tarihli ve 7338 sayılı Kanunun 46 ncı
 maddesiyle ek 13 üncü maddeden sonra gelmek üzere bu bölüm başlığı eklenmiştir.
 
-[167]
+[168]
 
 Bu başlık, 23/6/1982 tarihli ve 2686 sayılı Kanunun 49 uncu maddesi ile
 değiştirilmiş, ayrıca “1. Kısım” ve "1. bölüm" başlıkları da
 kaldırılmıştır.
 
-[168]
+[169]
 
 23/6/1982 tarih ve 2686 sayılı Kanunun 51 inci maddesiyle değişik
 şeklidir.
 
-[169]
+[170]
 
 Bu madde başlığı “
 Mükelleflerin izahat
 talebinde bulunabilecekleri:”iken, 23/7/2010 tarihli ve 6009 sayılı Kanunun 15
 inci maddesiyle metne işlendiği şekilde değiştirilmiştir.
 
-[170]
+[171]
 
 Bu maddeye kanunla getirilen miktarlar aynen korunmuş olup, daha sonra
 30/12/2025 tarihli ve 33124 (5. Mükerrer) ) sayılı Resmî Gazete'de yayımlanan
 Hazine ve Maliye Bakanlığının (Gelir İdaresi Başkanlığı) 588 Sıra No.’lu
-Tebliği ile 1/1/2026 tarihinden geçerli olmak üzere tespit edilen miktarlar
-metne parantez içinde siyah punto ile işlenmiştir. Daha önce yapılan
-değişiklikler için bu Kanunun sonundaki "ÇEŞİTLİ MEVZUAT İLE YAPILAN
-DEĞİŞİKLİKLER CETVELİ" ne bakınız.
+Tebliği ile 1/1/2026 tarihinden geçerli olmak üzere tespit edilen miktarlar metne
+parantez içinde siyah punto ile işlenmiştir. Daha önce yapılan değişiklikler
+için bu Kanunun sonundaki "ÇEŞİTLİ MEVZUAT İLE YAPILAN DEĞİŞİKLİKLER
+CETVELİ" ne bakınız.
 
-[171]
+[172]
 
 2/7/2018 tarihli ve 700 sayılı KHK’nin 46 ncı maddesiyle, bu fıkrada yer alan
 “Bakanlar Kurulu” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 
-[172]
+[173]
 
 22/7/1998 tarih ve 4369 sayılı Kanununun 81 inci maddesiyle bu maddede yeralan
 "kusur" ibaresi “vergi ziyaı” şeklinde değiştirilmiştir.
 
-[173]
+[174]
 
 22/7/1998 tarih ve 4369 sayılı Kanununun 81 inci maddesiyle bu maddede yeralan
 "götürü usulden (Zirai kazançlarda götürü gider usulü dahil) gerçek usule
@@ -15938,14 +15958,14 @@ geçecek olan mükelleflerin" ibaresi “veya basit usulden gerçek usule
 geçecek olan mükellefler ile öteden beri faaliyete devam eden serbest meslek
 erbabınının” şeklinde değiştirilmiştir.
 
-[174]
+[175]
 
 Bu kısımda yer alan “Şu kadar ki, bu Kanunun yürürlüğe girmesinden önce
 kesinleşmiş mahkumiyet kararları hakkında bu Kanun hükümleri uygulanmaz”
 şeklindeki son tümce, Anayasa Mahkemesinin 6/7/2000 tarih ve E.: 2000/21, K.:
 2000/16 sayılı kararı ile iptal edildiği için metinden çıkarılmıştır.
 
-[175]
+[176]
 
 a) 21/3/2018 tarihli ve 7103 sayılı Kanunun 93 üncü maddesi uyarınca, bu madde
 yayım tarihi olan 27/3/2018’i izleyen ikinci ay başı olan 1/5/2018 tarihinde
@@ -15958,25 +15978,25 @@ ve süreleri faydalı ömür sürelerinin yarısı dikkate alınarak hesaplanabi
 ve 3065 sayılı Kanunun Geçici 39 uncu maddesine göre katma değer vergisi
 istisnası kapsamında teslim edilecek yeni makine ve teçhizat için
 5/5/2018 tarihli ve 30412 sayılı Resmî Gazete’de yayımlanan,
-30/4/2018 tarihli ve 2018/11674 sayılı Bakanlar Kurulu Kararı eki Kararın 4
-üncü maddesi ile Karara ekli listeye bakınız.
+30/4/2018 tarihli ve 2018/11674 sayılı Bakanlar Kurulu Kararı eki Kararın 4 üncü
+maddesi ile Karara ekli listeye bakınız.
 
-[176]
+[177]
 
 2/7/2018 tarihli ve 700 sayılı KHK’nin 46 ncı maddesiyle, bu maddede yer alan
 “Bakanlar Kurulu” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 
-[177]
+[178]
 
 27/12/2023 tarihli ve 7491 sayılı Kanunun 16 ncı maddesiyle, bu fıkrada yer alan
 “31/12/2023” ibaresi “31/12/2024” şeklinde değiştirilmiştir.
 
-[178]
+[179]
 
 Anayasa Mahkemesinin 30/11/2023 tarihli ve E.: 2023/105; K.: 2023/208 sayılı
 Kararı ile bu fıkrada yer alan “…2021…” ibaresi iptal edilmiştir.
 
-[179]
+[180]
 
 24/10/2024 tarihli ve 7529 sayılı Kanunun 12 nci
 maddesi ile bu
@@ -15987,37 +16007,37 @@ reasürans şirketleri ve emeklilik şirketleri” ibaresi “, sigorta ve reas�
 Hükmünde Kararname kapsamındaki iktisadi devlet teşekkülleri ile kamu iktisadi
 kuruluşları” şeklinde değiştirilmiştir.
 
-[180]
+[181]
 
 Anayasa Mahkemesinin 28/9/2022 tarihli ve E: 2022/59, K: 2022/111 sayılı Kararı
 ile bu cümle; birinci fıkranın birinci cümlesinde yer alan “…infaz…” ibaresi
 yönünden ve ikinci fıkrada yer alan “…kovuşturma…” ibaresi yönünden iptal
 edilmiştir.
 
-[181]
+[182]
 
 28/7/2024 tarihli ve 7524 sayılı Kanunun 10 uncu maddesi ile Kanuna bağlı
 “Usulsüzlük Cezalarına Ait Cetvel” başlığı “1 Sayılı Usulsüzlük Cezalarına Ait
 Cetvel” şeklinde, mevcut Usulsüzlük Cezalarına Ait Cetveldeki miktarlar cetvele
 işlendiği şekilde değiştirilmiştir.
 
-[182]
-
-Bu maddeye kanunla getirilen miktarlar aynen korunmuş olup, daha sonra
-30/12/2025 tarihli ve 33124 (5. Mükerrer) sayılı Resmî Gazete'de yayımlanan
-Hazine ve Maliye Bakanlığının (Gelir İdaresi Başkanlığı) 588 Sıra No.’lu
-Tebliği ile 1/1/2026 tarihinden geçerli olmak üzere tespit edilen miktarlar
-metne parantez içinde siyah punto ile işlenmiştir. Daha önce yapılan
-değişiklikler için bu Kanunun sonundaki "ÇEŞİTLİ MEVZUAT İLE YAPILAN
-DEĞİŞİKLİKLER CETVELİ" ne bakınız.
-
 [183]
+
+Bu maddeye kanunla getirilen miktarlar aynen korunmuş olup, daha sonra 30/12/2025
+tarihli ve 33124 (5. Mükerrer) sayılı Resmî Gazete'de yayımlanan Hazine ve
+Maliye Bakanlığının (Gelir İdaresi Başkanlığı) 588 Sıra No.’lu Tebliği ile
+1/1/2026 tarihinden geçerli olmak üzere tespit edilen miktarlar metne parantez
+içinde siyah punto ile işlenmiştir. Daha önce yapılan değişiklikler için bu
+Kanunun sonundaki "ÇEŞİTLİ MEVZUAT İLE YAPILAN DEĞİŞİKLİKLER CETVELİ"
+ne bakınız.
+
+[184]
 
 Bu satırda yer alan "Götürü usulde gelir vergisine tabi olanlar"
 ibaresi, 22/7/1998 tarih ve 4369 sayılı Kanununun 81 inci maddesiyle metne
 işlendiği şekilde değiştirilmiştir.
 
-[184]
+[185]
 
 Bu maddeye kanunla getirilen miktarlar aynen korunmuş olup, daha sonra
 30/12/2025 tarihli ve 33124 (5. Mükerrer) sayılı Resmî Gazete'de yayımlanan
@@ -16027,13 +16047,13 @@ metne parantez içinde siyah punto ile işlenmiştir. Daha önce yapılan
 değişiklikler için bu Kanunun sonundaki "ÇEŞİTLİ MEVZUAT İLE YAPILAN
 DEĞİŞİKLİKLER CETVELİ" ne bakınız.
 
-[185]
+[186]
 
 Bu fıkradaki "31.12.1993" tarihi 26/12/1993 tarih ve 3946 sayılı
 Kanunun 36 ncı maddesi ile 31.12.1998 olarak daha sonra; 22/7/1998 tarih ve
 4369 sayılı Kanunun 81/K maddesi ile de 31/12/2003 olarak değiştirilmiştir.
 
-[186]
+[187]
 
 Bu maddede yer alan” Dileyen mükellefler, 2004 yılının (kendilerine özel hesap
 dönemi tayin edilenlerde 2004 yılında biten hesap döneminden sonra başlayan)
@@ -16047,7 +16067,7 @@ tayin edilenlerde 2004 yılında biten hesap döneminden sonra başlayan hesap
 dönemine ilişkin) geçici vergi dönemlerinde beyan edecekleri geçici vergi
 matrahının tespitinde;”olarak değiştirilmiştir.
 
-[187]
+[188]
 
 3239 sayılı Kanunun 144 uncu maddesi uyarınca söz konusu Kanunun; 213 sayılı
 Kanunun değiştirilmesine ilişkin olan birinci bölümünün araziye ait, asgari
@@ -16059,7 +16079,7 @@ tarihinde, Bakanlar Kuruluna ve Maliye ve Gümrük Bakanlığına yetki veren
 hükümleri 1/1/1986 tarihinden geçerli olmak üzere 11/12/1985 tarihinde
 yürürlüğe girecektir.
 
-[188]
+[189]
 
 Anayasa Mahkemesinin 26/1/2012 tarihli ve E.: 2011/74, K.: 2012/15 sayılı
 Kararı ile; 23/7/2010 tarihli ve 6009 sayılı Kanunun 62 nci maddesinin (d)

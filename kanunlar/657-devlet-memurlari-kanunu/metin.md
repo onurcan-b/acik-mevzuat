@@ -7621,26 +7621,28 @@ Bu
 ödenek damga vergisi hariç diğer vergi ve kesintilere tabi tutulmaz.
 
 Ek Madde 33 – (Ek: 23/2/1995 – KHK-547/10 md.; Değişik:
-21/1/2010 - 5947/10 md.)
+21/1/2010-5947/10 md.)
 
 Yataklı tedavi kurumları, seyyar hastaneler, ağız ve diş
 sağlığı merkezleri, aile sağlığı merkezleri, toplum sağlığı merkezleri ve 112
 acil sağlık hizmetlerinde haftalık çalışma süresi dışında normal,
 acil veya branş nöbeti tutarak, bu nöbet karşılığında kurumunca izin
 kullanmasına müsaade edilmeyen memurlar ile sözleşmeli personele, izin
-suretiyle karşılanamayan her bir nöbet saati için (nöbet süresi kesintisiz 6
-saatten az olmamak üzere), aşağıda gösterilen gösterge rakamlarının aylık katsayısı
-ile çarpılması sonucu hesaplanacak tutarda nöbet ücreti ödenir.
-(Ek cümle:
-2/1/2014 - 6514/10 md.)
-Bu ücret yoğun bakım, acil servis ve 112 acil
-sağlık hizmetlerinde tutulan söz konusu nöbetler için yüzde elli oranında
-artırımlı ödenir.
-(İptal üçüncü cümle: Anayasa Mahkemesinin 26/11/2025 tarihli
-ve E.: 2025/89; K.: 2025/243 sayılı Kararı ile)
-Bu ücret damga vergisi
-hariç herhangi bir vergi ve kesintiye tabi tutulmaz.
+suretiyle karşılanamayan her bir nöbet saati için (…)
 [300]
+,
+aşağıda gösterilen gösterge rakamlarının aylık katsayısı ile çarpılması sonucu
+hesaplanacak tutarda nöbet ücreti ödenir.
+(Ek cümle: 2/1/2014-6514/10 md.)
+Bu
+ücret yoğun bakım, acil servis ve 112 acil sağlık hizmetlerinde tutulan söz
+konusu nöbetler için yüzde elli oranında artırımlı ödenir.
+(İptal üçüncü cümle:
+Anayasa Mahkemesinin 26/11/2025 tarihli ve E.: 2025/89; K.: 2025/243 sayılı
+Kararı ile)
+Bu ücret damga vergisi hariç herhangi bir vergi ve kesintiye
+tabi tutulmaz.
+[301]
 
 (Değişik tablo: 27/3/2015-6639/10 md.)
 
@@ -7677,7 +7679,7 @@ Bu madde hükmü, üniversitelerin yataklı tedavi kurumlarında
 maddesinin (e) bendi kapsamında bulunanlar ile yataklı tedavi kurumlarında
 çalışan ve 11/4/1928 tarihli ve 1219 sayılı Kanunun ek 14 üncü maddesinin
 dördüncü fıkrası kapsamında bulunanlar hakkında da uygulanır.
-[301]
+[302]
 
 İcap nöbeti tutan ve bu nöbet karşılığında kurumunca izin kullanmasına
 müsaade edilmeyen memurlar ile sözleşmeli personele, izin suretiyle
@@ -7708,7 +7710,7 @@ bulundukları sürenin iki katı kadar mecburi hizmetle yükümlüdürler. Bu ş
 yurt dışına gönderilecek personelden, örneği Maliye Bakanlığı tarafından
 hazırlanmış "Yüklenme Senedi ile Muteber İmzalı Müteselsil Kefalet
 Senedi" alınır.
-[302]
+[303]
 
 Anılan
 personelin mecburi hizmet yükümlülüğünü yerine getirmeden veya tamamlamadan
@@ -7765,11 +7767,11 @@ Yurtdışında
 okutulanlar ile Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı, Sahil
 Güvenlik Komutanlığı ve Emniyet Genel Müdürlüğü tarafından okutulanlar hakkında
 bu madde hükmü uygulanmaz.
-[303]
+[304]
 
 Bakanlıklararası
 Ortak Kültür Komisyonu tarafından yurt dışında görevlendirme
-[304]
+[305]
 
 Ek
 Madde 36 – (Ek : 4/7/2001 – KHK-631/8 md.)
@@ -7787,7 +7789,7 @@ aylığının %60’ını geçmemek üzere hiçbir vergiye tâbi tutulmaksızın
 Cumhurbaşkanı tarafından tespit edilecek miktarda ödeme yapılır. Bu şekilde
 yurt dışında görevlendirilen personele ayni veya nakdi olarak yapılan diğer
 ödemeler bu ödemeden mahsup edilir.
-[305]
+[306]
 
 Kapsama
 dahil personel, yurt dışı görevleri karşılığında diğer kurumlar tarafından
@@ -7799,7 +7801,7 @@ madde uyarınca yurt dışında görevlendirilecek personelin unvanı, sayısı,
 nitelikleri, seçim esas ve usulleri, görev yerleri ve süreleri, izinleri, yurt
 dışındaki görevlerinin sona erdirilmesi ile bu maddenin uygulanmasına ilişkin
 diğer esas ve usuller, Cumhurbaşkanınca belirlenir.
-[306]
+[307]
 
 Ek
 Madde 37 – (Ek : 4/7/2001 – KHK-631/8 md.)
@@ -7829,7 +7831,7 @@ Bu şekilde gönderileceklerin sayıları, kurum ve kuruluş
 bütçelerine bu amaçla konulan ödenek tutarını aşmayacak şekilde tespit edilir.
 
 Ek Madde 39- (Ek: 1/7/2005 - 5378/21 md.)
-[307]
+[308]
 
 Devlet memurlarının, hayatını başkasının yardım veya bakımı
 olmadan devam ettiremeyecek derecede engelli olduğu sağlık kurulu raporu ile
@@ -7876,7 +7878,7 @@ edilebilir.
 
 Uzman yardımcılığına atanabilmek için; 48 inci maddede
 sayılan şartlara ek olarak, yapılacak yarışma sınavında başarılı olma ve (…)
-[308]
+[309]
 
 en az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat,
 işletme, iktisadi ve idari bilimler fakültelerinden veya bu bakanlıklar ve
@@ -7958,7 +7960,7 @@ ve kurumlarında durumlarına uygun memur unvanlı kadrolara atanırlar.
 Uzman ve uzman yardımcılarının mesleğe alınmaları,
 yetiştirilmeleri, yarışma sınavı, tez hazırlama ve yeterlik sınavı ile uzman ve
 uzman yardımcılarıyla ilgili diğer hususlar, (…)
-[309]
+[310]
 
 kurumlarınca hazırlanacak yönetmelikle düzenlenir.
 
@@ -7970,9 +7972,9 @@ Teşkilatı yasama uzman ve yasama uzman yardımcıları ile 5018 sayılı Kamu 
 Yönetimi ve Kontrol Kanununun eki (III) sayılı Cetvelde yer alan düzenleyici ve
 denetleyici kurumlar ile Tasarruf Mevduatı Sigorta Fonunun uzman ve uzman yardımcıları
 hakkında da uygulanır.
-[310]
 [311]
 [312]
+[313]
 
 (Değişik fıkra:8/5/2025-7547/2 md.)
 Bu madde
@@ -8053,7 +8055,7 @@ Yarım zamanlı çalışma hakkının
 kullanımına ilişkin usul ve esaslar ile bu haktan yararlanamayacak memurları;
 hizmet sınıfı, kadro unvanı, kurum veya teşkilat bazında birlikte veya ayrı
 ayrı belirlemeye Cumhurbaşkanı yetkilidir.
-[313]
+[314]
 
 Taşra teşkilatında uzman istihdamı
 
@@ -8260,7 +8262,7 @@ Madde 31 – (16/6/1988 – KHK-331/8 md. ile gelen geçici madde hükmü olup m
 numarası teselsül ettirilmiştir.; Mülga: 13/2/2011 - 6111/117 md.)
 
 Geçici Madde 32
-[314]
+[315]
 
 –
 (Ek:12/5/1989 – KHK-368/3 md.; Mülga: 13/2/2011-6111/117
@@ -8522,7 +8524,7 @@ derece ve unvan değişikliği yapmak suretiyle anılan bakanlıklar ve kurumlar
 tahsis etmeye, Cumhurbaşkanı yetkilidir. Bu fıkraya göre tahsis edilen
 kadrolar, 190 sayılı Kanun Hükmünde Kararnameye ekli Cetvellerin anılan bakanlıklar
 ile kurumlara ait ilgili bölümüne eklenmiş sayılır.
-[315]
+[316]
 
 190 sayılı Kanun Hükmünde Kararnamenin eki Cetvellerde yer
 alan kurumların
@@ -8550,7 +8552,7 @@ ilgili uzmanlık kadrolarına atanmaları, bu maddenin yürürlüğe girdiği ta
 Ancak, söz konusu mevzuatta yabancı dil yeterliğine
 ilişkin şartların ek 41 inci maddede öngörülenlerden daha ağır olması hâlinde,
 yabancı dil yeterliğine ilişkin ek 41 inci madde hükümleri uygulanır.
-[316]
+[317]
 
 Geçici Madde 40- (Ek: 21/2/2013 - 6428/19 md.)
 
@@ -8614,7 +8616,7 @@ sayılı Türkiye Adalet Akademisi Kanununun 24 üncü maddesi,
 11) 6/11/2003 tarihli ve 5000
 sayılı Türk Patent ve Marka Kurumu Kuruluş ve Görevleri Hakkında Kanunun 26 ncı
 maddesi,
-[317]
+[318]
 
 12) 5/5/2005 tarihli ve 5345 sayılı
 Gelir İdaresi Başkanlığının Teşkilat ve Görevleri Hakkında Kanunun 29 uncu
@@ -8883,7 +8885,7 @@ Geçici Madde 47
 Bu Kanuna ekli (I) sayılı Ek Gösterge Cetvelinin “I- Genel
 İdare Hizmetleri Sınıfı” bölümünün (g) ve (h) bentlerinde sayılan unvanlı
 kadrolara (…)
-[318]
+[319]
 
 ilgili mevzuat hükümleri uyarınca atanmış olanlar ile 30/5/2019 tarihli ve
 7176 sayılı Kanunun geçici 1 inci maddesi uyarınca ataması yapılacak olanlardan
@@ -9468,7 +9470,7 @@ kurumlarda 1, 2, 3 ve 4 üncü derecelerden alınabilecek kadrolar ve ek göster
 verilecek görevler genel ve katma bütçeli kuruluşlarda bu derecelere tahsis
 edilmiş kadroların sayısı ve görev nitelikleri gözönünde bulundurulmak
 suretiyle her yıl Cumhurbaşkanı tarafından tespit edilir.
-[319]
+[320]
 
 Bu
 kurumlarda yönetim kuruluna katılacak işçi üyeler ile kamu kesimi dışından
@@ -9721,7 +9723,7 @@ madde kapsamına giren personelin intibakları bir defa da ek geçici 2, 3 ve 4
 olan esas alınır.
 
 Devlet sanatçıları ve sanatkarlar:
-[320]
+[321]
 
 Ek
 Geçici Madde 16 –
@@ -9736,7 +9738,7 @@ merkez ve taşra birimlerine bağlı olarak çalışan orkestra, koro ve toplulu
 sanatçıları, sanatkarları ve sanatçı öğretmenleri ile Devlet sanatçıları söz
 konusu maddelerin mali hükümlerine bağlı kalınmaksızın sözleşmeli olarak
 çalıştırılabilirler.
-[321]
+[322]
 
 Sanatçı
 sıfatını kazananlardan yönetici kadrolara atananlar da, bu kadrolar karşılık
@@ -9748,7 +9750,7 @@ Yukarıdaki fıkralara göre sözleşmeli
 olarak çalıştırılacakların sözleşme esasları, bunlara ödenebilecek ücretin üst
 sınırları ve sağlanacak sosyal yardımlar ile diğer mali haklar;
 Cumhurbaşkanınca kararlaştırılır.
-[322]
+[323]
 
 (Değişik: 9/4/1990 – KHK-418/14 md.; İptal: Anayasa
 Mahkemesinin 5/2/1992 tarihli ve
@@ -10003,7 +10005,7 @@ md.; Mülga: 13/2/2011-6111/117 md.)
 
 Ek
 Geçici Madde 48 – (Ek: 23/12/1972 – KHK-2/4 md.)
-[323]
+[324]
 
 Özel
 kanununda değişiklik yapılıncaya kadar;
@@ -10017,7 +10019,7 @@ yetkilidir.
 b
 - MİT Mensuplarından Teşkilat'ta çalışmalarında hizmetin gereği olarak sakınca
 görülenler, (…)
-323
+324
 
 başka bir
 göreve, Cumhurbaşkanının onayı ile atanırlar.
@@ -10147,7 +10149,7 @@ f)
 (Ek : 25/6/1973 – 1757/224 md.)
 Toprak ve Tarım Reformu Kanununun 189,
 191, 192, 193, 195, 197, 199 ve 200 üncü maddeleri hükümleri saklıdır.
-[324]
+[325]
 
 Kanunun yürürlüğe girmesi:
 
@@ -10203,7 +10205,7 @@ Yönetimi Başkanı, Toplu Konut İdaresi Başkanı, Gelir İdaresi Başkanı, T
 ve Terbiye Kurulu Başkanı, Türk İşbirliği ve Koordinasyon Ajansı Başkanı,
 Sosyal Güvenlik Kurumu Başkanı, Türkiye İstatistik Kurumu Başkanı, Yurtdışı
 Türkler ve Akraba Topluluklar Başkanı, Kentsel Dönüşüm Başkanı
-[325]
+[326]
 
 1
 
@@ -10234,8 +10236,8 @@ Kurulu Başkanı, Türk Patent ve Marka Kurumu Başkanı, Türkiye Yazma Eserler
 Kurumu Başkanı, Milli Savunma Bakanlığı Akaryakıt İkmal ve NATO POL Tesisleri
 İşletme Başkanı, Sosyal Güvenlik Kurumu Rehberlik ve Teftiş Başkanı, Diyanet
 İşleri Başkanlığı Rehberlik ve Teftiş Başkanı, Türkiye Atom Enerjisi Kurumu
-Başkanı, Helal Akreditasyon Kurumu Genel Sekreteri325
-326
+Başkanı, Helal Akreditasyon Kurumu Genel Sekreteri326
+327
 
 1
 
@@ -10260,7 +10262,7 @@ Yüksek Kurulu Üyesi, GAP İdaresi Başkan Yardımcısı, Doğu Anadolu Projesi
 Bölge Kalkınma İdaresi Başkan Yardımcısı, Konya Ovası Projesi Bölge Kalkınma
 İdaresi Başkan Yardımcısı, Doğu Karadeniz Projesi Bölge Kalkınma İdaresi
 Başkan Yardımcısı, (…)
-[326]
+[327]
 
 Türk İşbirliği ve Koordinasyon Ajansı Başkan Yardımcısı, Vergi Dairesi
 Başkanı (Ankara, İstanbul, İzmir)
@@ -10454,7 +10456,7 @@ a) Kadroları bu sınıfa dahil olup, en az 4 yıl süreli
 yükseköğretim veren fakülte veya yüksekokullardan mezun olarak yürürlükteki
 hükümlere göre Yüksek Mühendis, Mühendis, Yüksek Mimar, Mimar, Peyzaj Mimarı
 ve İç Mimar ile şehir plancısı ve Bölge Plancısı unvanını almış olanlar
-[327]
+[328]
 
 1
 
@@ -11136,7 +11138,7 @@ Müessese Müdürü, İşletme Müdürü, Fabrika Müdürü, Kombina Müdürü,
 Üniversitelerarası Kurul Genel Sekreter Yardımcısı, Fakülte Sekreteri, Şirket
 Müdürü, Enstitü Müdürü, Tesis Müdürü, Kırıkkale Yardımcı Tesisler Müdürü,
 Çiftlik Müdürü, Kuruluş Müdürü, Banka Şubesi Müdürü,
-[328]
+[329]
 
 T.C. Ziraat Bankası, T. Emlak Bankası
 ve T. Halk Bankası Genel Müdürlüklerinde 1 inci derece kadrolu müdürlerden;
@@ -11271,7 +11273,7 @@ Tazminat Göstergeleri
 
 Başbakanlık
 Müsteşarı, Bakan Yardımcısı
-[329]
+[330]
 
 15.000
 
@@ -11285,10 +11287,10 @@ a) Diyanet İşleri Başkanı
 
 b)
 Müsteşar, Vali, Milli Güvenlik Kurulu Genel Sekreteri
-[330]
+[331]
 
 (…)
-[331]
+[332]
 
 10.000
 
@@ -11299,8 +11301,8 @@ Büyükelçiler
 Müdürler ile ek göstergeleri bu düzeyde veya daha yüksek tespit edilen kadrolara
 atanmış olanlar, Milli Savunma Bakanlığı Akaryakıt İkmal ve NATO POL
 Tesisleri İşletme Başkanı, Sosyal Güvenlik Kurumu Başkanı,
-[332]
 [333]
+[334]
 
 7.000
 
@@ -11309,7 +11311,7 @@ Tesisleri İşletme Başkanı, Sosyal Güvenlik Kurumu Başkanı,
 a)
 Başbakan Müşavirleri ile ek göstergeleri bu düzeyde veya daha yüksek tesbit
 edilen kadrolara atanmış olanlar
-[334]
+[335]
 
 b)
 1, 2, 3 ve 4.sıralarda yazılı kadro ve görevlerde fiilen altı ay çalıştıktan
@@ -11338,37 +11340,37 @@ c) Genel
 Müdür Yardımcıları, Gelir İdaresi Daire Başkanı, Vergi Dairesi Başkanı,
 Başbakanlık, Bakanlık ve Müsteşarlık Müstakil Daire Başkanları (Ana ve
 Yardımcı Hizmet Birimi), (…)
-[335]
+[336]
 ,
 Sosyal Güvenlik Kurumu Daire Başkanları, Sayıştay Başkanlığı Birim Başkanı,
 Sayıştay Başkanlığı Strateji Geliştirme Birim Başkanı, Polis Akademisi
 Başkanı, Vakıflar Meclis Üyesi, Maliye Başkanı, Milli Kütüphane Başkanı, Mali
 Suçları Araştırma Kurulu Başkan Yardımcısı, Vergi Denetim Kurulu Başkan
 Yardımcısı,
-[336]
+[337]
 Milli
 Savunma Bakanlığı Akaryakıt İkmal ve NATO POL Tesisleri İşletme Başkan
 Yardımcısı
-332
 333
-[337]
+334
+[338]
 
 d) Başbakanlık,
 Bakanlık, Müsteşarlık, Kurum Başkanlığı, Çalışma ve Sosyal Güvenlik Eğitim ve
 Araştırma Merkezi ve Müstakil Genel Müdürlüklerin Birinci Hukuk Müşavirleri
 (1 er kişi) ile Maliye Bakanlığı Başhukuk Müşavirliği ve Muhakemat Genel
 Müdürlüğü Hukuk Müşavirleri (6 kişi)
-333
+334
 
 e) 3
 ve 4 üncü sıra kapsamında bulunmayan Teftiş Kurulu Başkanları, Vakıflar Genel
 Müdürlüğü Rehberlik ve Teftiş Başkanı
-[338]
+[339]
 
 f) Ankara,
 İstanbul ve İzmir illerinin; İl İdare Kurulu Üyesi Bakanlık İl Müdürleri ile
 aynı illerin; İl Emniyet Müdürleri, İl Müftüleri ve Vali Yardımcıları
-[339]
+[340]
 
 3.000
 
@@ -11409,34 +11411,34 @@ Birinci
 dereceli kadroya atanmış olmak şartıyla; Başbakanlık, Bakanlık, Müsteşarlık,
 Kurum Başkanlığı ve Müstakil Genel Müdürlüklerin merkez teşkilatı Daire
 Başkanı, Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı Daire Başkanı,
-[340]
+[341]
 
 kadrolarına atananlar (Bütçe Dairesi Başkanı dahil), Millî Eğitim Bakanlığı
 Grup Başkanı,
-[341]
+[342]
 
 Gelir İdaresi Grup Başkanı, İş Sağlığı ve Güvenliği Araştırma ve Geliştirme
 Enstitüsü Başkanı,
-[342]
+[343]
 
 Milli Güvenlik Kurulu Genel Sekreterliği 1. Hukuk Müşaviri, Daire Başkanı ve
 Grup Başkanı,
-[343]
+[344]
 
 Milli Kütüphane Başkan Yardımcısı,
-[344]
+[345]
 
 Bölge Müdürleri (Kamu İktisadi Teşebbüsleri, Belediyeler ve bunlara bağlı
 kurum ve kuruluşlar hariç), (…)
-[345]
-
-Üniversite Genel Sekreterleri, Din İşleri Yüksek Kurulu Sekreteri
 [346]
 
-Diyanet İşleri Başkanlığı Dinî Yüksek İhtisas Merkezi Müdürü
+Üniversite Genel Sekreterleri, Din İşleri Yüksek Kurulu Sekreteri
 [347]
+
+Diyanet İşleri Başkanlığı Dinî Yüksek İhtisas Merkezi Müdürü
 [348]
-339
+[349]
+340
 
 2.000
 
@@ -11448,7 +11450,7 @@ bitirmiş, birinci dereceli kadroya atanmış ve Türkiye düzeyinde teftiş,
 denetim veya inceleme yetkisine sahip merkez denetim elemanlarından;
 Başbakanlık Müfettişleri, Başbakanlık Yüksek Denetleme Kurulu Denetçileri,
 Bakanlık Müfettişleri, Maliye Bakanlığı Vergi Müfettişleri,
-[349]
+[350]
 
 Sigorta Denetleme Uzmanları ve Sigorta Denetleme Aktüerleri, Hazine
 Müsteşarlığı Bankalar Yeminli Murakıpları, Sosyal Güvenlik Kurumu
@@ -11460,18 +11462,18 @@ Akaryakıt İkmal ve NATOPOL Tesisleri İşletme Başkanlığı Müfettişleri,
 İçişleri Bakanlığı Dernekler Denetçileri, Aile ve Sosyal Politikalar
 Denetçileri, Bakanlık Maarif Müfettişleri, Sağlık Denetçileri, Enerji ve
 Tabii Kaynaklar Denetçileri, Gençlik ve Spor Denetçileri,
-[350]
 [351]
 [352]
 [353]
 [354]
 [355]
-341
-340
 [356]
+342
+341
 [357]
 [358]
 [359]
+[360]
 
 2.000
 
@@ -11510,9 +11512,9 @@ sınırları içindeki ilçe belediye müfettişleri
 
 Birinci
 dereceli kadroya atanmış olmak şartıyla;
-[360]
+[361]
 
-339
+340
 
 a)
 Büyükşehir Belediyesi bulunan illerin İl İdare Kurulu Üyesi Bakanlık İl
@@ -11533,7 +11535,7 @@ a)
 5, 6 ve 7 nci sıralar ile 8 inci sıranın (a), (b) ve (c) bentlerinde yazılı
 kadro ve görevlerde fiilen altı ay çalıştıktan sonra bu Kanunun 43 üncü maddesinin
 ‘B’ bendinin üçüncü paragrafında belirtilen kadro ve görevlere atananlar
-[361]
+[362]
 
 2.000
 
@@ -11541,7 +11543,7 @@ b)
 8 inci sıranın (d) bendi ile 9 uncu sırada yazılı kadro ve görevlerde fiilen
 altı ay çalıştıktan sonra bu Kanunun 43 üncü maddesinin ‘B’ bendinin
 üçüncü paragrafında belirtilen kadro ve görevlere atananlar
-361
+362
 
 1.000
 
@@ -11676,7 +11678,7 @@ Geçici
 Madde –
 Halen sonuçlandırılmamış disiplin ve soruşturma
 işlemlerinde bu Kanun hükümleri uygulanır.
-[362]
+[363]
 
 3) 20/8/1981 tarihli ve 2509 sayılı
 Kanunun geçici maddesi:
@@ -11906,7 +11908,7 @@ Buna
 göre ödenecek özel hizmet tazminatı miktarı 657 sayılı Kanuna göre en yüksek
 Devlet memuru aylığının (ek gösterge dahil) % 20’sini geçmemek üzere
 Cumhurbaşkanlığı Genel Sekreterince tespit olunur.
-[363]
+[364]
 
 2443
 sayılı Kanunun 8 inci maddesine göre Devlet Denetleme Kurulu üyelerine
@@ -12242,7 +12244,7 @@ Geçici
 Madde –
 Gerekli düzenleme yapılıncaya kadar yukarıdaki 2 nci
 maddedeki oran % 25 olarak uygulanır.
-[364]
+[365]
 
 8) 18/5/1987 tarihli ve 281 sayılı
 Kanun Hükmünde Kararnamenin geçici maddesi:
@@ -12456,8 +12458,8 @@ YÜRÜRLÜKTEN KALDIRDIĞI KANUN VE HÜKÜMLERİ GÖSTERİR LİSTE
 Yürürlükten
 Kaldırılan
 
-Kanun
-veya Kanun Hükümleri
+Kanun veya Kanun
+Hükümleri
 
 Yürürlükten Kaldıran Mevzuatın
 
@@ -12467,8 +12469,8 @@ Sayısı
 
 Maddesi
 
-657 Sayılı Kanunun 191 inci
-ve 192 nci maddeleri;
+657 Sayılı Kanunun 191
+inci ve 192 nci maddeleri;
 
 31/7/1970
 
@@ -12476,8 +12478,8 @@ ve 192 nci maddeleri;
 
 68
 
-657 Sayılı Kanunun geçici 14,
-15, 17, 18 ve 19 uncu maddeleri;
+657 Sayılı Kanunun
+geçici 14, 15, 17, 18 ve 19 uncu maddeleri;
 
 31/7/1970
 
@@ -12485,8 +12487,8 @@ ve 192 nci maddeleri;
 
 85
 
-657 Sayılı Kanunun geçici
-21 inci maddesi;
+657 Sayılı Kanunun
+geçici 21 inci maddesi;
 
 31/7/1970
 
@@ -12494,9 +12496,9 @@ ve 192 nci maddeleri;
 
 87
 
-657 Sayılı Kanunun 22, 49,
-75, 152, 153, 168, 173, 234 ve 238 inci maddeleri ile geçici 3, 4, 7,16, 22
-ve 24 üncü maddeleri ve bu Kanuna 1327 sayılı Kanunun 74 üncü maddesi ile
+657 Sayılı Kanunun 22,
+49, 75, 152, 153, 168, 173, 234 ve 238 inci maddeleri ile geçici 3, 4, 7,16,
+22 ve 24 üncü maddeleri ve bu Kanuna 1327 sayılı Kanunun 74 üncü maddesi ile
 getirilen ek 4 üncü maddesi;
 
 23/12/1972
@@ -12522,9 +12524,9 @@ KHK-12
 
 2
 
-657 sayılı Kanunun değişik
-32, 228, 229, 230 uncu maddeleri ile 7 sayılı Kanun Hükmünde Kararnamenin
-geçici maddesi;
+657 sayılı Kanunun
+değişik 32, 228, 229, 230 uncu maddeleri ile 7 sayılı Kanun Hükmünde
+Kararnamenin geçici maddesi;
 
 30/5/1974
 
@@ -12538,9 +12540,10 @@ KHK-12
 
 7
 
-657 sayılı Devlet Memurları
-Kanununun; 4 üncü maddesinin (B) bendinin üçüncü fıkrasındaki “bu Kanunun 196
-ncı maddesi uyarınca tespit edilen mahrumiyet yerlerinde” ibaresi;
+657 sayılı Devlet
+Memurları Kanununun; 4 üncü maddesinin (B) bendinin üçüncü fıkrasındaki “bu
+Kanunun 196 ncı maddesi uyarınca tespit edilen mahrumiyet yerlerinde”
+ibaresi;
 
 2/2/1982
 
@@ -12548,8 +12551,9 @@ ncı maddesi uyarınca tespit edilen mahrumiyet yerlerinde” ibaresi;
 
 19
 
-154 üncü maddesinin üçüncü
-fıkrasında yer alan “Emekli Kanunu hükümleri dışında” ibaresi;
+154 üncü maddesinin
+üçüncü fıkrasında yer alan “Emekli Kanunu hükümleri dışında”
+ibaresi;
 
 12/2/1982
 
@@ -12575,9 +12579,9 @@ Personel Kanununun değişik 16 ncımaddesinin ikinci fıkrası;
 
 19
 
-5434 sayılı T.C. Emekli
-Sandığı Kanununa 24/12/1980 tarih ve 2363 sayılı Kanun ile eklenen Ek 3 üncü
-maddenin yedinci fıkrasının (a) ve (b) bendleri;
+5434 sayılı T.C.
+Emekli Sandığı Kanununa 24/12/1980 tarih ve 2363 sayılı Kanun ile eklenen Ek
+3 üncü maddenin yedinci fıkrasının (a) ve (b) bendleri;
 
 12/2/1982
 
@@ -12585,8 +12589,8 @@ maddenin yedinci fıkrasının (a) ve (b) bendleri;
 
 19
 
-31/12/1980 tarih ve 2368
-sayılı Kanunun 5 inci maddesi
+31/12/1980 tarih ve
+2368 sayılı Kanunun 5 inci maddesi
 
 12/2/1982
 
@@ -12594,8 +12598,8 @@ sayılı Kanunun 5 inci maddesi
 
 19
 
-13/6/1968 tarih ve 1046
-sayılı Kadro Dolayısıyla Açıkta Kalanların Açıkta geçirdikleri Sürelerin
+13/6/1968 tarih ve
+1046 sayılı Kadro Dolayısıyla Açıkta Kalanların Açıkta geçirdikleri Sürelerin
 Kıdem ve Emekliliklerine sayılmasına Dair Kanunun tümü; 657 sayılı Devlet
 Memurları Kanununun 93 üncü maddesinin ikinci fıkrası ve diğer Kanunların bu
 Kanuna aykırı hükümleri
@@ -12606,8 +12610,8 @@ Kanuna aykırı hükümleri
 
 41
 
-657 sayılı Devlet Memurları
-Kanununun Ek Geçici 7 inci maddesinin son fıkrası
+657 sayılı Devlet
+Memurları Kanununun Ek Geçici 7 inci maddesinin son fıkrası
 
 26/6/1984
 
@@ -12615,8 +12619,9 @@ KHK-241
 
 40
 
-926 sayılı Türk Silahlı
-Kuvvetleri Personel Kanununun Ek 18 inci maddesinin birinci ve ikinci fıkrası
+926 sayılı Türk
+Silahlı Kuvvetleri Personel Kanununun Ek 18 inci maddesinin birinci ve ikinci
+fıkrası
 
 26/6/1984
 
@@ -12634,8 +12639,8 @@ KHK-241
 
 40
 
-5/11/1980 tarih ve 2333
-sayılı Kanun (1/1/1933 tarihinde)
+5/11/1980 tarih ve
+2333 sayılı Kanun (1/1/1933 tarihinde)
 
 18/12/1986
 
@@ -12643,8 +12648,8 @@ KHK-266
 
 2
 
-657 sayılı Kanunun değişik
-92 inci maddesinin 2 nci fıkrası ile 116 ncı maddesi
+657 sayılı Kanunun
+değişik 92 inci maddesinin 2 nci fıkrası ile 116 ncı maddesi
 
 29/11/1984
 
@@ -12652,8 +12657,8 @@ KHK-243
 
 56
 
-6245 sayılı Kanunun değişik
-34 üncü maddesinin ikinci fıkrası
+6245 sayılı Kanunun
+değişik 34 üncü maddesinin ikinci fıkrası
 
 23/1/1987
 
@@ -12670,17 +12675,16 @@ KHK-306
 
 18
 
-a)
-10/10/1984 tarih ve 3056 sayılı Kanunun (değişik) 21 inci maddesinin ikinci
+a) 10/10/1984
+tarih ve 3056 sayılı Kanunun (değişik) 21 inci maddesinin ikinci fıkrası,
+
+b) 27/10/1989
+tarih ve 388 sayılı Kanun Hükmünde Kararnamenin 6 ncı maddesinin birinci
 fıkrası,
 
-b)
-27/10/1989 tarih ve 388 sayılı Kanun Hükmünde Kararnamenin 6 ncı maddesinin
-birinci fıkrası,
-
-c)
-2377 sayılı Öğretmenlere Eğitim ve Öğretim Hizmeti Tazminatı Ödenmesi
-Hakkında Kanun ile ek ve değişiklikleri,
+c) 2377 sayılı
+Öğretmenlere Eğitim ve Öğretim Hizmeti Tazminatı Ödenmesi Hakkında Kanun ile
+ek ve değişiklikleri,
 
 d)
 (Değişik:
@@ -12688,16 +12692,14 @@ d)
 657 sayılı Devlet Memurları Kanununun Ek 23 üncü
 maddesi ile Ek 28 inci maddesinin birinci ve ikinci fıkraları,
 
-e)
-926 sayılı Türk Silahlı Kuvvetleri Personel Kanununun Ek 9 uncu maddesi,
+e) 926 sayılı
+Türk Silahlı Kuvvetleri Personel Kanununun Ek 9 uncu maddesi,
 
-f)
-2424 sayılı Mülki İdare Amirliği Hizmetleri Tazminat Kanunu ile ek ve
-değişiklikleri,
+f) 2424 sayılı
+Mülki İdare Amirliği Hizmetleri Tazminat Kanunu ile ek ve değişiklikleri,
 
-g)
-6/12/1989 gün ve 396 sayılı Kanun Hükmünde Kararnamenin 8 inci maddesinin 3
-üncü fıkrası,
+g) 6/12/1989 gün
+ve 396 sayılı Kanun Hükmünde Kararnamenin 8 inci maddesinin 3 üncü fıkrası,
 
 9/4/1990
 
@@ -12705,8 +12707,8 @@ KHK/418
 
 45
 
-a)
-Fazla mesai ücreti ödenmesine ilişkin;
+a) Fazla
+mesai ücreti ödenmesine ilişkin;
 
 1)
 17/8/1983 tarihli ve 2879 sayılı Kanunun 22/9/1988 tarihli 343 sayılı Kanun
@@ -12771,9 +12773,9 @@ görevli yazı işleri müdürü, zabıt katibi, mübaşir, icra müdürü, icra
 yardımcısı ile diğer personeline (ceza infaz kurumları personeli hariç) ayda
 bir eşit miktarda ödenir.” cümleleri ile 7 ve 8 inci fıkraları,
 
-e)
-Diğer kanun ve kanun hükmünde kararnamelerin bu Kanun Hükmünde Kararnameye
-aykırı hükümleri,
+e) Diğer
+kanun ve kanun hükmünde kararnamelerin bu Kanun Hükmünde Kararnameye aykırı
+hükümleri,
 
 f)
 9/4/1990 tarihli ve 418 sayılı Kanun Hükmünde Kararnamenin 37 nci maddesinin
@@ -12793,8 +12795,8 @@ a)
 birinci fıkrasında geçen “Başbakanlık merkez ve bağlı kuruluşlarının
 müsteşarları ve yardımcıları (MİT hariç) …” ibaresi,
 
-b)
-433 sayılı Kanun Hükmünde Kararnamenin 1 inci maddesi ile 657 sayılı Devlet
+b) 433
+sayılı Kanun Hükmünde Kararnamenin 1 inci maddesi ile 657 sayılı Devlet
 Memurları Kanununun 4 üncü maddesinin (B) bendinin sonuna eklenen fıkra,
 
 c)
@@ -12808,8 +12810,9 @@ KHK/475
 
 11
 
-657 sayılı Kanunun ek 26
-ncı maddesinin (b) fıkrasında yer alan (Valiler için İl Valiliğinde) ibaresi,
+657 sayılı Kanunun ek
+26 ncı maddesinin (b) fıkrasında yer alan (Valiler için İl Valiliğinde)
+ibaresi,
 
 1/7/1992
 
@@ -12817,8 +12820,8 @@ ncı maddesinin (b) fıkrasında yer alan (Valiler için İl Valiliğinde) ibare
 
 1
 
-657 sayılı Kanunun 195,
-196, 197, 198 ve Ek 28 nci maddeleri
+657 sayılı Kanunun
+195, 196, 197, 198 ve Ek 28 nci maddeleri
 
 2/12/1993
 
@@ -12826,9 +12829,9 @@ ncı maddesinin (b) fıkrasında yer alan (Valiler için İl Valiliğinde) ibare
 
 2
 
-657 sayılı Kanunun 36 ncı
-maddesinin VIII Yardımcı Hizmetler Sınıfı bendine 527 sayılı KHK ile eklenen
-fıkra;
+657 sayılı Kanunun 36
+ncı maddesinin VIII Yardımcı Hizmetler Sınıfı bendine 527 sayılı KHK ile
+eklenen fıkra;
 
 28/2/1995
 
@@ -12836,15 +12839,15 @@ fıkra;
 
 3
 
-657 SAYILI KANUNA EK VE DEĞİŞİKLİK GETİREN
-MEVZUATIN VEYA ANAYASA MAHKEMESİ TARAFINDAN VERİLEN İPTAL KARARLARININ YÜRÜRLÜĞE
-GİRİŞ TARİHLERİNİ GÖSTERİR LİSTE
+657 SAYILI KANUNA EK VE DEĞİŞİKLİK GETİREN MEVZUATIN
+VEYA ANAYASA MAHKEMESİ TARAFINDAN VERİLEN İPTAL KARARLARININ YÜRÜRLÜĞE GİRİŞ
+TARİHLERİNİ GÖSTERİR LİSTE
 
 DeğiştirenKanunun /KHK’nin veya İptal Kararının
 Numarası
 
-657 sayılı Kanunun Değişen, Yürürlükten Kaldırılan
-veya İptal Edilen Maddeleri
+657 sayılı Kanunun Değişen, Yürürlükten Kaldırılan veya
+İptal Edilen Maddeleri
 
 Yürürlüğe Giriş Tarihi
 
@@ -12858,8 +12861,8 @@ Yürürlüğe Giriş Tarihi
 
 1127
 
-(657 sayılı Kanunun 237 nci maddesi ile 238 inci
-maddesinin 4 üncü fıkrasının uygulanmasına dair Kanun)
+(657 sayılı Kanunun 237 nci maddesi ile 238 inci maddesinin
+4 üncü fıkrasının uygulanmasına dair Kanun)
 
 28/2/1969
 
@@ -12871,26 +12874,26 @@ Ek Madde 1, Geçici Madde 25
 
 1327
 
-1, 3, 4, 28, 32, 33, 34, 35, 36, 37, 40, 41, 42, 43,
-44, 48, 49, 50, 53, 54, 55, 56, 57, 58, 60, 61, 65, 68, 70, 71, 72, 73, 74,
-77, 79, 83, 84, 85, 86, 88, 89, 91, 92, 93, 94, 99, 102, 108, 125, 146, 147,
-148, 149, 150, 151, 154, 155, 156, 158, 159, 161, 162, 163, 173, 175, 176,
-178, 190, 191, 192, 193, 196, Ek Madde, 214, 232, 235, 237, Ek Madde 1, Ek
-Madde 2, Ek Madde 3, Ek Madde 4, Geçici Madde 1, Geçici Madde 2, Geçici Madde
-4, Geçici Madde 5, Geçici Madde 6, Geçici Madde 7, Geçici Madde 8, Geçici
-Madde 9, Geçici Madde 10, Geçici Madde 11, Geçici Madde 12, Geçici Madde 13,
-Geçici Madde 14, Geçici Madde 15, Geçici Madde 17, Geçici Madde 18, Geçici
-Madde 19, Geçici Madde 20, Geçici Madde 21, Geçici Madde 22, Geçici Madde 23,
-Ek Geçici Madde 1, Ek Geçici Madde 2, Ek Geçici Madde 3, Ek Geçici Madde 4,
-Ek Geçici Madde 5, Ek Geçici Madde 6, Ek Geçici Madde 7, Ek Geçici Madde 8,
-Ek Geçici Madde 9, Ek Geçici Madde 10, Ek Geçici Madde 11, Ek Geçici Madde
-12, Ek Geçici Madde 13, Ek Geçici Madde 14, Ek Geçici Madde 15, Ek Geçici
-Madde 16, Ek Geçici Madde 17, Ek Geçici Madde 18, Ek Geçici Madde 19, Ek
-Geçici Madde 20, Ek Geçici Madde 21, Ek Geçici Madde 22, Ek Geçici Madde 23,
-Ek Geçici Madde 24, Ek Geçici Madde 25, Ek Geçici Madde 26, Ek Geçici Madde 27,
-Ek Geçici Madde 28, Ek Geçici Madde 29, Ek Geçici Madde 30, Ek Geçici Madde
-31, Ek Geçici Madde 32, Ek Geçici Madde 33, Ek Geçici Madde 34, Ek Geçici
-Madde 35, Ek Geçici Madde 36, Ek Geçici Madde 37
+1, 3, 4, 28, 32, 33, 34, 35, 36, 37, 40, 41, 42, 43, 44,
+48, 49, 50, 53, 54, 55, 56, 57, 58, 60, 61, 65, 68, 70, 71, 72, 73, 74, 77,
+79, 83, 84, 85, 86, 88, 89, 91, 92, 93, 94, 99, 102, 108, 125, 146, 147, 148,
+149, 150, 151, 154, 155, 156, 158, 159, 161, 162, 163, 173, 175, 176, 178,
+190, 191, 192, 193, 196, Ek Madde, 214, 232, 235, 237, Ek Madde 1, Ek Madde
+2, Ek Madde 3, Ek Madde 4, Geçici Madde 1, Geçici Madde 2, Geçici Madde 4,
+Geçici Madde 5, Geçici Madde 6, Geçici Madde 7, Geçici Madde 8, Geçici Madde
+9, Geçici Madde 10, Geçici Madde 11, Geçici Madde 12, Geçici Madde 13, Geçici
+Madde 14, Geçici Madde 15, Geçici Madde 17, Geçici Madde 18, Geçici Madde 19,
+Geçici Madde 20, Geçici Madde 21, Geçici Madde 22, Geçici Madde 23, Ek Geçici
+Madde 1, Ek Geçici Madde 2, Ek Geçici Madde 3, Ek Geçici Madde 4, Ek Geçici
+Madde 5, Ek Geçici Madde 6, Ek Geçici Madde 7, Ek Geçici Madde 8, Ek Geçici
+Madde 9, Ek Geçici Madde 10, Ek Geçici Madde 11, Ek Geçici Madde 12, Ek
+Geçici Madde 13, Ek Geçici Madde 14, Ek Geçici Madde 15, Ek Geçici Madde 16,
+Ek Geçici Madde 17, Ek Geçici Madde 18, Ek Geçici Madde 19, Ek Geçici Madde
+20, Ek Geçici Madde 21, Ek Geçici Madde 22, Ek Geçici Madde 23, Ek Geçici
+Madde 24, Ek Geçici Madde 25, Ek Geçici Madde 26, Ek Geçici Madde 27, Ek
+Geçici Madde 28, Ek Geçici Madde 29, Ek Geçici Madde 30, Ek Geçici Madde 31,
+Ek Geçici Madde 32, Ek Geçici Madde 33, Ek Geçici Madde 34, Ek Geçici Madde
+35, Ek Geçici Madde 36, Ek Geçici Madde 37
 
 14/8/1970
 
@@ -12908,21 +12911,21 @@ Ek Geçici Madde 37
 
 KHK/2
 
-1, 2, 4, 5, 22, 33, 36, 45, 46, 47, 49, 50, 51, 59,
-60, 61, 62, 63, 66, 68, 71, 74, 75, 76, 80, 82, 86, 90, 97, 125, 126, 127,
-132, 134, 135, 136, 139, 141, 146, 147, 152, 153, 157, 159, 165, 167, 168,
-169, 170, 171, 172, 173, 175, 178, 180, 210, 224, 225, 232, 234, 238, Ek
-Madde 4, Geçici Madde 3, Geçici Madde 4, Geçici Madde 5, Geçici Madde 6,
-Geçici Madde 7, Geçici Madde 8, Geçici Madde 13, Geçici Madde 16, Geçici
-Madde 20, Geçici Madde 22, Geçici Madde 24, Ek Geçici Madde 2, Ek Geçici
-Madde 3, Ek Geçici Madde 4, Ek Geçici Madde 5, Ek Geçici Madde 6, Ek Geçici
-Madde 9, Ek Geçici Madde 12, Ek Geçici Madde 13, Ek Geçici Madde 14, Ek
-Geçici Madde 15, Ek Geçici Madde 16, Ek Geçici Madde 17, Ek Geçici Madde 18,
-Ek Geçici Madde 19, Ek Geçici Madde 20, Ek Geçici Madde 21, Ek Geçici Madde
-27, Ek Geçici Madde 28, Ek Geçici Madde 29, Ek Geçici Madde 31, Ek Geçici
-Madde 36, Ek Geçici Madde 39, Ek Geçici Madde 40, Ek Geçici Madde 41, Ek
-Geçici Madde 42, Ek Geçici Madde 43, Ek Geçici Madde 44, Ek Geçici Madde 45,
-Ek Geçici Madde 46, Ek Geçici Madde 47, Ek Geçici Madde 48
+1, 2, 4, 5, 22, 33, 36, 45, 46, 47, 49, 50, 51, 59, 60, 61,
+62, 63, 66, 68, 71, 74, 75, 76, 80, 82, 86, 90, 97, 125, 126, 127, 132, 134,
+135, 136, 139, 141, 146, 147, 152, 153, 157, 159, 165, 167, 168, 169, 170,
+171, 172, 173, 175, 178, 180, 210, 224, 225, 232, 234, 238, Ek Madde 4,
+Geçici Madde 3, Geçici Madde 4, Geçici Madde 5, Geçici Madde 6, Geçici Madde
+7, Geçici Madde 8, Geçici Madde 13, Geçici Madde 16, Geçici Madde 20, Geçici
+Madde 22, Geçici Madde 24, Ek Geçici Madde 2, Ek Geçici Madde 3, Ek Geçici
+Madde 4, Ek Geçici Madde 5, Ek Geçici Madde 6, Ek Geçici Madde 9, Ek Geçici
+Madde 12, Ek Geçici Madde 13, Ek Geçici Madde 14, Ek Geçici Madde 15, Ek
+Geçici Madde 16, Ek Geçici Madde 17, Ek Geçici Madde 18, Ek Geçici Madde 19,
+Ek Geçici Madde 20, Ek Geçici Madde 21, Ek Geçici Madde 27, Ek Geçici Madde
+28, Ek Geçici Madde 29, Ek Geçici Madde 31, Ek Geçici Madde 36, Ek Geçici
+Madde 39, Ek Geçici Madde 40, Ek Geçici Madde 41, Ek Geçici Madde 42, Ek
+Geçici Madde 43, Ek Geçici Madde 44, Ek Geçici Madde 45, Ek Geçici Madde 46,
+Ek Geçici Madde 47, Ek Geçici Madde 48
 
 30/12/1972
 
@@ -12968,12 +12971,11 @@ KHK/7
 
 KHK/8
 
-36, 74, 80, 93, 121, 134, 146, 147, Ek Madde, Ek
-Madde 2, Ek Geçici Madde 2, Ek Geçici Madde 3, Ek Geçici Madde 15, Ek Geçici
-Madde 17, Ek Geçici Madde 18, Ek Geçici Madde 27, Ek Geçici Madde 29, Ek
-Geçici Madde 36, Ek Geçici Madde 39, Ek Geçici Madde 40, Ek Geçici Madde 49,
-Ek Geçici Madde 50, Ek Geçici Madde 51, Ek Geçici Madde 52, Ek Geçici Madde
-53
+36, 74, 80, 93, 121, 134, 146, 147, Ek Madde, Ek Madde 2,
+Ek Geçici Madde 2, Ek Geçici Madde 3, Ek Geçici Madde 15, Ek Geçici Madde 17,
+Ek Geçici Madde 18, Ek Geçici Madde 27, Ek Geçici Madde 29, Ek Geçici Madde
+36, Ek Geçici Madde 39, Ek Geçici Madde 40, Ek Geçici Madde 49, Ek Geçici
+Madde 50, Ek Geçici Madde 51, Ek Geçici Madde 52, Ek Geçici Madde 53
 
 18/10/1973
 
@@ -12983,8 +12985,8 @@ Ek Geçici Madde 50, Ek Geçici Madde 51, Ek Geçici Madde 52, Ek Geçici Madde
 
 KHK/9
 
-36, 43, Ek Geçici Madde 36, Ek Geçici Madde 40, Ek
-Geçici Madde 50
+36, 43, Ek Geçici Madde 36, Ek Geçici Madde 40, Ek Geçici
+Madde 50
 
 1/2/1974
 
@@ -13059,8 +13061,7 @@ KHK/14
 
 2182
 
-Ek Geçici Madde 1, Ek Geçici Madde 2, Ek Geçici
-Madde 3
+Ek Geçici Madde 1, Ek Geçici Madde 2, Ek Geçici Madde 3
 
 1/3/1979
 
@@ -13102,8 +13103,8 @@ Ek Geçici Madde 21
 
 2595
 
-4, 43, 45, 53, 62, 68, 105, 146, 154, 161, 166, 167,
-190, Ek Madde, Ek Geçici Madde 7, Ek Geçici Madde 10, Ek Geçici Madde 16, Ek
+4, 43, 45, 53, 62, 68, 105, 146, 154, 161, 166, 167, 190,
+Ek Madde, Ek Geçici Madde 7, Ek Geçici Madde 10, Ek Geçici Madde 16, Ek
 Geçici Madde 20
 
 1/3/1982
@@ -13112,10 +13113,10 @@ Geçici Madde 20
 
 (2906 Sayılı Kanunla değişik)
 
-6, 7, 10, 11, 12, 13, 15, 16, 21, 26, 31, 46, 47,
-48, 49, 51, 52, 54, 55, 56, 57, 58, 63, 72, 83, 92, 93, 97, 108, 133, 134, Ek
-Madde 1, Ek Madde 2, Ek Madde 3, Geçici Madde 1, Geçici Madde 2, Geçici Madde
-3, Geçici Madde 4, Geçici Madde 5
+6, 7, 10, 11, 12, 13, 15, 16, 21, 26, 31, 46, 47, 48, 49,
+51, 52, 54, 55, 56, 57, 58, 63, 72, 83, 92, 93, 97, 108, 133, 134, Ek Madde
+1, Ek Madde 2, Ek Madde 3, Geçici Madde 1, Geçici Madde 2, Geçici Madde 3,
+Geçici Madde 4, Geçici Madde 5
 
 16/5/1982
 
@@ -13173,16 +13174,16 @@ KHK/199
 
 KHK/241
 
-43, 65, 66, 68, 123, 146, 154, 161, 175, 202, 207,
-Ek Madde, Ek Geçici Madde 7, Ek Geçici Madde 8, Ek Geçici Madde
+43, 65, 66, 68, 123, 146, 154, 161, 175, 202, 207, Ek
+Madde, Ek Geçici Madde 7, Ek Geçici Madde 8, Ek Geçici Madde
 
 1/7/1984 tarihinden geçerli olmak üzere 29/6/1984
 
 KHK/243
 
-36, 37, 43, 48, 49, 50, 51, 59, 64, 67, 69, 71, 72,
-77, 88, 96, 97, 105, 112, 118, 119, 120, 121, 123, 124, 126, 178, 191, 192,
-209, 210, Ek Madde, Ek Geçici Madde 7, Ek Geçici Madde 8, Ek Geçici Madde 12
+36, 37, 43, 48, 49, 50, 51, 59, 64, 67, 69, 71, 72, 77, 88,
+96, 97, 105, 112, 118, 119, 120, 121, 123, 124, 126, 178, 191, 192, 209, 210,
+Ek Madde, Ek Geçici Madde 7, Ek Geçici Madde 8, Ek Geçici Madde 12
 
 31/12/1984
 
@@ -13262,14 +13263,14 @@ KHK/351
 
 3520
 
-Ek Madde 1, Ek Madde 2, Ek Madde 3, Ek Madde 4, Ek
-Madde 5, Ek Madde 6, Ek Madde 7, Ek Madde 8, Ek Madde 9, Ek Madde 10, Ek
-Madde 11, Ek Madde 12, Ek Madde 13, Ek Madde 14, Ek Madde 15, Ek Madde 16, Ek
-Madde 17, Ek Madde 18, Ek Madde 19, Ek Madde 20, Ek Madde 21, Ek Madde 22, Ek
-Madde 23, Ek Madde 24, Ek Madde 25, Ek Madde 26, Ek Madde 27, Ek Madde 28, Ek
-Madde 29, Ek Madde 30, Geçici Madde 26, Geçici Madde 27, Geçici Madde 28,
-Geçici Madde 29, Geçici Madde 30, Geçici Madde 31, Ek Geçici Madde 55, Ek
-Geçici Madde 56, Ek Geçici Madde 57, Ek Geçici Madde 58
+Ek Madde 1, Ek Madde 2, Ek Madde 3, Ek Madde 4, Ek Madde 5,
+Ek Madde 6, Ek Madde 7, Ek Madde 8, Ek Madde 9, Ek Madde 10, Ek Madde 11, Ek
+Madde 12, Ek Madde 13, Ek Madde 14, Ek Madde 15, Ek Madde 16, Ek Madde 17, Ek
+Madde 18, Ek Madde 19, Ek Madde 20, Ek Madde 21, Ek Madde 22, Ek Madde 23, Ek
+Madde 24, Ek Madde 25, Ek Madde 26, Ek Madde 27, Ek Madde 28, Ek Madde 29, Ek
+Madde 30, Geçici Madde 26, Geçici Madde 27, Geçici Madde 28, Geçici Madde 29,
+Geçici Madde 30, Geçici Madde 31, Ek Geçici Madde 55, Ek Geçici Madde 56, Ek
+Geçici Madde 57, Ek Geçici Madde 58
 
 10/2/1989
 
@@ -13323,9 +13324,9 @@ KHK/418
 
 1/5/1990
 
-43, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (III)
-Sayılı Cetvel, 79, 202, Ek Madde, Ek Madde 26, (IV) Sayılı Cetvel, Ek Geçici
-Madde 8, Ek Geçici Madde 16, Ek Madde 28’in 2 nci ve 3 üncü fıkraları
+43, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (III) Sayılı
+Cetvel, 79, 202, Ek Madde, Ek Madde 26, (IV) Sayılı Cetvel, Ek Geçici Madde
+8, Ek Geçici Madde 16, Ek Madde 28’in 2 nci ve 3 üncü fıkraları
 
 1/1/1991
 
@@ -13421,8 +13422,7 @@ Ek Madde
 
 KHK/486
 
-36, 154, Ek Madde, (I) Sayılı Cetvel, (IV) Sayılı
-Cetvel
+36, 154, Ek Madde, (I) Sayılı Cetvel, (IV) Sayılı Cetvel
 
 15/7/1993
 
@@ -13470,16 +13470,15 @@ KHK/516
 
 KHK/527
 
-36, 43, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV)
-Sayılı Cetvel, 64, 72, 79, 164, 178, 202, Ek Madde 26, Ek Madde 32 (Ek Madde
-31), Ek Geçici Madde 16
+36, 43, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV) Sayılı
+Cetvel, 64, 72, 79, 164, 178, 202, Ek Madde 26, Ek Madde 32 (Ek Madde 31), Ek
+Geçici Madde 16
 
 20/5/1994
 
 KHK/535
 
-36 Ek Madde, (I) Sayılı Cetvel, (II) Sayılı
-Cetvel
+36 Ek Madde, (I) Sayılı Cetvel, (II) Sayılı Cetvel
 
 3/6/1994
 
@@ -13515,8 +13514,7 @@ Ek Geçici Madde 59
 
 KHK/547
 
-43, 88, 146, Ek Madde, (IV) Sayılı Cetvel, Ek Madde
-33
+43, 88, 146, Ek Madde, (IV) Sayılı Cetvel, Ek Madde 33
 
 15/4/1995 tarihinden geçerli olmak üzere 9/3/1995
 
@@ -13578,13 +13576,13 @@ KHK/572
 
 4359
 
-36 ncı maddenin 1 inci fıkrası, 176, Ek Madde, (I)
-Sayılı Cetvel IV-EĞİTİM VE ÖĞRETİM HİZMETLERİ SINIFI Bölümü
+36 ncı maddenin 1 inci fıkrası, 176, Ek Madde, (I) Sayılı
+Cetvel IV-EĞİTİM VE ÖĞRETİM HİZMETLERİ SINIFI Bölümü
 
 1/1/1998
 
-36 ncı maddenin A fıkrası, (I) Sayılı Cetvel
-IV-TEKNİK HİZMETLER SINIFI Bölümü, 178
+36 ncı maddenin A fıkrası, (I) Sayılı Cetvel IV-TEKNİK
+HİZMETLER SINIFI Bölümü, 178
 
 4/4/1998
 
@@ -13602,8 +13600,7 @@ Ek Madde, (I) Sayılı Cetvel
 
 4587
 
-(I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV) Sayılı
-Cetvel
+(I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV) Sayılı Cetvel
 
 4/7/2000
 
@@ -13615,15 +13612,15 @@ KHK/608
 
 KHK/613
 
-36, Ek Madde, (I) Sayılı Cetvel, (II) Sayılı Cetvel,
-(IV) Sayılı Cetvel
+36, Ek Madde, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV)
+Sayılı Cetvel
 
 4/10/2000
 
 KHK/616
 
-36, Ek Madde, (I) Sayılı Cetvel, (II) Sayılı Cetvel,
-(IV) Sayılı Cetvel
+36, Ek Madde, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV)
+Sayılı Cetvel
 
 4/10/2000
 
@@ -13647,8 +13644,8 @@ KHK/619
 
 4636
 
-36, Ek Madde, (I) Sayılı Cetvel, (II) Sayılı Cetvel,
-(IV) Sayılı Cetvel
+36, Ek Madde, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV)
+Sayılı Cetvel
 
 4/10/2000 tarihinden geçerli olmak üzere 13/4/2001
 
@@ -13658,8 +13655,8 @@ KHK/631
 
 13/7/2001
 
-67, 175, 180, Ek Madde 36, Ek Madde 37, Geçici Madde
-32 (Geçici Madde), Geçici Madde 33
+67, 175, 180, Ek Madde 36, Ek Madde 37, Geçici Madde 32
+(Geçici Madde), Geçici Madde 33
 
 1/1/2002
 
@@ -13671,20 +13668,19 @@ KHK/631
 
 4848
 
-36, 152, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV)
-Sayılı Cetvel
+36, 152, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV) Sayılı
+Cetvel
 
 29/4/2003
 
 4856
 
-(I) Sayılı Cetvelin II- TEKNİK HİZMETLER SINIFI
-Bölümü
+(I) Sayılı Cetvelin II- TEKNİK HİZMETLER SINIFI Bölümü
 
 21/10/2001
 
-36, 152, (I) Sayılı Cetvelin I- GENEL İDARE
-HİZMETLERİ SINIFI Bölümü
+36, 152, (I) Sayılı Cetvelin I- GENEL İDARE HİZMETLERİ
+SINIFI Bölümü
 
 8/5/2003
 
@@ -13708,20 +13704,18 @@ HİZMETLERİ SINIFI Bölümü
 
 4947
 
-36, 152, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV)
-Sayılı Cetvel
+36, 152, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV) Sayılı
+Cetvel
 
 24/7/2003
 
 4969
 
-(I) Sayılı Cetvelin III- Sağlık HİZMETLERİ SINIFI
-Bölümü
+(I) Sayılı Cetvelin III- Sağlık HİZMETLERİ SINIFI Bölümü
 
 24/7/2003 tarihinden geçerli olmak üzere 12/8/2003
 
-(I) Sayılı Cetvelin I/e, I/e bentleri, (IV) Sayılı
-Cetvel
+(I) Sayılı Cetvelin I/e, I/e bentleri, (IV) Sayılı Cetvel
 
 12/8/2003
 
@@ -13787,8 +13781,8 @@ Cetvel
 
 5345
 
-36, 59, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV)
-Sayılı Cetvel
+36, 59, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV) Sayılı
+Cetvel
 
 16/5/2005
 
@@ -13828,8 +13822,8 @@ Sayılı Cetvel
 
 5502
 
-36, 152, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV)
-Sayılı Cetvel
+36, 152, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV) Sayılı
+Cetvel
 
 20/5/2006
 
@@ -13857,8 +13851,8 @@ Geçici Madde 34
 
 1/6/2006 tarihinden geçerli olmak üzere 12/7/2006
 
-152, Geçici Madde 35, (IV) Makam Tazminatı Cetveli,
-(I) Sayılı Cetvel
+152, Geçici Madde 35, (IV) Makam Tazminatı Cetveli, (I)
+Sayılı Cetvel
 
 12/7/2006
 
@@ -13894,8 +13888,8 @@ Geçici Madde 34
 
 5737
 
-36, 152, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV)
-Makam Tazminatı Cetveli
+36, 152, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV) Makam
+Tazminatı Cetveli
 
 27/2/2008
 
@@ -13945,8 +13939,8 @@ Ek Madde 33
 
 5916
 
-36, 59, 152, (I) Sayılı Cetvel, (II) Sayılı Cetvel,
-(IV) Sayılı Cetvel
+36, 59, 152, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV)
+Sayılı Cetvel
 
 9/7/2009
 
@@ -13992,8 +13986,8 @@ Ek Madde 33
 
 6002
 
-36, 59, 152, (I) Sayılı Cetvel, (II) Sayılı Cetvel,
-(IV) Sayılı Cetvel
+36, 59, 152, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV)
+Sayılı Cetvel
 
 13/7/2010
 
@@ -14029,55 +14023,43 @@ Ek Madde 33
 
 6111
 
-2, 26, 37, 38, 50, 53, 56, 57, 58, 64, 65, 66, 68,
-77, 91, 98, 100, 101, 104, 105, 106, 108, 109, 110, 111, 112, 113, 115, 117,
-118, 119, 120, 121, 122, 123, 125, 129, 132, 133, 135, 136, 160, 202, 208,
-226, 227, 231,
+2, 26, 37, 38, 50, 53, 56, 57, 58, 64, 65, 66, 68, 77, 91,
+98, 100, 101, 104, 105, 106, 108, 109, 110, 111, 112, 113, 115, 117, 118,
+119, 120, 121, 122, 123, 125, 129, 132, 133, 135, 136, 160, 202, 208, 226,
+227, 231,
 
-Ek Madde 2, Ek Madde 3, Ek Madde 4, Ek Madde 6, Ek
-Madde 7,
+Ek Madde 2, Ek Madde 3, Ek Madde 4, Ek Madde 6, Ek Madde 7,
 
-Ek Madde 8’in son fıkrası haricindeki kısmı, Ek
-Madde 9, Ek Madde 13, Ek Madde 16, Ek Madde 17, Ek Madde 18, Ek Madde 20, Ek
-Madde 21, Ek Madde 25, Ek Madde 30, Geçici Madde 5, Geçici Madde 6,
+Ek Madde 8’in son fıkrası haricindeki kısmı, Ek Madde 9, Ek
+Madde 13, Ek Madde 16, Ek Madde 17, Ek Madde 18, Ek Madde 20, Ek Madde 21, Ek
+Madde 25, Ek Madde 30, Geçici Madde 5, Geçici Madde 6,
 
-Geçici Madde 8, Geçici Madde 12, Geçici Madde 13,
-Geçici Madde 20, Geçici Madde 23, Geçici Madde 26, Geçici Madde 27, Geçici
-Madde 28, Geçici Madde 29, Geçici Madde 30, Geçici Madde 31, Geçici Madde 32,
-Geçici Madde 33, Geçici Madde 36, Ek Geçici Madde 4,
+Geçici Madde 8, Geçici Madde 12, Geçici Madde 13, Geçici
+Madde 20, Geçici Madde 23, Geçici Madde 26, Geçici Madde 27, Geçici Madde 28,
+Geçici Madde 29, Geçici Madde 30, Geçici Madde 31, Geçici Madde 32, Geçici
+Madde 33, Geçici Madde 36, Ek Geçici Madde 4,
 
-Ek Geçici Madde 6, Ek Geçici Madde 7, Ek Geçici
-Madde 8,
+Ek Geçici Madde 6, Ek Geçici Madde 7, Ek Geçici Madde 8,
 
-Ek Geçici Madde 11, Ek Geçici Madde 18, Ek Geçici
-Madde 22,
+Ek Geçici Madde 11, Ek Geçici Madde 18, Ek Geçici Madde 22,
 
-Ek Geçici Madde 23, Ek Geçici Madde 24, Ek Geçici
-Madde 26,
+Ek Geçici Madde 23, Ek Geçici Madde 24, Ek Geçici Madde 26,
 
-Ek Geçici Madde 28, Ek Geçici Madde 30, Ek Geçici
-Madde 32,
+Ek Geçici Madde 28, Ek Geçici Madde 30, Ek Geçici Madde 32,
 
-Ek Geçici Madde 33, Ek Geçici Madde 34, Ek Geçici
-Madde 35,
+Ek Geçici Madde 33, Ek Geçici Madde 34, Ek Geçici Madde 35,
 
-Ek Geçici Madde 37, Ek Geçici Madde 40, Ek Geçici
-Madde 41,
+Ek Geçici Madde 37, Ek Geçici Madde 40, Ek Geçici Madde 41,
 
-Ek Geçici Madde 42, Ek Geçici Madde 43, Ek Geçici
-Madde 44,
+Ek Geçici Madde 42, Ek Geçici Madde 43, Ek Geçici Madde 44,
 
-Ek Geçici Madde 46, Ek Geçici Madde 47, Ek Geçici
-Madde 49,
+Ek Geçici Madde 46, Ek Geçici Madde 47, Ek Geçici Madde 49,
 
-Ek Geçici Madde 50, Ek Geçici Madde 51, Ek Geçici Madde
-52,
+Ek Geçici Madde 50, Ek Geçici Madde 51, Ek Geçici Madde 52,
 
-Ek Geçici Madde 54, Ek Geçici Madde 55, Ek Geçici
-Madde 56,
+Ek Geçici Madde 54, Ek Geçici Madde 55, Ek Geçici Madde 56,
 
-Ek Geçici Madde 57, Ek Geçici Madde 58, Ek Geçici
-Madde
+Ek Geçici Madde 57, Ek Geçici Madde 58, Ek Geçici Madde
 
 25/2/2011
 
@@ -14117,21 +14099,21 @@ Ek Madde 40, Geçici Madde 38
 
 36, 59, 152, (I), (II) ve (IV) Sayılı Cetvel
 
-12/6/2011 tarihinde yapılan milletvekili seçiminden
-sonra kurulan ilk Bakanlar Kurulu üyelerinin atandığı tarihte
+12/6/2011 tarihinde yapılan milletvekili seçiminden sonra
+kurulan ilk Bakanlar Kurulu üyelerinin atandığı tarihte
 
 KHK/644
 
-36, 152, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV)
-Sayılı Cetvel
+36, 152, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV) Sayılı
+Cetvel
 
-12/6/2011 tarihinde yapılan milletvekili seçiminden
-sonra kurulan ilk Bakanlar Kurulu üyelerinin atandığı tarihte
+12/6/2011 tarihinde yapılan milletvekili seçiminden sonra
+kurulan ilk Bakanlar Kurulu üyelerinin atandığı tarihte
 
 KHK/646
 
-36, 152, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV)
-Sayılı Cetvel
+36, 152, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV) Sayılı
+Cetvel
 
 10/7/2011
 
@@ -14155,8 +14137,8 @@ KHK/651
 
 KHK/652
 
-36, 152, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV)
-Sayılı Cetvel
+36, 152, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV) Sayılı
+Cetvel
 
 14/9/2011
 
@@ -14174,15 +14156,15 @@ KHK/655
 
 KHK/656
 
-36, 152, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV)
-Sayılı Cetvel
+36, 152, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV) Sayılı
+Cetvel
 
 2/11/2011
 
 KHK/657
 
-36, 152, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV)
-Sayılı Cetvel
+36, 152, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (IV) Sayılı
+Cetvel
 
 2/11/2011
 
@@ -14225,8 +14207,7 @@ KHK/665
 
 KHK/666
 
-36, 104, Geçici Madde 39’un birinci ve üçüncü
-fıkraları
+36, 104, Geçici Madde 39’un birinci ve üçüncü fıkraları
 
 2/11/2011
 
@@ -14317,11 +14298,11 @@ II Sayılı cetvel
 
 11/6/2013
 
-Anayasa Mahkemesinin 18/7/2012 tarihli ve E.:
-2011/113, K.: 2012/108 sayılı Kararı
+Anayasa Mahkemesinin 18/7/2012 tarihli ve E.: 2011/113, K.:
+2012/108 sayılı Kararı
 
-28 inci maddenin birinci fıkrasının son cümlesi ile
-ikinci fıkrası
+28 inci maddenin birinci fıkrasının son cümlesi ile ikinci
+fıkrası
 
 1/1/2013 tarihinden altı ay sonra
 
@@ -14329,13 +14310,13 @@ ikinci fıkrası
 
 6495
 
-36, 86, 101, 152, Ek Madde 40, 41, Geçici Madde 39,
-41, I sayılı Cetvel, IV sayılı Makam Tazminatı Cetveli
+36, 86, 101, 152, Ek Madde 40, 41, Geçici Madde 39, 41, I
+sayılı Cetvel, IV sayılı Makam Tazminatı Cetveli
 
 2/8/2013
 
-Anayasa Mahkemesinin 22/11/2012 tarihli ve E.:
-2011/148, K.: 2012/186 sayılı Kararı
+Anayasa Mahkemesinin 22/11/2012 tarihli ve E.: 2011/148,
+K.: 2012/186 sayılı Kararı
 
 (II) sayılı Ek Gösterge cetveli
 
@@ -14343,15 +14324,15 @@ Anayasa Mahkemesinin 22/11/2012 tarihli ve E.:
 
 (8/4/2014)
 
-Anayasa Mahkemesinin 27/12/2012 tarihli ve E.:
-2011/139, K.: 2012/205 sayılı Kararı
+Anayasa Mahkemesinin 27/12/2012 tarihli ve E.: 2011/139,
+K.: 2012/205 sayılı Kararı
 
 152
 
 10/10/2013
 
-Anayasa Mahkemesinin 14/2/2013 tarihli ve E.:
-2011/89, K.: 2013/29 sayılı Kararı
+Anayasa Mahkemesinin 14/2/2013 tarihli ve E.: 2011/89, K.:
+2013/29 sayılı Kararı
 
 Geçici Madde 38
 
@@ -14379,13 +14360,13 @@ Ek Madde 41
 
 6525
 
-36, 104, 152, I sayılı Cetvel, IV sayılı Makam
-Tazminatı Cetveli
+36, 104, 152, I sayılı Cetvel, IV sayılı Makam Tazminatı
+Cetveli
 
 27/2/2014
 
-Anayasa Mahkemesinin 14/11/2013 tarihli ve E.:
-2013/15, K.: 2013/131 sayılı Kararı
+Anayasa Mahkemesinin 14/11/2013 tarihli ve E.: 2013/15, K.:
+2013/131 sayılı Kararı
 
 57
 
@@ -14397,8 +14378,8 @@ Anayasa Mahkemesinin 14/11/2013 tarihli ve E.:
 
 14/3/2014
 
-Anayasa Mahkemesinin 27/3/2014 tarihli ve E.:
-2013/101, K.: 2014/63 sayılı Kararı
+Anayasa Mahkemesinin 27/3/2014 tarihli ve E.: 2013/101, K.:
+2014/63 sayılı Kararı
 
 36
 
@@ -14494,8 +14475,7 @@ KHK/680
 
 6769
 
-36, 152, Geçici Madde 41, (I) sayılı Ek Gösterge
-cetveli,
+36, 152, Geçici Madde 41, (I) sayılı Ek Gösterge cetveli,
 
 (II) sayılı Ek Gösterge cetveli
 
@@ -14565,25 +14545,25 @@ KHK/702
 
 59
 
-24/6/2018 tarihinde birlikte yapılan Türkiye Büyük
-Millet Meclisi ve Cumhurbaşkanlığı seçimleri sonucunda Cumhurbaşkanının
-andiçerek göreve başladığı tarihte
+24/6/2018 tarihinde birlikte yapılan Türkiye Büyük Millet
+Meclisi ve Cumhurbaşkanlığı seçimleri sonucunda Cumhurbaşkanının andiçerek
+göreve başladığı tarihte
 
 (9/7/2018)
 
 KHK/703
 
-2, 4, 10, 11, 13, 15, 17, 21, 28, 33, 34, 35, 36,
-41, 43, 55, 59, 60, 61, 61/A, 62, 68, 71, 79, 80, 87, 88, 89, 99, 100, 108,
-124, 131, 134, 146, 152, 154, 156, 178, 193, 202, 216, 217, 224, 225, 231, Ek
-Madde 14, Ek Madde 19, Ek Madde 24, Ek Madde 32, Ek Madde 34, Ek Madde 36, Ek
-Madde 40, Ek Madde 41, Ek Madde 43, Ek Madde 44, Geçici Madde 39, Geçici
-Madde 45, Ek Geçici Madde 9, Ek Geçici Madde 16, Ek Geçici Madde 48, (II)
-sayılı Ek Gösterge Cetveli, IV sayılı Makam Tazminatı Cetveli
+2, 4, 10, 11, 13, 15, 17, 21, 28, 33, 34, 35, 36, 41, 43,
+55, 59, 60, 61, 61/A, 62, 68, 71, 79, 80, 87, 88, 89, 99, 100, 108, 124, 131,
+134, 146, 152, 154, 156, 178, 193, 202, 216, 217, 224, 225, 231, Ek Madde 14,
+Ek Madde 19, Ek Madde 24, Ek Madde 32, Ek Madde 34, Ek Madde 36, Ek Madde 40,
+Ek Madde 41, Ek Madde 43, Ek Madde 44, Geçici Madde 39, Geçici Madde 45, Ek
+Geçici Madde 9, Ek Geçici Madde 16, Ek Geçici Madde 48, (II) sayılı Ek
+Gösterge Cetveli, IV sayılı Makam Tazminatı Cetveli
 
-24/6/2018 tarihinde birlikte yapılan Türkiye Büyük
-Millet Meclisi ve Cumhurbaşkanlığı seçimleri sonucunda Cumhurbaşkanının
-andiçerek göreve başladığı tarihte
+24/6/2018 tarihinde birlikte yapılan Türkiye Büyük Millet
+Meclisi ve Cumhurbaşkanlığı seçimleri sonucunda Cumhurbaşkanının andiçerek
+göreve başladığı tarihte
 
 (9/7/2018)
 
@@ -14599,8 +14579,8 @@ andiçerek göreve başladığı tarihte
 
 26/6/2019
 
-Anayasa Mahkemesinin 24/7/2019 tarihli ve
-E.:2018/73; K.:2019/65 sayılı Kararı
+Anayasa Mahkemesinin 24/7/2019 tarihli ve E.:2018/73;
+K.:2019/65 sayılı Kararı
 
 48
 
@@ -14644,8 +14624,7 @@ E.:2018/73; K.:2019/65 sayılı Kararı
 
 7417
 
-Geçici Madde 47, (I) sayılı Cetvel, (II) sayılı
-Cetvel
+Geçici Madde 47, (I) sayılı Cetvel, (II) sayılı Cetvel
 
 15/1/2023
 
@@ -14673,13 +14652,13 @@ Ek Madde 41
 
 5/4/2023
 
-Anayasa Mahkemesinin 25/1/2023 tarihli ve E:
-2022/97, K: 2023/13 sayılı Kararı
+Anayasa Mahkemesinin 25/1/2023 tarihli ve E: 2022/97, K:
+2023/13 sayılı Kararı
 
 Ek Madde 33
 
-Kararın Resmî Gazete’de yayımlanmasından başlayarak
-altı ay sonra (5/11/2023)
+Kararın Resmî Gazete’de yayımlanmasından başlayarak altı ay
+sonra (5/11/2023)
 
 7471
 
@@ -14695,8 +14674,8 @@ altı ay sonra (5/11/2023)
 
 7537
 
-4, 77, 92, 108, Ek Madde 41, Geçici Madde 51, Geçici
-Madde 52
+4, 77, 92, 108, Ek Madde 41, Geçici Madde 51, Geçici Madde
+52
 
 27/12/2024
 
@@ -14712,15 +14691,15 @@ Ek Madde 40
 
 30/5/2025
 
-Anayasa Mahkemesinin 7/12/2023 Tarihli ve E:
-2018/117, K: 2023/212 Sayılı Kararı
+Anayasa Mahkemesinin 7/12/2023 Tarihli ve E: 2018/117, K:
+2023/212 Sayılı Kararı
 
 Geçici Madde 45
 
 4/6/2025
 
-Anayasa Mahkemesinin 16/1/2025 tarihli ve E.:
-2024/128; K.: 2025/19 sayılı Kararı
+Anayasa Mahkemesinin 16/1/2025 tarihli ve E.: 2024/128; K.:
+2025/19 sayılı Kararı
 
 Geçici Madde 47
 
@@ -14734,8 +14713,8 @@ Yayımlanmasından başlayarak altı ay sonra
 
 29/1/2026
 
-Anayasa Mahkemesinin 26/11/2025 tarihli ve E.:
-2025/89; K.: 2025/243 sayılı Kararı
+Anayasa Mahkemesinin 26/11/2025 tarihli ve E.: 2025/89; K.:
+2025/243 sayılı Kararı
 
 Ek Madde 33
 
@@ -14752,6 +14731,13 @@ Ek Madde 33
 68
 
 31/7/2026
+
+Anayasa Mahkemesinin 8/9/2026 tarihli ve E.: 2026/129; K.:
+2026/191 sayılı Kararı
+
+Ek Madde 33
+
+26/11/2026
 
 [1]
 
@@ -16987,6 +16973,12 @@ değiştirilmiştir.
 
 [300]
 
+Anayasa Mahkemesinin 8/9/2026 tarihli ve E.: 2026/129; K.: 2026/191 sayılı
+Kararı ile bu fıkranın birinci cümlesinde yer alan “… (nöbet süresi kesintisiz
+6 saatten az olmamak üzere)…” ibaresi iptal edilmiştir.
+
+[301]
+
 10/9/2014 tarihli ve 6552 sayılı Kanunun 69 uncu maddesiyle, bu fıkranın
 birinci cümlesine “ağız ve diş sağlığı merkezleri” ibaresinden sonra gelmek
 üzere “, aile sağlığı merkezleri, toplum sağlığı merkezleri” ibaresi, üçüncü cümlesine
@@ -16994,7 +16986,7 @@ birinci cümlesine “ağız ve diş sağlığı merkezleri” ibaresinden sonra
 merkezlerinde 60 saatten, diğer yerlerde ve hiçbir şekilde” ibaresi
 eklenmiştir.
 
-[301]
+[302]
 
 10/9/2014 tarihli ve 6552 sayılı Kanunun 69 uncu maddesiyle ek 33 üncü maddenin
 ikinci fıkrasına “(e) bendi kapsamında bulunanlar” ibaresinden sonra gelmek
@@ -17002,7 +16994,7 @@ ikinci fıkrasına “(e) bendi kapsamında bulunanlar” ibaresinden sonra gelm
 sayılı Kanunun ek 14 üncü maddesinin dördüncü fıkrası kapsamında bulunanlar”
 ibaresi eklenmiştir.
 
-[302]
+[303]
 
 2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde
 Kararnamenin 182 nci maddesiyle bu fıkrada yer alan
@@ -17010,13 +17002,13 @@ Kararnamenin 182 nci maddesiyle bu fıkrada yer alan
 İlgili kanunlarına” ibaresinden
 sonra gelmek üzere “veya Cumhurbaşkanlığı kararnamelerine” ibaresi eklenmiştir.
 
-[303]
+[304]
 
 6/12/2019 tarihli ve 7196 sayılı Kanunun 16 ncı maddesiyle, bu fıkraya “Türk
 Silahlı Kuvvetleri” ibaresinden sonra gelmek üzere “, Jandarma Genel
 Komutanlığı, Sahil Güvenlik Komutanlığı” ibaresi eklenmiştir.
 
-[304]
+[305]
 
 2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 182 nci maddesiyle
 bu maddenin birinci fıkrasında yer alan “Bakanlar Kurulu” ibaresi
@@ -17025,24 +17017,24 @@ ve Kültür Bakanlıkları ile Diyanet İşleri Başkanlığı ve Yurtdışı T�
 Akraba Topluluklar Başkanlığının görüşleri ve Maliye Bakanlığının teklifi üzerine
 Bakanlar Kurulunca” ibaresi “Cumhurbaşkanınca” şeklinde değiştirilmiştir.
 
-[305]
+[306]
 
 25/4/2013 tarihli ve 6462 sayılı Kanunun 1 inci maddesiyle, bu maddede yer alan
 “özürlü” ibaresi “engelli” şeklinde değiştirilmiştir.
 
-[306]
+[307]
 
 24/10/2011 tarihli ve 661 sayılı KHK’nın 102 nci maddesiyle bu fıkrada yer alan
 “Diyanet İşleri Başkanlığının” ibaresi “Diyanet İşleri Başkanlığı ve Yurtdışı
 Türkler ve Akraba Topluluklar Başkanlığının” şeklinde değiştirilmiştir.
 
-[307]
+[308]
 
 25/4/2013 tarihli ve 6462 sayılı
 Kanunun 1 inci maddesiyle, bu maddede yer alan “özürlü” ibaresi “engelli”
 şeklinde değiştirilmiştir.
 
-[308]
+[309]
 
 12/7/2013 tarihli ve 6495 sayılı Kanunun 8 inci maddesiyle, bu fıkrada yer alan
 “Adalet Uzman Yardımcılığı, Millî Savunma Uzman Yardımcılığı, İçişleri Uzman
@@ -17050,24 +17042,24 @@ Yardımcılığı, Dışişleri Uzman Yardımcılığı, Yükseköğretim Kurulu
 Yardımcılığı ve Bakanlar Kurulunca belirlenen bakanlık bağlı kuruluşlarının
 uzman yardımcılığı için” ibaresi madde metninden çıkarılmıştır.
 
-[309]
+[310]
 
 8/5/2025 tarihli ve 7547 sayılı Kanunun 2 nci maddesiyle bu fıkrada yer alan “Devlet
 Personel Başkanlığının görüşü alınarak” ibaresi madde metninden çıkarılmıştır.
 
-[310]
+[311]
 
 1/12/2011 tarihli ve 6253 sayılı Kanunun 41 inci maddesiyle, bu fıkrada yer
 alan “Türkiye Büyük Millet Meclisi uzman ve uzman yardımcıları” ibaresi “Türkiye
 Büyük Millet Meclisi Başkanlığı İdari Teşkilatı yasama uzman ve yasama uzman
 yardımcıları” şeklinde değiştirilmiştir.
 
-[311]
+[312]
 
 12/7/2013 tarihli ve 6495 sayılı Kanunun 8 inci maddesiyle, bu fıkrada yer alan
 “Üçüncü” ibaresi “İkinci, üçüncü” şeklinde değiştirilmiştir.
 
-[312]
+[313]
 
 8/5/2025 tarihli ve 7547 sayılı Kanunun 2 nci
 maddesiyle bu fıkrada yer alan
@@ -17076,7 +17068,7 @@ kurumlar
 ile Tasarruf Mevduatı Sigorta Fonunun
 ” şeklinde değiştirilmiştir.
 
-[313]
+[314]
 
 2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 182 nci maddesiyle
 bu fıkrada yer alan
@@ -17084,19 +17076,19 @@ bu fıkrada yer alan
 “Cumhurbaşkanı” şeklinde
 değiştirilmiştir.
 
-[314]
+[315]
 
 4/7/2001 tarih ve 631 sayılı Kanun Hükmünde Kararname
 ile bu maddenin numarası tesellsül ettirilmiştir.
 
-[315]
+[316]
 
 2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 182 nci maddesiyle
 bu fıkrada yer alan “Bakanlar Kurulunca” ibaresi “Cumhurbaşkanınca” şeklinde ve
 “Devlet Personel Başkanlığı ve Maliye Bakanlığının teklifi üzerine Bakanlar
 Kurulu” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 
-[316]
+[317]
 
 1/12/2011 tarihli ve 6253 sayılı Kanunun 41 inci
 maddesiyle, bu fıkrada yer alan
@@ -17104,41 +17096,41 @@ maddesiyle, bu fıkrada yer alan
 yardımcıları” ibaresi “Türkiye Büyük Millet Meclisi Başkanlığı İdari Teşkilatı
 yasama uzman yardımcıları” şeklinde değiştirilmiştir.
 
-[317]
+[318]
 
 22/12/2016 tarihli ve 6769 sayılı Kanunun 187 inci maddesiyle, bu alt bentte
 yer alan “Türk Patent Enstitüsü Kuruluş ve Görevleri Hakkında Kanunun” ibaresi
 “Türk Patent ve Marka Kurumu Kuruluş ve Görevleri Hakkında Kanunun” şeklinde
 değiştirilmiştir.
 
-[318]
+[319]
 
 Anayasa Mahkemesinin 16/1/2025 tarihli ve E.: 2024/128; K.: 2025/19 sayılı
 Kararı ile bu fıkrada yer alan “…bu maddenin yürürlüğe girdiği tarihten önce…”
 ibaresi iptal edilmiştir.
 
-[319]
+[320]
 
 2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde
 Kararnamenin 182 nci maddesiyle bu fıkrada yer alan
 “Bakanlar Kurulu” ibaresi “Cumhurbaşkanı” şeklinde
 değiştirilmiştir.
 
-[320]
+[321]
 
 2/9/1983 tarih ve 78 sayılı Kanun Hükmünde Kararnamenin 6 ncı maddesi ile getirilen
 istisna: "657 sayılı Devlet Memurları Kanununun değişik ek geçici 16 ncı
 maddesine göre üniversitelere bağlı konservatuvarlarda istihdam edilecek
 sanatçılar için kadro şartı aranmaz."
 
-[321]
+[322]
 
 4/3/1987 tarih ve 272 sayılı Kanun Hükmünde Kararname ile Birinci fıkrada yer
 alan "Kültür ve Turizm Bakanlığının sanatla ilgili merkez ve taşra
 birimlerine bağlı olarak çalışan orkestra, koro ve topluluk sanatçıları"
 ibaresi eklenmiştir.
 
-[322]
+[323]
 
 2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde
 Kararnamenin 182 nci maddesiyle bu fıkrada yer alan
@@ -17150,7 +17142,7 @@ ibaresi “Cumhurbaşkanınca” şeklinde
 
 değiştirilmiştir.
 
-[323]
+[324]
 
 2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde
 Kararnamenin 182 nci maddesiyle bu maddenin birinci fıkrasının (a) bendinde yer
@@ -17159,13 +17151,13 @@ yer alan “Başbakanlık Teşkilatında” ibaresi madde metninden çıkarılm�
 Müsteşarlığının teklifi ve Başbakanın” ibaresi “Cumhurbaşkanının” şeklinde
 değiştirilmiştir.
 
-[324]
+[325]
 
 Anayasa Mahkemesinin 19/10/1976 tarihli ve E. 1973/42, K.1976/48 sayılı Kararı
 ile 25/6/1973 tarihli ve 1757 sayılı Toprak ve Tarım Reformu Kanunu iptal
 edilmiştir.
 
-[325]
+[326]
 
 7/11/2023 tarihli ve 7471 sayılı Kanunun 1 inci maddesiyle Ekli (I)
 sayılı Ek Gösterge Cetvelinin; “I- Genel İdare Hizmetleri Sınıfı” bölümünün (c)
@@ -17174,7 +17166,7 @@ gelmek üzere “, Kentsel Dönüşüm Başkanı” ibaresi ve (d) bendine “Yu
 Türkler ve Akraba Topluluklar Başkanlığı Başkan Yardımcısı,” ibaresinden sonra
 gelmek üzere “Kentsel Dönüşüm Başkan Yardımcısı,” ibaresi eklenmiştir.
 
-[326]
+[327]
 
 21/11/2024 tarihli ve 7533 sayılı Kanunun 13 üncü maddesi ile bu bölümün (f)
 bendinde yer alan “Afet ve Acil Durum Yönetimi Başkanlığı Başkan Yardımcısı,”
@@ -17182,31 +17174,31 @@ ibaresi çıkarılmış, (d) bendinde yer alan “Yurtdışı Türkler ve Akraba
 Başkan Yardımcısı,” ibaresinden sonra gelmek üzere “Afet ve Acil Durum Yönetimi
 Başkanlığı Başkan Yardımcısı,” ibaresi eklenmiştir.
 
-[327]
+[328]
 
 30/3/2023 tarihli ve 7446 sayılı Kanunun 1 inci maddesiyle bu bentte yer
 alan “ve Mimar” ibaresi “, Mimar, Peyzaj Mimarı ve İç Mimar” şeklinde değiştirilmiştir.
 
-[328]
+[329]
 
 7/11/2023 tarihli ve 7471 sayılı Kanunun 1 inci maddesiyle Ekli (II) sayılı Ek
 Gösterge Cetvelinin “5- Yargı Kuruluşları Bağlı ve İlgili Kuruluşlar ile
 Yükseköğretim Kuruluşlarında” bölümüne “Kadastro Müdürü,” ibaresinden sonra
 gelmek üzere “Kentsel Dönüşüm Müdürü,” ibaresi eklenmiştir.
 
-[329]
+[330]
 
 3/6/2011 tarihli ve 643 sayılı KHK’nın 8 inci maddesiyle, bu cetvelin
 1 inci sırasına yer alan “Başbakanlık Müsteşarı” ibaresinden
 sonra gelmek üzere “, Bakan Yardımcısı” ibaresi eklenmiştir.
 
-[330]
+[331]
 
 11/10/2011 tarihli ve 666 sayılı KHK’nin 5 inci maddesiyle, bu cetvelin 2 nci
 sırasının (b) bendine “, Vali, Milli Güvenlik Kurulu Genel Sekreteri” ibaresi
 eklenmiştir.
 
-[331]
+[332]
 
 Bu ibare 27/6/2000 tarihli ve 4587 sayılı Kanun ile cetvele eklenmiştir. Daha
 sonra 3/6/2011 tarihli ve 643 sayılı KHK’nın 8 inci maddesiyle, bu cetvelin
@@ -17214,13 +17206,13 @@ sonra 3/6/2011 tarihli ve 643 sayılı KHK’nın 8 inci maddesiyle, bu cetvelin
 
 ibaresi yürürlükten kaldırılmıştır.
 
-[332]
+[333]
 
 Bu ibareler, 6/7/2000 tarihli ve 613 sayılı KHK ile cetvele eklenmiştir. 613
 sayılı KHK, 5/4/2001 tarih ve 4636 sayılı Kanun ile değiştirilerek
 kanunlaşmıştır.
 
-[333]
+[334]
 3 üncü sırada yer
 alan “Sosyal Güvenlik Kurumu Başkanı”, (5/c) bendinde yer alan “Sosyal Güvenlik
 Kurumu Daire Başkanları (Ana ve Yardımcı Hizmet Birimi)”, (5/d) bendinde yer
@@ -17230,38 +17222,38 @@ alan “Çalışma ve Sosyal Güvenlik Eğitim ve Araştırma Merkezi” ibarele
 “Sosyal Güvenlik Kurumu Daire Başkanları (Ana ve Yardımcı Hizmet Birimi)”
 ibareleri çıkartılarak, “Sosyal Güvenlik Kurumu Daire Başkanları,” ibaresi eklenmiştir.
 
-[334]
+[335]
 
-31/7/2003 tarihli ve 4969 sayılı Kanunun 5 inci maddesiyle bu bentte yer alan
-“Devlet Planlama Teşkilatı Genel Sekreteri” ibaresi metinden çıkarılarak yerine
+31/7/2003 tarihli ve 4969 sayılı Kanunun 5 inci maddesiyle bu bentte yer alan “Devlet
+Planlama Teşkilatı Genel Sekreteri” ibaresi metinden çıkarılarak yerine
 “Başbakan Müşavirleri” ibaresi eklenmiştir.
 
-[335]
+[336]
 
 Bu sıraya, 27/6/2000 tarihli ve 4587 sayılı Kanunla “Avrupa Birliği Genel
 Sekreterliği Daire Başkanları,” ibaresi eklenmiş ve daha sonra 24/6/2009 tarihli
 ve 5916 sayılı Kanunun 18 inci maddesiyle aynı ibare yürürlükten
 kaldırılmıştır.
 
-[336]
+[337]
 7/7/2011 tarihli ve 646 sayılı Kanunun 6 ncı
 maddesiyle, 5 inci sıranın (c) bendine “Mali Suçları Araştırma Kurulu Başkan
 Yardımcısı,” ibaresinden sonra gelmek üzere “Vergi Denetim Kurulu Başkan
 Yardımcısı,” ibaresi eklenmiştir.
 
-[337]
+[338]
 
 3/12/2010 tarihli ve 6085 sayılı Kanunun 81 inci maddesiyle, bu bentte yer alan
 “Sosyal Güvenlik Kurumu Daire Başkanları,” ibaresinden sonra gelmek üzere
 “Sayıştay Başkanlığı Birim Başkanı, Sayıştay Başkanlığı Strateji Geliştirme
 Birim Başkanı,” ibareleri eklenmiştir.
 
-[338]
+[339]
 
 Bu bendin sonuna, 20/2/2008 tarihli ve 5737 sayılı Kanunun 79 uncu maddesiyle
 “Vakıflar Genel Müdürlüğü Rehberlik ve Teftiş Başkanı” ibaresi eklenmiştir.
 
-[339]
+[340]
 
 1/7/2010 tarihli ve 6002 sayılı Kanunun 21 inci maddesiyle, bu cetvelin
 5 inci sırasının (f) bendine “İl Emniyet Müdürleri”
@@ -17272,7 +17264,7 @@ değiştirilmiş, 9 uncu sırasının (a) bendine “İl Emniyet Müdürleri,”
 sonra gelmek üzere “İl Müftüleri,”, (b) bendine “İl Emniyet Müdürleri,”
 ibaresinden sonra gelmek üzere “İl Müftüleri,” ibaresi eklenmiştir.
 
-[340]
+[341]
 
 24/10/2011 tarihli ve 656 sayılı KHK’nın 20 nci maddesiyle bu bölüme “Daire
 Başkanı” ibaresinden sonra gelmek üzere “, Türk İşbirliği ve Koordinasyon
@@ -17281,7 +17273,7 @@ tarihli ve 6495 sayılı Kanunun 73 üncü maddesiyle
 “Türk
 İşbirliği ve Koordinasyon Ajansı Başkanlığı Daire Başkanı,” şeklinde değiştirilmiştir.
 
-[341]
+[342]
 
 25/8/2011 tarihli ve 526 sayılı KHK’nin 44 üncü maddesiyle, bu cetvelin 7 inci
 sırasına “Gelir İdaresi Grup Başkanı” ibaresinden önce gelmek üzere “Millî
@@ -17289,38 +17281,38 @@ Eğitim Bakanlığı Grup Başkanı,” ibaresi, 8 inci sırasının (a) bendine
 Sosyal Politikalar Denetçileri” ibaresinden sonra gelmek üzere “, Millî Eğitim
 Denetçileri” ibaresi eklenmiştir.
 
-[342]
+[343]
 
 4/4/2015 tarihli ve 6645 sayılı Kanunun 10 uncu maddesiyle, bu cetvelin 7 nci
 sırasına “Gelir İdaresi Grup Başkanı,” ibaresinden sonra gelmek üzere “İş Sağlığı
 ve Güvenliği Araştırma ve Geliştirme Enstitüsü Başkanı,” ibaresi eklenmiştir.
 
-[343]
+[344]
 
 11/10/2011 tarihli ve 666 sayılı KHK’nin 5 inci maddesiyle, bu cetvelin 7 nci
 sırasına “Gelir İdaresi Grup Başkanı,” ibaresinden sonra gelmek üzere “Milli
 Güvenlik Kurulu Genel Sekreterliği 1. Hukuk Müşaviri, Daire Başkanı ve Grup
 Başkanı,” ibaresi eklenmiştir.
 
-[344]
+[345]
 
 Burada yer alan “Milli Kütüphane Başkan Yardımcısı” ibaresi, 16/4/2003 tarihli
 ve 4848 sayılı Kanunun 33 üncü maddesiyle eklenmiştir.
 
-[345]
+[346]
 
 3/6/2011 tarihli ve 643 sayılı KHK’nın 8 inci maddesiyle bu cetvelin 7 inci
 sırasında yer alan “Gümrük Müsteşarlığı Başmüdürleri” ibaresi yürürlükten
 kaldırılmıştır.
 
-[346]
+[347]
 
 2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 143 üncü maddesiyle
 bu sırada yer alan
 “Üniversite Genel Sekreterleri”
 ibaresinden sonra gelmek üzere “Din İşleri Yüksek Kurulu Sekreteri” ibaresi eklenmiştir.
 
-[347]
+[348]
 
 Bu sıraya, 5/5/2005 tarihli ve 5345 sayılı Kanunun 34 üncü maddesiyle
 Başbakanlık, Bakanlık, Müsteşarlık, Kurum Başkanlığı ve Müstakil Genel Müdürlüklerin
@@ -17328,19 +17320,19 @@ merkez teşkilatı Daire Başkanı kadrolarına atananlar (Bütçe Dairesi Başk
 hariç),” ibaresinden sonra gelmek üzere “Gelir İdaresi Grup Başkanı,” ibaresi
 eklenmiştir.
 
-[348]
+[349]
 
 22/12/2005 tarihli ve 5436 sayılı Kanunun 13 üncü maddesiyle, “(Bütçe Dairesi
 Başkanı hariç)” ibaresi, “(Bütçe Dairesi Başkanı dahil)” şeklinde
 değiştirilmiştir.
 
-[349]
+[350]
 
 7/7/2011 tarihli ve 646 sayılı KHK’nin 6 ncı maddesiyle, bu cetvelin 8 inci
 sırasının (a) bendinde yer alan “Maliye Bakanlığı Hesap Uzmanları” ibaresi
 “Maliye Bakanlığı Vergi Müfettişleri” şeklinde değiştirilmiştir.
 
-[350]
+[351]
 
 “Milli Savunma Bakanlığı Akaryakıt İkmal ve NATO POL Tesisleri İşletme
 Başkanlığı Müfettişleri” ibaresi, 6/7/2000 tarihli ve 613 sayılı KHK ile
@@ -17350,43 +17342,43 @@ suretiyle kanunlaşan ibareler metne işlenmiş, 616 sayılı KHK ile eklenen
 ise sözkonusu KHK’nin Anayasa Mahkemesince iptal edilmeleri nedeniyle metinden
 çıkarılmıştır.
 
-[351]
+[352]
 “İçişleri Bakanlığı Dernekler
 Denetçileri” ibaresi, 31/7/2003 tarihli ve 4970 sayılı Kanunun 7 nci maddesiyle
 eklenmiştir.
 
-[352]
+[353]
 
 “Sosyal Sigortalar Kurumu Başkanlığı Müfettişleri ile Sigorta Müfettişleri”
 ibaresi, 29/7/2003 tarihli ve 4958 sayılı Kanunun 20 nci maddesiyle eklenmiş,
 daha sonra bu ibare 16/5/2006 tarihli ve 5502 sayılı Kanunun 42 nci maddesiyle
 “Sosyal Güvenlik Kurumu Müfettişleri” şeklinde değiştirilmiştir.
 
-[353]
+[354]
 
 Bu bentteki “Müsteşarlık kontrolörleri,” ibaresi, 5/5/2005 tarihli ve 5345
 sayılı Kanunun 34 üncü maddesiyle “Müsteşarlık ve Başkanlık kontrolörleri,”
 şeklinde değiştirilmiştir.
 
-[354]
+[355]
 3/6/2007 tarihli ve 5684 sayılı
 Kanunun 43 üncü maddesiyle “Maliye Bakanlığı Hesap Uzmanları” ibaresinden sonra
 gelmek üzere “Sigorta Denetleme Uzmanları ve Sigorta Denetleme Aktüerleri”
 ibaresi eklenmiştir.
 
-[355]
+[356]
 29/6/2011 tarihli ve 644 sayılı
 KHK’nin 37 maddesinin (19) numaralı fıkrasının (5) numaralı bendinde yer
 alan hükme istinaden bu cetvelin 8 inci sırasının (a) bendinin sonuna “,
 Aile ve Sosyal Politikalar Denetçileri” ibaresi eklenmiştir.
 
-[356]
+[357]
 
 11/10/2011 tarihli ve 663 sayılı KHK’nın 58 inci maddesiyle bu Cetvelinin 8
 inci sırasının (a) bendine “Millî Eğitim Denetçileri” ibaresinden sonra gelmek
 üzere “Sağlık Denetçileri” ibaresi eklenmiştir.
 
-[357]
+[358]
 
 11/10/2011 tarihli ve 662 sayılı KHK’nin 93 üncü maddesiyle, bu
 
@@ -17394,26 +17386,26 @@ Cetvelin
 8 inci sırasının (a) bendine “Millî Eğitim Denetçileri” ibaresinden sonra
 gelmek üzere “, Enerji ve Tabii Kaynaklar Denetçileri” ibaresi eklenmiştir.
 
-[358]
+[359]
 
 20/2/2014 tarihli ve 6525 sayılı Kanunun 6 ncı maddesiyle, bu Cetvelinin 8 inci
 sırasının (a) bendine “Enerji ve Tabii Kaynaklar Denetçileri” ibaresinden sonra
 gelmek üzere “Gençlik ve Spor Denetçileri” ibaresi eklenmiştir.
 
-[359]
+[360]
 
 2/12/2016 tarihli ve 6764 sayılı Kanunun 22 ici maddesiyle, bu Cetvelinin 8
 inci sırasının (a) bendinde yer alan “Millî Eğitim Denetçileri” ibaresi
 “Bakanlık Maarif Müfettişleri” şeklinde değiştirilmiştir.
 
-[360]
+[361]
 
 16/5/2006 tarihli ve 5502 sayılı Kanunun 42 nci maddesiyle; (9/a) bendine “İl
 Emniyet Müdürleri” ibaresinden sonra gelmek üzere “,Sosyal Güvenlik İl
 Müdürleri (Ankara, İstanbul, İzmir)”, (9/b) bendine “İl Emniyet Müdürleri” ibaresinden
 sonra gelmek üzere “,Sosyal Güvenlik İl Müdürleri” ibareleri eklenmiştir.
 
-[361]
+[362]
 
 1/7/2006 tarihli ve 5538 sayılı Kanunun 5 inci maddesiyle, (a) bendinde yer
 alan “5, 6, 7 ve 8 inci sıralarda” ibaresi “5, 6 ve 7 nci sıralar ile 8 inci
@@ -17421,11 +17413,11 @@ sıranın (a), (b) ve (c) bentlerinde” şeklinde, (b) bendinde yer alan “9 u
 sırada” ibaresi ise “8 inci sıranın (d) bendi ile 9 uncu sırada” olarak
 değiştirilmiştir.
 
-[362]
+[363]
 
 Bu madde 134 üncü maddenin ilk fıkrası ile ilgilidir.
 
-[363]
+[364]
 
 26/6/1984 tarihli ve 241 sayılı Kanun Hükmünde
 Kararnamenin 27 nci maddesi ile
@@ -17434,7 +17426,7 @@ u
 fıkradaki % 20’lik tazminat oranı,
 % 40’a yükseltilmiştir.
 
-[364]
+[365]
 
 Bu geçici maddede sözü edilen 2 nci madde, 23/1/1987 tarih ve 269 sayılı Kanun
 Hükmünde Kararnamenin 2 nci maddesi olup 14/7/1965 tarih ve 657 sayılı Kanunun 213

@@ -704,7 +704,7 @@
       "type": "KANUN",
       "path": "kanunlar/213-vergi-usul-kanunu",
       "source_mevzuat_id": "103006",
-      "content_sha256": "cb24ffae1e220d2a35bb2d5aca4d29e30fd4b07a3f544f179353d927a47ea3a4",
+      "content_sha256": "4835e1abe6e21fcc641a9c291fc38c226d1503abc2cd8212cf63ec73179ca051",
       "fetch_status": "ok"
     },
     {
@@ -6716,7 +6716,7 @@
       "type": "KANUN",
       "path": "kanunlar/657-devlet-memurlari-kanunu",
       "source_mevzuat_id": "102924",
-      "content_sha256": "4bdb752b3d7fc2b564741821e3c4e59a87b3fe5f7fd55750f920b0bfec8a9357",
+      "content_sha256": "4c32cb00b117836dd41f9d49427c04c381f3c777b174ec8a81da4d9c621c9548",
       "fetch_status": "ok"
     },
     {
@@ -7040,7 +7040,7 @@
       "type": "KANUN",
       "path": "kanunlar/6802-gider-vergileri-kanunu",
       "source_mevzuat_id": "103038",
-      "content_sha256": "08fb811a30aa3a10f3b2c3431d1d8c6d6266085d36741f67efc92422325f5bbb",
+      "content_sha256": "0d2688b11847fd8aa5d9bfaa0ddbdb1de1d41948424ef56eb9a1ab6e6d8895f7",
       "fetch_status": "ok"
     },
     {

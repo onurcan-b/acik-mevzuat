@@ -1540,8 +1540,12 @@ başlığı “Konaklama Vergisi” şeklinde yeniden düzenlenmiştir.
 
 [13]
 
-Bu fıkranın uygulanması ile ilgili olarak 1/5/2026 tarihli ve 33240 sayılı
-Resmî Gazete’de yayımlanan 11263 sayılı Cumhurbaşkanı Kararına bakınız.
+Bu fıkranın uygulanması ile ilgili olarak 1/5/2026 tarihli ve 33240
+sayılı Resmî Gazete’de yayımlanan 11263 sayılı Cumhurbaşkanı
+Kararına bakınız.
+İlgili Kararda yapılan değişiklik için 28/11/2026 tarihli
+ve 33444 sayılı Resmî Gazete’de yayımlanan 12059 sayılı Cumhurbaşkanı Kararına
+bakınız.
 
 [14]
 
@@ -1610,8 +1614,8 @@ fıkrada geçen maktu vergi tutarının 1/1/2026 tarihinden itibaren 700,00 TL o
 uygulanacağı hüküm altına alınmıştır.
 
 [23]
-31/5/2012 tarihli ve 6322 sayılı Kanunun 3 üncü
-maddesiyle, bu fıkrada yer alan “(operatör değişiklikleri hariç)” ibaresi “(iş ve
+31/5/2012 tarihli ve 6322 sayılı Kanunun 3 üncü maddesiyle,
+bu fıkrada yer alan “(operatör değişiklikleri hariç)” ibaresi “(iş ve
 hizmetlerin merkezi bir sunucu tarafından uzaktan izlenmesi ve yürütülmesine
 yönelik makineler arası veri aktarımına mahsus olan ve bunların yürütülmesi
 için zorunlu olanlar dışında sesli, görsel iletişim veya genel amaçlı internet
