@@ -190,52 +190,54 @@ Kurulunca yapılır.
 
 Vakıflar:
 
-Madde 7
-– (Değişik birinci fıkra: 1/12/2004-5263/19 md.)
-Bu Kanunun amacına uygun faaliyet
-ve çalışmalar yapmak ve ihtiyaç sahibi vatandaşlara nakdî ve aynî yardımda bulunmak
-üzere her il ve ilçede sosyal yardımlaşma ve dayanışma vakıfları kurulur.
+Madde 7 – (Değişik birinci fıkra:
+1/12/2004-5263/19 md.)
+Bu
+Kanunun amacına uygun faaliyet ve çalışmalar yapmak ve ihtiyaç sahibi
+vatandaşlara nakdî ve aynî yardımda bulunmak üzere her il ve ilçede sosyal
+yardımlaşma ve dayanışma vakıfları kurulur.
 
-(Değişik
-ikinci fıkra: 1/12/2004 – 5263/19 md.)
-Mülkî idare amirleri vakfın tabii başkanı olup,
-illerde belediye başkanı, defterdar, il millî eğitim müdürü, il sağlık müdürü,
-il tarım müdürü, il sosyal hizmetler ve çocuk esirgeme kurumu müdürü ve il
-müftüsü; ilçelerde belediye başkanı, mal müdürü, ilçe millî eğitim müdürü,
-Sağlık Bakanlığının ilçe üst görevlisi, varsa ilçe tarım müdürü ve ilçe müftüsü
-vakfın mütevelli heyetini oluşturur. Ayrıca her faaliyet dönemi için, il
-dahilindeki köy ve mahalle muhtarlarının valinin çağrısı üzerine yapacağı
-toplantıya katılanların salt çoğunluğuyla kendi aralarından seçecekleri birer
-muhtar üye ile ilde kurulan ve bu Kanunda belirtilen amaçlara yönelik
+(Değişik ikinci fıkra: 1/12/2004 –
+5263/19 md.)
+Mülkî
+idare amirleri vakfın tabii başkanı olup, illerde belediye başkanı, defterdar,
+il millî eğitim müdürü, il sağlık müdürü, il tarım müdürü, il sosyal hizmetler
+ve çocuk esirgeme kurumu müdürü , il müftüsü ve Türkiye Kızılay Derneği il
+merkez şube başkanı; ilçelerde belediye başkanı, mal müdürü, ilçe millî eğitim
+müdürü, Sağlık Bakanlığının ilçe üst görevlisi, varsa ilçe tarım müdürü , ilçe
+müftüsü ve varsa Türkiye Kızılay Derneği ilçe şube başkanı vakfın mütevelli
+heyetini oluşturur. Ayrıca her faaliyet dönemi için, il dahilindeki köy ve
+mahalle muhtarlarının valinin çağrısı üzerine yapacağı toplantıya katılanların
+salt çoğunluğuyla kendi aralarından seçecekleri birer muhtar üye ile ilde
+kurulan ve bu Kanunda belirtilen amaçlara yönelik faaliyette bulunan sivil
+toplum kuruluşlarının yöneticilerinin kendi aralarından seçecekleri iki
+temsilci ve hayırsever vatandaşlar arasından il genel meclisinin seçeceği iki
+kişi; ilçe dahilindeki köy ve mahalle muhtarlarının kaymakamın çağrısı üzerine
+yapacağı toplantıya katılanların salt çoğunluğu ile kendi aralarından seçecekleri
+birer üye ile ilçede kurulu ve bu Kanunda belirtilen amaçlara yönelik
 faaliyette bulunan sivil toplum kuruluşlarının yöneticilerinin kendi
-aralarından seçecekleri iki temsilci ve hayırsever vatandaşlar arasından il
-genel meclisinin seçeceği iki kişi; ilçe dahilindeki köy ve mahalle
-muhtarlarının kaymakamın çağrısı üzerine yapacağı toplantıya katılanların salt
-çoğunluğu ile kendi aralarından seçecekleri birer üye ile ilçede kurulu ve bu
-Kanunda belirtilen amaçlara yönelik faaliyette bulunan sivil toplum
-kuruluşlarının yöneticilerinin kendi aralarından seçecekleri bir temsilci ve
-hayırsever vatandaşlar arasından il genel meclisinin seçeceği iki kişi
-mütevelli heyetinde görev alırlar. İl veya ilçede bu Kanunda belirtilen
-amaçlara yönelik faaliyette bulunan sivil toplum kuruluşu olmaması halinde,
-hayırsever vatandaşlar arasından il genel meclisinin seçeceği üçüncü bir kişi
-daha mütevelli heyetinde görev yapar.
+aralarından seçecekleri bir temsilci ve hayırsever vatandaşlar arasından il
+genel meclisinin seçeceği iki kişi mütevelli heyetinde görev alırlar. İl veya
+ilçede bu Kanunda belirtilen amaçlara yönelik faaliyette bulunan sivil toplum
+kuruluşu olmaması halinde, hayırsever vatandaşlar arasından il genel meclisinin
+seçeceği üçüncü bir kişi daha mütevelli heyetinde görev yapar.
+[5]
 
-(Ek
-fıkra: 20/2/2014-6525/18 md.)
-Büyükşehir
-belediyesi bulunan illerdeki il ve ilçe sosyal yardımlaşma ve dayanışma
-vakıflarında, ikinci fıkrada hayırsever vatandaşlar arasından seçileceği
-belirtilen iki üye; il sosyal yardımlaşma ve dayanışma vakıfları için doğrudan
-vali tarafından, ilçe sosyal yardımlaşma ve dayanışma vakıfları için ise
-kaymakamın teklifi üzerine vali tarafından belirlenir. Ayrıca, il veya ilçede
-bu Kanunda belirlenen amaçlara yönelik faaliyette bulunan sivil toplum kuruluşu
-bulunmaması hâlinde il sosyal yardımlaşma ve dayanışma vakıfları için doğrudan
-vali tarafından, ilçe sosyal yardımlaşma ve dayanışma vakıfları için ise kaymakamın
-teklifi üzerine vali tarafından üçüncü bir kişi daha belirlenir. İl veya ilçe
-sınırları içerisinde köy bulunmaması hâlinde, köy muhtarı yerine bir mahalle
-muhtarı daha mütevelli heyetinde görev yapar. İlde vali, bir vali yardımcısını
-başkan vekili olarak; büyükşehir belediye başkanı, genel sekreteri veya genel
-sekreter yardımcısını; il belediye başkanı da bir belediye başkan yardımcısını
+(Ek fıkra: 20/2/2014-6525/18 md.)
+Büyükşehir belediyesi bulunan
+illerdeki il ve ilçe sosyal yardımlaşma ve dayanışma vakıflarında, ikinci
+fıkrada hayırsever vatandaşlar arasından seçileceği belirtilen iki üye; il
+sosyal yardımlaşma ve dayanışma vakıfları için doğrudan vali tarafından, ilçe
+sosyal yardımlaşma ve dayanışma vakıfları için ise kaymakamın teklifi üzerine
+vali tarafından belirlenir. Ayrıca, il veya ilçede bu Kanunda belirlenen
+amaçlara yönelik faaliyette bulunan sivil toplum kuruluşu bulunmaması hâlinde
+il sosyal yardımlaşma ve dayanışma vakıfları için doğrudan vali tarafından,
+ilçe sosyal yardımlaşma ve dayanışma vakıfları için ise kaymakamın teklifi
+üzerine vali tarafından üçüncü bir kişi daha belirlenir. İl veya ilçe sınırları
+içerisinde köy bulunmaması hâlinde, köy muhtarı yerine bir mahalle muhtarı daha
+mütevelli heyetinde görev yapar. İlde vali, bir vali yardımcısını başkan vekili
+olarak; büyükşehir belediye başkanı, genel sekreteri veya genel sekreter
+yardımcısını; il belediye başkanı da bir belediye başkan yardımcısını
 toplantılarda kendisini temsil etmek üzere görevlendirebilir.
 
 Vakıf
@@ -247,11 +249,11 @@ dördüncü fıkra: 1/12/2004-5263/19 md.)
 
 (Ek
 fıkra: 16/5/2018-7144/7 md.)
-Vakıflar, 18/10/2012 tarihli
-ve 6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanununun 34 üncü maddesinin
-ikinci fıkrası hükmüne göre, Aile ve Sosyal Politikalar Bakanlığı Sosyal
-Yardımlar Genel Müdürlüğünce imzalanacak işletme düzeyinde toplu iş sözleşmesi
-kapsamında işyerleridir.
+Vakıflar, 18/10/2012
+tarihli ve 6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanununun 34 üncü
+maddesinin ikinci fıkrası hükmüne göre, Aile ve Sosyal Politikalar Bakanlığı
+Sosyal Yardımlar Genel Müdürlüğünce imzalanacak işletme düzeyinde toplu iş
+sözleşmesi kapsamında işyerleridir.
 
 Vakfın
 gelirleri:
@@ -299,28 +301,27 @@ b)
 Yapılacak bağış ve yardımlar sebebiyle Veraset ve İntikal Vergisinden,
 
 c)
-(Değişik:
-1/12/2004 – 5263/20 md.)
-Sahip oldukları taşınır ve taşınmaz mallar ve yapacakları
-tüm muameleler dolayısıyla her türlü vergi, resim, harç ve fonlardan,
+(Değişik: 1/12/2004 – 5263/20
+md.)
+Sahip oldukları taşınır ve taşınmaz mallar ve yapacakları tüm
+muameleler dolayısıyla her türlü vergi, resim, harç ve fonlardan,
 
 d)
-(Ek:
-1/12/2004 – 5263/20 md.)
-Vakıflar, Vakıflar Genel Müdürlüğünce vakıflardan
-tahsil edilen teftiş ve denetleme masraflarına katılma paylarından,
+(Ek: 1/12/2004 – 5263/20 md.)
+
+Vakıflar, Vakıflar Genel Müdürlüğünce vakıflardan tahsil edilen teftiş ve
+denetleme masraflarına katılma paylarından,
 
 e)
-(Ek:
-6/2/2014-6518/33 md.)
-Her türlü döner sermaye ücretlerinden,
+(Ek: 6/2/2014-6518/33 md.)
+Her
+türlü döner sermaye ücretlerinden,
 
 Muaftır.
 
 Fona
 ve Vakfa yapılacak bağış ve yardımlar her türlü vergi, resim ve harçtan
-muaftır. Bu bağış ve yardımlar Kurumlar ve Gelir Vergisi matrahından
-indirilebilir.
+muaftır. Bu bağış ve yardımlar Kurumlar ve Gelir Vergisi matrahından indirilebilir.
 
 Kaldırılan
 hükümler:
@@ -353,7 +354,7 @@ yardımların ve desteklerin haczedilemeyeceği:
 
 Ek Madde 2 – (Ek:
 4/7/2012-6353/18 md.)
-[5]
+[6]
 
 Bu Kanun
 gereğince yapılan yardımlar ve proje destekleri ile 1/7/1976 tarihli ve 2022 sayılı
@@ -366,13 +367,13 @@ Ek Madde 3 – (Ek:
 
 Sosyal Yardımlaşma ve
 Dayanışma Vakıfları tarafından; ilgisine göre Millî Eğitim Bakanlığı veya
-ilgili kamu idaresinin görüşü alınarak, vakıf gelirleri veya Fon kaynakları kullanılarak
-yurt veya pansiyon yapılabilir. Maliye Bakanlığınca yurt veya pansiyon yapılmak
-amacıyla belediyelere tahsis edilenler hariç olmak üzere ilgili kamu
-idarelerine tahsis edilen Hazineye ait taşınmazların üzerinde de adına tahsis
-yapılan kamu idaresinin talebi üzerine, aynı şekilde yurt veya pansiyon
-yapılabilir. Bu taşınmazların üzerinde inşa edilen ve kullanıma hazır hâle
-getirilen her türlü bina, yapı ve tesisler hiçbir işleme gerek kalmaksızın
+ilgili kamu idaresinin görüşü alınarak, vakıf gelirleri veya Fon kaynakları
+kullanılarak yurt veya pansiyon yapılabilir. Maliye Bakanlığınca yurt veya
+pansiyon yapılmak amacıyla belediyelere tahsis edilenler hariç olmak üzere
+ilgili kamu idarelerine tahsis edilen Hazineye ait taşınmazların üzerinde de
+adına tahsis yapılan kamu idaresinin talebi üzerine, aynı şekilde yurt veya
+pansiyon yapılabilir. Bu taşınmazların üzerinde inşa edilen ve kullanıma hazır
+hâle getirilen her türlü bina, yapı ve tesisler hiçbir işleme gerek kalmaksızın
 Hazineye intikal eder ve adına tahsis yapılan kamu idarelerince kullanılmaya
 devam olunur.
 
@@ -381,13 +382,13 @@ Ek Madde 4 – (Ek:
 
 Sosyal Yardımlaşma ve
 Dayanışma Vakıfları tarafından, arsası bağışlanan veya bağışla alınan ve bu
-arsalar üzerindeki bina, yapı ve tesislerin tamamı bağışlanan veya bağışla yapılanlar
-hariç olmak üzere, vakıf gelirleri veya Fon kaynakları kullanılarak alınan ve
-üzerinde yurt veya pansiyon olarak kullanılmak üzere inşa edilen ve kullanıma
-hazır hâle getirilen her türlü bina, yapı ve tesisler bulunan taşınmazlar
-belediyeler hariç ihtiyacı olan kamu idarelerine yapılış amacında kullanılmak
-amacıyla tahsis edilmek üzere bedelsiz olarak Hazineye devredilir. Arsası
-bağışlanan veya bağışla alınan ve bu arsalar üzerindeki bina, yapı ve
+arsalar üzerindeki bina, yapı ve tesislerin tamamı bağışlanan veya bağışla
+yapılanlar hariç olmak üzere, vakıf gelirleri veya Fon kaynakları kullanılarak
+alınan ve üzerinde yurt veya pansiyon olarak kullanılmak üzere inşa edilen ve
+kullanıma hazır hâle getirilen her türlü bina, yapı ve tesisler bulunan
+taşınmazlar belediyeler hariç ihtiyacı olan kamu idarelerine yapılış amacında
+kullanılmak amacıyla tahsis edilmek üzere bedelsiz olarak Hazineye devredilir.
+Arsası bağışlanan veya bağışla alınan ve bu arsalar üzerindeki bina, yapı ve
 tesislerin tamamı bağışlanan veya bağışla yapılanların kullanım veya işletme
 hakkı ise ilgisine göre Millî Eğitim Bakanlığına veya belediyeler hariç ilgili
 kamu idaresine devredilir.
@@ -409,7 +410,7 @@ prime esas kazanç alt sınırı üzerinden hesaplanan sigorta primlerinin işve
 hisselerine ait tutarın tamamı işe başladığı tarihten itibaren bir yıl süreyle
 Aile ve Sosyal Politikalar Bakanlığı tarafından karşılanır. Cumhurbaşkanı bu
 süreyi bir yıl uzatmaya yetkilidir.
-[6]
+[7]
 
 İşveren hisselerine ait
 primlerin karşılanabilmesi için işverenlerin çalıştırdıkları sigortalılarla
@@ -434,12 +435,12 @@ denetimlerde, çalıştırdığı kişileri sigortalı olarak bildirmediği tesp
 işverenler bir yıl süreyle bu maddeyle sağlanan destek unsurlarından
 yararlanamaz.
 
-Bu madde hükümleri,
-21/4/2005 tarihli ve 5335 sayılı Bazı Kanun ve Kanun Hükmünde Kararnamelerde
-Değişiklik Yapılmasına Dair Kanunun 30 uncu maddesinin ikinci fıkrası kapsamına
-giren kurum ve kuruluşlara ait işyerleri ile bu işyerlerinin yaptırdığı her
-türlü alım ve yapım işlerine ilişkin işyerleri, sosyal güvenlik destek primine
-tabi çalışanlar ve yurt dışında çalışan sigortalılar hakkında uygulanmaz.
+Bu madde hükümleri, 21/4/2005
+tarihli ve 5335 sayılı Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik
+Yapılmasına Dair Kanunun 30 uncu maddesinin ikinci fıkrası kapsamına giren
+kurum ve kuruluşlara ait işyerleri ile bu işyerlerinin yaptırdığı her türlü
+alım ve yapım işlerine ilişkin işyerleri, sosyal güvenlik destek primine tabi
+çalışanlar ve yurt dışında çalışan sigortalılar hakkında uygulanmaz.
 
 İşverenler bu maddeyle
 sağlanan prim desteğinden aynı sigortalı için birinci fıkradaki süreleri
@@ -549,8 +550,7 @@ Vergisi Kanununun 24 üncü maddesi kapsamında yapılan ödemeler,
 Üzerinden
 hesaplanan gelir ve kurumlar vergilerinden ayrılacak fon payları hakkında,
 7.11.1985 tarihli ve 3238 sayılı, 29.5.1986 tarihli ve 3294 sayılı, 5.6.1986
-tarihli ve 3308 sayılı Kanunların ilgili hükümlerinin uygulanmasına devam
-olunur.
+tarihli ve 3308 sayılı Kanunların ilgili hükümlerinin uygulanmasına devam olunur.
 
 3294
 SAYILI KANUNA EK VE DEĞİŞİKLİK GETİREN MEVZUATIN
@@ -728,6 +728,12 @@ andiçerek göreve başladığı tarihte
 
 (9/7/2018)
 
+7598
+
+7
+
+28/11/2026
+
 [1]
 16/6/1989 tarih ve 3582 sayılı Kanunun 2 nci maddesi
 ile bu fıkrada yer alan "2022 sayılı Kanuna göre aylık alan kişiler
@@ -749,15 +755,22 @@ durum ve afetten” şeklinde değiştirilmiştir.
 
 [4]
 25/4/2013 tarihli ve 6462 sayılı Kanunun 1 inci
-maddesiyle, bu fıkrada yer alan “Özürlülerin” ve “özürlülere” ibareleri
-sırasıyla “Engellilerin” ve “engellilere” şeklinde değiştirilmiştir.
+maddesiyle, bu fıkrada yer alan “Özürlülerin” ve “özürlülere” ibareleri sırasıyla
+“Engellilerin” ve “engellilere” şeklinde değiştirilmiştir.
 
 [5]
+
+18/11/2026 tarihli ve 7598 sayılı Kanunun 7 nci maddesi ile bu fıkrada yer
+alan “ve il müftüsü” ibaresi “, il müftüsü ve Türkiye Kızılay Derneği il merkez
+şube başkanı” şeklinde ve “ve ilçe müftüsü” ibaresi “, ilçe müftüsü ve varsa
+Türkiye Kızılay Derneği ilçe şube başkanı” şeklinde değiştirilmiştir.
+
+[6]
 25/4/2013 tarihli ve 6462 sayılı Kanunun 1 inci
 maddesiyle, bu maddede yer alan “özürlü” ibaresi “engelli” şeklinde
 değiştirilmiştir.
 
-[6]
+[7]
 2/7/2018 tarihli ve 700 sayılı KHK’nin 104 üncü
 maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu” ibaresi “Cumhurbaşkanı”
 şeklinde değiştirilmiştir.
