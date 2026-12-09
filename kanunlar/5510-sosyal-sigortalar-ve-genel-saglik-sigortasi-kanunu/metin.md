@@ -7552,9 +7552,11 @@ MADDE 105-
 (Değişik: 17/4/2008-5754/63 md.)
 
 21/4/2005 tarihli ve 5335 sayılı Kanunun 30 uncu maddesi, 26/10/1990 tarihli
-ve 3671 sayılı Kanunun 4 üncü maddesi ile 10/7/1987 tarihli ve 285 sayılı Kanun
-Hükmünde Kararnamenin 5 inci maddesinin onbirinci fıkrası hariç olmak üzere, diğer
-kanunların bu Kanuna aykırı hükümleri uygulanmaz.
+ve 3671 sayılı Kanunun 4 üncü maddesi, 18/11/2026 tarihli ve 7598 sayılı Türk
+Kızılay Kanununun 4 üncü maddesinin altıncı fıkrası ile 10/7/1987 tarihli ve 285
+sayılı Kanun Hükmünde Kararnamenin 5 inci maddesinin onbirinci fıkrası hariç olmak
+üzere, diğer kanunların bu Kanuna aykırı hükümleri uygulanmaz.
+[188]
 
 Yürürlükten kaldırılan
 hükümler
@@ -7582,7 +7584,7 @@ Tabi Olarak Geçen Hizmetlerin Birleştirilmesi Hakkında Kanun,
 
 6) 17/10/1983 tarihli ve 2925 sayılı Tarım İşçileri Sosyal Sigortalar
 Kanununun 1 ilâ 5 inci, 13 ilâ 17 nci, 24 üncü, 33 üncü ve 35 inci maddeleri,
-[188]
+[189]
 
 7) 14/7/1965 tarihli ve 657 sayılı Devlet Memurları Kanununun
 107 nci, 209 uncu ve ek 22 nci maddeleri,
@@ -7688,7 +7690,7 @@ yürürlükten kaldırılmıştır.
 506 sayılı Kanunun ek 36 ncı ve geçici 20 nci maddeleri ise
 bu Kanunun geçici 20 nci maddesinde belirtilen devir işlemlerinin tamamlanmasından
 sonra yürürlükten kaldırılmıştır.
-[189]
+[190]
 
 Yönetmelikler
 
@@ -7741,18 +7743,18 @@ işveren hisseleri ile birlikte sigortalı hisselerinin tamamına kadar olan kı
 Ekonomi Bakanlığı bütçesinden karşılanır. Cumhurbaşkanı ayrıca Ekonomi Bakanlığınca
 karşılanacak tutarın uygulama süresini, karşılama oranını ve kapsamını; yatırımın
 sektörü, büyüklüğü ve bulunduğu illere göre farklılaştırmaya yetkilidir.
-[190]
+[191]
 
 Primlerin Ekonomi Bakanlığınca karşılanabilmesi için
 işverenlerce, çalıştırdıkları sigortalılarla ilgili olarak bu Kanun uyarınca aylık
 prim ve hizmet belgelerinin Kuruma, muhtasar ve prim hizmet beyannamelerinin Maliye
 Bakanlığına yasal süresi içerisinde (…)
-191
+192
 
 verilmesi ve Ekonomi Bakanlığınca karşılanmayan tutarın yasal süresi içinde ödenmiş
 olması şarttır.
 
-[191]
+[192]
 
 Bu madde hükümleri, 21/4/2005 tarihli ve 5335 sayılı Bazı Kanun ve Kanun Hükmünde
 Kararnamelerde Değişiklik Yapılmasına Dair Kanunun 30 uncu maddesinin ikinci fıkrası
@@ -7901,7 +7903,7 @@ prime esas kazancın alt ve üst sınırı arasında olmak kaydıyla sigortalı 
 belirlenen günlük kazancın otuz katının %35,5’i oranında prim öderler. Bunun %21’i
 malûllük, yaşlılık ve ölüm sigortaları, %12,5’i genel sağlık sigortası, %2’si iş
 kazası ve meslek hastalıkları sigortası primidir.
-[192]
+[193]
 
 Bu madde kapsamındaki sigortalılar ve bakmakla yükümlü olduğu
 kişilerin, genel sağlık sigortası hükümlerinden yararlanabilmesi için 67 nci maddede
@@ -7953,7 +7955,7 @@ yaşlılık ve ölüm sigortaları, %12,5’i genel sağlık sigortası primidir
 sigortasına tabi olmayı isteyenlerin, sigortalı ve işveren hissesi oranındaki işsizlik
 sigortası primini ait olduğu ayı takip eden ayın sonuna kadar ödememeleri halinde,
 o aya ait işsizlik sigortası primini ödeme hakları düşer.
-[193]
+[194]
 
 Bu madde kapsamında ödenen primler, Kanunun
 4 üncü maddesinin birinci fıkrasının (a) bendi kapsamında sigortalılık olarak değerlendirilir.
@@ -8100,7 +8102,7 @@ Bu sigortalıların diğer sosyal güvenlik kanunları kapsamında geçen hizmet
 süreleri basamak tespitinde dikkate alınmaz.
 
 Ev hizmetlerinde çalışanların sigortalılığı ve konut kapıcılığı
-[194]
+[195]
 
 EK MADDE 9 –
 
@@ -8114,7 +8116,7 @@ gün sayısı 10 gün ve daha fazla olan sigortalılar ile konut kapıcılığı
 işverenler tarafından örneği Kurumca hazırlanan belgeyle en geç çalışmanın geçtiği
 ayın sonuna kadar yapılır. Süresinde yapılmayan bildirim için işverene 102 nci maddenin
 birinci fıkrasının (a) bendinin (1) numaralı alt bendi hükmü uygulanır.
-[195]
+[196]
 
 Ev hizmetlerinde bir veya birden fazla gerçek kişi tarafından
 çalıştırılan ve çalıştıkları kişi yanında ay içinde çalışma saati süresine göre
@@ -8131,7 +8133,7 @@ kazancın otuz katının %33,5 oranında prim ödeyebilir. Bunun %21’i malull�
 ve ölüm sigortaları, %12,5'i genel sağlık sigortası primidir. Bu süre içinde ödenmeyen
 primin ödenme hakkı düşer. Ödenen primler 4 üncü maddenin birinci fıkrasının (a)
 bendi kapsamında sigortalılık sayılır.
-[196]
+[197]
 
 İkinci fıkra kapsamındakileri çalıştıranlar bu Kanun uygulamasında işveren
 sayılmaz. Sigortalının iş kazası ve meslek hastalığı sigorta kollarından sağlanan
@@ -8432,11 +8434,11 @@ Kurban Bayramında
 4.000’er TL
 tutarında bayram
 ikramiyesi ödenir.
-[197]
 [198]
 [199]
 [200]
 [201]
+[202]
 
 Birinci fıkrada belirtilen ödemenin yapılmasında;
 
@@ -8490,7 +8492,6 @@ ek ödeme dâhil
 Türk lirasından az olamaz. Ölüm sigortasından yapılan
 ödemeler toplamı ise bu tutarın hak sahiplerinin hisseleri oranı esas alınarak tespit
 olunacak tutarından az olamaz.
-[202]
 [203]
 [204]
 [205]
@@ -8501,6 +8502,7 @@ olunacak tutarından az olamaz.
 [210]
 [211]
 [212]
+[213]
 
 Bu Kanun kapsamında hesaplanan
 aylıklar, bu madde ile belirlenen tutardan düşükse aradaki fark Hazineden tahsil
@@ -8764,7 +8766,7 @@ maddesinin dördüncü fıkrası dikkate alınarak belirlenir.
 
 Önceki mevzuat
 hükümlerinin uygulanması
-[213]
+[214]
 
 GEÇİCİ MADDE 3-
 
@@ -8874,7 +8876,7 @@ b) %40 ilâ %49 arasında olduğu anlaşılan sigortalılar, en az 6480,
 
 gün uzun vadeli sigorta kolları primi bildirilmiş olması kaydıyla,
 haklarında bu fıkra hükümleri uygulanır.
-[214]
+[215]
 
 Bu Kanunun yürürlüğe girdiği tarihte kamu
 idarelerinde hizmet akdi ile veya sözleşmeli olarak çalışanlardan; ilgili kanunları
@@ -9014,7 +9016,7 @@ ile çarpımı sonucu bulunacak tutarlar esas alınarak, yine o tarihteki kesene
 karşılık oranları borçlandırılmak suretiyle hizmetten sayılır. Bundan doğacak borç
 tutarının tamamı borcun tebliğ edildiği tarihten itibaren 31/12/2014 tarihine kadar
 kendileri tarafından eşit taksitlerle veya defaten ödenir.
-[215]
+[216]
 
 (Ek fıkra: 4/7/2012-6353/85
 md.)
@@ -9287,7 +9289,7 @@ icra takipleri anılan Kanun hükümlerine göre takip edilerek sonuçlandırıl
 
 Emeklilik yaşına ilişkin
 bazı geçiş hükümleri
-[216]
+[217]
 
 GEÇİCİ MADDE 9-
 4 üncü maddenin birinci fıkrasının (a)
@@ -9357,8 +9359,8 @@ işlerde çalışmaya başlayanlar hakkında, bu Kanunun fiili hizmet zammı sü
 hükümleri uygulanır.
 
 506 sayılı Kanunun malullük ve engellilik hükümlerine ilişkin geçiş hükümleri
-[217]
 [218]
+[219]
 
 GEÇİCİ MADDE 10-
 4 üncü maddenin birinci fıkrasının (a)
@@ -9380,7 +9382,7 @@ bağlananların aylıklarının ödenmesine devam edilir. Bunlar hakkında 28 in
 maddenin beşinci fıkrası ile 94 üncü madde hükümleri uygulanır.
 
 Birinci (…)
-[219]
+[220]
 
 fıkraya göre bağlanan aylıkların aylık bağlama oranı, 5400 gün üzerinden hesaplanan
 orandan az olamaz.
@@ -9443,7 +9445,7 @@ Bu Kanunun 4 üncü maddesinin
 günlük kazançlarında; bu Kanunun yürürlük tarihinden sonraki sürelere ait prime
 esas kazanç hesabında dikkate alınan unsurlar, bu Kanunun yürürlük tarihinden önceki
 sürelere ait prime esas kazanç hesabında da dikkate alınır.
-[220]
+[221]
 
 (Ek fıkra: 17/4/2008-5754/72
 md.)
@@ -9489,7 +9491,7 @@ Devir süreci
 1/1/2012 tarihine kadar
 tamamlanır
 .
-[221]
+[222]
 
 Kişilerin yürürlükten kaldırılan kanun hükümleri gereğince hak
 ettikleri sağlık hizmetleri, bu Kanun hükümleri gereğince kapsama alınmamış ise
@@ -9523,7 +9525,7 @@ esas alınır.
 bu Kanunun uygulanmasında Kurumca talep edilen aile içindeki kişi başına düşen gelir
 tutarlarının tespiti kararları, gerekli araştırma ve inceleme yapıldıktan sonra,
 il ve ilçe idare kurulları tarafından verilir.
-[222]
+[223]
 
 60 ıncı maddenin birinci fıkrasının (d) ve (g) bentleri gereğince
 sigortalı sayılanlar, bu Kanunun yürürlüğe girdiği tarihten itibaren 1/1/2012 tarihine
@@ -9538,8 +9540,8 @@ bu kişiler bu süreye bakılmaksızın genel sağlık sigortalısı ve
 bakmakla yükümlü
 olduğu kişi olarak Kurumca tescil edildikleri tarih itibarıyla kapsama alınır
 .
-[223]
 [224]
+[225]
 
 Aile hekimleri tarafından başlatılan sevk zincirine uygun olarak
 alınan sağlık hizmetlerinde 68 inci maddenin ikinci fıkrasında belirtilen katılım
@@ -9621,7 +9623,7 @@ GEÇİCİ MADDE 14 –
 
 (Ek: 17/4/2008-5754/73
 md.)
-[225]
+[226]
 
 Bu Kanunun yürürlüğe girdiği tarihten önce iştirakçi veya sigortalı
 olanlar, vazife malûllüğü, malullük ve yaşlılık veya emekli aylığı bağlananlar ve
@@ -9646,18 +9648,18 @@ b)
 c)
 (Değişik: 12/7/2013-6495/98 md.)
 2330
-sayılı Nakdi Tazminat ve Aylık Bağlanması Hakkında Kanuna veya 2330 sayılı
-Kanun hükümleri uygulanarak aylık bağlanmasını gerektiren kanunlara göre veya
-5434 sayılı Kanunun 56 ve mülga 64 üncü maddelerine göre vazife malullüğü
-aylığı almakta iken; bu Kanunun yürürlüğe girdiği tarih itibarıyla çalışmaya
-devam edenler ile sonradan bu Kanuna tabi çalışmaya başlayacaklar için sosyal
+sayılı Nakdi Tazminat ve Aylık Bağlanması Hakkında Kanuna veya 2330 sayılı Kanun
+hükümleri uygulanarak aylık bağlanmasını gerektiren kanunlara göre veya 5434
+sayılı Kanunun 56 ve mülga 64 üncü maddelerine göre vazife malullüğü aylığı
+almakta iken; bu Kanunun yürürlüğe girdiği tarih itibarıyla çalışmaya devam
+edenler ile sonradan bu Kanuna tabi çalışmaya başlayacaklar için sosyal
 güvenlik destek primi uygulanmaksızın bu Kanunun 5 inci maddesinin (c) bendi
 hükümleri uygulanır.
 
 d) 5434 sayılı Kanuna göre vazife malûllüğü aylığı almakta iken
 bu Kanunun yürürlüğe girdiği tarih itibarıyla bu Kanunun 4 üncü maddesinin birinci
 fıkrasının (a) (…)
-[226]
+[227]
 bendi kapsamında çalışmaya devam edenler
 hakkında, bu Kanunun yürürlük tarihinden itibaren bir ay içinde yazılı talepleri
 doğrultusunda bu Kanunun iş kazası ve meslek hastalığı sigortası hükümleri ve uzun
@@ -9668,7 +9670,7 @@ güvenlik destek primi kesilmez. Bu Kanunun yürürlüğe girdiği tarihten önc
 olup, bu Kanunun yürürlüğe girdiği tarihten sonra 5434 sayılı Kanun hükümlerine
 göre vazife malûllüğü aylığı bağlananlardan bu Kanunun 4 üncü maddesinin birinci
 fıkrasının (a) (…)
-226
+227
 bendi kapsamında çalışmaya başlayanlar hakkında da
 yazılı talepleri doğrultusunda işlem yapılır. Bu bent kapsamında olanlardan ayrıca
 genel sağlık sigortası primi alınmaz. 2330 sayılı Nakdi Tazminat ve Aylık Bağlanması
@@ -9683,7 +9685,7 @@ yürürlükten kaldırılan hükümleri de dahil 5434 sayılı Kanun hükümleri
 ayrılmasına gerek kalmaksızın alınacak emekliye sevk onayına istinaden vazife malûllüğü
 aylıkları bağlanarak ödenir. (
 Mülga son cümle: 12/7/2013-6495/98 md.) (…)
-[227]
+[228]
 
 (Ek fıkra: 4/7/2012-6353/86 md.)
 2330 sayılı Nakdi Tazminat ve Aylık Bağlanması
@@ -9746,8 +9748,8 @@ alt sınırına göre hesaplanan aylık prime esas kazanç tutarından az olamaz
 
 Kendi adına ve hesabına tarımsal faaliyette bulunan sigortalılar
 ile esnaf muaflığından yararlanan kadın sigortalılara ilişkin geçiş hükümleri
-[228]
 [229]
+[230]
 
 GEÇİCİ MADDE 16 – (Ek: 17/4/2008-5754/73 md.)
 
@@ -9763,19 +9765,19 @@ kazancın otuz katını geçmemek üzere takip eden her yıl için bir puan art�
 
 (Ek fıkra: 15/5/2008-5763/25 md.)
 (…)
-230
+231
 31/12/1960 tarihli
 ve 193 sayılı Gelir Vergisi Kanununun 9 uncu maddesinin birinci fıkrasının (6) numaralı
 bendinde belirtilen işleri, hizmet akdiyle herhangi bir işverene tabi olmaksızın
 sürekli ve kazanç getirici nitelikte yaptıkları (…)
-230
+231
 Maliye Bakanlığının görüşü alınarak Kurumca belirlenen usul ve esaslara göre
 tespit edilen kadın isteğe bağlı sigortalılar; bu maddenin yürürlüğe girdiği yıl
 için 82 nci maddeye göre belirlenen prime esas günlük kazanç alt sınırının onbeş
 katı üzerinden başlanılarak, takip eden her yıl için bir puan arttırılmak suretiyle
 otuz katını geçmemek üzere malullük, yaşlılık, ve ölüm sigortaları ile genel sağlık
 sigortası primi öderler.
-[230]
+[231]
 
 Kendi adına ve hesabına çalışanların sigortalılıklarının
 durdurulmasına ilişkin hükümler
@@ -9823,7 +9825,7 @@ tarihte uzun vadeli sigorta kollarına tabi olarak çalışmayanlardan bu Kanunl
 kaldırılan maddeleri dahil 5434 sayılı Kanuna göre harp malûlü sayılması gerekenlerin
 kendileri ile bunların dul ve yetimlerine bağlanacak aylıklar hakkında bu Kanunun
 yürürlük tarihinden önceki hükümlerin uygulanmasına devam olunur.
-[231]
+[232]
 
 b) 5434 sayılı Kanunun ek 77 nci maddesinin birinci fıkrası ile
 bu Kanunun 47 nci maddesinin sekizinci fıkrasında sayılanlara ve bunların haksahiplerine,
@@ -9852,7 +9854,7 @@ ile 2330 sayılı Kanunun 2 nci maddesinin birinci fıkrasının (e) ve (f) bent
 sayılan hizmetlerinden dolayı malullük aylığı bağlananlar 442 sayılı Kanunda öngörülen
 yaş hadlerine kadar, er ve erbaşlar 55 yaşını doldurdukları tarihe kadar yeniden
 muayene edilmelerini Kurumdan isteyebilir.
-[232]
+[233]
 
 Bu madde kapsamına girenler için yukarıdaki fıkralar gereğince
 Kurumun yükleneceği ilâve giderler, ödeme tarihinden itibaren en geç iki ay içinde
@@ -9890,7 +9892,7 @@ bulunan sandıkların iştirakçileri ile aylık veya gelir bağlanmış olanlar
 hak sahiplerinin Sosyal Güvenlik Kurumuna devir tarihini belirlemeye Cumhurbaşkanı
 yetkilidir. Devir tarihi itibarıyla sandık iştirakçileri bu Kanunun 4 üncü maddesinin
 birinci fıkrasının (a) bendi kapsamında sigortalı sayılırlar.
-[233]
+[234]
 
 Sosyal Güvenlik Kurumu, Maliye Bakanlığı, Hazine Müsteşarlığı,
 Devlet Plânlama Teşkilatı Müsteşarlığı, Bankacılık Düzenleme ve Denetleme Kurumu,
@@ -9951,7 +9953,7 @@ beşinci ve altıncı fıkralarında belirtilen farklara ilişkin peşin değeri
 birlikte defaten veya taksitler halinde ödenmesi konusu, Cumhurbaşkanı kararı ile
 belirlenir. Taraflar, Sosyal Güvenlik Kurumunca belirlenecek tarihe kadar görüş
 ve önerilerini yazılı olarak verirler.
-[234]
+[235]
 
 Bu maddenin uygulanmasına ilişkin iş ve işlemlerde Türkiye Odalar,
 Borsalar ve Birlik Personeli Sigorta ve Emekli Sandığı Vakfı iştirakçilerini istihdam
@@ -10348,7 +10350,7 @@ ilçe müdürlüklerince belgelendirmeleri kaydıyla, bu maddenin yürürlük ta
 madde esaslarına göre %45 oranı üzerinden kendileri veya hak sahipleri borçlanabilirler.
 Borçlanılan bu süreler 4 üncü maddenin birinci fıkrasının (a) bendi kapsamında sigortalılık
 süresi sayılır.
-[235]
+[236]
 
 GEÇİCİ MADDE 32 –
 
@@ -10455,7 +10457,7 @@ Türk Silahlı Kuvvetlerinin yönetime el koyduğu 12 Eylül 1980 tarihinden iti
 haklarında kovuşturmaya yer olmadığına veya beraatlerine karar verilenlerin, gözaltında
 veya tutuklulukta geçen süreleri için kendilerinin ya da hak sahiplerinin bu durumlarını
 belgeleyerek (…)
-[236]
+[237]
 ,
 gözaltında veya tutuklulukta geçen süreleri, talep tarihinde 82 nci maddeye göre
 belirlenen prime esas günlük kazanç alt sınırının %45’i üzerinden hesaplanacak primlerinin;
@@ -10465,7 +10467,7 @@ ise Hazinece ödenmesi suretiyle borçlandırılır. Bu şekilde borçlanılan s
 4 üncü maddesinin birinci fıkrasının (a) bendi kapsamında prim ödeme gün sayısı
 olarak değerlendirilir. Ancak, sigortalılık başlangıç tarihinden önceki borçlanılan
 süreler sigortalılık başlangıç tarihini geriye götürmez.
-[237]
+[238]
 
 5434 sayılı Kanuna tabi çalışmakta iken 1402 sayılı Sıkıyönetim Kanunu uyarınca
 kurulan sıkıyönetim mahkemelerinin görev alanına giren suçlar nedeniyle yakalanan
@@ -10480,7 +10482,7 @@ unsurlar ile kesenek ve karşılık oranları %45 olarak esas alınmak suretiyle
 borçlanma tutarının altı ay içerisinde kendilerince veya hak sahiplerince ödenmesi
 halinde hizmet sürelerine eklenir. Borçlanılan süreler 5434 sayılı Kanunun geçici
 205 inci maddesine göre yaş tespitinde dikkate alınmaz.
-237
+238
 
 Bu maddenin yürürlüğe girdiği tarihe kadar, kendi sigortalılıklarından dolayı
 sosyal güvenlik kanunlarına göre gelir veya aylık bağlanmış olanlar ile birinci
@@ -10515,7 +10517,7 @@ müştereken tespit edilir.
 Birinci fıkra kapsamına girenlerden depremler sonucunda yaralanan veya engelli
 hâle gelenlere verilecek protez, ortez, araç ve gereç bedelleri için katılım payı
 alınmaz.
-[238]
+[239]
 
 GEÇİCİ MADDE 38 –
 
@@ -10596,7 +10598,7 @@ her 240 gün için (1)’er eksiltilir. Maden işyerlerinin yer altı işlerinde
 sigortalı olarak ilk defa çalışmaya başladığı tarihten önce malûl olması, engelliliği
 nedeniyle vergi indiriminden yararlanması veya erken yaşlanması nedeniyle tarafına
 yaşlılık aylığı bağlananlara günden dolayı eksiltme yapılmaz.
-[239]
+[240]
 
 c) Ölüm aylığında; gösterge tablosundan aylık hesaplanmış olan için %60, üst
 gösterge tablosundan aylık hesaplanmış olan için ise 1999 yılı Aralık ayında yürürlükte
@@ -10661,7 +10663,7 @@ yönelik herhangi bir ödeme yapılmaz.
 GEÇİCİ MADDE 41 –
 
 (Ek: 31/5/2012-6322/33 md.)
-[240]
+[241]
 
 31/12/2028
 
@@ -10681,7 +10683,7 @@ tarafından görevlendirilecek iki temsilciden oluşan komisyon tarafından ve g
 bilirkişi mütalaası alınmak suretiyle takdir edilecek değeri üzerinden, borçlu kurumun
 da uygun görüşü alınarak Kurum bütçesinin gelir ve gider hesaplarıyla ilişkilendirilmeksizin
 Kurumca satın alınabilir.
-[241]
+[242]
 
 Bu idarelerin satın alınan taşınmazlarının tapu işlemlerine esas olan ve yukarıda
 belirtilen şekilde tespit edilen değerine eşit tutarda Kuruma ait olan ve 6183 sayılı
@@ -10727,7 +10729,7 @@ bu Kanunun yürürlüğe girdiği tarihten önce 5434 sayılı Kanun hükümleri
 çalışmaya başlamış olup geçici 4 üncü madde kapsamında çalışmaya devam edenler;
 yurt dışında resmî öğrenci olarak geçirmiş oldukları öğrenim sürelerinin 18 yaşının
 tamamlanmasından sonraki döneme ait olan kısmının tamamını veya bir bölümünü, (…)
-[242]
+[243]
 
 müracaat etmeleri ve müracaatın kabul edildiği ay itibarıyla geçerli olan emekli
 keseneğine esas kazanç tutarı üzerinden ve borçlanacakları süreye ilişkin
@@ -10738,7 +10740,7 @@ halinde ödeyecek olanların borçlanma işlemi sırasında hesaplanan aylık ta
 borcun ödendiği tarihteki prime esas asgarî kazanca oranlanarak, söz konusu oran
 ilgili ayın prime esas asgarî kazancı ile çarpılır ve bulunan tutar, ilgili ayın
 taksit tutarı kabul edilir.
-[243]
+[244]
 
 Borcunun tamamını peşin ödeyenler ile taksit ödeme dönemi sonunda borcunun
 tamamını ödemiş olduğu tespit olunanların borçlanmış oldukları süreler, fiili hizmet
@@ -10771,7 +10773,7 @@ olan katsayılar esas alınarak belirlenecek emekli keseneğine esas aylık
 tutarlarının %45’i üzerinden Kurum tarafından hesaplanarak halen çalıştıkları veya
 kamu görevlisi olarak en son çalışmış oldukları kamu idarelerine bildirilir ve söz
 konusu tutarlar bu idareler tarafından üç ay içerisinde Kuruma defaten ödenir.
-[244]
+[245]
 
 Haklarında verilmiş disiplin cezaları bütün sonuçları ile 5525 sayılı Kanun
 uyarınca ortadan kaldırılmış olanlardan memuriyetten çıkarılmış oldukları kuruma
@@ -10924,7 +10926,7 @@ da aynı dönemler için geçerli olan aylık prime esas kazanç olarak sayılı
 GEÇİCİ MADDE 53-
 
 (Ek: 10/9/2014-6552/57 md.)
-[245]
+[246]
 
 60 ıncımaddenin birinci fıkrasının (g) bendi kapsamında genel sağlık sigortası
 tescili yapılmış olup da gelir testine hiç başvurmayanlardan bu maddenin yayımını
@@ -11050,8 +11052,8 @@ md.)
 GEÇİCİ MADDE 60-
 
 (Ek: 10/9/2014-6552/81 md.)
-[246]
 [247]
+[248]
 
 (1) 2014 yılı Nisan ve önceki aylara ilişkin olup bu maddenin yayımlandığı
 tarihten önce tahakkuk ettiği hâlde ödenmemiş olan;
@@ -11508,7 +11510,7 @@ bu maddede belirtilen artışlar dışında 55 inci maddeye göre ayrıca artır
 
 GEÇİCİ MADDE 68- (Ek: 14/1/2016-6661/17
 md.)
-[248]
+[249]
 
 (1) Bu Kanunun 4 üncü maddesinin birinci
 fıkrasının (a) bendi kapsamında haklarında uzun vadeli sigorta kolları hükümleri
@@ -11571,7 +11573,7 @@ prim ve hizmet belgelerinde bildirilen prim ödeme gün sayısının yüzde 50�
 üzere, 2016 yılında cari aya ilişkin verilen aylık prim ve hizmet belgelerinde veya
 muhtasar ve prim hizmet beyannamelerinde bildirilen sigortalılara ilişkin toplam
 prim ödeme gün sayısı dikkate alınır.
-[249]
+[250]
 
 (7) Bu madde hükümleri,
 5018 sayılı Kanuna ekli (I) sayılı cetvelde sayılan kamu idarelerine ait kadro ve
@@ -11590,7 +11592,7 @@ hak edişinden kesilir.
 ilişkin yasal süresi dışında Kuruma verilen aylık prim ve hizmet belgelerinde veya
 Maliye Bakanlığına verilecek muhtasar ve prim hizmet beyannamelerinde kayıtlı sigortalılar
 için bu madde hükümleri uygulanmaz.
-[250]
+[251]
 
 (10) Bu maddenin uygulanmasına ilişkin
 usul ve esaslar Çalışma ve Sosyal Güvenlik Bakanlığı, Maliye Bakanlığı ve Hazine
@@ -11630,7 +11632,7 @@ Bakanlar Kurulunca belirlenen tutar ve altında bildirilen sigortalıların topl
 prim ödeme gün sayısını geçmemek üzere, 2017 yılında cari aya ilişkin verilen aylık
 prim ve hizmet belgelerinde veya muhtasar ve prim hizmet beyannamelerinde bildirilen
 sigortalılara ilişkin toplam prim ödeme gün sayısının,
-[251]
+[252]
 
 b) 2017 yılı içinde ilk defa
 bu Kanun kapsamına alınan işyerlerinden bildirilen sigortalılara ilişkin toplam
@@ -11792,7 +11794,7 @@ yapılmaz.
 
 GEÇİCİ MADDE 75- (Ek: 21/3/2018-7103/73
 md.)
-[252]
+[253]
 
 Bu Kanunun 4 üncü maddesinin
 birinci fıkrasının (a) bendi kapsamında haklarında uzun vadeli sigorta kolları hükümleri
@@ -12287,7 +12289,7 @@ hâlinde bu süreler sigortalılık süresi olarak değerlendirilmez ve bu madde
 ödenmiş olan tutarlar ilgilinin prim ve prime ilişkin borcunun bulunmaması kaydıyla
 faizsiz olarak iade edilir. İhya edilerek kazanılan hizmet süreleri borcun ödendiği
 tarihten itibaren geçerli sayılır.
-[253]
+[254]
 
 Birinci fıkraya göre sigortalılıkları durdurulanlar ile bunların bakmakla
 yükümlü olduğu kişiler hakkında 1/1/2012 tarihinden bu maddenin yürürlük tarihine
@@ -13240,7 +13242,7 @@ md.)
 fıkrasının (ı) bendinin birinci cümlesinde yer alan “iki” ibaresi; aynı bentte
 yer alan şartlarla birlikte işverenlerin imalat sektöründe faaliyet göstermesi
 halinde “beş” olarak uygulanır.
-[254]
+[255]
 
 Bu madde hükümleri 31/12/2026 tarihine
 kadar uygulanmaya devam edilir. Cumhurbaşkanı, bu maddenin uygulanma
@@ -14692,6 +14694,12 @@ Geçici Madde 18
 
 18/8/2026
 
+7598
+
+105
+
+28/11/2026
+
 [1]
 13/2/2011 tarihli ve 6111 sayılı Kanunun 23 üncü
 maddesiyle, (10) numaralı bentte yer alan “Bu Kanunun 60 ıncı maddesinin
@@ -15922,135 +15930,142 @@ uygulanmayacak hükümler” iken, 17/4/2008 tarihli ve 5754 sayılı Kanunun 63
 maddesiyle metne işlendiği şekilde değiştirilmiştir.
 
 [188]
+
+18/11/2026 tarihli ve 7598 sayılı Kanunun 7 nci maddesi ile bu fıkraya “4
+üncü maddesi” ibaresinden sonra gelmek üzere “, 18/11/2026 tarihli ve 7598
+sayılı Türk Kızılay Kanununun 4 üncü maddesinin altıncı fıkrası” ibaresi
+eklenmiştir.
+
+[189]
 13/2/2011 tarihli ve 6111 sayılı Kanunun 46 ncı
 maddesiyle, bu bentte yer alan “ve 33 üncü” ibaresi “, 33 üncü ve 35 inci”
 şeklinde
 değiştirilmiştir.
 
-[189]
+[190]
 16/6/2010 tarihli ve 5997 sayılı Kanunun 7 nci
 maddesiyle, bu fıkrada yer alan “bu Kanunun yürürlük tarihinden itibaren iki
 yıl sonra,” ibaresi “1/1/2012 tarihinde,” olarak değiştirilmiştir.
 
-[190]
+[191]
 2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde
 Kararnamenin 203 üncü maddesiyle bu fıkrada yer alan “Bakanlar Kurulunca”
 ibaresi “Cumhurbaşkanınca” şeklinde ve “Bakanlar Kurulu” ibaresi “Cumhurbaşkanı”
 şeklinde değiştirilmiştir.
 
-[191]
+[192]
 15/7/2016 tarihli ve 6728 sayılı Kanunun 52 nci
 maddesiyle, bu fıkrada yer alan “aylık prim ve hizmet belgelerinin” ibaresinden
 sonra gelmek üzere “Kuruma, muhtasar ve prim hizmet beyannamelerinin Maliye
 Bakanlığına” ibaresi eklenmiş ve fıkrada yer alan “yasal süresi içerisinde”
 ibaresinden sonra gelen “Kuruma” ibaresi yürürlükten kaldırılmıştır.
 
-[192]
+[193]
 
 4/12/2025 tarihli ve 7566 sayılı
 Kanunun 22 nci maddesiyle 2026 yılı Ocak ayı başında (1/1/2026) yürürlüğe
 girmek üzere bu fıkrada yer alan “%34,5’i” ibaresi “%35,5’i”, “%20’si” ibaresi
 “%21’i” şeklinde değiştirilmiştir.
 
-[193]
+[194]
 
 4/12/2025 tarihli ve 7566 sayılı
 Kanunun 22 nci maddesiyle bu fıkrada yer alan “%32,5’i” ibaresi “%33,5’i”,
 “%20’si” ibaresi “%21’i” şeklinde değiştirilmiştir.
 
-[194]
+[195]
 Bu maddenin “Ev hizmetlerinde çalışanların
 sigortalılığı” olan başlığı, 21/3/2018 tarihli ve 7103 sayılı Kanunun 68 inci
 maddesiyle metne işlendiği şekilde değiştirilmiştir.
 
-[195]
+[196]
 21/3/2018 tarihli ve 7103 sayılı Kanunun 68 inci
 maddesiyle bu fıkraya “10 gün ve daha fazla olan sigortalılar” ibaresinden
 sonra gelmek üzere “ile konut kapıcılığı işyerlerinde çalıştırılan
 sigortalılar” ibaresi eklenmiştir.
 
-[196]
+[197]
 
 4/12/2025 tarihli ve 7566 sayılı
 Kanunun 22 nci maddesiyle bu fıkrada yer alan “%32,5” ibaresi “%33,5”, “%20’si”
 ibaresi “%21’i” şeklinde değiştirilmiştir.
 
-[197]
+[198]
 
 25/3/2020 tarihli ve 7226 sayılı Kanunun 46 ncı maddesiyle bu fıkrada yer alan
 “ödemenin yapılacağı tarihte” ibaresi “bayramın içinde bulunduğu ayda” şeklinde
 değiştirilmiştir.
 
-[198]
+[199]
 
 29/4/2021 tarihli ve 7318 sayılı Kanunun 14 üncü maddesiyle, bu fıkrada yer
 alan “1.000” ibaresi “1.100” şeklinde değiştirilmiştir.
 
-[199]
+[200]
 30/3/2023 tarihli ve 7447 sayılı Kanunun 11
 inci maddesiyle, bu fıkrada yer alan “1.100’er TL” ibaresi “2.000’er TL”
 şeklinde değiştirilmiştir.
 
-[200]
+[201]
 
 2/3/2024 tarihli ve 7499 sayılı Kanunun 39 uncu maddesiyle bu fıkrada yer alan
 “2.000’er TL” ibaresi “3.000’er TL” şeklinde değiştirilmiştir.
 
-[201]
+[202]
 
 27/3/2025 tarihli ve 7546 sayılı Kanunun 8 inci maddesiyle bu fıkrada yer alan
 “3.000’er TL” ibaresi “4.000’er TL” şeklinde değiştirilmiştir.
 
-[202]
+[203]
 25/3/2020 tarihli ve 7226 sayılı Kanunun 47 nci
 maddesiyle bu fıkrada yer alan “1.000” ibaresi “1.500” şeklinde
 değiştirilmiştir.
 
-[203]
+[204]
 19/1/2022 tarihli ve 7351 sayılı Kanunun 13 üncü
 maddesiyle bu fıkrada yer alan “1.500” ibaresi “2.500” şeklinde
 değiştirilmiştir.
 
-[204]
+[205]
 1/7/2022 tarihli ve 7417 sayılı Kanunun 16 ncı
 maddesiyle bu fıkrada yer alan “2.500” ibaresi “3.500” şeklinde
 değiştirilmiştir.
 
-[205]
+[206]
 12/1/2023 tarihli ve 7431 sayılı Kanunun 3 üncü
 maddesiyle bu fıkrada yer alan “3.500” ibaresi “5.500” şeklinde
 değiştirilmiştir.
 
-[206]
+[207]
 30/3/2023 tarihli ve 7447 sayılı Kanunun 12 nci
 maddesiyle, bu fıkrada yer alan “5.500” ibaresi “7.500” şeklinde
 değiştirilmiştir.
 
-[207]
+[208]
 25/1/2024 tarihli ve 7495 sayılı Kanunun 5 inci
 maddesiyle, bu fıkrada yer alan “7.500” ibaresi “10.000” şeklinde
 değiştirilmiştir.
 
-[208]
+[209]
 28/7/2024 tarihli ve 7524 sayılı Kanunun 29 uncu
 maddesi ile bu fıkrada yer alan “10.000” ibaresi “12.500” şeklinde
 değiştirilmiştir.
 
-[209]
+[210]
 31/1/2025 tarihli ve 7539 sayılı Kanunun 4 üncü maddesi
 ile bu fıkrada yer alan “12.500” ibaresi “14.469” şeklinde değiştirilmiştir.
 
-[210]
+[211]
 10/7/2025 tarihli ve 7553 sayılı Kanunun 13 üncü
 maddesiyle bu fıkranın birinci cümlesinde yer alan “14.469” ibaresi “16.881”
 şeklinde değiştirilmiştir.
 
-[211]
+[212]
 23/1/2026 tarihli ve 7573 sayılı Kanunun 7 nci
 maddesiyle bu fıkranın birinci cümlesinde yer alan “16.881” ibaresi “20.000”
 şeklinde değiştirilmiştir.
 
-[212]
+[213]
 
 24/7/2026 tarihli ve 7590
 sayılı Kanunun 16 ncı maddesiyle
@@ -16058,64 +16073,64 @@ bu fıkranın
 birinci cümlesinde yer alan “20.000”
 ibaresi “23.552” şeklinde değiştirilmiştir.
 
-[213]
+[214]
 Bu madde başlığı “Önceki mevzuat hükümlerinin
 uygulanması, Devlet katkısı ve geçici iş göremezlik ödeneği” iken, 17/4/2008
 tarihli ve 5754 sayılı Kanunun 68 inci maddesiyle metne işlendiği şekilde
 değiştirilmiştir.
 
-[214]
+[215]
 25/4/2013 tarihli ve 6462 sayılı Kanunun 1 inci
 maddesiyle, bu fıkrada yer alan “özürlü” ibareleri “engelli” şeklinde
 değiştirilmiştir.
 
-[215]
+[216]
 13/2/2011 tarihli ve 6111 sayılı Kanunun 47 nci
 maddesiyle, bu fıkrada yer alan “altı ay içerisinde” ibaresi “30/6/2011 tarihine
 kadar” şeklinde ve “iki yıl içinde” ibaresi “31/12/2014 tarihine kadar”
 şeklinde değiştirilmiştir.
 
-[216]
+[217]
 17/4/2008 tarihli ve 5754
 sayılı Kanunun 70 inci maddesiyle; bu maddenin birinci ve üçüncü fıkralarında
 yer alan “bu Kanunun yürürlük” ibareleri “30/4/2008” olarak değiştirilmiştir.
 
-[217]
+[218]
 Bu madde başlığı “506 sayılı Kanunun malullük,
 sakatlık hükümleri ile sosyal güvenlik destek primi ödemesi geçiş hükümleri”
 iken, 17/4/2008 tarihli ve 5754 sayılı Kanunun 71 inci maddesiyle metni
 işlendiği şekilde değiştirilmiştir.
 
-[218]
+[219]
 25/4/2013 tarihli ve 6462 sayılı Kanunun 1 inci
 maddesiyle, bu maddenin başlığında yer alan “sakatlık” ibaresi “engellilik”,
 birinci fıkrasında yer alan “özrü” ibaresi “engeli”, ikinci ve üçüncü
 fıkralarında yer alan “sakatlığı” ibareleri “engelliliği” şeklinde
 değiştirilmiştir.
 
-[219]
+[220]
 9/1/2025 tarihli ve 7538 sayılı Kanunun 15 inci
 maddesi ile bu fıkrada yer alan “ve ikinci” ibaresi madde metninden
 çıkarılmıştır.
 
-[220]
+[221]
 17/4/2008 tarihli ve 5754 sayılı Kanunun 72 nci
 maddesiyle; bu fıkrada yer alan “birinci fıkrasının (b) ve (c) bentleri”
 ibaresi “(b) bendi” şeklinde değiştirilmiştir.
 
-[221]
+[222]
 31/7/2008 tarihli ve 5797 sayılı Kanunun 11 inci
 maddesiyle bu fıkrada yer alan “Ancak bu süre altı ayı geçemez” ibaresi “Devir
 süreci üç yıl içinde tamamlanır” şeklinde değiştirilmiş, daha sonra 13/2/2011
 tarihli ve 6111 sayılı Kanunun 49 uncu maddesiyle “üç yıl içinde” ibaresi
 “1/1/2012 tarihine kadar” şeklinde değiştirilmiştir.
 
-[222]
+[223]
 16/6/2010 tarihli ve 5997 sayılı Kanunun 7 nci
 maddesiyle, bu fıkrada yer alan “itibaren iki yıl süresince” ibaresi “1/1/2012
 tarihine kadar” olarak değiştirilmiştir.
 
-[223]
+[224]
 16/6/2010 tarihli ve 5997 sayılı Kanunun 8 inci
 maddesiyle, bu fıkrada yer alan “bu kişilerin tescili çocuklarının sağlık
 hizmet sunucusuna müracaat tarihi itibarıyla yapılır” ibaresi “bu kişiler
@@ -16124,12 +16139,12 @@ Kurumca tescil edildikleri tarih itibarıyla genel sağlık sigortalısı olurla
 “bakmakla yükümlü olduğu kişi olarak Kurumca tescil edildikleri tarih
 itibarıyla kapsama alınır”olarak değiştirilmiştir.
 
-[224]
+[225]
 13/2/2011 tarihli ve 6111 sayılı Kanunun 49 uncu
 maddesiyle, bu fıkrada yer alan “en geç iki yıl içinde” ibaresi “1/1/2012
 tarihine kadar”, “iki yıllık süreye” ibaresi “bu süreye” şeklinde değiştirilmiştir.
 
-[225]
+[226]
 29/1/2016 tarihli ve 6663 sayılı Kanunun 31 inci
 maddesiyle bu maddenin birinci fıkrasına “sosyal güvenlik destek primi ödeyerek
 çalışmaya devam edenler hakkında” ibaresinden sonra gelmek üzere “; bu Kanunun
@@ -16138,14 +16153,14 @@ hariç olmak üzere” ibaresi eklenmiş olup, söz konusu değişikliğin, 6663
 Kanunun yayımı tarihi olan 10/2/2016 tarihini takip eden ödeme dönemi başında
 yürürlüğe gireceği adı geçen Kanunun 35 inci maddesi ile hüküm altına alınmıştır.
 
-[226]
+[227]
 29/1/2016 tarihli ve 6663 sayılı Kanunun 31 inci
 maddesiyle bu bendin birinci ve üçüncü cümlelerinde yer alan “ve (b)” ibareleri
 yürürlükten kaldırılmış olup, söz konusu değişikliğin, 6663 sayılı Kanunun
 yayımı tarihi olan 10/2/2016 tarihini takip eden ödeme dönemi başında yürürlüğe
 gireceği adı geçen Kanunun 35 inci maddesi ile hüküm altına alınmıştır.
 
-[227]
+[228]
 12/7/2013 tarihli ve 6495 sayılı Kanunun 98 inci
 maddesiyle, Geçici 14 üncü maddenin birinci fıkrasının (d) bendinde geçen “3713
 sayılı Kanuna göre” ibaresi ile ikinci fıkrasında geçen “3713 sayılı Kanun
@@ -16154,43 +16169,43 @@ Kanun veya 2330 sayılı Kanun hükümleri uygulanarak aylık bağlanmasını
 gerektiren kanunlar veya 5434 sayılı Kanunun 56 ve mülga 64 üncü maddeleri
 kapsamında” şeklinde değiştirilmiştir.
 
-[228]
+[229]
 31/7/2008 tarihli ve 5797 sayılı
 Kanunun 11 inci maddesiyle; bu başlıkta yer alan “,Milli Eğitim Bakanlığı
 tarafından düzenlenen kurslarda usta öğretici olarak çalıştırılanlar” ibaresi
 metinden çıkarılmıştır.
 
-[229]
+[230]
 15/5/2008 tarihli ve 5763 sayılı
 Kanunun 25 inci maddesiyle bu madde başlığı “Kendi adına ve hesabına tarımsal
 faaliyette bulunan sigortalılara ilişkin geçiş hükmü” iken 1/10/2008 tarihinden
 geçerli olmak üzere metne işlendiği şekilde değiştirilmiştir.
 
-[230]
+[231]
 13/2/2011 tarihli ve 6111 sayılı Kanunun 50 nci
 maddesiyle, bu fıkrada yer alan “Bu maddenin yürürlüğe girdiği tarihten önce,”
 ibaresi ile “bu maddenin yürürlük tarihinden sonra aynı şartlarla bu işleri
 yaptıkları,” ibaresi madde metninden çıkarılmış ve “yapmakta olanların” ibaresi
 “yaptıkları” şeklinde değiştirilmiştir.
 
-[231]
+[232]
 17/4/2017 tarihli ve 690 sayılı KHK’nin 50 nci
 maddesiyle, bu bentte yer alan “Türk Silâhlı Kuvvetleri” ibaresi “Türk Silâhlı
 Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı” şeklinde
 değiştirilmiş, daha sonra bu hüküm 1/2/2018 tarihli ve 7077 sayılı Kanunun 46
 ncı maddesiyle aynen kabul edilerek kanunlaşmıştır.
 
-[232]
+[233]
 9/8/2026 tarihli ve 7594 sayılı Kanunun 6 ncı
 maddesiyle bu fıkrada yer alan “askerlik çağı dışına çıktıkları” ibaresi “55
 yaşını doldurdukları” şeklinde değiştirilmiştir.
 
-[233]
+[234]
 2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde
 Kararnamenin 203 üncü maddesiyle bu fıkrada yer alan “Bakanlar Kurulu” ibaresi
 “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 
-[234]
+[235]
 2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde
 Kararnamenin 203 üncü maddesiyle bu fıkrada yer alan “Sosyal Güvenlik Kurumu,
 Maliye Bakanlığı, Hazine Müsteşarlığı, Devlet Plânlama Teşkilatı Müsteşarlığı,
@@ -16199,36 +16214,36 @@ Sandık iştirakçilerini istihdam eden kuruluşlar ile sandıkların görüş v
 önerileri alınarak Bakanlar Kurulu” ibaresi “Cumhurbaşkanı” şeklinde
 değiştirilmiştir.
 
-[235]
+[236]
 
 4/12/2025 tarihli ve 7566 sayılı
 Kanunun 21 inci maddesiyle bu fıkrada yer alan “esaslarına göre” ibaresi
 “esaslarına göre %45 oranı üzerinden” şeklinde değiştirilmiştir.
 
-[236]
+[237]
 Anayasa Mahkemesi’nin 29/1/2014 tarihli ve E.:
 2013/126, K.: 2014/17 sayılı Kararı ile bu fıkrada yer alan “…bu maddenin
 yayımı tarihinden itibaren altı ay içerisinde talepte bulunması kaydıyla…”
 ibaresi iptal edilmiştir.
 
-[237]
+[238]
 
 4/12/2025 tarihli ve 7566 sayılı
 Kanunun 21 inci maddesiyle birinci fıkrada yer alan “%32’si” ibaresi “%45’i”
 şeklinde, ikinci fıkrada yer alan “kesenek ve karşılık oranları” ibaresi “kesenek
 ve karşılık oranları %45 olarak” şeklinde değiştirilmiştir.
 
-[238]
+[239]
 25/4/2013 tarihli ve 6462 sayılı Kanunun 1 inci
 maddesiyle, bu fıkrada yer alan “sakat kalanlara” ibaresi “engelli hâle
 gelenlere” şeklinde değiştirilmiştir.
 
-[239]
+[240]
 25/4/2013 tarihli ve 6462 sayılı Kanunun 1 inci
 maddesiyle, bu bentte yer alan “sakatlığı” ibaresi “engelliliği” şeklinde
 değiştirilmiştir.
 
-[240]
+[241]
 23/2/2017 tarihli ve 6824 sayılı Kanunun 18 inci
 maddesiyle, bu maddenin birinci fıkrasına “Sosyal Güvenlik Kurumuna ait olan ve
 Kuruma bağlı tahsil dairelerince 6183 sayılı Kanun kapsamında takip edilen”
@@ -16238,47 +16253,47 @@ ecrimisil borçları” ibaresi ve üçüncü fıkrasına “takip edilen borcu�
 ibaresinden sonra gelmek üzere “ile kira ve ecrimisil borcu” ibaresi
 eklenmiştir.
 
-[241]
+[242]
 
 27/12/2023
 tarihli ve 7491 sayılı Kanunun 52 nci maddesi ile bu fıkranın birinci
 cümlesinde yer alan “31/12/2023” ibaresi “31/12/2028” şeklinde
 değiştirilmiştir.
 
-[242]
+[243]
 4/4/2015 tarihli ve 6645 sayılı Kanunun 52 nci
 maddesiyle bu fıkrada yer alan “bu maddenin yürürlük tarihinden itibaren üç ay
 içinde veya mecburi hizmetlerini tamamlayacakları tarihten itibaren üç ay
 içinde” ibaresi madde metninden çıkarılmıştır.
 
-[243]
+[244]
 
 4/12/2025 tarihli ve 7566 sayılı
 Kanunun 21 inci maddesiyle bu fıkrada yer alan “borçlanacakları süreye ilişkin
 olarak” ibaresi “borçlanacakları süreye ilişkin olarak %45 oranında” şeklinde
 değiştirilmiştir..
 
-[244]
+[245]
 
 4/12/2025 tarihli ve 7566 sayılı
 Kanunun 21 inci maddesiyle bu fıkrada yer alan “emekli keseneğine esas aylık
 tutarları” ibaresi “emekli keseneğine esas aylık tutarlarının %45’i” şeklinde
 değiştirilmiştir..
 
-[245]
+[246]
 31/3/2015 tarihli ve 29312 sayılı Resmi Gazete’de
 yayımlanan 23/3/2015 tarihli ve 2015/7470 sayılı Bakanlar Kurulu Kararı Eki
 Kararın 1 inci maddesiyle, bu maddede yer alan başvuru süresinin maddede
 belirtilen sürenin bitiminden itibaren altı ay uzatılması kararlaştırılmıştır.
 
-[246]
+[247]
 24/11/2014 tarihli ve 2014/7016 sayılı Bakanlar Kurulu
 Kararı Eki Kararın 1 inci maddesiyle, bu maddede yer alan başvuru süresi ile
 ilk taksit ödeme süresi, sözkonusu maddenin birinci fıkrasının (d) bendi
 hükümlerine ilişkin süreler hariç olmak üzere, aynı maddede belirtilen
 sürelerin bitiminden itibaren bir ay uzatılmıştır.
 
-[247]
+[248]
 31/3/2015 tarihli ve 29312 sayılı Resmi Gazete’de
 yayımlanan 23/3/2015 tarihli ve 2015/7470 sayılı Bakanlar Kurulu Kararı Eki
 Kararın 1 inci maddesiyle, bu maddede yer alan başvuru süresi ile ilk taksit
@@ -16286,7 +16301,7 @@ Kararın 1 inci maddesiyle, bu maddede yer alan başvuru süresi ile ilk taksit
 borçlular yönünden maddede belirtilen sürelerin bitiminden itibaren altı ay
 uzatılması kararlaştırılmıştır.
 
-[248]
+[249]
 15/7/2016 tarihli ve 6728 sayılı Kanunun 54 üncü
 maddesiyle, bu maddenin birinci fıkrasının (a) bendinde yer alan “2016 yılında
 cari aya ilişkin verilen aylık prim ve hizmet belgelerinde” ibaresinden sonra
@@ -16295,36 +16310,36 @@ maddenin üçüncü fıkrasında yer alan “aylık prim ve hizmet belgelerini�
 sonra gelmek üzere “veya muhtasar ve prim hizmet beyannamelerini” ibaresi
 eklenmiştir.
 
-[249]
+[250]
 15/7/2016 tarihli ve 6728 sayılı Kanunun 54 üncü
 maddesiyle, bu fıkrada yer alan “2016 yılında cari aya ilişkin verilen aylık
 prim ve hizmet belgelerinde” ibaresinden sonra gelmek üzere “veya muhtasar ve
 prim hizmet beyannamelerinde” ibaresi eklenmiştir.
 
-[250]
+[251]
 15/7/2016 tarihli ve 6728 sayılı Kanunun 54 üncü
 maddesiyle, bu fıkrada yer alan “aylık prim ve hizmet belgelerinde” ibaresinden
 sonra gelmek üzere “veya Maliye Bakanlığına verilecek muhtasar ve prim hizmet
 beyannamelerinde” ibaresi eklenmiştir.
 
-[251]
+[252]
 Bu bendin 2017 yılında uygulanması ile ilgili
 olarak 22/2/2017 tarihli ve 29987 sayılı Resmi Gazete’de yayımlanan 6/2/2017
 tarihli ve 2017/9865 sayılı Bakanlar Kurulu Kararı Eki Karara bakınız.
 
-[252]
+[253]
 Bu maddenin uygulanması ile ilgili olarak 20/6/2018
 tarihli ve 30454 sayılı Resmi Gazete’de yayımlanan 9/4/2018 tarihli ve
 2018/11668 sayılı Bakanlar Kurulu Kararı Eki Karara bakınız.
 
-[253]
+[254]
 
 4/12/2025 tarihli ve 7566 sayılı
 Kanunun 21 inci maddesiyle bu fıkranın birinci cümlesinde yer alan “kazanç
 tutarı üzerinden” ibaresi “kazanç tutarının %45’i üzerinden” şeklinde
 değiştirilmiştir.
 
-[254]
+[255]
 
 4/12/2025 tarihli ve 7566 sayılı Kanunun 27 nci
 maddesiyle bu fıkrada yer alan “dört” ibaresi “iki” şeklinde değiştirilmiştir.
