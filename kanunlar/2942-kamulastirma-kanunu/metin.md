@@ -1202,10 +1202,10 @@ yetkilidir.
 Bayındırlık, Köy İşleri ve
 Kooperatifler bakanlıkları ile T.C. Devlet Demiryolları İşletmesi Genel
 Müdürlüğü, Karayolları Genel Müdürlüğü ve Devlet Su İşleri Genel Müdürlüğü de
-aynı sebep ve şartlarla, demiryolu hattının veya karayolunun veya su
-tesislerinin her yönündeki, gerçek ve özel hukuk tüzelkişilerinin mülkiyet ve
-tasarrufunda veya ruhsatname ile intifaları altında bulunmayan kireç, taş ve
-kum ocaklarını hiç bir resim ve ücrete tabi olmadan kullanabilirler.
+aynı sebep ve şartlarla, demiryolu hattının veya karayolunun veya su tesislerinin
+her yönündeki, gerçek ve özel hukuk tüzelkişilerinin mülkiyet ve tasarrufunda
+veya ruhsatname ile intifaları altında bulunmayan kireç, taş ve kum ocaklarını
+hiç bir resim ve ücrete tabi olmadan kullanabilirler.
 
 Giderlerin ödenmesi
 
@@ -1218,8 +1218,8 @@ bilirkişilerin ve keşifte dinlenen muhtarın mahkemece takdir edilecek ücretl
 ile tapu harçları, kamulaştırmasız el koyma ve tazminat davaları sonucunda
 tescile yönelik kesinleşen mahkeme kararlarının infazında veya kamulaştırmasız
 el koyma nedeniyle malik ile idare arasında düzenlenen uzlaşma tutanağının
-uygulanmasında ortaya çıkan tapu harçları ve bu Kanunun gerektirdiği diğer
-giderler idarece ödenir.
+uygulanmasında ortaya çıkan tapu harçları ve bu Kanunun gerektirdiği diğer giderler
+idarece ödenir.
 
 İKİNCİ BÖLÜM
 
@@ -1255,8 +1255,8 @@ uncu maddede öngörülen usule göre kamulaştırma bedeli olarak tespit edilen
 miktarın, peşin ve nakit olarak mal sahibi idareye verilmek üzere belirleyeceği
 bir bankaya yatırılması ve yatırıldığına dair makbuzun ibraz edilmesi için
 alıcı idareye onbeş gün süre verilir. Gereken hallerde bu süre bir defaya
-mahsus olmak üzere uzatılabilir. Alıcı idare tarafından kamulaştırma bedelinin mal
-sahibi idare adına bankaya yatırıldığına dair makbuzun ibrazı halinde
+mahsus olmak üzere uzatılabilir. Alıcı idare tarafından kamulaştırma bedelinin
+mal sahibi idare adına bankaya yatırıldığına dair makbuzun ibrazı halinde
 mahkemece, taşınmaz malın alıcı idare adına tesciline ve kamulaştırma bedelinin
 mal sahibi idareye ödenmesine karar verilir ve bu karar, tapu dairesine ve
 paranın yatırıldığı bankaya bildirilir. Tescil hükmü kesin olup tarafların
@@ -1341,15 +1341,15 @@ Madde 33 – (Değişik: 24/4/2001 -
 4650/19 md.)
 
 Fiilleri daha ağır cezayı gerektiren
-ayrı bir suç teşkil etmediği takdirde, bu Kanunun 31 inci maddesinin (a)
-bendine aykırı hareket edenler iki yıldan aşağı olmamak üzere hapis ve iki
-milyar liradan dört milyar liraya kadar; (d), (e) ve (f) bentlerine aykırı
-hareket edenler ise, bir yıldan aşağı olmamak üzere hapis ve beşyüz milyon
-liradan bir milyar liraya kadar ağır para cezasıyla, (b) ve (c) bentlerine
-aykırı hareket edenler, altı aydan iki yıla kadar hapis ve ikiyüz milyon
-liradan dörtyüz milyon liraya kadar ağır para cezasıyla cezalandırılırlar. Bu
-maddedeki para cezaları her yıl 1/3/1926 tarihli ve 765 sayılı TürkCeza
-Kanununun ek 2 nci maddesi hükümleri uyarınca artırılır.
+ayrı bir suç teşkil etmediği takdirde, bu Kanunun 31 inci maddesinin (a) bendine
+aykırı hareket edenler iki yıldan aşağı olmamak üzere hapis ve iki milyar
+liradan dört milyar liraya kadar; (d), (e) ve (f) bentlerine aykırı hareket
+edenler ise, bir yıldan aşağı olmamak üzere hapis ve beşyüz milyon liradan bir
+milyar liraya kadar ağır para cezasıyla, (b) ve (c) bentlerine aykırı hareket
+edenler, altı aydan iki yıla kadar hapis ve ikiyüz milyon liradan dörtyüz
+milyon liraya kadar ağır para cezasıyla cezalandırılırlar. Bu maddedeki para
+cezaları her yıl 1/3/1926 tarihli ve 765 sayılı TürkCeza Kanununun ek 2 nci
+maddesi hükümleri uyarınca artırılır.
 
 SEKİZİNCİ KISIM
 
@@ -1371,9 +1371,9 @@ Madde 35 –
 İmar mevzuatı gereğince düzenlemeye
 tabi tutulan parsellerden düzenleme ortaklık payı karşılığı olarak bir defaya
 mahsus alınan yol, yeşil saha ve bunun gibi kamu hizmet ve tesislerine ayrılan
-yerlerle, özel parselasyon sonunda malikinin muvafakatı ile kamu hizmet ve tesisleri
-için ayrılmış bulunan yerler için eski malikleri tarafından mülkiyet iddiasında
-bulunulamaz ve karşılığı istenemez.
+yerlerle, özel parselasyon sonunda malikinin muvafakatı ile kamu hizmet ve
+tesisleri için ayrılmış bulunan yerler için eski malikleri tarafından mülkiyet
+iddiasında bulunulamaz ve karşılığı istenemez.
 
 Kamulaştırmadan sonra alınan tapu
 kaydının iptali
@@ -1394,9 +1394,9 @@ Yetkili ve görevli mahkeme ve
 yargılama usulü
 
 Madde 37 –
-Bu Kanundan doğan tüm anlaşmazlıkların
-adli yargıda çözümlenmesi gerekenleri, taşınmaz malın bulunduğu yer asliye
-hukuk mahkemelerinde basit yargılama usulü ile görülür.
+Bu Kanundan doğan tüm
+anlaşmazlıkların adli yargıda çözümlenmesi gerekenleri, taşınmaz malın
+bulunduğu yer asliye hukuk mahkemelerinde basit yargılama usulü ile görülür.
 
 Hak düşürücü süre
 
@@ -1409,9 +1409,9 @@ Madde 39 – (Değişik: 24/4/2001 -
 4650/20 md.)
 
 Kamulaştırılan taşınmazın
-kamulaştırıldığı yıla ait emlak vergisi tarhına esas olan vergi değeri, kesinleşen
-kamulaştırma bedelinden az olduğu takdirde, kamulaştırma bedeli ile vergi
-değeri arasındaki fark üzerinden, cezalı emlak vergisi tarh olunur.
+kamulaştırıldığı yıla ait emlak vergisi tarhına esas olan vergi değeri,
+kesinleşen kamulaştırma bedelinden az olduğu takdirde, kamulaştırma bedeli ile
+vergi değeri arasındaki fark üzerinden, cezalı emlak vergisi tarh olunur.
 
 Emlak vergisi
 beyannamesinin ek süreye rağmen verilmemiş olması halinde, kesinleşen
@@ -1499,7 +1499,8 @@ ve ortaya çıkan bedel hak sahibine ödenir.
 (Ek cümle:9/6/2021-7327/20
 md.)
 Bu hüküm, tebliği dâhil eksik veya hatalı kamulaştırma işlemleri
-bulunmasına rağmen idare adına tescil edilmiş olan taşınmazlar hakkında da uygulanır.
+bulunmasına rağmen idare adına tescil edilmiş olan taşınmazlar hakkında da
+uygulanır.
 
 (Ek
 fıkra:16/11/2022-7421/4 md.)
@@ -1511,37 +1512,35 @@ kamulaştırılması için kamulaştırma bedellerinin eski malikleri adına kam
 bankalarına yatırılması ve hak sahiplerine ödenmesi halinde, tebliği dâhil
 eksik veya hatalı kamulaştırma işlemleri, kamulaştırma bedelinin ödendiği tarih
 itibarıyla kesinleşmiş kabul edilir. Bu hüküm, tebliği dâhil eksik veya
-hatalı kamulaştırma işlemleri bulunmasına rağmen idare adına tescil edilmiş
-olan taşınmazlar hakkında da uygulanır.
+hatalı kamulaştırma işlemleri bulunmasına rağmen idare adına tescil edilmiş olan
+taşınmazlar hakkında da uygulanır.
 
 Ek Madde 4
 -
+(Ek:16/11/2022-7421/5
+md.)
 
-(Ek:16/11/2022-7421/5 md.)
+Bu Kanun uyarınca mahkemelerce
+hükmedilen bedel, tazminat, vekâlet ücreti ve yargılama giderleri, davacının
+veya vekilinin davalı idareye yazılı şekilde bildireceği banka hesap numarasına,
+bu bildirim tarihinden itibaren, otuz gün içinde yatırılır. Bu süre içinde
+ödeme yapılmaması halinde, genel hükümler dairesinde icra olunur.
 
-Bu Kanun
-uyarınca mahkemelerce hükmedilen bedel, tazminat, vekâlet ücreti ve yargılama
-giderleri, davacının veya vekilinin davalı idareye yazılı şekilde bildireceği
-banka hesap numarasına, bu bildirim tarihinden itibaren, otuz gün içinde
-yatırılır. Bu süre içinde ödeme yapılmaması halinde, genel hükümler dairesinde
-icra olunur.
-
-Bu Kanun
-uyarınca yapılacak icra takiplerinde idare,
+Bu Kanun uyarınca yapılacak icra
+takiplerinde idare,
 9/6/1932
-
-tarihli ve 2004 sayılı İcra ve İflas Kanununun 36
+tarihli ve 2004 sayılı
+İcra ve İflas Kanununun 36
 ncı
-
-maddesi uyarınca icranın geri bırakılmasını talep ederse idarenin teminat
-gösterme zorunluluğu yoktur.
+maddesi uyarınca
+icranın geri bırakılmasını talep ederse idarenin teminat gösterme zorunluluğu
+yoktur.
 
 [32]
 
-Bu Kanun
-kapsamında açılan davalarda verilen bedel ve tazminat kararlarına ilişkin
-mahkeme ve icra harçları, davalı idare tarafından ödenmek üzere maktu olarak
-belirlenir.
+Bu Kanun kapsamında açılan
+davalarda verilen bedel ve tazminat kararlarına ilişkin mahkeme ve icra
+harçları, davalı idare tarafından ödenmek üzere maktu olarak belirlenir.
 
 Geçici Madde 1 –
 Bu Kanunun yürürlüğe girmesinden önce
@@ -1572,10 +1571,10 @@ bu sürenin tamamlanmasından sonra doğar.
 
 Geçici Madde 4 –
 5 Ocak 1961 tarih ve 221 sayılı
-Kanunun kapsamına girmeleri nedeniyle kamu tüzelkişileri veya kurumları adına kamulaştırılmış
-sayılan taşınmaz malların eski malik, zilyed veya bunların halefleri tarafından
-açılmış ve kesin hükme bağlanmamış davalarda sözü edilen 221 sayılı Kanunun
-hükümleri uygulanır.
+Kanunun kapsamına girmeleri nedeniyle kamu tüzelkişileri veya kurumları adına
+kamulaştırılmış sayılan taşınmaz malların eski malik, zilyed veya bunların
+halefleri tarafından açılmış ve kesin hükme bağlanmamış davalarda sözü edilen
+221 sayılı Kanunun hükümleri uygulanır.
 
 Geçici Madde 5 – (Ek: 24/4/2001 -
 4650/21 md.)
@@ -1604,13 +1603,14 @@ işlemlerde öncelikle uzlaşma usulünün uygulanması dava şartıdır.
 veya malikin müracaatı üzerine, fiilen el konulan taşınmazın veya üzerinde
 tesis edilen irtifak hakkının idarenin daveti veya malikin müracaat ettiği
 tarihteki tahmini değeri; bu Kanunun 8 inci maddesinin ikinci fıkrasına göre
-teşkil edilen kıymet takdir komisyonu marifetiyle, taşınmazın el koyma tarihindeki
-nitelikleri esas alınmak ve bu Kanunun 11 inci ve 12 nci maddelerine göre hesaplanmak
-suretiyle tespit edilir. Tespitten sonra, bu Kanunun 8 inci maddesinin üçüncü
-fıkrasına göre teşkil olunan uzlaşma komisyonunca, idarenin daveti veya malikin
-müracaat tarihinden itibaren en geç altı ay içinde 7201 sayılı Kanun
-hükümlerine göre tebliğ edilen bir yazı ile, tahmini değer bildirilmeksizin,
-talep sahibi uzlaşma görüşmelerine davet edilir.
+teşkil edilen kıymet takdir komisyonu marifetiyle, taşınmazın el koyma
+tarihindeki nitelikleri esas alınmak ve bu Kanunun 11 inci ve 12 nci
+maddelerine göre hesaplanmak suretiyle tespit edilir. Tespitten sonra, bu
+Kanunun 8 inci maddesinin üçüncü fıkrasına göre teşkil olunan uzlaşma
+komisyonunca, idarenin daveti veya malikin müracaat tarihinden itibaren en geç
+altı ay içinde 7201 sayılı Kanun hükümlerine göre tebliğ edilen bir yazı ile,
+tahmini değer bildirilmeksizin, talep sahibi uzlaşma görüşmelerine davet
+edilir.
 
 Uzlaşma; idareye ait taşınmazın
 trampası, idareye ait taşınmaz üzerinde sınırlı ayni hak tanınması veya imar
@@ -1622,17 +1622,17 @@ fiili engel bulunmadığı takdirde davete icabet tarihinden itibaren en geç al
 ay içinde sonuçlandırılır ve uzlaşmaya varılıp varılmadığı, malik veya
 temsilcisi ile komisyon üyeleri tarafından imzalanan bir tutanağa bağlanır. Bu
 tutanak ile uzlaşma görüşmelerine ilişkin bilgi ve belgeler, açılacak davalarda
-taraflar aleyhine delil teşkil etmez. Uzlaşmaya varılması hâlinde, üzerinde
-uzlaşılan hakkın türünü, tanınma şart ve usullerini, nakdi ödemede bulunulacak
-ise miktarını ve ödeme şartları ile taşınmazların tesciline veya terkinine dair
+taraflar aleyhine delil teşkil etmez. Uzlaşmaya varılması hâlinde, üzerinde uzlaşılan
+hakkın türünü, tanınma şart ve usullerini, nakdi ödemede bulunulacak ise
+miktarını ve ödeme şartları ile taşınmazların tesciline veya terkinine dair
 muvafakati de ihtiva eden bir sözleşme akdedilerek bu sözleşme çerçevesinde
 işlem yapılır ve uzlaşma konusu taşınmazlar resen tapuya tescil veya terkin
 edilir.
 
 Uzlaşılan bedel, bütçe imkanları dâhilinde
 sonraki yıllara sâri olacak şekilde taksitli olarak da ödenebilir. Taksitli
-ödeme süresince, 4/12/1984 tarihli ve 3095 sayılı Kanuni Faiz ve Temerrüt
-Faizine İlişkin Kanuna göre ayrıca kanuni faiz ödenir.
+ödeme süresince, 4/12/1984 tarihli ve 3095 sayılı Kanuni Faiz ve Temerrüt Faizine
+İlişkin Kanuna göre ayrıca kanuni faiz ödenir.
 
 İdare ve malik arasında uzlaşma
 sağlanamadığı takdirde, uzlaşmazlık tutanağının tanzim edildiği tarihten
@@ -1653,51 +1653,52 @@ Kesinleşen mahkeme kararlarına
 istinaden bu madde uyarınca ödemelerde kullanılmak üzere, ihtiyaç olması
 hâlinde, merkezi yönetim bütçesine dâhil idarelerin yılı bütçelerinde sermaye
 giderleri için öngörülen ödeneklerinin (Milli Savunma Bakanlığı, Jandarma Genel
-Komutanlığı ve Sahil Güvenlik Komutanlığı bütçelerinin güvenlik ve savunmaya yönelik
-mal ve hizmet alımları ile yapım giderleri için ayrılan ödeneklerin) yüzde
-ikisi, belediye ve il özel idareleri ile bağlı idareleri için en son
+Komutanlığı ve Sahil Güvenlik Komutanlığı bütçelerinin güvenlik ve savunmaya
+yönelik mal ve hizmet alımları ile yapım giderleri için ayrılan ödeneklerin)
+yüzde ikisi, belediye ve il özel idareleri ile bağlı idareleri için en son
 kesinleşmiş bütçe gelirleri toplamının, diğer idareler için en son kesinleşmiş
 bütçe giderleri toplamının en az yüzde ikisi oranında yılı bütçelerinde pay
 ayrılır. Kesinleşen alacakların toplam tutarının ayrılan ödeneğin toplam
 tutarını aşması hâlinde, ödemeler, sonraki yıllara sâri olacak şekilde,
 garameten ve taksitlerle gerçekleştirilir. Taksitlendirmede, bütçe imkanları ile
 alacakların tutarları dikkate alınır. Taksitli ödeme süresince, 3095 sayılı
-Kanuna göre ayrıca kanuni faiz ödenir. İdare tarafından, mahkeme kararı gereğince
-nakdi ödeme yerine, üçüncü fıkrada belirtilen diğer uzlaşma yolları da teklif edilebilir
-ve bu maddenin uzlaşmaya ilişkin hükümlerine göre işlem yapılabilir.
+Kanuna göre ayrıca kanuni faiz ödenir. İdare tarafından, mahkeme kararı
+gereğince nakdi ödeme yerine, üçüncü fıkrada belirtilen diğer uzlaşma yolları
+da teklif edilebilir ve bu maddenin uzlaşmaya ilişkin hükümlerine göre işlem
+yapılabilir.
 
 Bu maddenin bedele ilişkin hükümleri,
 vuku bulduğu tarih itibarı ile bu maddenin kapsamında olan kamulaştırmasız el
 koymadan dolayı açtıkları tazminat davası süre bakımından dava hakkının düştüğü
 gerekçesiyle reddedilmiş olanlar hakkında da uygulanır. Evvelce açtıkları
-davalar sonunda tazminat almaya hak kazanmış veya süre dışındaki sebeplerden dolayı
-davaları reddedilmiş olanlar hakkında bu madde hükümleri uygulanmaz. Ancak, gerek
-iç hukuka ve gerekse milletlerarası hukuka göre evvelce açtıkları davalar
-sonunda hak kazanmış oldukları tazminat henüz ödenmemiş olanlara, idare
+davalar sonunda tazminat almaya hak kazanmış veya süre dışındaki sebeplerden
+dolayı davaları reddedilmiş olanlar hakkında bu madde hükümleri uygulanmaz.
+Ancak, gerek iç hukuka ve gerekse milletlerarası hukuka göre evvelce açtıkları
+davalar sonunda hak kazanmış oldukları tazminat henüz ödenmemiş olanlara, idare
 tarafından nakdi ödeme yerine, üçüncü fıkrada belirtilen diğer uzlaşma yolları
 teklif edilebilir ve bu maddenin uzlaşmaya ilişkin hükümlerine göre işlem
 yapılabilir.
 
 Vuku bulduğu tarih itibarı ile bu
-maddenin kapsamında olan kamulaştırmasız el koymadan dolayı bu maddenin yürürlüğe
-girmesinden önce tazmin talebiyle dava açmış olanlar; bu madde hükümlerine göre
-uzlaşma yoluna gitmeyi isteyip istemediklerini bu maddenin yürürlüğe
-girmesinden itibaren üç ay içinde idareye ve mahkemeye verecekleri dilekçeler
-ile bildirebilirler. Uzlaşma talebi üzerine, uzlaşma görüşmelerinin neticesine
-kadar dava bekletilir; uzlaşılamaması hâlinde, uzlaşmazlık tutanağının
-mahkemeye sunulmasından sonra davaya devam edilir.
-(Mülga üçüncü cümle:
-20/8/2016-6745/34 md.)
-Bu madde hükümleri karara bağlanmamış veya kararı
-kesinleşmemiş tüm davalara uygulanır. Kararı kesinleşen davalara ise, bu
+maddenin kapsamında olan kamulaştırmasız el koymadan dolayı bu maddenin
+yürürlüğe girmesinden önce tazmin talebiyle dava açmış olanlar; bu madde
+hükümlerine göre uzlaşma yoluna gitmeyi isteyip istemediklerini bu maddenin
+yürürlüğe girmesinden itibaren üç ay içinde idareye ve mahkemeye verecekleri
+dilekçeler ile bildirebilirler. Uzlaşma talebi üzerine, uzlaşma görüşmelerinin
+neticesine kadar dava bekletilir; uzlaşılamaması hâlinde, uzlaşmazlık
+tutanağının mahkemeye sunulmasından sonra davaya devam edilir.
+(Mülga üçüncü
+cümle: 20/8/2016-6745/34 md.)
+Bu madde hükümleri karara bağlanmamış veya
+kararı kesinleşmemiş tüm davalara uygulanır. Kararı kesinleşen davalara ise, bu
 maddenin yalnızca sekizinci fıkra hükümleri uygulanır.
 
 Bu madde uyarınca ödenecek olan
 bedelin tahsili sebebiyle idarelerin mal, hak ve alacakları haczedilemez.
+[34]
 
 (İptal onikinci fıkra: Anayasa
-Mahkemesi’nin 13/11/2014 tarihli ve E.: 2013/95, K.: 2014/176 sayılı Kararı
-ile.)
+Mahkemesi’nin 13/11/2014 tarihli ve E.: 2013/95, K.: 2014/176 sayılı Kararı ile.)
 
 (İptal onüçüncü fıkra: Anayasa
 Mahkemesi’nin 13/11/2014 tarihli ve E.: 2013/95, K.: 2014/176 sayılı Kararı
@@ -1711,7 +1712,7 @@ düzenlenen bilirkişiliğe ilişkin hükümler uygulanır.
 Geçici Madde 7 – (Ek: 24/5/2013-6487/
 22 md.; İptal; Anayasa Mahkemesi’nin 13/11/2014 tarihli ve E.: 2013/95, K.:
 2014/176 sayılı Kararı ile)
-[34]
+[35]
 
 Geçici Madde 8 – (Ek:
 12/7/2013-6495/28 md.)
@@ -1728,7 +1729,7 @@ Geçici Madde 9 – (Ek:
 
 Bu maddeyi ihdas eden Kanunla
 değiştirilen veya eklenen bu Kanunun (…)
-[35]
+[36]
 
 23 üncü maddesinin üçüncü fıkrası hükmü; bu maddenin yürürlüğe girdiği tarihten
 önce gerçekleştirilen kamulaştırma işlemleri nedeniyle, kamulaştırılan taşınmaz
@@ -1749,19 +1750,19 @@ bu Kanunun yayımını izleyen aydan başlamak üzere altı ay içinde, tebliğ
 edilmemiş olması hâlinde ilgilisine tebliğ tarihinden itibaren üç ay içinde
 ödenmesi şartıyla kamulaştırma bedeliyle birlikte ödenmesi gereken faizin
 tahsilinden vazgeçilir. Şu kadar ki, bu maddenin yürürlüğe girdiği tarihten
-sonra yapılacak tebligatlarda ödeme için verilen üç aylık sürenin bu maddede
-yer alan altı aylık sürenin içinde kalması hâlinde üç aylık süre altı aylık
-sürenin bitim tarihine kadar uzar. Bu madde hükmünden yararlanan şahıslar bu konuyla
-ilgili dava açamazlar. Bu şahıslar hakkında başlatılmış icra takipleri ödeme süresince
-durur, ödemeyi müteakip sonlandırılır, icra ve yargılama masrafları talep
-edilmez.
+sonra yapılacak tebligatlarda ödeme için verilen üç aylık sürenin bu maddede yer
+alan altı aylık sürenin içinde kalması hâlinde üç aylık süre altı aylık sürenin
+bitim tarihine kadar uzar. Bu madde hükmünden yararlanan şahıslar bu konuyla
+ilgili dava açamazlar. Bu şahıslar hakkında başlatılmış icra takipleri ödeme
+süresince durur, ödemeyi müteakip sonlandırılır, icra ve yargılama masrafları
+talep edilmez.
 
 Geçici Madde 11-
 
 (Ek: 20/8/2016-6745/34 md.)
 
-(İptal birinci fıkra: Anayasa Mahkemesinin
-28/3/2018 tarihli ve E: 2016/196 ve K: 2018/34 sayılı kararıyla.)
+(İptal birinci fıkra: Anayasa
+Mahkemesinin 28/3/2018 tarihli ve E: 2016/196 ve K: 2018/34 sayılı kararıyla.)
 
 (İptal ikinci fıkra: Anayasa
 Mahkemesinin 28/3/2018 tarihli ve E: 2016/196 ve K: 2018/34 sayılı kararıyla.)
@@ -1769,7 +1770,7 @@ Mahkemesinin 28/3/2018 tarihli ve E: 2016/196 ve K: 2018/34 sayılı kararıyla.
 Geçici Madde 12-
 
 (Ek: 20/8/2016-6745/35 md.)
-[36]
+[37]
 
 24/2/1984 tarihli ve 2981 sayılı İmar
 ve Gecekondu Mevzuatına Aykırı Yapılara Uygulanacak Bazı İşlemler ve 6785
@@ -1800,14 +1801,14 @@ Geçici Madde 13-
 
 Bu maddenin yürürlüğe girdiği tarih
 itibarıyla kamulaştırma sebebiyle idarece ödenmiş olan ancak istinaf ve temyiz
-incelemesi sonucu kesinleşen yargı kararları uyarınca geri ödenmesi gereken kamulaştırma
-bedellerine ilişkin idare tarafından yapılan ödeme tarihi ile geri ödemeye dair
-yazının ilgilisine tebliğ edildiği tarih arasındaki süre için faiz alınmaz.
-Geri ödemeye ilişkin yazının bu maddenin yürürlüğe girdiği tarihten önce
-borçlusuna idarece tebliğ edilmiş olması veya borçlu hakkında icra takibine
-başlanmış olması halinde bu maddenin yürürlüğe girdiği tarihe kadar ödenmemiş
-olan alacaklar için bu maddenin yürürlüğe girdiği tarihten itibaren üç ay
-içerisinde ödenmesi şartıyla faizin tahsilinden vazgeçilir.
+incelemesi sonucu kesinleşen yargı kararları uyarınca geri ödenmesi gereken
+kamulaştırma bedellerine ilişkin idare tarafından yapılan ödeme tarihi ile geri
+ödemeye dair yazının ilgilisine tebliğ edildiği tarih arasındaki süre için faiz
+alınmaz. Geri ödemeye ilişkin yazının bu maddenin yürürlüğe girdiği tarihten
+önce borçlusuna idarece tebliğ edilmiş olması veya borçlu hakkında icra
+takibine başlanmış olması halinde bu maddenin yürürlüğe girdiği tarihe kadar
+ödenmemiş olan alacaklar için bu maddenin yürürlüğe girdiği tarihten itibaren
+üç ay içerisinde ödenmesi şartıyla faizin tahsilinden vazgeçilir.
 
 Bu madde hükmünden yararlanan
 şahıslar bu konuyla ilgili dava açamazlar. Bu şahıslar hakkında başlatılmış
@@ -1818,8 +1819,8 @@ Geçici Madde 14 –
 
 (Ek:30/5/2019-7176/21 md.)
 
-(İptal: Anayasa Mahkemesinin 4/2/2021 tarihli ve E: 2019/89 ve K: 2021/10
-sayılı Kararı ile)
+(İptal: Anayasa Mahkemesinin 4/2/2021 tarihli ve E: 2019/89 ve K: 2021/10 sayılı
+Kararı ile)
 
 Geçici Madde 15-
 
@@ -1827,10 +1828,11 @@ Geçici Madde 15-
 md.)
 
 1164 sayılı Kanun
-kapsamında 8/12/2004 tarihinden önce yapılmış olan kamulaştırma ve avans karşılığı
-kamulaştırma iş ve işlemlerine ilişkin olarak Toplu Konut İdaresi Başkanlığı
-leh ve aleyhine yargı mercilerinde açılmış veya husumet yöneltilmiş devam eden
-davalar ile icra takipleri, ek 2 nci madde hükmü uygulanarak sonuçlandırılır.
+kapsamında 8/12/2004 tarihinden önce yapılmış olan kamulaştırma ve avans
+karşılığı kamulaştırma iş ve işlemlerine ilişkin olarak Toplu Konut İdaresi
+Başkanlığı leh ve aleyhine yargı mercilerinde açılmış veya husumet yöneltilmiş
+devam eden davalar ile icra takipleri, ek 2 nci madde hükmü uygulanarak
+sonuçlandırılır.
 
 Mülga 6830 sayılı Kanunun
 16 ncı ve 17 nci maddeleri ile bu Kanunun mülga 16 ncı ve 17 nci maddeleri
@@ -1876,37 +1878,39 @@ Geçici Madde
 
 19
 -
-(Ek:16/11/2022-7421/7 md.)
+(Ek:16/11/2022-7421/7
+md.)
 
-Kamulaştırma işlemleri tamamlanmamış veya kamulaştırması hiç yapılmamış
-olmasına rağmen
+Kamulaştırma
+işlemleri tamamlanmamış veya kamulaştırması hiç yapılmamış olmasına rağmen
 4/11/1983
-tarihinden 28/7/2021
-tarihine kadar fiilen kamu hizmetine ayrılan veya kamu yararına ilişkin bir
-ihtiyaca tahsis edilerek üzerinde tesis yapılan taşınmazlara veya kaynaklara
-kısmen veya tamamen veyahut irtifak hakkı tesis etmek suretiyle malikin rızası
-olmaksızın fiilî olarak el konulması veya hukuki el atılması sebebiyle açılan
-davalarda hükmedilen bedel ve tazminat ödemelerinde kullanılmak üzere, ihtiyaç
-olması hâlinde, merkezi yönetim bütçesine dâhil idarelerin yılı bütçelerinde
-sermaye giderleri için öngörülen ödeneklerinin (Milli Savunma Bakanlığı,
-Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı bütçelerinin güvenlik
-ve savunmaya yönelik mal ve hizmet alımları ile yapım giderleri için ayrılan
-ödeneklerin) yüzde üçü, belediye ve il özel idareleri ile bağlı idareleri için
-en son kesinleşmiş bütçe gelirleri toplamının, diğer idareler için en son
-kesinleşmiş bütçe giderleri toplamının en az yüzde üçü oranında yılı
-bütçelerinde pay ayrılır. Alacakların toplam tutarının ayrılan ödeneğin toplam
-tutarını aşması hâlinde, ödemeler, sonraki yıllara sâri olacak şekilde,
+tarihinden 28/7/2021 tarihine kadar fiilen kamu
+hizmetine ayrılan veya kamu yararına ilişkin bir ihtiyaca tahsis edilerek
+üzerinde tesis yapılan taşınmazlara veya kaynaklara kısmen veya tamamen veyahut
+irtifak hakkı tesis etmek suretiyle malikin rızası olmaksızın fiilî olarak el
+konulması veya hukuki el atılması sebebiyle açılan davalarda hükmedilen bedel
+ve tazminat ödemelerinde kullanılmak üzere, ihtiyaç olması hâlinde, merkezi
+yönetim bütçesine dâhil idarelerin yılı bütçelerinde sermaye giderleri için
+öngörülen ödeneklerinin (Milli Savunma Bakanlığı, Jandarma Genel Komutanlığı ve
+Sahil Güvenlik Komutanlığı bütçelerinin güvenlik ve savunmaya yönelik mal ve
+hizmet alımları ile yapım giderleri için ayrılan ödeneklerin) yüzde üçü,
+belediye ve il özel idareleri ile bağlı idareleri için en son kesinleşmiş bütçe
+gelirleri toplamının, diğer idareler için en son kesinleşmiş bütçe giderleri
+toplamının en az yüzde üçü oranında yılı bütçelerinde pay ayrılır. Alacakların
+toplam tutarının ayrılan ödeneğin toplam tutarını aşması hâlinde, ödemeler,
+sonraki yıllara sâri olacak şekilde,
 garameten
-ve taksitlerle gerçekleştirilir.
-Taksitlendirmede, bütçe imkânları ile alacakların tutarları dikkate alınır.
-(İptal
-dördüncü cümle:
-Anayasa
-Mahkemesinin 27/6/2024 Tarihli ve E: 2024/4, K: 2024/129 Sayılı Kararı
+ve
+taksitlerle gerçekleştirilir. Taksitlendirmede, bütçe imkânları ile alacakların
+tutarları dikkate alınır.
+(İptal dördüncü cümle:
+Anayasa Mahkemesinin 27/6/2024 Tarihli ve E:
+2024/4, K: 2024/129 Sayılı Kararı
 ile.)
 
-Birinci fıkra, bu maddenin yürürlüğe girdiği tarih itibarıyla bedel ve
-tazminatı ödenmemiş olan tüm davalarda ve icra takiplerinde de uygulanır.
+Birinci fıkra,
+bu maddenin yürürlüğe girdiği tarih itibarıyla bedel ve tazminatı ödenmemiş
+olan tüm davalarda ve icra takiplerinde de uygulanır.
 
 Geçici Madde 20- (Ek:2/7/2026-7588/8
 md.)
@@ -1922,12 +1926,12 @@ amacına uygun şekilde tesis veya yapının inşa edilmiş olması, bu Kanunun
 uygulanması bakımından fiilen tahsis kabul edilir.
 
 Birinci fıkrada yazılı taşınmazlardan
-tapuda kayıtlı olanların kayıt sahipleri veya mirasçıları; tapuda kayıtlı olmayan
-taşınmazların zilyetleri ya da mirasçıları tahsis tarihi itibarıyla zilyetlikle
-iktisap şartlarının gerçekleşmiş ve fiili tahsis tarihinden itibaren on yıl
-geçmemiş olması koşuluyla, Anayasa Mahkemesi tarafından iptal edilen 221 sayılı
-Kanunun belirlediği süre içinde sadece taşınmazın fiili tahsis tarihindeki
-rayiç bedelini isteyebilir.
+tapuda kayıtlı olanların kayıt sahipleri veya mirasçıları; tapuda kayıtlı
+olmayan taşınmazların zilyetleri ya da mirasçıları tahsis tarihi itibarıyla
+zilyetlikle iktisap şartlarının gerçekleşmiş ve fiili tahsis tarihinden
+itibaren on yıl geçmemiş olması koşuluyla, Anayasa Mahkemesi tarafından iptal
+edilen 221 sayılı Kanunun belirlediği süre içinde sadece taşınmazın fiili
+tahsis tarihindeki rayiç bedelini isteyebilir.
 
 Bu madde kapsamındaki taşınmazlar
 hakkında 12/1/1963 tarihine kadar açılmış ve kanun yolu incelemesinde
@@ -1940,8 +1944,8 @@ hüküm, 12/1/1963 tarihinden sonra açılmış ve kanun yolu incelemesinde
 olanlar dâhil görülmekte olan davalar hakkında da uygulanır.
 
 Bu madde kapsamında açılan ve
-görülmekte olan davalarda mahkeme ve icra harçları ile her türlü vekâlet
-ücretleri maktu olarak belirlenir.
+görülmekte olan davalarda mahkeme ve icra harçları ile her türlü vekâlet ücretleri
+maktu olarak belirlenir.
 
 Birinci fıkra uyarınca
 kamulaştırılmış sayılan taşınmazlar, tapuda kayıtlı ise ilgili kamu kurum ve
@@ -2344,23 +2348,24 @@ internet haber sitesi ile” şeklinde ve aynı fıkrada yer alan “bir” ibar
 
 [11]
 Anayasa Mahkemesinin 16/7/2020 tarihli ve Esas
-No.:2018/104; Karar No.: 2020/39 sayılı Kararı ile bu fıkranın dördüncü
-cümlesinde yer alan “idarenin kıymet takdir komisyonunca tespit edilen bedelden
-az olması durumunda hâkim tarafından tespit edilen bedel, fazla olması
-durumunda idarenin kıymet takdir komisyonunca tespit ettiği bedel, peşin ve
-nakit olarak hak sahibi adına, kalanı ise bedele ilişkin kararın kesinleşmesine
-kadar üçer aylık vadeli hesapta nemalandırılmak ve kesinleşen karara göre hak
-sahibine verilmek üzere” ibaresinin Anayasa’ya aykırı olduğuna ve iptaline,
-yedinci cümlesinde yer alan “idarenin kıymet takdir komisyonunca tespit ettiği
-bedelden fazla olması halinde fazla olan tutarın bloke edildiğine” ibaresinin
-Anayasa’ya aykırı olduğuna ve iptaline karar verilmiştir.
+No.:2018/104; Karar No.: 2020/39 sayılı Kararı ile bu fıkranın dördüncü cümlesinde
+yer alan “idarenin kıymet takdir komisyonunca tespit edilen bedelden az olması
+durumunda hâkim tarafından tespit edilen bedel, fazla olması durumunda idarenin
+kıymet takdir komisyonunca tespit ettiği bedel, peşin ve nakit olarak hak
+sahibi adına, kalanı ise bedele ilişkin kararın kesinleşmesine kadar üçer aylık
+vadeli hesapta nemalandırılmak ve kesinleşen karara göre hak sahibine verilmek
+üzere” ibaresinin Anayasa’ya aykırı olduğuna ve iptaline, yedinci cümlesinde
+yer alan “idarenin kıymet takdir komisyonunca tespit ettiği bedelden fazla
+olması halinde fazla olan tutarın bloke edildiğine” ibaresinin Anayasa’ya
+aykırı olduğuna ve iptaline karar verilmiştir.
 
 [12]
 
-Anayasa Mahkemesinin
-12/2/2026 tarihli ve E.: 2025/190, K.: 2026/38 sayılı Kararı ile bu fıkrada yer
-alan “Tescil hükmü kesin olup” ibaresi iptal edilmiştir. Bu Karar Resmî Gazete’de
-yayımlanmasından başlayarak dokuz ay sonra (21/2/2027) yürürlüğe girer.
+Anayasa
+Mahkemesinin 12/2/2026 tarihli ve E.: 2025/190, K.: 2026/38 sayılı Kararı ile
+bu fıkrada yer alan “Tescil hükmü kesin olup” ibaresi iptal edilmiştir. Bu
+Karar Resmî Gazete’de yayımlanmasından başlayarak dokuz ay sonra (21/2/2027)
+yürürlüğe girer.
 
 [13]
 Bu madde başlığı; “Kıymet takdiri esasları” iken,
@@ -2388,16 +2393,16 @@ E.:2002/79, K.:2003/29 sayılı Kararı ile iptal edildiğinden metinden
 Anayasa Mahkemesinin 10/4/2019 tarihli ve
 E.:2018/156; K.:2019/22 Sayılı kararı ile bu bentte yer alan “…arazi bedelinin
 yarısını geçmemek ve…” ibaresinin iptali nedeniyle uygulanma olanağı kalmayan,
-aynı bentte yer alan “Bu fıkrada belirtilen unsurlara göre tespit edilen…”ibaresinin
-de iptaline karar verilmiştir.
+aynı bentte yer alan “Bu fıkrada belirtilen unsurlara göre tespit
+edilen…”ibaresinin de iptaline karar verilmiştir.
 
 [18]
 2/7/2018 tarihli ve 700 sayılı KHK’nin 86 ncı
 maddesiyle, bu fıkrada yer alan “İçişleri, Maliye, Çevre ve Şehircilik, Gıda,
 Tarım ve Hayvancılık ile Enerji ve Tabii Kaynaklar Bakanlıklarının görüşü
-alınmak suretiyle Devlet Su İşleri Genel Müdürlüğünün bağlı bulunduğu Bakanlıkça
-hazırlanarak Bakanlar Kurulunca bir yıl içinde” ibaresi “Cumhurbaşkanınca”
-şeklinde değiştirilmiştir.
+alınmak suretiyle Devlet Su İşleri Genel Müdürlüğünün bağlı bulunduğu
+Bakanlıkça hazırlanarak Bakanlar Kurulunca bir yıl içinde” ibaresi
+“Cumhurbaşkanınca” şeklinde değiştirilmiştir.
 
 [19]
 Bu bölüm başlığı; “Tebliğ İşlemleri, Dava Hakkı ve
@@ -2448,8 +2453,9 @@ değiştirilmiştir.
 [28]
 Anayasa Mahkemesinin 16/7/2020 tarihli ve Esas
 No.:2018/104; Karar No.:2020/39 sayılı Kararı ile bu fıkranın üçüncü cümlesinde
-yer alan “bu süre” ve “bir defaya mahsus olmak üzere beş yıl süre ile uzatılabilir.”
-ibareleri ile “Cumhurbaşkanı tarafından” ibaresinin iptaline karar verilmiştir.
+yer alan “bu süre” ve “bir defaya mahsus olmak üzere beş yıl süre ile
+uzatılabilir.” ibareleri ile “Cumhurbaşkanı tarafından” ibaresinin iptaline
+karar verilmiştir.
 
 [29]
 Bu fıkrada yer alan; sırasıyla, “11 ve 12 nci” ve
@@ -2479,16 +2485,22 @@ maddesi ile bu maddenin başlığı “Kamulaştırmasız el koyma sebebiyle taz
 iken metne işlendiği şekilde değiştirilmiştir.
 
 [34]
+Anayasa Mahkemesinin 13/5/2026 tarihli ve E.:
+2025/164; K.: 2026/105 sayılı Kararı ile bu fıkra iptal edilmiştir. Kararın
+Resmî Gazete’de yayımlanmasından başlayarak dokuz ay sonra (2/9/2027) yürürlüğe
+gireceği hüküm altına alınmıştır.
+
+[35]
 Söz konusu İptal Kararı Resmî Gazete’de yayımlandığı
 13/3/2015 tarihinden başlayarak altı ay sonra yürürlüğe girmiştir.
 
-[35]
+[36]
 Bu maddenin birinci cümlesinde yer alan “…22 nci
 maddesinin birinci, ikinci ve üçüncü fıkra hükümleri ile…” ibaresi, Anayasa
 Mahkemesi’nin 14/5/2015 tarihli ve E.: 2014/177, K.: 2015/49 sayılı Kararı ile
 iptal edilmiştir.
 
-[36]
+[37]
 Bu maddenin ikinci fıkrasının ikinci cümlesinde yer
 alan "icra takipleri" ibaresinin, maddenin ikinci fıkrasının birinci
 cümlesinde yer alan “on birinci” ibaresi yönünden Anayasa Mahkemesi’nin
