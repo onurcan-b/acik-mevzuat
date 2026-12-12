@@ -510,12 +510,12 @@ olmaksızın depolama faaliyetinde bulunulamaz. Lisans talebinde bulunan tüzel
 kişiler, çıkarılacak yönetmelikte yer alacak koşullara uymak mecburiyetindedir.
 
 (Ek cümle:2/5/2024-7501/6
-md.)
-Yüzen LNG
-tesislerinin işletilmesi ve yer değişikliği kapsamında Bakanlık görüşü alınarak
-sağlanacak istisnalar Kurul tarafından bu madde uyarınca yayımlanan usul ve
-esaslarda düzenlenir.
-[2]
+md.) (Değişik cümle:3/12/2026-7599/4 md.)
+Lisans sahibinin talebi çerçevesinde
+belirlenecek süre ve kapsam dahilinde, yüzen LNG tesislerinin lisanslarında
+belirtilen yerden ayrılarak başka bölgelerde hizmet vermesine arz güvenliğinin
+temini ilkeleri çerçevesinde Bakanlık görüşü alınarak Kurul tarafından izin
+verilebilir.
 
 Depolama lisansı almak
 için başvuran tüzel kişilerde;
@@ -634,8 +634,8 @@ satış sözleşmeleri yapar ve fiyatları serbestçe belirler. Ticari gizliliğ
 bilgiler Kurum hariç üçüncü taraflara açıklanamaz ve suistimal edilemez.
 
 5)
-Toptan satış şirketlerinin, doğal gaz ithalatı yapabilmesi için ithalatçı
-lisansı alması zorunludur.
+Toptan satış şirketlerinin, doğal gaz ithalatı yapabilmesi için ithalatçı lisansı
+alması zorunludur.
 
 6)
 Toptan satış şirketlerinin her birinin bir yıl içinde satışını
@@ -657,7 +657,7 @@ Teknik ve ekonomik yeterliğe sahip olduğunu göstermesi,
 2)
 Doğal gazı, hangi ülkelere ve hangi taşıma vasıtaları ile ihraç edeceğini
 bildirmesi,
-[3]
+[2]
 
 3)
 İhraç nedeniyle sistemin işleyişini ve ülke ihtiyacını aksatmayacağını ve
@@ -748,8 +748,8 @@ Dağıtım şirketleri boru hatlarının ulaşmadığı bölgelerde LNG
 veya CNG ile besleme yöntemiyle doğal gaz dağıtım faaliyetinde bulunabilirler.
 Dağıtım şirketleri LNG veya CNG tesis yatırımlarını kendileri yapabilecekleri
 gibi bu faaliyetleri hizmet alımı yoluyla da gerçekleştirebilir. Ancak, dağıtım
-şirketleri LNG ve CNG’nin doğrudan satışı faaliyetinde bulunamaz. Acil durum
-veya mücbir hallerde mevcut iletim ve dağıtım şebekeleri LNG veya CNG ile
+şirketleri LNG ve CNG’nin doğrudan satışı faaliyetinde bulunamaz. Acil durum veya
+mücbir hallerde mevcut iletim ve dağıtım şebekeleri LNG veya CNG ile
 beslenebilir. LNG ve CNG faaliyeti gerçekleştiren lisans sahipleri, acil durum
 ve mücbir hallerde iletim ve dağıtım şirketlerinin taleplerini karşılamakla
 yükümlüdür. Bu konuda usul ve esaslar Kurulca belirlenir.
@@ -828,13 +828,13 @@ yönetmelikle düzenlenir.
 7)
 (Ek: 18/6/2017-7033/61 md.)
 Doğal gaz dağıtım
-şirketleri, organize sanayi bölgelerinin talebi ve muvafakati ile organize
-sanayi bölgeleri için şebeke ve bağlantı hattı yatırımları yaparak organize
-sanayi bölgelerinde dağıtım faaliyeti gerçekleştirebilir. Bu faaliyetlerin
-hangi koşullarda yapılabileceğine ilişkin usul ve esaslar, Bakanlık ile Bilim,
-Sanayi ve Teknoloji Bakanlığının görüşleri alınarak Kurul tarafından
-belirlenir. Dağıtım şirketlerinin belirlenen usul ve esaslara uygun olarak
-yapacakları yatırımlar ve işletme giderleri tarifelerinde dikkate alınır.
+şirketleri, organize sanayi bölgelerinin talebi ve muvafakati ile organize sanayi
+bölgeleri için şebeke ve bağlantı hattı yatırımları yaparak organize sanayi bölgelerinde
+dağıtım faaliyeti gerçekleştirebilir. Bu faaliyetlerin hangi koşullarda
+yapılabileceğine ilişkin usul ve esaslar, Bakanlık ile Bilim, Sanayi ve
+Teknoloji Bakanlığının görüşleri alınarak Kurul tarafından belirlenir. Dağıtım
+şirketlerinin belirlenen usul ve esaslara uygun olarak yapacakları yatırımlar
+ve işletme giderleri tarifelerinde dikkate alınır.
 
 8)
 (Ek:25/11/2020-7257/7
@@ -879,12 +879,12 @@ edilen doğal gazın sıvılaştırılarak yurt dışına ihraç edilmesi ya da 
 içinde yeniden satışı amacıyla kurulacak sıvılaştırma tesislerini işletecek
 tüzel kişilerin Kuruldan lisans almaları zorunludur. Doğal gaz sıvılaştırma
 lisansı başvurusunda bulunan tüzel kişilerin teknik ve ekonomik güce sahip
-olmaları ve yönetmeliklerde belirtilen diğer şartları taşımaları gerekir.
-Sıvılaştırma tesislerinde yürütülen faaliyetler depolama faaliyeti olarak
-sayılmaz. Sıvılaştırma tesisi işletmecileri faaliyet gösterdikleri tesislerin
-ilgili standartlara ve teknik kriterlere göre yapılması ve
-işletilmesinden sorumludur. Sıvılaştırma tesislerinde yürütülecek faaliyetlere
-ilişkin usul ve esaslar Bakanlık görüşü alınarak Kurul tarafından belirlenir.
+olmaları ve yönetmeliklerde belirtilen diğer şartları taşımaları gerekir. Sıvılaştırma
+tesislerinde yürütülen faaliyetler depolama faaliyeti olarak sayılmaz.
+Sıvılaştırma tesisi işletmecileri faaliyet gösterdikleri tesislerin ilgili
+standartlara ve teknik kriterlere göre yapılması ve işletilmesinden
+sorumludur. Sıvılaştırma tesislerinde yürütülecek faaliyetlere ilişkin usul ve
+esaslar Bakanlık görüşü alınarak Kurul tarafından belirlenir.
 
 Yapım
 ve hizmet faaliyetleri
@@ -900,8 +900,8 @@ faaliyeti, sertifika sahibi olmayan kişiler tarafından gerçekleştirilemez.
 İç
 tesisat ve servis hatları ile ilgili sertifikalar Kurum adına ve Kurum
 tarafından yetkilendirilen resmi veya özel şirketler ile şehir içi dağıtım
-şirketlerince verilir. Gerçek ve tüzel kişilerin, sertifika almak için Kuruma
-yapacakları başvurulara altmış gün içerisinde Kurum tarafından cevap verilir.
+şirketlerince verilir. Gerçek ve tüzel kişilerin, sertifika almak için Kuruma yapacakları
+başvurulara altmış gün içerisinde Kurum tarafından cevap verilir.
 
 sistemle
 ilgili ;
@@ -915,11 +915,11 @@ Yapım,
 c)
 Servis, bakım ve onarım,
 
-Gibi hizmetleri yapacak olanlar da yapacakları
-faaliyetler için, Kurumdan sertifika almak zorundadır. Yapım ve hizmet
-faaliyeti yapmak isteyenler, Kurum tarafından hazırlanacak yönetmeliğe göre
-Kuruma başvurur. Söz konusu yönetmeliğin öngördüğü yeterlik şartlarını
-taşıyanlara sertifika verilir.
+Gibi hizmetleri yapacak olanlar da yapacakları faaliyetler
+için, Kurumdan sertifika almak zorundadır. Yapım ve hizmet faaliyeti yapmak
+isteyenler, Kurum tarafından hazırlanacak yönetmeliğe göre Kuruma başvurur. Söz
+konusu yönetmeliğin öngördüğü yeterlik şartlarını taşıyanlara sertifika
+verilir.
 
 Yapım
 ve hizmet faaliyetinde bulunacak gerçek veya tüzel kişiler, Kurumca hazırlanan
@@ -980,7 +980,7 @@ bilgi ve belgeyi zamanında Kurula vermek zorundadır.
 (Ek:21/12/2021-7346/18
 md.)
 Tüketicilerin kişisel kusurları haricinde oluşan ve (…)
-[4]
+[3]
 
 lisans ve sertifika sahiplerinin uygulamalarından kaynaklanan tüketici
 mağduriyetlerinin tazminine ilişkin usul ve esaslar Kurul tarafından
@@ -1297,7 +1297,7 @@ Soruşturma ve Dava Hakkı ile
 Tarifeler
 
 Yaptırımlar ve yaptırımların uygulanmasındaki usul
-[5]
+[4]
 
 Madde 9 – (Değişik:
 23/1/2008 – 5728/491 md.)
@@ -1818,7 +1818,7 @@ hususlar, Kurulca değerlendirilerek gerektiğinde lisansta yer verilir.
 d)
 Şehir içi doğal gaz dağıtım şirketleri, 1 Ocak 2002 tarihinden itibaren dağıtım
 ve satış faaliyetleri için şirket içinde muhasebe ayrışımını yapmak zorundadır.
-[6]
+[5]
 
 e)
 (Ek:
@@ -2036,6 +2036,40 @@ Bu madde kapsamında
 BOTAŞ’ın Hazineden olan görevlendirme bedeli alacağı tutarını tespit etmeye ve
 mahsup suretiyle yapılacak terkin işlemlerini belirlemeye Hazine ve Maliye
 Bakanı yetkilidir.
+
+Geçici
+Madde 10-
+
+(Ek:3/12/2026-7599/5
+md.)
+
+BOTAŞ’ın 31/12/2026 ile 31/12/2027
+tarihleri arasında Ticaret Bakanlığına bağlı tahsil dairelerine ödemesi gereken
+her türlü vergi, fon ve paylar, BOTAŞ’ın Hazineden oluşmuş ve/veya 31/12/2027
+tarihi sonuna kadar oluşacak görevlendirme alacaklarına karşılık, merkezi
+yönetim bütçesinin gelir ve gider hesaplarıyla ilişkilendirilmeksizin mahsup
+suretiyle Ticaret Bakanlığınca aylık olarak terkin edilir ve terkin edilecek
+her türlü vergi asıllarına ilişkin feri alacak hesaplanmaz.
+
+Bu madde kapsamında yapılacak mahsup
+işlemine konu görevlendirme bedeli hesaplamasında BOTAŞ’ın muhasebe kayıt ve
+belgeleri esas alınır. 233 sayılı Kanun Hükmünde Kararnamenin 35 inci
+maddesinde öngörülen usule uygun olarak yapılan inceleme sonucunda hesaplanan
+görevlendirme bedelinin Ticaret Bakanlığı tarafından yapılan terkin
+tutarlarından az olduğunun tespit edilmesi halinde BOTAŞ tarafından
+yükümlülükler faizsiz olarak yerine getirilir ve söz konusu tutar genel bütçeye
+gelir kaydedilir.
+
+Bu madde kapsamında yapılacak mahsup
+ve terkin işlemleri, terkin kararı alınması nedeniyle mahsup edilecek tutarlar
+dışında kalan görevlendirme bedellerinin ödenmesine engel teşkil etmez;
+idarenin bu bedellere ilişkin ödeme yetkisini ortadan kaldırmaz veya zamanını
+sınırlandırmaz.
+
+Bu madde kapsamında BOTAŞ’ın
+Hazineden olan görevlendirme bedeli alacağı tutarını tespit etmeye ve mahsup
+suretiyle yapılacak terkin işlemlerini belirlemeye Hazine ve Maliye Bakanı
+yetkilidir.
 
 Yürürlük
 
@@ -2282,6 +2316,13 @@ Madde 9
 
 17/4/2026
 
+7599
+
+4,
+Geçici Madde 10
+
+10/12/2026
+
 [1]
 2/5/2024 tarihli ve 7501 sayılı Kanunun 5 inci
 maddesiyle bu fıkranın (6) numaralı bendine “ticareti” ibaresinden sonra gelmek
@@ -2290,18 +2331,11 @@ sonra gelmek üzere “, sıvılaştırılması” ibaresi eklenmiştir.
 
 [2]
 
-Anayasa
-Mahkemesinin 26/11/2025 tarihli ve E.:2024/133; K.:2025/233 sayılı Kararı ile
-bu paragrafın dördüncü cümlesi iptal edilmiştir. Kararın Resmî Gazete’de yayımlanmasından
-başlayarak dokuz ay sonra (10/12/2026) yürürlüğe gireceği hüküm altına alınmıştır.
-
-[3]
-
 2/5/2024 tarihli ve 7501 sayılı Kanunun 6 ncı
 maddesiyle bu alt bentte yer alan “ülkeye” ibaresi “ülkelere” şeklinde
 değiştirilmiştir.
 
-[4]
+[3]
 
 Anayasa Mahkemesinin 14/3/2024 tarihli ve E.:2022/21;
 K.:2024/79 sayılı Kararı
@@ -2309,11 +2343,11 @@ K.:2024/79 sayılı Kararı
 ile bu bentte yer alan
 “…Kurul tarafından belirlenecek kapsamda,…” ibaresi iptal edilmiştir.
 
-[5]
+[4]
 Bu maddede yer alan para cezası miktarlarının 1/1/2026
 tarihinden itibaren uygulanması ile ilgili olarak Kanunun sonundaki tabloya
 bakınız.
 
-[6]
+[5]
 Bu maddede öngörülen süre ile ilgili olarak Geçici 5 inci
 maddeye bakınız.
