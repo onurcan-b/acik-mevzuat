@@ -718,15 +718,25 @@ lisanslar kapsamındaki tesisler için lisanslarında belirlenen sahaların dı�
 çıkılmaması ve TEİAŞ ve/veya ilgili dağıtım şirketinden alınan tadil
 kapsamındaki bağlantı görüşünün olumlu olması hâlinde kapasite artışı,
 modernizasyon, yenileme yatırımları ve tadilatlara izin verilir.
+(Ek
+cümleler:3/12/2026-7599/12 md.)
+
+Rüzgâr veya güneş enerjisine dayalı olan üretim
+lisansı sahipleri tarafından yapılan elektriksel kapasite artışlarında megavat
+başına alınacak bedeller, kaynak bazında Kurum tarafından belirlenen güncel
+birim yatırım tutarının yüzde ellisini aşmayacak şekilde arz güvenliğinin
+temini ilkeleri çerçevesinde TEİAŞ tarafından belirlenir. Belirlenen bedeller
+lisans tadilinden önce defaten TEİAŞ tarafından tahsil edilir. Tahsil edilen
+bedeller TEİAŞ’a gelir kaydedilir.
 
 (8)
 (Ek:14/2/2019-7164/43 md.)
 Birden çok kaynaklı elektrik üretim
 tesisleri ile üretim faaliyetinde bulunacak tüzel kişilerin ön lisans ve
 lisanslarının verilmesi, tadili, sona erdirilmesi, iptali, süreleri, süre
-uzatımı, yenilenmesi ve lisans kapsamındaki hak ve yükümlülüklerin askıya
-alınması ile bu tüzel kişilerin piyasa faaliyetlerine ilişkin usul ve esaslar
-Kurum tarafından çıkarılan yönetmelikle düzenlenir.
+uzatımı, yenilenmesi ve lisans kapsamındaki hak ve yükümlülüklerin askıya alınması
+ile bu tüzel kişilerin piyasa faaliyetlerine ilişkin usul ve esaslar Kurum
+tarafından çıkarılan yönetmelikle düzenlenir.
 
 (9)
 (Ek: 1/7/2022-7417/56 md.)
@@ -800,9 +810,9 @@ etmek.
 ç) Yük dağıtımı ve frekans kontrolünü gerçekleştirmek, piyasa işletim
 lisansı kapsamında yan hizmetler piyasasını ve dengeleme güç piyasasını
 işletmek, gerçek zamanlı sistem güvenilirliğini izlemek, sistem güvenilirliğini
-ve elektrik enerjisinin öngörülen kalite koşullarında sunulmasını sağlamak
-üzere gerekli yan hizmetleri belirlemek ve bu hizmetleri ilgili yönetmelik
-hükümleri doğrultusunda sağlamak.
+ve elektrik enerjisinin öngörülen kalite koşullarında sunulmasını sağlamak üzere
+gerekli yan hizmetleri belirlemek ve bu hizmetleri ilgili yönetmelik hükümleri
+doğrultusunda sağlamak.
 
 d)
 (Ek:25/11/2020-7257/33 md.)
@@ -825,8 +835,8 @@ bağlantı hizmeti sunmak.
 bağlantı noktasında başlar. Üretim veya tüketim tesisinin iletim sistemine
 bağlantısının, bir başka üretim veya tüketim tesisine ait şalt sahası üzerinden
 yapılması hâlinde bağlantı yapılan fiderin kullanım hakkı, işletme ve bakımı
-TEİAŞ’a aittir. Ancak, TEİAŞ bu tür teçhizatların işletme ve bakımını ilgili
-üretim veya tüketim sahibi kişilere bedeli karşılığında gördürebilir.
+TEİAŞ’a aittir. Ancak, TEİAŞ bu tür teçhizatların işletme ve bakımını ilgili üretim
+veya tüketim sahibi kişilere bedeli karşılığında gördürebilir.
 
 (4) TEİAŞ, Bakanlığın uygun görüşü alınarak uluslararası enterkonneksiyon
 hatlarının ulusal sınırlar dışında kalan kısmının tesisi ve işletilmesini
@@ -926,10 +936,9 @@ başka üretim veya tüketim tesisine ait şalt sahası üzerinden veya bir dağ
 hattına girdi-çıktı şeklinde yapılması hâlinde, müştereken kullanılan veya
 girdi-çıktı yapılan şalt sahası veya iki ayrı dağıtım tesisine iki ayrı hat ile
 bağlanan üretim veya tüketim tesisine ait şalt sahası dağıtım sisteminin bir
-parçasıdır. Ancak, bu fıkra kapsamındaki dağıtım tesislerinin işletme ve
-bakımı, ilgili üretim veya tüketim tesisi sahibi kişilere gördürülebilir.
-Uygulamaya ilişkin usul ve esaslar Kurum tarafından çıkarılan yönetmelikle
-düzenlenir.
+parçasıdır. Ancak, bu fıkra kapsamındaki dağıtım tesislerinin işletme ve bakımı,
+ilgili üretim veya tüketim tesisi sahibi kişilere gördürülebilir. Uygulamaya
+ilişkin usul ve esaslar Kurum tarafından çıkarılan yönetmelikle düzenlenir.
 
 (9) Dağıtım gerilim seviyesinden bağlı tüketicilerin sayaçlarının
 kurulumu, işletilmesi ve bakımı ile mevcut sayaçların bir program dâhilinde
@@ -979,11 +988,10 @@ tesis edilmiş ve/veya edilecek enerji nakil hatları ile ilgili olarak, önlisa
 veya lisans sahibi tüzel kişiler tarafından Kuruma başvuruda bulunularak,
 dağıtım sisteminden bağlantı talep edilmesi halinde, bağlantı talebi meri
 mevzuat kapsamında değerlendirilir. Bu kapsamda TEİAŞ ile yapılan bağlantı
-anlaşması sonlandırılmak suretiyle dağıtım şirketiyle bağlantı anlaşması
-düzenlenir. TEİAŞ ile yapılan bağlantı anlaşması uyarınca tesis edilmiş olan
-enerji nakil hatları ile diğer şebeke unsurları, işletme ve bakım hizmetleri
-karşılığında, ilgisine göre ilgili dağıtım şirketi veya TEİAŞ tarafından iz
-bedelle devralınır.
+anlaşması sonlandırılmak suretiyle dağıtım şirketiyle bağlantı anlaşması düzenlenir.
+TEİAŞ ile yapılan bağlantı anlaşması uyarınca tesis edilmiş olan enerji nakil
+hatları ile diğer şebeke unsurları, işletme ve bakım hizmetleri karşılığında,
+ilgisine göre ilgili dağıtım şirketi veya TEİAŞ tarafından iz bedelle devralınır.
 
 (16)
 (Ek:2/5/2024-7501/11 md.)
@@ -1004,11 +1012,10 @@ uyarınca yürütülür.
 (2) Tedarik şirketleri, herhangi bir bölge sınırlaması olmaksızın serbest
 tüketicilere toptan veya perakende satış faaliyetlerinde bulunabilir.
 
-(3) Tedarik şirketleri, Bakanlığın uygun görüşü doğrultusunda
-uluslararası enterkonneksiyon şartı oluşmuş ülkelerden veya ülkelere, Kurul
-onayı ile elektrik enerjisi ithalatı ve ihracatı faaliyetlerini yapabilir.
-Uygulamaya ilişkin usul ve esaslar Kurum tarafından çıkarılan yönetmelikle
-düzenlenir.
+(3) Tedarik şirketleri, Bakanlığın uygun görüşü doğrultusunda uluslararası
+enterkonneksiyon şartı oluşmuş ülkelerden veya ülkelere, Kurul onayı ile
+elektrik enerjisi ithalatı ve ihracatı faaliyetlerini yapabilir. Uygulamaya
+ilişkin usul ve esaslar Kurum tarafından çıkarılan yönetmelikle düzenlenir.
 
 (4) Dağıtım şirketi tarafından yürütülmekte olan perakende satış
 faaliyeti, görevli tedarik şirketi tarafından yerine getirilir. Görevli tedarik
@@ -1109,9 +1116,9 @@ Sermaye Piyasası Kurulunun görüşü alınarak Kurum tarafından belirlenir.
 
 (9) EPİAŞ tarafından işletilen veya mali uzlaştırma ile diğer mali
 işlemleri yürütülen organize toptan elektrik piyasalarında faaliyet gösteren
-tüzel kişiler, ilgili yönetmelik uyarınca merkezî uzlaştırma kuruluşu
-tarafından verileceği belirlenen hizmetlerin yerine getirilmesi karşılığında,
-EPİAŞ tarafından belirlenecek bedelleri merkezî uzlaştırma kuruluşuna öder.
+tüzel kişiler, ilgili yönetmelik uyarınca merkezî uzlaştırma kuruluşu tarafından
+verileceği belirlenen hizmetlerin yerine getirilmesi karşılığında, EPİAŞ
+tarafından belirlenecek bedelleri merkezî uzlaştırma kuruluşuna öder.
 
 (10) Sermaye piyasası aracı niteliğindeki standardize edilmiş elektrik
 sözleşmelerinin ve dayanağı elektrik enerjisi ve/veya kapasitesi olan türev
@@ -1127,10 +1134,10 @@ Piyasası Kurulu tarafından müştereken çıkarılan yönetmeliklerle düzenle
 (11)
 (Değişik: 21/3/2018-7103/83 md.)
 Bu Kanun kapsamında organize
-toptan elektrik piyasalarında ve bu maddenin sekizinci fıkrası kapsamında
-EPİAŞ’ın faaliyet alanına dahil edilen doğalgaz dahil diğer enerji piyasaları
-işlemleri ve emisyon ticareti hususunda EPİAŞ ve/veya iştirakleri bünyesinde
-yapılan işlemlere ilişkin düzenlenen kâğıtlar damga vergisinden müstesnadır.
+toptan elektrik piyasalarında ve bu maddenin sekizinci fıkrası kapsamında EPİAŞ’ın
+faaliyet alanına dahil edilen doğalgaz dahil diğer enerji piyasaları işlemleri
+ve emisyon ticareti hususunda EPİAŞ ve/veya iştirakleri bünyesinde yapılan
+işlemlere ilişkin düzenlenen kâğıtlar damga vergisinden müstesnadır.
 
 (12) EPİAŞ, kurulmasından itibaren altı ay içerisinde Kurumdan gerekli
 piyasa işletim lisansını alarak piyasa işletim faaliyetlerini yürütmeye başlar.
@@ -1174,8 +1181,8 @@ Kurul onayıyla yapılabilir.
 
 (3) Sınırda yer alan illerde kurduğu üretim tesisinde ürettiği elektriği
 iletim veya dağıtım sistemine bağlantı tesis etmeden kuracağı özel direkt hat
-ile ihraç etmek isteyen tüzel kişilere, üretim lisansı almak kaydıyla
-Bakanlığın uygun görüşü doğrultusunda Kurulca izin verilebilir.
+ile ihraç etmek isteyen tüzel kişilere, üretim lisansı almak kaydıyla Bakanlığın
+uygun görüşü doğrultusunda Kurulca izin verilebilir.
 
 (4) Sınır bölgelerinde elektrik enerjisinin temini amacıyla, teknik
 gereklilik doğması hâlinde geçici olarak izole bölge yöntemiyle elektrik
@@ -1191,9 +1198,9 @@ MADDE 12/A
 (Ek:22/12/2022-7429/9
 md.)
 
-(1) Toplayıcı, şebeke kullanıcıları tarafından anlaşma
-yoluyla yetkilendirilir. Şebeke kullanıcıları, enerji tedarik etmek üzere
-anlaşmalı oldukları tedarik lisansı sahibi tüzel kişileri toplayıcı olarak
+(1) Toplayıcı, şebeke kullanıcıları tarafından anlaşma yoluyla
+yetkilendirilir. Şebeke kullanıcıları, enerji tedarik etmek üzere anlaşmalı
+oldukları tedarik lisansı sahibi tüzel kişileri toplayıcı olarak
 yetkilendiremez.
 
 (2) Toplayıcı, anlaşmalı olduğu kullanıcıların tüketim
@@ -1297,8 +1304,8 @@ tarımsal sulama amaçlı tesislerin elektrik ihtiyaçlarını karşılamak amac
 kurulu gücü tarımsal sulama tesisinin bağlantı anlaşmasındaki sözleşme gücü,
 birden fazla tesis için tesislerin sözleşme güçleri toplamı ile sınırlı olmak
 koşuluyla Devlet Su İşleri Genel Müdürlüğü tarafından veya DSİ’nin izniyle
-sulama birlikleri tarafından kurulan ve işletilen yenilenebilir enerji
-kaynaklarına dayalı üretim tesisi
+sulama birlikleri tarafından kurulan ve işletilen yenilenebilir enerji kaynaklarına
+dayalı üretim tesisi
 [9]
 
 g)
@@ -1317,14 +1324,13 @@ Sulama birliklerinin işletme, bakım,
 onarım ve yönetim sorumluluğuna sahip olduğu taşınmazlar ile sulama birliği ve
 DSİ’nin mülkiyetinde veya tasarrufu altında bulunan diğer taşınmazlar üzerinde
 DSİ’nin uygun görüşüyle kurulan ve sulama birlikleri tarafından işletilen
-bağlantı anlaşmasındaki sözleşme gücü ile sınırlı olmak kaydıyla kurulan
-yenilenebilir enerji üretim tesisleri
+bağlantı anlaşmasındaki sözleşme gücü ile sınırlı olmak kaydıyla kurulan yenilenebilir
+enerji üretim tesisleri
 
 (2) Cumhurbaşkanı, rekabetin gelişmesi, iletim ve dağıtım sistemlerinin
 teknik yeterliliği ve arz güvenliğinin temini ilkeleri çerçevesinde, lisanssız
-faaliyet yapabilecek yenilenebilir enerji kaynaklarına dayalı üretim
-tesislerinin kurulu güç üst sınırını kaynak bazında beş katına kadar artırmaya
-yetkilidir.
+faaliyet yapabilecek yenilenebilir enerji kaynaklarına dayalı üretim tesislerinin
+kurulu güç üst sınırını kaynak bazında beş katına kadar artırmaya yetkilidir.
 [10]
 
 (3) Lisans alma yükümlülüğünden muaf olan yenilenebilir enerji
@@ -1414,8 +1420,8 @@ açısından bağlayıcı olmayacak ve yaptırım içermeyecek şekilde inceleme
 ve raporlama yapmak üzere yetkilendirecekleri şirketlerden ilgili mevzuatına
 uygun bir şekilde hizmet satın alabilir. Bu şirketlerin nitelikleri,
 yetkilendirilmesi ve yetkili şirketlerle denetlenecek şirketlerin hak ve
-yükümlülükleri ile diğer usul ve esaslar ilgisine göre Bakanlık ve Kurum
-tarafından çıkarılan yönetmeliklerle düzenlenir.
+yükümlülükleri ile diğer usul ve esaslar ilgisine göre Bakanlık ve Kurum tarafından
+çıkarılan yönetmeliklerle düzenlenir.
 [12]
 
 Yaptırımlar ve yaptırımların uygulanmasında usul
@@ -1452,8 +1458,8 @@ yanıltıcı bilgi verilmesi veya lisans verilmesini etkileyecek lisans
 şartlarındaki değişikliklerin Kurula bildirilmemesi hâlinde, sekiz yüz bin Türk
 Lirası idari para cezası verilir. Anılan gerçek dışı belge veya yanıltıcı bilgi
 veya lisans şartlarındaki değişikliğin düzeltilmesinin mümkün olmaması veya
-otuz gün içinde düzeltilmesi için yapılacak yazılı ihtara rağmen aykırı
-durumlarını devam ettirenlerin lisansı iptal edilir.
+otuz gün içinde düzeltilmesi için yapılacak yazılı ihtara rağmen aykırı durumlarını
+devam ettirenlerin lisansı iptal edilir.
 
 d) Lisans süresi boyunca iştirak ilişkisi yasağına aykırı davranışta
 bulunulması hâlinde, otuz gün içinde iştirak ilişkisinin düzeltilmesi ihtar
@@ -1520,8 +1526,8 @@ esaslara uygun biçimde yerine getirmesini kabul edilemeyecek düzeyde
 aksattığının veya mevzuat ihlallerinin düzenlemeye tabi faaliyetlerin
 niteliğini ya da kalitesini kabul edilemeyecek düzeyde düşürdüğünün veya
 mevzuata aykırılıkları itiyat edindiğinin veya acze düşmesi ya da acze
-düşeceğinin Kurul kararıyla belirlenmesi durumunda aşağıdaki yaptırımlar ayrı
-ayrı veya birlikte uygulanabilir:
+düşeceğinin Kurul kararıyla belirlenmesi durumunda aşağıdaki yaptırımlar ayrı ayrı
+veya birlikte uygulanabilir:
 
 a) Lisans sahibi tüzel kişinin yönetim kurulu üyelerinin bir kısmına veya
 tamamına görevden el çektirilerek yerlerine Kurul tarafından atama yapılır.
@@ -1586,11 +1592,10 @@ temin edilmesi veya zarara sebebiyet verilmesi hâlinde verilecek idari para
 cezasının tutarı, bu menfaat veya zararın iki katından az olamaz. Piyasa
 bozucu davranış türleri ile piyasa bozucu davranışların önlenmesi amacıyla,
 ilgililer hakkında piyasada faaliyet gösterme yetkilerini, geçici olarak kısmen
-veya tamamen durdurmak dâhil, piyasanın etkin ve sağlıklı
-işleyişini teminen gerekli her türlü tedbirin alınmasına ve
-uygulanmasına ilişkin usul ve esaslar ile idari para cezası tutarının
-tespitinde dikkate alınacak hususlar Sermaye Piyasası Kurulunun görüşü alınarak
-Kurum tarafından yönetmelikle düzenlenir.
+veya tamamen durdurmak dâhil, piyasanın etkin ve sağlıklı işleyişini teminen gerekli
+her türlü tedbirin alınmasına ve uygulanmasına ilişkin usul ve esaslar ile
+idari para cezası tutarının tespitinde dikkate alınacak hususlar Sermaye
+Piyasası Kurulunun görüşü alınarak Kurum tarafından yönetmelikle düzenlenir.
 
 (10) Bu maddede düzenlenen tüm idari para cezaları hiçbir şekilde ilgili
 cezayı ödeyen tüzel kişi tarafından hazırlanacak tarifelerde maliyet unsuru
@@ -1709,8 +1714,8 @@ yansıtılmasına ilişkin usul ve esaslar Kurul tarafından düzenlenir.
 d)
 (Değişik: 4/6/2016-6719/21 md.)
 Perakende
-satış tarifeleri: Serbest tüketici niteliğini haiz olmayan tüketiciler için,
-eşit taraflar arasında ayrım gözetmeksizin uygulanacak fiyatları, hükümleri ve
+satış tarifeleri: Serbest tüketici niteliğini haiz olmayan tüketiciler için, eşit
+taraflar arasında ayrım gözetmeksizin uygulanacak fiyatları, hükümleri ve
 şartları içerir. Serbest tüketici niteliğini haiz olmayan tüketicilere
 uygulanacak perakende satış tarifeleri, görevli tedarik şirketi tarafından
 önerilir ve Kurul tarafından incelenerek onaylanır. Tedarik lisansı sahibi
@@ -1797,8 +1802,8 @@ dağıtım şirketleri arasında işletme hakkı devir sözleşmesi düzenlenebi
 birimleri ile varlıkları özelleştirme programına alınsa bile bunların bağlı
 oldukları bakanlık veya kurumları ve hâlihazırda tabi oldukları mevzuat ile
 ilgileri ve mülkiyetinin bağlı bulundukları kurum veya kuruluşlara aidiyeti
-aynen devam eder. Ancak, bu kuruluşların özelleştirmeye hazırlanmalarına
-yönelik teknik, mali, idari ve hukuki işlemler, personele ilişkin işlemler ve
+aynen devam eder. Ancak, bu kuruluşların özelleştirmeye hazırlanmalarına yönelik
+teknik, mali, idari ve hukuki işlemler, personele ilişkin işlemler ve
 özelleştirilmelerine ilişkin iş ve işlemler, 4046 sayılı Kanun hükümleri
 çerçevesinde gerçekleştirilir. Ancak, bu kuruluşların ve bu kapsamda
 oluşturulabilecek yeni anonim şirketlerin yönetim kurulu başkanlığı ve
@@ -1807,11 +1812,11 @@ kuruluşlardan ayrı olarak özelleştirme programına alınan ve anonim şirket
 dönüştürülmelerine gerek görülmeyen müesseselerde, müessese müdürlükleri ve
 yönetim komitelerine, işletme ve işletme birimlerinde bunların müdürlüklerine
 yapılacak atamalar ve bu görevlerden alınma işlemlerine ilişkin olarak
-Cumhurbaşkanına teklifte bulunma yetkisi Bakana aittir. Cumhurbaşkanı bu maddeyle
-ilgili yetkisini Bakana devredebilir. Atama yetkileri de dâhil olmak üzere
-Hazine Müsteşarlığının bağlı olduğu Bakanın bu fıkra kapsamına giren işlemlere
-ilişkin 8/6/1984 tarihli ve 233 sayılı Kamu İktisadi Teşebbüsleri Hakkında
-Kanun Hükmünde Kararnamede yer alan yetkileri saklıdır.
+Cumhurbaşkanına teklifte bulunma yetkisi Bakana aittir. Cumhurbaşkanı bu
+maddeyle ilgili yetkisini Bakana devredebilir. Atama yetkileri de dâhil olmak
+üzere Hazine Müsteşarlığının bağlı olduğu Bakanın bu fıkra kapsamına giren
+işlemlere ilişkin 8/6/1984 tarihli ve 233 sayılı Kamu İktisadi Teşebbüsleri
+Hakkında Kanun Hükmünde Kararnamede yer alan yetkileri saklıdır.
 [19]
 
 (4) Bu Kanun uyarınca yapılacak özelleştirme, satış ve hisse devriyle
@@ -1833,8 +1838,8 @@ işlemlerinde, 4046 sayılı Kanunun bu maddeye aykırı olmayan hükümleri ile
 birlikte bu fıkra hükümleri uygulanır. Bu fıkra kapsamında yapılacak
 özelleştirme ihalesine yönelik olarak varlıkların veya hisselerin değer tespiti
 yapılmaz. Özelleştirme ihalesi, bu madde kapsamında imzalanacak Elektrik Satış
-Anlaşması için geçerli olacak elektrik enerjisi satış fiyatının belirlenmesi
-amacıyla, 4046 sayılı Kanunda belirtilen pazarlık usulü uygulanmak suretiyle
+Anlaşması için geçerli olacak elektrik enerjisi satış fiyatının belirlenmesi amacıyla,
+4046 sayılı Kanunda belirtilen pazarlık usulü uygulanmak suretiyle
 gerçekleştirilir. Pazarlık usulü eksiltmeye esas elektrik enerjisi başlangıç
 satış fiyatından eksiltme yapılmak suretiyle uygulanır ve ihale komisyonu
 tarafından gerekli görüldüğü takdirde ihale, pazarlık görüşmesine devam edilen
@@ -1843,13 +1848,13 @@ teklif sahiplerinin katılımı ile açık eksiltme suretiyle sonuçlandırılab
 olarak, bedel alınmaksızın EÜAŞ ve ihale üzerinde kalan teklif sahibi arasında
 imzalanacak devir sözleşmesi ile eş zamanlı şekilde, kurulacak elektrik üretim
 tesisinde üretilecek elektrik enerjisinin satışına ilişkin olarak, ihale
-üzerinde kalan teklif sahibi veya bağlı ortaklık ile TETAŞ veya EÜAŞ arasında
-ihale sonucu belirlenen elektrik enerjisi satış fiyatı üzerinden, Elektrik
-Satış Anlaşması imzalanır. İhalede eksiltmeye esas olacak elektrik enerjisi
-başlangıç satış fiyatı ile Elektrik Satış Anlaşması fiyatının güncellenmesi
-dâhil diğer usul ve esaslar ihale ilanına çıkılmadan önce Bakanlık tarafından
-Özelleştirme İdaresi Başkanlığına bildirilir. Bu usul ve esaslar ihale
-şartnamesinde belirtilir.
+üzerinde kalan teklif sahibi veya bağlı ortaklık ile TETAŞ veya EÜAŞ arasında ihale
+sonucu belirlenen elektrik enerjisi satış fiyatı üzerinden, Elektrik Satış
+Anlaşması imzalanır. İhalede eksiltmeye esas olacak elektrik enerjisi başlangıç
+satış fiyatı ile Elektrik Satış Anlaşması fiyatının güncellenmesi dâhil diğer
+usul ve esaslar ihale ilanına çıkılmadan önce Bakanlık tarafından Özelleştirme
+İdaresi Başkanlığına bildirilir. Bu usul ve esaslar ihale şartnamesinde
+belirtilir.
 
 Taşınmaz temini işlemleri
 
@@ -1969,10 +1974,10 @@ izlenmesinden ve arz güvenliğine ilişkin tedbirlerin alınmasından sorumludu
 (Ek
 cümleler:21/12/2021-7346/32 md.)
 Bu kapsamda, piyasada faaliyet gösteren
-lisans sahibi tüm tüzel kişiler Bakanlık tarafından arz güvenliğine yönelik
-belirtilen tedbirlere uymakla, tesis edilecek işlemlere katkı sağlamakla,
-ihtiyaç duyulacak bilgi ve belgeleri belirlenen sürelerde sunmakla yükümlüdür.
-Uzun dönemli Türkiye Ulusal Enerji Planı çalışması, ilki bu maddenin yürürlük
+lisans sahibi tüm tüzel kişiler Bakanlık tarafından arz güvenliğine yönelik belirtilen
+tedbirlere uymakla, tesis edilecek işlemlere katkı sağlamakla, ihtiyaç
+duyulacak bilgi ve belgeleri belirlenen sürelerde sunmakla yükümlüdür. Uzun
+dönemli Türkiye Ulusal Enerji Planı çalışması, ilki bu maddenin yürürlük
 tarihinden itibaren bir yıl içinde olmak üzere her beş yılda bir
 Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı, Hazine ve Maliye Bakanlığı ve
 Kurum görüşleri de alınmak suretiyle Bakanlık tarafından hazırlanarak
@@ -2023,11 +2028,11 @@ hizmetler anlaşmaları kapsamında yeni üretim tesisi yaptırmak veya mevcut
 üretim tesislerinin kapasitelerini kiralamak amacıyla ihale yapabilir. İhaleler
 çerçevesinde TEİAŞ tarafından ödenecek kapasite kiralama bedeli sistem işletim
 fiyatına yansıtılmak suretiyle, enerji bedeli ise kullanım amacına bağlı olarak
-dengeleme ve uzlaştırma yönetmeliği çerçevesinde piyasa katılımcıları tarafından
-veya ticari yan hizmetler anlaşmaları kapsamında sistem işletim fiyatına
-yansıtılmak suretiyle karşılanır. TEİAŞ tarafından yan hizmetler anlaşmaları
-kapsamında kapasite kiralanması amacıyla yapılacak ihaleye ilişkin usul ve
-esaslar Kurum tarafından çıkarılan yönetmelikle düzenlenir.
+dengeleme ve uzlaştırma yönetmeliği çerçevesinde piyasa katılımcıları
+tarafından veya ticari yan hizmetler anlaşmaları kapsamında sistem işletim
+fiyatına yansıtılmak suretiyle karşılanır. TEİAŞ tarafından yan hizmetler
+anlaşmaları kapsamında kapasite kiralanması amacıyla yapılacak ihaleye ilişkin
+usul ve esaslar Kurum tarafından çıkarılan yönetmelikle düzenlenir.
 
 (4)
 (Ek:21/12/2021-7346/32 md.)
@@ -2035,8 +2040,8 @@ Kurum, lisans verilen
 üretim tesislerinin
 gerçekleşmelerinin
 izlenmesinden, ilgili mevzuat kapsamında bu tesislerin öngörülen zamanda
-devreye girmesi için gerekli önlemlerin alınmasından, beş yıl içerisinde
-işletmeye girecek lisanslı yeni üretim kapasite miktarlarının Bakanlığa düzenli
+devreye girmesi için gerekli önlemlerin alınmasından, beş yıl içerisinde işletmeye
+girecek lisanslı yeni üretim kapasite miktarlarının Bakanlığa düzenli
 aralıklarla bildirilmesinden sorumludur.
 
 BEŞİNCİ BÖLÜM
@@ -2285,20 +2290,19 @@ EK MADDE 1 –
 (1) Elektrik üretim, iletim, dağıtım ve tüketim tesislerinin milli
 menfaatlere ve modern teknolojiye uygun şekilde kurulması ve işletilmesi için
 gerekli yükümlülükleri ile ilgili olarak inceleme, tespit, raporlama, proje
-onay ve kabul işlemleri yapmak üzere; ihtisas sahibi kamu kurum ve
-kuruluşlarını, bu Kanun kapsamında dağıtım lisansı sahibi tüzel kişileri veya
-özel hukuk tüzel kişilerini görevlendirme, yetkilendirme veya bu tüzel
-kişilerden hizmet satın alma ve bu tüzel kişilerin nitelikleri,
-yetkilendirilmesi, hak ve yükümlülükleri ile bu tüzel kişilere uygulanacak
-yaptırımlar ve diğer hususlar Bakanlık tarafından çıkarılan yönetmelikle
-düzenlenir.
+onay ve kabul işlemleri yapmak üzere; ihtisas sahibi kamu kurum ve kuruluşlarını,
+bu Kanun kapsamında dağıtım lisansı sahibi tüzel kişileri veya özel hukuk tüzel
+kişilerini görevlendirme, yetkilendirme veya bu tüzel kişilerden hizmet satın
+alma ve bu tüzel kişilerin nitelikleri, yetkilendirilmesi, hak ve yükümlülükleri
+ile bu tüzel kişilere uygulanacak yaptırımlar ve diğer hususlar Bakanlık
+tarafından çıkarılan yönetmelikle düzenlenir.
 
 (2) Birinci fıkra kapsamında yetki verilen veya görevlendirilenler, yetki
-ve görevleri kapsamında yürüttükleri iş ve işlemleri bedeli mukabilinde
-yapabilirler. Yürütülen bu iş ve işlemler için; ihtisas sahibi kamu kurum ve
-kuruluşlarının uygulayacakları bedeller kendileri tarafından, dağıtım lisansı
-sahibi tüzel kişilerin uygulayacakları bedeller Kurum tarafından, özel hukuk
-tüzel kişilerinin uygulayacakları bedeller ise Bakanlık tarafından belirlenir.
+ve görevleri kapsamında yürüttükleri iş ve işlemleri bedeli mukabilinde yapabilirler.
+Yürütülen bu iş ve işlemler için; ihtisas sahibi kamu kurum ve kuruluşlarının
+uygulayacakları bedeller kendileri tarafından, dağıtım lisansı sahibi tüzel
+kişilerin uygulayacakları bedeller Kurum tarafından, özel hukuk tüzel kişilerinin
+uygulayacakları bedeller ise Bakanlık tarafından belirlenir.
 
 EK MADDE 2-
 
@@ -2376,10 +2380,10 @@ oluşturacağı şarj ağına bağlı şarj istasyonu kurulması veya işletilme
 düzenlediği sertifikalar kapsamında şarj istasyonu kurdurulması veya
 işlettirilmesi ile elektrikli araç kullanıcıları ile sadakat sözleşmesi
 yapabilme hak ve yetkisine sahip olur. Şarj hizmetinin sağlanmasında asli
-sorumluluk şarj ağı işletmeci lisansı sahibinin olup, şarj hizmetinin
-sertifikalı şarj istasyonu işletmecisince sağlanması, şarj ağı işletmeci
-lisansı sahibinin bu Kanun, ilgili mevzuat ile diğer mevzuattan kaynaklanan
-yükümlülük ve sorumluluklarını ortadan kaldırmaz.
+sorumluluk şarj ağı işletmeci lisansı sahibinin olup, şarj hizmetinin sertifikalı
+şarj istasyonu işletmecisince sağlanması, şarj ağı işletmeci lisansı sahibinin
+bu Kanun, ilgili mevzuat ile diğer mevzuattan kaynaklanan yükümlülük ve
+sorumluluklarını ortadan kaldırmaz.
 
 (2) Şarj ağı işletmeci lisansı sahibi;
 
@@ -2497,8 +2501,8 @@ lisans başvurusunda bulunamaz, lisans başvurusu yapan tüzel kişiliklerde
 doğrudan veya dolaylı pay sahibi olamaz, yönetim kurullarında görev alamaz.
 [22]
 
-(7) Bu maddenin uygulanmasına ilişkin usul ve esaslar, Bakanlık ile
-Sanayi ve Teknoloji Bakanlığının görüşü alınarak Kurum tarafından çıkarılan
+(7) Bu maddenin uygulanmasına ilişkin usul ve esaslar, Bakanlık ile Sanayi
+ve Teknoloji Bakanlığının görüşü alınarak Kurum tarafından çıkarılan
 yönetmelikle düzenlenir.
 
 EK MADDE 6
@@ -2602,26 +2606,26 @@ karşılığında izin verilir, kiralama yapılır, irtifak hakkı tesis edilir 
 kullanma izni verilir.
 
 (3) İkinci fıkrada belirtilen amaçlarda kullanılacak olan taşınmazların
-25/2/1998 tarihli ve 4342 sayılı Mera Kanunu kapsamında bulunan mera, yaylak,
-kışlak ile kamuya ait otlak ve çayır olması hâlinde, 4342 sayılı Kanun
-hükümleri uyarınca bu taşınmazlar, tahsis amacı değiştirilerek Hazine adına
-tescil edilir. Bu taşınmazlara ilişkin olarak, Maliye Bakanlığı tarafından
-bedeli karşılığında kiralama yapılır veya irtifak hakkı tesis edilir.
+25/2/1998 tarihli ve 4342 sayılı Mera Kanunu kapsamında bulunan mera, yaylak, kışlak
+ile kamuya ait otlak ve çayır olması hâlinde, 4342 sayılı Kanun hükümleri
+uyarınca bu taşınmazlar, tahsis amacı değiştirilerek Hazine adına tescil
+edilir. Bu taşınmazlara ilişkin olarak, Maliye Bakanlığı tarafından bedeli
+karşılığında kiralama yapılır veya irtifak hakkı tesis edilir.
 
 (4) Bu Kanunun yayımı tarihinden itibaren 31/12/2030 tarihine kadar
 işletmeye girecek olan ve Bakanlık tarafından düzenlenen bir maden işletme
-ruhsatı ve izni kapsamında 3213 sayılı Kanunun 2 nci maddesinin IV. Grup (b)
-bendinde yer alan madenlerin girdi olarak kullanıldığı elektrik üretim
-tesislerinden, ulaşım yollarından ve lisanslarında belirtilen sisteme bağlantı
-noktasına kadarki TEİAŞ ve dağıtım şirketlerine devredilecek olanlar da dâhil
-enerji nakil hatlarından, lisans tarihinden itibaren on beş yıl boyunca izin,
-kira, irtifak hakkı ve kullanma izni bedellerine yüzde seksen beş indirim
-uygulanır. Bunlardan Orman Köylüleri Kalkındırma Geliri ile Ağaçlandırma ve
-Erozyon Kontrolü Geliri alınmaz. Bu Kanunun yayımı tarihinden önce kamu kurum
-veya kuruluşları tarafından elektrik üretim tesisi yapılmak amacıyla ihalesi
-yapılan ya da sözleşmeye bağlanan maden sahalarında kurulmuş ve kurulacak
-tesisler bu fıkrada yer alan indirim ve istisnalardan faydalanamaz. Bu fıkra
-kapsamındaki sürenin beş yıla kadar uzatılmasına Cumhurbaşkanı yetkilidir.
+ruhsatı ve izni kapsamında 3213 sayılı Kanunun 2 nci maddesinin IV. Grup (b) bendinde
+yer alan madenlerin girdi olarak kullanıldığı elektrik üretim tesislerinden,
+ulaşım yollarından ve lisanslarında belirtilen sisteme bağlantı noktasına
+kadarki TEİAŞ ve dağıtım şirketlerine devredilecek olanlar da dâhil enerji nakil
+hatlarından, lisans tarihinden itibaren on beş yıl boyunca izin, kira, irtifak
+hakkı ve kullanma izni bedellerine yüzde seksen beş indirim uygulanır.
+Bunlardan Orman Köylüleri Kalkındırma Geliri ile Ağaçlandırma ve Erozyon
+Kontrolü Geliri alınmaz. Bu Kanunun yayımı tarihinden önce kamu kurum veya
+kuruluşları tarafından elektrik üretim tesisi yapılmak amacıyla ihalesi yapılan
+ya da sözleşmeye bağlanan maden sahalarında kurulmuş ve kurulacak tesisler bu
+fıkrada yer alan indirim ve istisnalardan faydalanamaz. Bu fıkra kapsamındaki
+sürenin beş yıla kadar uzatılmasına Cumhurbaşkanı yetkilidir.
 [26]
 [27]
 [28]
@@ -3075,13 +3079,13 @@ Kanununun 9/9/1982 tarihli ve 2705 sayılı 1312 Sayılı Türkiye Elektrik Kuru
 Kanununun Bazı Maddelerinin Değiştirilmesi, İki Maddesinin Yürürlükten
 Kaldırılması, Bazı Madde, Bent ve Fıkra Eklenmesi Hakkında Kanunla değişik 3
 üncü maddesinin ikinci fıkrasının (i) bendinde sayılan kurum ve kuruluşlar ile
-Etibank, Türkiye Elektrik Kurumu, Türkiye Elektrik Üretim İletim A.Ş. ve
-elektrik dağıtım şirketleri adına tapuda tescil edilmiş, mülkiyet ve
-mülkiyetten gayri ayni haklardan elektrik dağıtım faaliyetlerine ilişkin
-olanlar TEDAŞ Genel Müdürlüğünün başvurusu üzerine resen bedelsiz olarak TEDAŞ
-Genel Müdürlüğü adına, elektrik iletim faaliyetlerine ilişkin olanlar ise TEİAŞ
-Genel Müdürlüğünün başvurusu üzerine resen bedelsiz olarak TEİAŞ Genel
-Müdürlüğü adına tescil edilir.
+Etibank, Türkiye Elektrik Kurumu, Türkiye Elektrik Üretim İletim A.Ş. ve elektrik
+dağıtım şirketleri adına tapuda tescil edilmiş, mülkiyet ve mülkiyetten gayri
+ayni haklardan elektrik dağıtım faaliyetlerine ilişkin olanlar TEDAŞ Genel
+Müdürlüğünün başvurusu üzerine resen bedelsiz olarak TEDAŞ Genel Müdürlüğü
+adına, elektrik iletim faaliyetlerine ilişkin olanlar ise TEİAŞ Genel
+Müdürlüğünün başvurusu üzerine resen bedelsiz olarak TEİAŞ Genel Müdürlüğü
+adına tescil edilir.
 
 (2) Bu madde kapsamında yapılacak tescil işlemlerine ilişkin devir ve
 tashih işlemleri her türlü harç ve döner sermaye hizmet bedelinden müstesnadır.
@@ -3527,6 +3531,12 @@ Geçici Madde 6
 uygulanmak üzere yayımı tarihinde
 
 (31/7/2026)
+
+7599
+
+7
+
+10/12/2026
 
 [1]
 
