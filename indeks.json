@@ -1298,7 +1298,7 @@
       "type": "KANUN",
       "path": "kanunlar/2803-jandarma-teskilat-gorev-ve-yetkileri-kanunu",
       "source_mevzuat_id": "102989",
-      "content_sha256": "6699792226528ed14e156d1a8f9e135b6e442aa379995f8721bbc54747e4b7d3",
+      "content_sha256": "ad833b534ac7d305cbd1bb9c54c117c22d72e0573fc3052efedccc587c70bb71",
       "fetch_status": "ok"
     },
     {
@@ -4889,7 +4889,7 @@
       "type": "KANUN",
       "path": "kanunlar/5346-yenilenebilir-enerji-kaynaklarinin-elektrik-enerjisi-uretimi-amacli-kullanimina-iliskin-kanun",
       "source_mevzuat_id": "103872",
-      "content_sha256": "fc09d1c16c8c673caf8bd9a59d1288eed6f3276ef3c29897961c533dac2584a1",
+      "content_sha256": "297edeb1244cf09886e79baa4d1b901f8cafbdc09b2896b56598b9bc4a0eb442",
       "fetch_status": "ok"
     },
     {
@@ -5402,7 +5402,7 @@
       "type": "KANUN",
       "path": "kanunlar/5651-internet-ortaminda-yapilan-yayinlarin-duzenlenmesi-ve-bu-yayinlar-yoluyla-islenen-suclarla-mucadele-edilmesi-hakkinda-kanun",
       "source_mevzuat_id": "103224",
-      "content_sha256": "8db8cc6bb18e2f0e888a3133378b1bd5db21420e55b55777f5d94322a0e01f75",
+      "content_sha256": "74edc0afa18fd57b8d32666c84921c6e8d3e1bf2cf36f562cbe0f7d20142445d",
       "fetch_status": "ok"
     },
     {
@@ -6491,7 +6491,7 @@
       "type": "KANUN",
       "path": "kanunlar/6361-finansal-kiralama-faktoring-finansman-ve-tasarruf-finansman-sirketleri-kanunu",
       "source_mevzuat_id": "103183",
-      "content_sha256": "b629300a1ca7ff2fcfbe80757c533a99d397900f0ec29031e15c3da8e03869ee",
+      "content_sha256": "d8f8ab1f97b7d86930e59f211e212c4cf9fcda4c0eaa6a3732de2eaf38d8e553",
       "fetch_status": "ok"
     },
     {
@@ -8012,7 +8012,7 @@
       "type": "KANUN",
       "path": "kanunlar/7474-aile-ve-genclik-fonu-kurulmasi-hakkinda-kanun",
       "source_mevzuat_id": "189065",
-      "content_sha256": "c4996bf904e96673df8a025d2934c73755ae21efbc31d621b4346a7285ed1f04",
+      "content_sha256": "d05d8739d42f15a1721d3e25cb6be6943668e3224a5e12bfad8b157a4f155fca",
       "fetch_status": "ok"
     },
     {

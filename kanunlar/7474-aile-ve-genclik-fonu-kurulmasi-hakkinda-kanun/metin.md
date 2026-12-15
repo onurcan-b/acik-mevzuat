@@ -146,12 +146,9 @@ ve Tasarruf Finansman Şirketleri Kanunu kapsamında faaliyet gösteren finansma
 Bilgi verme ve raporlama
 
 MADDE 5-
-(1) Bu Kanunun uygulanması kapsamında Fon tarafından veri ve bilgi
-talep edilmesi hâlinde, ilgili kurum ve kuruluşlar ve 4 üncü maddenin beşinci
-fıkrası kapsamında protokol imzalanan kuruluşlar, Yönetim Kuruluna sunulan
-projelere ilişkin talep edilen her türlü veri ve bilgiyi Fonun belirleyeceği
-şekil ve süreler içinde vermekle yükümlüdür.
-[1]
+(1)
+(İptal fıkra:Anayasa Mahkemesinin 11/12/2025 tarihli ve E.:2025/103;
+K.:2025/250 sayılı Kararı ile)
 
 (2) Fona ilişkin mali veriler
 en geç altışar aylık dönemler itibarıyla kamuoyu ile paylaşılır.
@@ -196,8 +193,27 @@ Yürütme
 MADDE 9-
 (1) Bu Kanun hükümlerini Cumhurbaşkanı yürütür.
 
-[1]
-Anayasa Mahkemesinin 11/12/2025 tarihli ve E.:2025/103; K.:2025/250
-sayılı Kararı ile bu fıkra iptal edilmiştir. Kararın Resmî Gazete’de
-yayımlanmasından başlayarak dokuz ay sonra (10/12/2026) yürürlüğe gireceği
-hüküm altına alınmıştır.
+7474 SAYILI KANUNA EK VE DEĞİŞİKLİK GETİREN MEVZUATIN VEYA
+
+ANAYASA MAHKEMESİ KARARLARININ YÜRÜRLÜĞE GİRİŞ
+
+TARİHLERİNİ GÖSTERİR TABLO
+
+Değiştiren
+Kanunun/ KHK’nin veya Anayasa Mahkemesi Kararının Numarası
+
+7474
+Sayılı Kanunun Değişen veya İptal Edilen Maddeleri
+
+Yürürlüğe
+Giriş Tarihi
+
+Anayasa
+Mahkemesinin 11/12/2025 tarihli ve E.:2025/103; K.:2025/250 sayılı Kararı
+
+5
+
+Kararın
+Resmî Gazete’de yayımlanmasından başlayarak dokuz ay sonra
+
+(10/12/2026)

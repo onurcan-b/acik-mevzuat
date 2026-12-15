@@ -1255,124 +1255,125 @@ MADDE 44 –
 (Değişik:20/2/2020-7222/23 md.)
 
 (1)
-Kurul kararıyla
-ve gerekçesi belirtilmek suretiyle şirketlere bu Kanunun;
+Kurul kararıyla ve gerekçesi belirtilmek
+suretiyle şirketlere bu Kanunun;
 
-a) 8 inci maddesine
-aykırılık hâlinde, yirmi beş bin Türk lirasından elli bin Türk lirasına kadar,
-
-b) 9 uncu maddesinin
-birinci fıkrasının (b) veya (c) bendine aykırılık hâlinde, altmış iki bin beş yüz
-Türk lirasından az olmamak üzere aykırılık oluşturan tutarın on katına kadar,
-
-c) 9 uncu maddesinin
-ikinci fıkrasına aykırı işlem yapılması hâlinde, altmış iki bin beş yüz Türk lirasından
-az olmamak üzere aykırılık oluşturan işlem tutarının beş katına kadar,
-
-ç) 11 inci maddesinin
-birinci, ikinci veya beşinci fıkrasına aykırılık hâlinde, yirmi beş bin Türk lirasından
-elli bin Türk lirasına kadar,
-[20]
-
-d) 13 üncü maddesine
-aykırı şekilde atama yapılması hâlinde, yirmi beş bin Türk lirasından elli bin Türk
-lirasına kadar ve cezanın tebliğ tarihinden itibaren on iş günü içinde aykırılığın
-giderilmemesi hâlinde, bu sürenin bitiminden itibaren geçen her gün için verilmiş
-olan cezanın yüzde onu tutarında,
-
-e) 14 üncü maddesinin
-birinci fıkrasına aykırılık hâlinde, yirmi beş bin Türk lirasından elli bin Türk
-lirasına kadar,
-
-f) 14 üncü maddesinin
-üçüncü fıkrasına aykırı olarak şirketin mali büyüklüklerini önemli ölçüde etkileyen
-veya önemli ölçüde etkilememekle birlikte süreklilik arz eden uygulamalar yapılması
-hâlinde, yirmi beş bin Türk lirasından elli bin Türk lirasına kadar,
-
-g) 14 üncü maddesinin
-dördüncü veya beşinci fıkrasına aykırılık hâlinde, yirmi beş bin Türk lirasından
-elli bin Türk lirasına kadar,
-
-ğ)
-15 inci maddesine
-istinaden çıkarılan düzenlemelerde yer alan sınırlamalara aykırılık hâlinde, altmış
-iki bin beş yüz Türk lirasından az olmamak üzere, aykırılık oluşturan tutarın yüzde
-birine kadar,
-
-h) 15 inci maddesinin
-ikinci fıkrasında öngörülen bildirimin yapılmaması hâlinde, yirmi beş bin Türk lirasından
-elli bin Türk lirasına kadar,
-
-ı) 16
-ncı
-maddesine göre ayrılması gereken karşılıkların tesis edilmemesi
-hâlinde, yirmi beş bin Türk lirasından az olmamak üzere, ayrılması gereken karşılık
-tutarının binde ikisine kadar; üç aydan az olmamak üzere Kurumca verilecek süre
-içinde aykırılığın giderilmemesi hâlinde ise, tesis edilmeyen karşılık tutarının
-yüzde üçü oranında,
-
-i) 17
-nci
-maddesinin ikinci veya dördüncü fıkrasına aykırılık hâlinde,
+a) 8 inci maddesine aykırılık hâlinde,
 yirmi beş bin Türk lirasından elli bin Türk lirasına kadar,
 
-j) 19 uncu maddesinin
-birinci fıkrasına, 22
-nci
-maddesinin birinci veya ikinci
-fıkrasına, 38 inci maddesinin ikinci fıkrasına ve 39 uncu maddesinin ikinci veya
-üçüncü fıkrasına aykırılık hâlinde, yirmi beş bin Türk lirasından elli bin Türk
-lirasına kadar,
+b) 9 uncu maddesinin birinci fıkrasının
+(b) veya (c) bendine aykırılık hâlinde, altmış iki bin beş yüz Türk lirasından az
+olmamak üzere aykırılık oluşturan tutarın on katına kadar,
 
-k)
-(Ek:4/3/2021-7292/10 md.)
-
-9 uncu maddenin beşinci fıkrasına, 39/A maddesinin üçüncü veya dördüncü fıkralarına
+c) 9 uncu maddesinin ikinci fıkrasına
 aykırı işlem yapılması hâlinde, altmış iki bin beş yüz Türk lirasından az olmamak
 üzere aykırılık oluşturan işlem tutarının beş katına kadar,
 
-l)
-(Ek:4/3/2021-7292/10
-md.)
-39/A maddesinin ikinci veya beşinci fıkralarına, 39/B maddesinin birinci,
-ikinci veya üçüncü fıkralarına aykırı işlem yapılması hâlinde, yirmi beş bin Türk
+ç) 11 inci maddesinin birinci, ikinci
+veya beşinci fıkrasına aykırılık hâlinde, yirmi beş bin Türk lirasından elli bin
+Türk lirasına kadar,
+[20]
+
+d) 13 üncü maddesine aykırı şekilde
+atama yapılması hâlinde, yirmi beş bin Türk lirasından elli bin Türk lirasına kadar
+ve cezanın tebliğ tarihinden itibaren on iş günü içinde aykırılığın giderilmemesi
+hâlinde, bu sürenin bitiminden itibaren geçen her gün için verilmiş olan cezanın
+yüzde onu tutarında,
+
+e) 14 üncü maddesinin birinci fıkrasına
+aykırılık hâlinde, yirmi beş bin Türk lirasından elli bin Türk lirasına kadar,
+
+f) 14 üncü maddesinin üçüncü fıkrasına
+aykırı olarak şirketin mali büyüklüklerini önemli ölçüde etkileyen veya önemli ölçüde
+etkilememekle birlikte süreklilik arz eden uygulamalar yapılması hâlinde, yirmi
+beş bin Türk lirasından elli bin Türk lirasına kadar,
+
+g) 14 üncü maddesinin dördüncü veya
+beşinci fıkrasına aykırılık hâlinde, yirmi beş bin Türk lirasından elli bin Türk
+lirasına kadar,
+
+ğ)
+15 inci maddesine istinaden çıkarılan
+düzenlemelerde yer alan sınırlamalara aykırılık hâlinde, altmış iki bin beş yüz
+Türk lirasından az olmamak üzere, aykırılık oluşturan tutarın yüzde birine kadar,
+
+h) 15 inci maddesinin ikinci fıkrasında
+öngörülen bildirimin yapılmaması hâlinde, yirmi beş bin Türk lirasından elli bin
+Türk lirasına kadar,
+
+ı) 16
+ncı
+
+maddesine göre ayrılması gereken karşılıkların tesis edilmemesi hâlinde, yirmi beş
+bin Türk lirasından az olmamak üzere, ayrılması gereken karşılık tutarının binde
+ikisine kadar; üç aydan az olmamak üzere Kurumca verilecek süre içinde aykırılığın
+giderilmemesi hâlinde ise, tesis edilmeyen karşılık tutarının yüzde üçü oranında,
+
+i) 17
+nci
+
+maddesinin ikinci veya dördüncü fıkrasına aykırılık hâlinde, yirmi beş bin Türk
 lirasından elli bin Türk lirasına kadar,
 
-idari
-para cezası uygulanır.
+j) 19 uncu maddesinin birinci fıkrasına,
+22
+nci
+maddesinin birinci veya ikinci fıkrasına, 38 inci
+maddesinin ikinci fıkrasına ve 39 uncu maddesinin ikinci veya üçüncü fıkrasına aykırılık
+hâlinde, yirmi beş bin Türk lirasından elli bin Türk lirasına kadar,
 
-(2) Kurul kararıyla
-ve gerekçesi belirtilmek suretiyle ilgili gerçek ve tüzel kişilere, bu Kanunun;
+k)
+(Ek:4/3/2021-7292/10 md.)
+9 uncu maddenin beşinci
+fıkrasına, 39/A maddesinin üçüncü veya dördüncü fıkralarına aykırı işlem yapılması
+hâlinde, altmış iki bin beş yüz Türk lirasından az olmamak üzere aykırılık oluşturan
+işlem tutarının beş katına kadar,
+
+l)
+(Ek:4/3/2021-7292/10 md.)
+39/A
+maddesinin ikinci veya beşinci fıkralarına, 39/B maddesinin birinci, ikinci veya
+üçüncü fıkralarına aykırı işlem yapılması hâlinde, yirmi beş bin Türk lirasından
+elli bin Türk lirasına kadar,
+
+idari
+para
+cezası uygulanır.
+
+(2) Kurul kararıyla ve gerekçesi belirtilmek
+suretiyle ilgili gerçek ve tüzel kişilere, bu Kanunun;
 
 a) 6
 ncı
-maddesinin üçüncü fıkrasına aykırılık hâlinde, elli bin
-Türk lirasından yetmiş beş bin Türk lirasına kadar,
+maddesinin
+üçüncü fıkrasına aykırılık hâlinde, elli bin Türk lirasından yetmiş beş bin Türk
+lirasına kadar,
 
-b) 11 inci maddesinin
-birinci, ikinci veya üçüncü fıkrasına aykırılık hâlinde, yirmi beş bin Türk lirasından
-elli bin Türk lirasına kadar,
+b) 11 inci maddesinin birinci, ikinci
+veya üçüncü fıkrasına aykırılık hâlinde, yirmi beş bin Türk lirasından elli bin
+Türk lirasına kadar,
 
 c) 17
 nci
-maddesinin ikinci veya dördüncü fıkrasına aykırılık hâlinde,
-yirmi beş bin Türk lirasından elli bin Türk lirasına kadar,
+
+maddesinin ikinci veya dördüncü fıkrasına aykırılık hâlinde, yirmi beş bin Türk
+lirasından elli bin Türk lirasına kadar,
 
 idari
-para cezası uygulanır.
+para
+cezası uygulanır.
 
-(3) Kurul kararıyla ve gerekçesi
-belirtilmek suretiyle ilgili gerçek ve tüzel kişilere, ilgili maddelerine göre Kurul
-ve Kurum tarafından bu Kanuna dayanılarak alınan kararlara, çıkarılan yönetmelik
-ve tebliğlere ve yapılan diğer düzenlemeler ile Kurum tarafından verilen talimatlara
-uyulmaması hâlinde, elli bin Türk lirasından yetmiş beş bin Türk lirasına kadar
-idari para cezası uygulanır.
+(3) Kurul kararıyla ve gerekçesi belirtilmek
+suretiyle ilgili gerçek ve tüzel kişilere, ilgili maddelerine göre Kurul ve Kurum
+tarafından bu Kanuna dayanılarak alınan kararlara, çıkarılan yönetmelik ve tebliğlere
+ve yapılan diğer düzenlemeler ile Kurum tarafından verilen talimatlara uyulmaması
+hâlinde, elli bin Türk lirasından yetmiş beş bin Türk lirasına kadar idari para
+cezası uygulanır.
 
-(4) Kurul, yaptırım
-kararı verilinceye kadar aykırılığın birden fazla işlenmiş olmasını veya idari para
-cezasının uygulanmasından itibaren iki yıl içerisinde aynı aykırılığın tekrarlanmasını
-dikkate alarak bu maddede yer alan tutarları iki katına kadar artırarak uygulamaya
-yetkilidir.
+(4) Kurul, yaptırım kararı verilinceye
+kadar aykırılığın birden fazla işlenmiş olmasını veya idari para cezasının uygulanmasından
+itibaren iki yıl içerisinde aynı aykırılığın tekrarlanmasını dikkate alarak bu maddede
+yer alan tutarları iki katına kadar artırarak uygulamaya yetkilidir.
 
 Savunma hakkı ve kapatma kararı
 
@@ -1739,57 +1740,52 @@ gerekli izinleri alamayanların ikrazatçılık faaliyet izinleri başka bir iş
 kalmaksızın kendiliğinden sona erer.
 
 Faktoring
-şirketlerinin
-asgari ödenmiş sermayelerinin artırılması
+şirketlerinin asgari ödenmiş sermayelerinin artırılması
 
-GEÇİCİ MADDE
-6 –
+GEÇİCİ MADDE 6 –
 
 (Ek:20/2/2020-7222/24 md.)
 
 (1)
 Faktoring
-şirketleri asgari ödenmiş sermayelerini bu maddenin
-yürürlük tarihinden itibaren bir yıl içinde 5 inci maddede belirtilen tutara artırmak
-zorundadır.
+
+şirketleri asgari ödenmiş sermayelerini bu maddenin yürürlük tarihinden itibaren
+bir yıl içinde 5 inci maddede belirtilen tutara artırmak zorundadır.
 [25]
 
-(2) Kurulca uygun
-görülmesi hâlinde birinci fıkrada yer alan süre Kurulca iki yılı geçmemek üzere
-uzatılabilir.
+(2) Kurulca uygun görülmesi hâlinde
+birinci fıkrada yer alan süre Kurulca iki yılı geçmemek üzere uzatılabilir.
 
-(3) Bu maddede öngörülen
-sürelerde asgari ödenmiş sermayelerini artırmayanların faaliyet izinleri iptal edilir.
+(3) Bu maddede öngörülen sürelerde asgari
+ödenmiş sermayelerini artırmayanların faaliyet izinleri iptal edilir.
 
-Tasarruf finansman
-şirketlerinin intibak süreci
+Tasarruf finansman şirketlerinin
+intibak süreci
 
-GEÇİCİ MADDE
-7-
+GEÇİCİ MADDE 7-
 
 (Ek:4/3/2021-7292/17 md.)
 
-(1) Bu maddenin
-yürürlüğe girdiği tarihte tasarruf finansman faaliyeti yürütenler, yürürlük tarihinden
-itibaren bir ay içinde Kuruma başvuruda bulunmak, başvuru sırasında durumlarını
-en geç altı ay içinde Kanun hükümlerine uygun hâle getireceklerine veya müşteri
-hak ve menfaatlerini zarara uğratmadan tasfiye olacaklarına dair bir plan sunmak
-ve planın uygun görülmesi hâlinde gereken işlemleri planda belirlenen süreler içerisinde
-yerine getirmek zorundadır.
+(1) Bu maddenin yürürlüğe girdiği tarihte
+tasarruf finansman faaliyeti yürütenler, yürürlük tarihinden itibaren bir ay içinde
+Kuruma başvuruda bulunmak, başvuru sırasında durumlarını en geç altı ay içinde Kanun
+hükümlerine uygun hâle getireceklerine veya müşteri hak ve menfaatlerini zarara
+uğratmadan tasfiye olacaklarına dair bir plan sunmak ve planın uygun görülmesi hâlinde
+gereken işlemleri planda belirlenen süreler içerisinde yerine getirmek zorundadır.
 
-(2) Bu maddede belirtilen süre içerisinde Kuruma başvuruda bulunmaksızın
-tasarruf finansman faaliyetinde bulunmaya devam edenler hakkında 46 ncı madde hükümleri
-uygulanır.
+(2) Bu maddede
+belirtilen süre içerisinde Kuruma başvuruda bulunmaksızın tasarruf finansman faaliyetinde
+bulunmaya devam edenler hakkında 46 ncı madde hükümleri uygulanır.
 
-(3) Bu maddenin
-birinci fıkrasında yer alan altı aylık süre, Kanun hükümlerine uyum sağlanmasına
-ilişkin ilave bir plan sunulması ve söz konusu planın Kurulca uygun görülmesi hâlinde
-altı ayı geçmemek üzere uzatılabilir. Ayrıca Kurul, 5 inci maddenin birinci fıkrasının
-(e) bendi dışındaki mevzuat hükümlerine uyum için intibak süresini altışar ayı geçmemek
-üzere iki defa daha uzatmaya yetkilidir.
+(3) Bu maddenin birinci fıkrasında yer
+alan altı aylık süre, Kanun hükümlerine uyum sağlanmasına ilişkin ilave bir plan
+sunulması ve söz konusu planın Kurulca uygun görülmesi hâlinde altı ayı geçmemek
+üzere uzatılabilir. Ayrıca Kurul, 5 inci maddenin birinci fıkrasının (e) bendi dışındaki
+mevzuat hükümlerine uyum için intibak süresini altışar ayı geçmemek üzere iki defa
+daha uzatmaya yetkilidir.
 
-(4) Kuruma başvuruda
-bulunanlardan, bağımsız denetimden geçmiş mali tablolarına göre varlıklarının yükümlülüklerini
+(4) Kuruma başvuruda bulunanlardan,
+bağımsız denetimden geçmiş mali tablolarına göre varlıklarının yükümlülüklerini
 karşılayamayacağı tespit edilenler ile durumlarını öngörülen süre içerisinde bu
 Kanun hükümlerine uygun hâle getirmeyenler veya sunduğu plan Kurul tarafından yeterli
 görülmeyenler ile bu maddenin yürürlüğe girdiği tarihten önce tasarruf finansman
@@ -1798,51 +1794,51 @@ Kurul, 50/A maddesinin birinci fıkrası kapsamında tasfiyesine karar verebilir
 karar verilen şirketler hakkında aynı maddenin ikinci, üçüncü ve dördüncü fıkra
 hükümleri uygulanır.
 
-(5) Durumlarını bu Kanun hükümlerine uygun hâle getirerek intibak eden tasarruf
-finansman şirketlerinin bu maddeyi ihdas eden Kanunun yürürlük tarihi öncesinde
-akdettikleri tasarruf finansman faaliyeti kapsamındaki sözleşmeler bu Kanun ve ilgili
-mevzuat hükümlerine göre tadil olmaksızın uygulanmaya devam olunur. Bu maddeyi ihdas
-eden Kanunun yürürlük tarihinden önce düzenlenen sözleşmeler kapsamında tahsil edilmiş
-birikim tutarları hakkında da 39/B maddesinin ikinci fıkrası hükümleri uygulanır
-ve bu sözleşmeler hakkında Kurum 15 inci maddenin dördüncü fıkrası uyarınca tahsisat
-tarihlerini ötelemeye yetkilidir.
+(5) Durumlarını
+bu Kanun hükümlerine uygun hâle getirerek intibak eden tasarruf finansman şirketlerinin
+bu maddeyi ihdas eden Kanunun yürürlük tarihi öncesinde akdettikleri tasarruf finansman
+faaliyeti kapsamındaki sözleşmeler bu Kanun ve ilgili mevzuat hükümlerine göre tadil
+olmaksızın uygulanmaya devam olunur. Bu maddeyi ihdas eden Kanunun yürürlük tarihinden
+önce düzenlenen sözleşmeler kapsamında tahsil edilmiş birikim tutarları hakkında
+da 39/B maddesinin ikinci fıkrası hükümleri uygulanır ve bu sözleşmeler hakkında
+Kurum 15 inci maddenin dördüncü fıkrası uyarınca tahsisat tarihlerini ötelemeye
+yetkilidir.
 
-(6) 1/1/2025 tarihine
-kadar yapılacak sözleşmelerde satıcı konumundaki üçüncü kişilere hesaben ödeme ve
-tevsik edici belge şartı aranmaz.
+(6) 1/1/2025 tarihine kadar yapılacak
+sözleşmelerde satıcı konumundaki üçüncü kişilere hesaben ödeme ve tevsik edici belge
+şartı aranmaz.
 
-Finansal kiralama ve finansman şirketlerinin
-intibak süreci
+Finansal kiralama ve finansman şirketlerinin intibak süreci
 
-GEÇİCİ MADDE 8- (Ek:4/3/2021-7292/18
-md.)
+GEÇİCİ MADDE 8- (Ek:4/3/2021-7292/18 md.)
 
-(1) Finansal kiralama ve finansman şirketleri
-asgari ödenmiş sermayelerini bu maddeyi ihdas eden Kanunun yürürlük tarihinden itibaren
-altı ay içinde 5 inci maddenin birinci fıkrasının (e) bendinde belirtilen tutara
-artırmak zorundadır.
+(1) Finansal kiralama ve finansman şirketleri asgari ödenmiş
+sermayelerini bu maddeyi ihdas eden Kanunun yürürlük tarihinden itibaren altı ay
+içinde 5 inci maddenin birinci fıkrasının (e) bendinde belirtilen tutara artırmak
+zorundadır.
 
-(2) Kurulca uygun görülmesi hâlinde
-birinci fıkrada yer alan süre Kurulca altı ayı geçmemek üzere uzatılabilir.
+(2) Kurulca uygun görülmesi hâlinde birinci fıkrada yer alan
+süre Kurulca altı ayı geçmemek üzere uzatılabilir.
 
-(3) Bu maddede öngörülen
-sürelerde asgari ödenmiş sermayelerini artırmayanların faaliyet izinleri iptal edilir.
+(3) Bu maddede öngörülen sürelerde asgari
+ödenmiş sermayelerini artırmayanların faaliyet izinleri iptal edilir.
 
 GEÇİCİ MADDE 9- (Ek:8/4/2022-7394/34
 md.)
 
 (1) Tasarruf Mevduatı Sigorta Fonu, 50/A maddesi ve
 geçici 7 nci maddenin dördüncü fıkrası kapsamında tasfiyelerine karar verilen
-ve tasfiyeleri Tasarruf Mevduatı Sigorta Fonu tarafından atanan tasfiye komisyonlarınca
-yürütülen tasarruf finansman şirketlerine ait tasarruf finansman
-sözleşmelerinden tasarruf döneminde olanları, bu Kanuna intibak sürecinde olan
-ve/veya intibak sürecini tamamlayarak faaliyet izni alan şirketlerden talebi
-bulunanlara devretmeye yetkilidir. Devre konu tasarruf finansman sözleşmelerine
-ilişkin tasarruf tutarı karşılığı, Tasarruf Mevduatı Sigorta Fonu tarafından
-nakit olarak tasfiye masasına ödenir. Devre konu tasarruf tutarı, tasfiye
-halinde bulunan şirket ile bir sözleşme kapsamında bir edinim sağlanmak üzere,
-herhangi bir finansman/tahsisat sağlanmadan bu şirkete yatırılan organizasyon
-bedeli, katılım bedeli hariç ödenen taksit tutarlarının toplamını ifade eder.
+ve tasfiyeleri Tasarruf Mevduatı Sigorta Fonu tarafından atanan tasfiye
+komisyonlarınca yürütülen tasarruf finansman şirketlerine ait tasarruf
+finansman sözleşmelerinden tasarruf döneminde olanları, bu Kanuna intibak
+sürecinde olan ve/veya intibak sürecini tamamlayarak faaliyet izni alan
+şirketlerden talebi bulunanlara devretmeye yetkilidir. Devre konu tasarruf
+finansman sözleşmelerine ilişkin tasarruf tutarı karşılığı, Tasarruf Mevduatı
+Sigorta Fonu tarafından nakit olarak tasfiye masasına ödenir. Devre konu
+tasarruf tutarı, tasfiye halinde bulunan şirket ile bir sözleşme kapsamında bir
+edinim sağlanmak üzere, herhangi bir finansman/tahsisat sağlanmadan bu şirkete
+yatırılan organizasyon bedeli, katılım bedeli hariç ödenen taksit tutarlarının
+toplamını ifade eder.
 
 (2) Bu maddenin birinci fıkrası ve beşinci fıkrası
 kapsamında ödenen tutarlar, devreden şirketin alacaklılar sıra cetveline, 2004
@@ -1852,13 +1848,17 @@ alacak kaydedilir.
 
 (3) Devralan şirkete birinci fıkra ve beşinci fıkra
 kapsamında ödenen tutarların, Tasarruf Mevduatı Sigorta Fonu tarafından
-devreden şirketin sahiplerinden ve/veya kanuni temsilcilerinden takip ve
-tahsilinde; 5411 sayılı Kanun ile temettü hariç ortaklık hakları ile yönetim ve
-denetimi Tasarruf Mevduatı Sigorta Fonuna devredilen bankalar, şirketler ve
-bunların varlıkları ile ilgili olarak Tasarruf Mevduatı Sigorta Fonuna verilen
-yetkiler; devreden şirketin ya da sahiplerinin Tasarruf Mevduatı Sigorta Fonuna
-borçlu olup olmadığına ve varlıkları üzerinde Tasarruf Mevduatı Sigorta Fonu
-haczi bulunup bulunmadığına bakılmaksızın kıyasen uygulanır.
+devreden şirketin (…)
+[26]
+
+kanuni temsilcilerinden takip ve tahsilinde; 5411 sayılı Kanun ile temettü
+hariç ortaklık hakları ile yönetim ve denetimi Tasarruf Mevduatı Sigorta Fonuna
+devredilen bankalar, şirketler ve bunların varlıkları ile ilgili olarak
+Tasarruf Mevduatı Sigorta Fonuna verilen yetkiler; devreden şirketin (…)
+26
+Tasarruf Mevduatı Sigorta Fonuna borçlu olup olmadığına ve varlıkları
+üzerinde Tasarruf Mevduatı Sigorta Fonu haczi bulunup bulunmadığına
+bakılmaksızın kıyasen uygulanır.
 
 (4) Bu madde uyarınca yapılacak sözleşme devirlerine
 ilişkin tasarruf tutarlarının tespitinde, devreden şirketin kayıt ve belgeleri
@@ -1870,9 +1870,9 @@ dahildir.
 tarafından devralan şirkete sözleşme fesih talebinde bulunulması halinde,
 ilgili tasarruf finansman sözleşmesi, devreden şirkete iade edilir. İade edilen
 tasarruf finansman sözleşmesine ilişkin tasarruf tutarı ve bu sözleşmeye
-ilişkin müşterinin ödediği organizasyon bedelinin yüzde yirmisi tasfiye masası tarafından
-sıra cetveline tabi olmaksızın bir ay içinde müşteriye nakden ve defaten
-ödenir.
+ilişkin müşterinin ödediği organizasyon bedelinin yüzde yirmisi tasfiye masası
+tarafından sıra cetveline tabi olmaksızın bir ay içinde müşteriye nakden ve
+defaten ödenir.
 
 (6) Sözleşmesini devralan şirkette devam ettirmek
 isteyen müşterinin tasarruf tutarı, devralan şirketin talebi üzerine tasfiye
@@ -1906,8 +1906,8 @@ ikisine ulaşmış olması zorunludur.
 
 (10) Devralan şirketin, devreden şirkete iade edilen
 tasarruf finansman sözleşmeleri ile ilgili olarak, sözleşme kapsamında
-yatırılan tasarruf tutarı, organizasyon bedeli ve buna benzer diğer herhangi
-bir tutarı müşteriye ödeme yükümlülüğü bulunmaz.
+yatırılan tasarruf tutarı, organizasyon bedeli ve buna benzer diğer herhangi bir
+tutarı müşteriye ödeme yükümlülüğü bulunmaz.
 
 (11) Devreden şirkete iade edilen tasarruf finansman
 sözleşmeleri ile ilgili olarak, tasarruf tutarı haricindeki organizasyon
@@ -2027,14 +2027,21 @@ Geçici Madde 6, Geçici Madde 7, Geçici Madde 8,
 
 9/11/2022
 
+Anayasa Mahkemesinin 28/7/2026
+tarihli ve E.: 2026/64; K.: 2026/180 sayılı Kararı
+
+Geçici Madde 9
+
+2/12/2026
+
 [1]
 4/3/2021 tarihli ve 7292 sayılı Kanunun 20
 nci maddesiyle, bu Kanunun Adı “Finansal Kiralama, Faktoring ve Finansman
 Şirketleri Kanunu” iken metne işlendiği şekilde değiştirilmiştir.
 
 [2]
-4/3/2021 tarihli ve 7292 sayılı Kanunun 20 nci
-maddesiyle, bu fıkrada yer alan “ve finansman” ibareleri “, finansman ve
+4/3/2021 tarihli ve 7292 sayılı Kanunun 20
+nci maddesiyle, bu fıkrada yer alan “ve finansman” ibareleri “, finansman ve
 tasarruf finansman” şeklinde değiştirilmiştir.
 
 [3]
@@ -2165,3 +2172,10 @@ ibareleri “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 4/3/2021 tarihli ve 7292 sayılı Kanunun 20
 nci maddesiyle, bu fıkrada yer alan “5 inci maddenin ikinci fıkrasında” ibaresi
 “5 inci maddede” şeklinde değiştirilmiştir.
+
+[26]
+
+Anayasa
+Mahkemesinin 28/7/2026 tarihli ve E.: 2026/64; K.: 2026/180 sayılı Kararı ile
+bu fıkrada yer alan “…sahiplerinden ve/veya…” ve “…ya da sahiplerinin…”
+ibareleri iptal edilmiştir.
