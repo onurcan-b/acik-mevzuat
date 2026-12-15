@@ -183,15 +183,27 @@ enerji kaynak alanı tahsisi, teminat alınması, yükümlülüklerin yerine
 getirilmemesi hâlinde teminatın irat kaydedilmesi, yerli malı kullanım şartlı
 aksamın özellikleri ile uygulamaya ilişkin usul ve esaslar Bakanlık tarafından
 çıkarılan yönetmelikle düzenlenir.
-(Değişik ikinci ve üçüncü cümle:2/5/2024-7501/7
-md.)
-Yarışmaya ilişkin usul ve esaslar ilgili yarışma şartnamesinde
-Bakanlık tarafından belirlenir. Yarışma sonucunda oluşan fiyat ve/veya bedel,
-yarışma şartnamesinde belirlenecek süre boyunca YEK Destekleme Mekanizması
-kapsamında değerlendirilir. Bu madde kapsamında kurulacak üretim tesisleri için
-ön lisans ve lisans verme koşulları, iptali ve tadili ile ilgili hususlar EPDK
-tarafından çıkarılan yönetmelikle düzenlenir.
-[7]
+(Değişik cümle:3/12/2026-7599/7 md.)
+
+Yenilenebilir enerji kaynak alanları ve
+bağlantı kapasitelerinin tahsisi yarışma ile yapılır.
+
+(Ek cümle:3/12/2026-7599/7 md.)
+Yarışmaya dair kapsam, teknik ve idari şartlar,
+diğer bilgiler ile yarışmada kapalı teklif, açık eksiltme veya açık artırma
+yöntemlerinden hangisinin ya da hangilerinin uygulanacağı yenilenebilir enerji
+kaynak alanlarının teknik ve idari özellikleri ile bağlantı kapasitesi de
+dikkate alınarak yarışma şartnamesinde belirtilir.
+
+(Değişik
+cümle:2/5/2024-7501/7 md.)
+Yarışmaya
+ilişkin usul ve esaslar ilgili yarışma şartnamesinde Bakanlık tarafından
+belirlenir. Yarışma sonucunda oluşan fiyat ve/veya bedel, yarışma şartnamesinde
+belirlenecek süre boyunca YEK Destekleme Mekanizması kapsamında
+değerlendirilir. Bu madde kapsamında kurulacak üretim tesisleri için ön lisans
+ve lisans verme koşulları, iptali ve tadili ile ilgili hususlar EPDK tarafından
+çıkarılan yönetmelikle düzenlenir.
 
 Özel mülkiyete konu taşınmazların
 yenilenebilir enerji kaynak alanı olarak belirlenmesi hâlinde, söz konusu
@@ -231,32 +243,41 @@ Madde 6-
 Bu Kanunun yürürlüğe girdiği 18/5/2005
 tarihinden 31/12/2020 tarihine kadar işletmeye girmiş veya girecek olan YEK
 Destekleme Mekanizmasına tabi üretim lisansı sahipleri için, bu Kanuna ekli I
-sayılı Cetvelde yer alan fiyatlar, on yıl süre ile uygulanır. 31/12/2020 tarihinden
-sonra işletmeye girecek olan YEK Belgeli üretim tesisleri için bu Kanuna göre
-uygulanacak fiyat ve süreler Cetveldeki fiyatları geçmemek üzere Cumhurbaşkanı
-tarafından belirlenir.
+sayılı Cetvelde yer alan fiyatlar, on yıl süre ile uygulanır. 31/12/2020
+tarihinden sonra işletmeye girecek olan YEK Belgeli üretim tesisleri için bu
+Kanuna göre uygulanacak fiyat ve süreler Cetveldeki fiyatları geçmemek üzere
+Cumhurbaşkanı tarafından belirlenir.
 
 (Değişik ikinci fıkra:2/5/2024-7501/8 md.)
+
+(Değişik birinci ve
+ikinci cümle:3/12/2026-7599/8 md.)
+
 On yıllık süresini
-bitiren lisanssız üretim faaliyeti kapsamındaki tesisler için tesis sahibi
-tarafından talep edilmesi ve lisans alma bedeli ile lisans süresi boyunca
-elektrik piyasasında oluşan saatlik piyasa takas fiyatının, bu madde kapsamında
-tesis tipi bazında uygulanan güncel YEK Destekleme Mekanizması fiyatından fazla
-olması halinde aradaki fiyat farkının YEK Destekleme Mekanizmasına katkı bedeli
-olarak ödenmesi koşullarıyla lisanslı üretim faaliyetine geçilebilir. Bu
-kapsamdaki başvurular için uygulanacak lisans alma bedeli, lisans süresi ve
-lisanslı üretim faaliyetine geçilmesine ilişkin diğer hususlar EPDK tarafından
-ayrıca belirlenir. Lisanssız üretime devam edecek üretim tesislerinde
+bitiren ve elektriksel kurulu gücü asgari 750 kilovat olan lisanssız üretim
+faaliyeti kapsamındaki tesisler ile aynı kişiye ait birbirine bitişik
+tesislerin birleştirilmesiyle oluşan ve bu suretle elektriksel kurulu gücü
+asgari 750 kilovat olan lisanssız üretim faaliyeti kapsamındaki tesisler için tesis
+sahibi tarafından talep edilmesi durumunda, lisans süresi boyunca elektrik
+piyasasında oluşan saatlik piyasa takas fiyatının bu madde kapsamında tesis
+tipi bazında uygulanan güncel YEK Destekleme Mekanizması fiyatından fazla
+olması halinde aradaki fiyat farkının ve lisans alma bedelinin YEK Destekleme
+Mekanizmasına katkı bedeli olarak ödenmesi koşullarıyla lisanslı üretim
+faaliyetine geçilebilir. Bu kapsamdaki başvurular için EPDK tarafından
+belirlenen kaynak bazında güncel birim yatırım tutarının yüzde otuzunu
+aşmayacak şekilde megavat başına uygulanacak lisans alma bedeli, lisans süresi
+ve lisanslı üretim faaliyetine geçilmesine ilişkin diğer hususlar EPDK
+tarafından belirlenir.
+Lisanssız üretime devam edecek üretim tesislerinde
 üretilecek ihtiyaç fazlası elektrik enerjisi için, elektrik piyasasında oluşan
 piyasa takas fiyatını geçmemek üzere uygulanacak fiyat ve uygulamaya ilişkin
 usul ve esaslar Cumhurbaşkanı tarafından belirlenir.
-[8]
 
 Bu Kanuna ekli I sayılı Cetvelde hidroelektrik üretim tesisleri için yer alan
 fiyatlardan pompaj depolamalı, nehir tipi veya rezervuar alanı on beş kilometrekarenin
 altında olan hidroelektrik üretim tesisleri ile dalga, akıntı ve gel-git enerjisine
 dayalı elektrik üretim tesisleri faydalanabilir.
-[9]
+[7]
 
 30/6/2021 tarihinden sonra işletmeye girecek olan elektrik üretim tesisleri
 için Türk lirası olarak uygulanacak YEK Destekleme Mekanizmasına ve fiyatların güncellenmesine
@@ -326,7 +347,7 @@ görevli tedarik şirketi tarafından satın alınması zorunludur. İlgili şir
 bu madde gereğince satın aldıkları elektrik enerjisi, ilgili görevli tedarik şirketi
 tarafından YEK Destekleme Mekanizması kapsamında üretilmiş ve sisteme verilmiş kabul
 edilir.
-[10]
+[8]
 
 Yerli ürün kullanımı
 
@@ -408,7 +429,7 @@ ihtiyaçlarını karşılamak amacıyla azami bin kilovatlık kurulu güce sahip
 üretim tesisi ve şebeke destekli elektrik üretim tesisi kuran gerçek ve tüzel kişilerden
 kesin projesi, planlaması, master planı, ön incelemesi veya ilk etüdü DSİ veya EİGM
 tarafından hazırlanan projeler için hizmet bedelleri alınmaz.
-[11]
+[9]
 
 Bu Kanun kapsamında;
 
@@ -424,7 +445,7 @@ d) Biyokütle kaynaklarını kullanarak elektrik enerjisi veya yakıt üretimine
 yönelik AR-GE tesis yatırımları,
 
 Cumhurbaşkanı kararı ile teşviklerden yararlandırılabilir.
-[12]
+[10]
 
 Yeterli jeotermal kaynakların bulunduğu bölgelerdeki valilik ve belediyelerin
 sınırları içinde kalan yerleşim birimlerinin ısı enerjisi ihtiyaçlarını öncelikle
@@ -433,7 +454,7 @@ jeotermal ve güneş termal kaynaklarından karşılamaları esastır.
 Arazi ihtiyacına ve diğer izin süreçlerine ilişkin
 uygulamalar
 
-[13]
+[11]
 
 Madde 8- (Değişik: 9/7/2008-5784/23 md.)
 
@@ -463,8 +484,8 @@ izin, kira, irtifak hakkı ve kullanma izni bedellerine yüzde seksenbeş indiri
 
 Orman Köylüleri Kalkındırma Geliri, Ağaçlandırma ve Erozyon
 Kontrolü Geliri alınmaz.
-[14]
-[15]
+[12]
+[13]
 
 Bu Kanun kapsamındaki hidroelektrik üretim tesislerinin
 rezervuar alanında bulunan Hazinenin özel mülkiyetindeki ve Devletin hüküm ve tasarrufu
@@ -538,7 +559,7 @@ Madde 10-
 
 Bu Kanunun 6 ve 6/A maddelerine aykırı faaliyet gösterdiği tespit edilenler
 hakkında, 6446 sayılı Kanunun 16 ncı maddesi hükümleri uygulanır.
-[16]
+[14]
 
 Yönetmelikler
 
@@ -750,7 +771,7 @@ Yurt
 Yerli Katkı
 
 Fiyatları
-[17]
+[15]
 
 (ABD
 Doları cent/kWh)
@@ -1044,6 +1065,12 @@ Geçici Madde 7
 
 24/7/2025
 
+7599
+
+4, 6
+
+10/12/2026
+
 [1]
 25/11/2020 tarihli ve 7257 sayılı
 Kanunun 12 nci maddesiyle bu bentte yer alan “biyokütleden elde edilen gaz (çöp
@@ -1072,8 +1099,7 @@ miktarlar” ibaresi eklenmiştir.
 [5]
 25/11/2020 tarihli ve 7257 sayılı Kanunun 12 nci
 maddesiyle bu bentte yer alan “fiyatların çarpılması suretiyle,” ibaresi
-“fiyatların çarpılması suretiyle Türk lirası olarak veya” şeklinde
-değiştirilmiştir.
+“fiyatların çarpılması suretiyle Türk lirası olarak veya” şeklinde değiştirilmiştir.
 
 [6]
 25/11/2020 tarihli ve 7257 sayılı Kanunun 12 nci
@@ -1083,63 +1109,49 @@ Kanunundaki” şeklinde değiştirilmiştir.
 
 [7]
 
-Anayasa Mahkemesinin 26/11/2025 tarihli
-ve E.:2024/133; K.:2025/233 sayılı Kararı ile bu fıkranın ikinci cümlesi iptal
-edilmiştir. Kararın Resmî Gazete’de yayımlanmasından başlayarak dokuz ay sonra
-(10/12/2026) yürürlüğe gireceği hüküm altına alınmıştır.
-
-[8]
-
-Anayasa Mahkemesinin 26/11/2025 tarihli
-ve E.:2024/133; K.:2025/233 sayılı Kararı ile bu fıkranın birinci ve ikinci
-cümleleri iptal edilmiştir. Kararın Resmî Gazete’de yayımlanmasından başlayarak
-dokuz ay sonra (10/12/2026) yürürlüğe gireceği hüküm altına alınmıştır.
-
-[9]
-
 4/4/2023 tarihli ve 7451 sayılı Kanunun 15 inci
 maddesiyle bu fıkrada yer alan “fiyatlardan” ibaresinden sonra gelmek üzere “pompaj
 depolamalı,” ibaresi eklenmiştir.
 
-[10]
+[8]
 21/12/2021 tarihli ve 7346 sayılı Kanunun 21 inci
 maddesiyle bu fıkranın birinci cümlesine “ihtiyaçlarının üzerinde ürettikleri
 elektrik enerjisini” ibaresinden sonra gelmek üzere ve ikinci cümlesine “Bu
 kapsamda” ibaresinden sonra gelmek üzere “iletim veya” ibareleri eklenmiştir.
 
-[11]
+[9]
 25/11/2020 tarihli ve 7257 sayılı Kanunun 17 nci
 maddesiyle bu fıkrada yer alan “EİE” ibaresi “EİGM” şeklinde değiştirilmiştir.
 
-[12]
+[10]
 2/7/2018 tarihli ve 700 sayılı KHK’nin 164 üncü
 maddesiyle bu fıkrada yer alan “Bakanlar Kurulu” ibaresi “Cumhurbaşkanı”
 şeklinde değiştirilmiştir.
 
-[13]
+[11]
 
 19/7/2025 tarihli ve 7554
 sayılı Kanunun 15 inci maddesiyle bu madde
 başlığı “Arazi ihtiyacına
 ilişkin uygulamalar” iken metne işlendiği şekilde değiştirilmiştir.
 
-[14]
+[12]
 25/11/2020 tarihli ve 7257 sayılı Kanunun 18 inci
-maddesiyle bu fıkrada yer alan “31/12/2015” ibaresi “31/12/2025” şeklinde,
-“yatırım ve işletme dönemlerinin ilk on yılında” ibaresi ise “lisans tarihinden
-itibaren on yıl boyunca” şeklinde değiştirilmiştir.
+maddesiyle bu fıkrada yer alan “31/12/2015” ibaresi “31/12/2025” şeklinde, “yatırım
+ve işletme dönemlerinin ilk on yılında” ibaresi ise “lisans tarihinden itibaren
+on yıl boyunca” şeklinde değiştirilmiştir.
 
-[15]
+[13]
 
 19/7/2025 tarihli ve 7554 sayılı Kanunun 15 inci maddesiyle bu fıkrada
 yer alan “31/12/2025” ibaresi “31/12/2030” şeklinde değiştirilmiştir.
 
-[16]
+[14]
 21/12/2021 tarihli ve 7346 sayılı Kanunun 22 nci
 maddesiyle bu fıkrada yer alan “4628” ibaresi “6446” şeklinde ve “11 inci”
 ibaresi “16 ncı” şeklinde değiştirilmiştir.
 
-[17]
+[15]
 25/11/2020 tarihli ve 7257 sayılı Kanunun 23 üncü
 maddesiyle bu cetvelin “Yerli Katkı İlavesi (ABD Doları cent/kWh)” başlığında
 yer alan “İlavesi” ibaresi “Fiyatları” şeklinde değiştirilmiştir.

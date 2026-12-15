@@ -1164,13 +1164,13 @@ iş birliği hâlinde gerekli tedbirleri
 alır ve bu tedbirlere raporunda yer verir. Sosyal ağ sağlayıcı, kullanıcılara
 öneriler sunarken hangi parametreleri kullandığına internet sitesinde açık,
 anlaşılır ve kolaylıkla ulaşılabilir şekilde yer vermekle yükümlüdür. Sosyal ağ
-sağlayıcı, kullanıcılara önerdiği içeriklere ilişkin tercihleri güncelleme ve
-kişisel verilerinin kullanılmasını sınırlandırma seçeneği sunma konusunda
-gerekli tedbirleri alır ve bu tedbirlere raporunda yer verir. Sosyal ağ
-sağlayıcı, reklamlara ilişkin içerik, reklam veren, reklam süresi, hedef
-kitlesi, ulaşılan kişi veya grup sayısı gibi bilgilerin yer aldığı bir reklam
-kütüphanesi oluşturarak bunu internet sitesi üzerinden yayınlar ve bu hususa
-raporunda yer verir.
+sağlayıcı, kullanıcılara önerdiği içeriklere ilişkin tercihleri güncelleme ve kişisel
+verilerinin kullanılmasını sınırlandırma seçeneği sunma konusunda gerekli
+tedbirleri alır ve bu tedbirlere raporunda yer verir. Sosyal ağ sağlayıcı,
+reklamlara ilişkin içerik, reklam veren, reklam süresi, hedef kitlesi, ulaşılan
+kişi veya grup sayısı gibi bilgilerin yer aldığı bir reklam kütüphanesi
+oluşturarak bunu internet sitesi üzerinden yayınlar ve bu hususa raporunda yer
+verir.
 [61]
 
 (5)
@@ -1337,8 +1337,10 @@ sistemleri, algoritmalar, veri işleme mekanizmaları ve ticari tutumlar dâhil
 her türlü açıklamayı talep edebilir. Sosyal ağ sağlayıcı,
 Başkanlık
 tarafından talep edilen bilgi ve
-belgeleri derhâl ve onbeş günü geçmemek üzere Kurum tarafından belirlenecek
-süre içinde vermekle yükümlüdür.
+belgeleri derhâl ve onbeş günü geçmemek üzere
+Başkanlık
+tarafından belirlenecek süre içinde
+vermekle yükümlüdür.
 Başkanlık
 , sosyal ağ sağlayıcının bu Kanuna uyumunu sosyal ağ sağlayıcının bütün
 tesislerinde yerinde inceleyebilir.
@@ -1425,16 +1427,16 @@ başvurabilir. Başvurunun kabulüne ilişkin hâkim kararının uygulanmasında
 itibaren otuz gün içinde söz konusu yükümlülüğün yerine getirilmemesi hâlinde
 Başkan, sosyal ağ sağlayıcının internet trafiği bant genişliğinin yüzde doksan
 oranına kadar daraltılması için sulh ceza hâkimliğine başvurabilir. Hâkim
-ikinci başvuru üzerine vereceği kararında, yüzde elliden düşük olmamak
-kaydıyla, sunulan hizmetin niteliğini de dikkate alarak daha düşük bir oran
+ikinci başvuru üzerine vereceği kararında, yüzde elliden düşük olmamak kaydıyla,
+sunulan hizmetin niteliğini de dikkate alarak daha düşük bir oran
 belirleyebilir. Bu kararlara karşı Başkan tarafından 5271 sayılı Kanun
 hükümlerine göre itiraz yoluna gidilebilir. Hâkim tarafından verilen kararlar
-erişim sağlayıcılara bildirilmek üzere Kuruma gönderilir. Kararların gereği,
-bildirimden itibaren derhâl ve en geç dört saat içinde erişim sağlayıcıları
-tarafından yerine getirilir. Yükümlülüğün yerine getirilmesi hâlinde reklam
-yasağı kaldırılır ve hâkim kararları kendiliğinden hükümsüz kalır. İnternet
-trafiği bant genişliğine yapılan müdahalenin sona erdirilmesi için erişim
-sağlayıcılara Kurum tarafından bildirim yapılır.
+erişim sağlayıcılara bildirilmek üzere Başkanlığa gönderilir. Kararların
+gereği, bildirimden itibaren derhâl ve en geç dört saat içinde erişim
+sağlayıcıları tarafından yerine getirilir. Yükümlülüğün yerine getirilmesi
+hâlinde reklam yasağı kaldırılır ve hâkim kararları kendiliğinden hükümsüz
+kalır. İnternet trafiği bant genişliğine yapılan müdahalenin sona erdirilmesi
+için erişim sağlayıcılara Başkanlık tarafından bildirim yapılır.
 
 [64]
 
@@ -1448,6 +1450,7 @@ belirlenir.
 EK MADDE 5-
 
 (Ek:22/4/2026-7578/23 md.)
+[65]
 
 (1) Oyun platformu
 usulüne uygun olarak derecelendirilmeyen oyunları sunamaz. Ancak
@@ -1457,13 +1460,15 @@ sorumluluk ve yükümlülükleri saklı kalmak kaydıyla, usulüne uygun olarak
 derecelendirilmeyen içerikleri çıkarmakla yükümlüdür.
 
 (2) Türkiye’den
-günlük erişimi yüzbinden fazla olan yurt dışı kaynaklı oyun platformu; Kurum,
-Birlik, adli veya idari makamlarca gönderilecek tebligat, bildirim veya
-taleplerin gereği ile bu Kanun kapsamındaki diğer yükümlülüklerin yerine
-getirilmesini temin için Türkiye’de gerçek veya tüzel kişi temsilci
-belirlemekle ve bu temsilciye dair bilgileri Kuruma bildirmekle yükümlüdür.
-Oyun platformu, temsilcinin iletişim bilgilerine kolayca görülebilecek ve
-doğrudan erişilebilecek şekilde internet sitesinde yer verir.
+günlük erişimi yüzbinden fazla olan yurt dışı kaynaklı oyun platformu;
+Başkanlık
+, Birlik, adli veya idari makamlarca gönderilecek
+tebligat, bildirim veya taleplerin gereği ile bu Kanun kapsamındaki diğer
+yükümlülüklerin yerine getirilmesini temin için Türkiye’de gerçek veya tüzel
+kişi temsilci belirlemekle ve bu temsilciye dair bilgileri Başkanlığa
+bildirmekle yükümlüdür. Oyun platformu, temsilcinin iletişim bilgilerine
+kolayca görülebilecek ve doğrudan erişilebilecek şekilde internet sitesinde yer
+verir.
 
 (3) Oyun platformu;
 açık, anlaşılır ve kullanıma elverişli ebeveyn kontrol araçları sağlar. Ebeveyn
@@ -1479,29 +1484,29 @@ tabi kılınmasına,
 ilişkin mekanizmaları
 içerir.
 
-(4) Kurum, oyun platformunun
-bu Kanuna uyumuna ilişkin olarak oyun platformundan kurumsal yapı, bilişim
-sistemleri, veri işleme mekanizmaları dâhil olmak üzere bu Kanunun
-uygulanmasıyla doğrudan ilgili açıklamaları talep edebilir. Oyun platformu,
-Kurum tarafından talep edilen bilgi ve belgeleri derhâl ve onbeş günü geçmemek
-üzere Kurum tarafından belirlenecek süre içinde vermekle yükümlüdür.
+(4) Başkanlık, oyun
+platformunun bu Kanuna uyumuna ilişkin olarak oyun platformundan kurumsal yapı,
+bilişim sistemleri, veri işleme mekanizmaları dâhil olmak üzere bu Kanunun
+uygulanmasıyla doğrudan ilgili açıklamaları talep edebilir. Oyun platformu, Başkanlık
+tarafından talep edilen bilgi ve belgeleri derhâl ve onbeş günü geçmemek üzere Başkanlık
+tarafından belirlenecek süre içinde vermekle yükümlüdür.
 
 (5) Bu maddenin
 uygulanmasına, oyun platformunun uyması gereken yükümlülüklere ve yaş
-kriterlerine göre derecelendirmeye dair usul ve esaslar, Kurum tarafından
+kriterlerine göre derecelendirmeye dair usul ve esaslar, Başkanlık tarafından
 çıkarılan yönetmelikle belirlenir.
 
 (6) Bu maddede
-düzenlenen yükümlülükler ile Kurum tarafından çıkarılan yönetmelikte yer alan
-yükümlülüklerini yerine getirmeyen oyun platformuna Kurum tarafından bildirimde
-bulunulur. Bildirimden itibaren otuz gün içinde bildirime konu yükümlülüğün
-yerine getirilmemesi hâlinde oyun platformuna Başkan tarafından bir milyon Türk
-lirasından on milyon Türk lirasına kadar idari para cezası verilebilir. Verilen
-idari para cezasının tebliğinden itibaren otuz gün içinde bildirime konu
-yükümlülüğün yerine getirilmemesi hâlinde on milyon Türk lirasından otuz milyon
-Türk lirasına kadar bir kez daha idari para cezası verilebilir. İdari para
-cezası miktarı ihlalin niteliği, ağırlığı, kullanıcılar üzerindeki etkisi veya
-meydana gelen zarar dikkate alınarak takdir edilir.
+düzenlenen yükümlülükler ile Başkanlık tarafından çıkarılan yönetmelikte yer
+alan yükümlülüklerini yerine getirmeyen oyun platformuna Başkanlık tarafından
+bildirimde bulunulur. Bildirimden itibaren otuz gün içinde bildirime konu
+yükümlülüğün yerine getirilmemesi hâlinde oyun platformuna Başkan tarafından
+bir milyon Türk lirasından on milyon Türk lirasına kadar idari para cezası
+verilebilir. Verilen idari para cezasının tebliğinden itibaren otuz gün içinde
+bildirime konu yükümlülüğün yerine getirilmemesi hâlinde on milyon Türk
+lirasından otuz milyon Türk lirasına kadar bir kez daha idari para cezası
+verilebilir. İdari para cezası miktarı ihlalin niteliği, ağırlığı, kullanıcılar
+üzerindeki etkisi veya meydana gelen zarar dikkate alınarak takdir edilir.
 
 (7) İkinci kez
 verilen idari para cezasının tebliğinden itibaren otuz gün içinde bildirime
@@ -1515,13 +1520,13 @@ başvurabilir. Hâkim ikinci başvuru üzerine vereceği kararında, yüzde otuz
 düşük olmamak kaydıyla, sunulan hizmetin niteliğini de dikkate alarak daha
 düşük bir oran belirleyebilir. Bu kararlara karşı Başkan tarafından 5271 sayılı
 Kanun hükümlerine göre itiraz yoluna gidilebilir. Hâkim tarafından verilen
-kararlar erişim sağlayıcılara bildirilmek üzere Kuruma gönderilir. Kararların
-gereği, bildirimden itibaren derhâl ve en geç dört saat içinde erişim
-sağlayıcıları tarafından yerine getirilir. Bildirime konu yükümlülüğün yerine
-getirilmesi hâlinde; verilen idari para cezalarının dörtte biri tahsil edilir
-ve hâkim kararları kendiliğinden hükümsüz kalır. İnternet trafiği bant
-genişliğine yapılan müdahalenin sona erdirilmesi için erişim sağlayıcılara
-Kurum tarafından bildirim yapılır.
+kararlar erişim sağlayıcılara bildirilmek üzere Başkanlığa gönderilir.
+Kararların gereği, bildirimden itibaren derhâl ve en geç dört saat içinde
+erişim sağlayıcıları tarafından yerine getirilir. Bildirime konu yükümlülüğün
+yerine getirilmesi hâlinde; verilen idari para cezalarının dörtte biri tahsil
+edilir ve hâkim kararları kendiliğinden hükümsüz kalır. İnternet trafiği bant genişliğine
+yapılan müdahalenin sona erdirilmesi için erişim sağlayıcılara Başkanlık
+tarafından bildirim yapılır.
 
 GEÇİCİ MADDE 1-
 (1) Başkanlığın kuruluştaki hizmet binasının
@@ -1578,7 +1583,7 @@ hizmeti veren işletmecilerin en az dörtte birinin katılımıyla imzalanan Bir
 Kurum tarafından incelenerek uygun bulunmasını müteakip faaliyete başlar. Birliğin
 kurulmasını müteakip en geç bir ay içinde hâlen üye olmayan internet servis sağlayıcıları
 ve erişim hizmeti veren işletmeciler üyeliklerini tamamlamak zorundadır.
-[65]
+[66]
 
 (3) Belirtilen sürede Birliğin
 kuruluşunu tamamlayamaması hâlinde, Kurum tarafından internet servis sağlayıcılarına
@@ -1663,7 +1668,7 @@ MADDE 14-
 yürütür.
 
 (1) SAYILI LİSTE
-[66]
+[67]
 
 İHDAS EDİLEN KADROLAR
 
@@ -2229,7 +2234,7 @@ Ek Madde 4, Ek Madde 5
 7590
 
 2, 3, 6, 6/A, 7, 8, 9/A, 10, 11, Ek
-Madde 1, Ek Madde 3, Ek Madde 4
+Madde 1, Ek Madde 3, Ek Madde 4, Ek Madde 5
 
 31/7/2026
 
@@ -2244,8 +2249,7 @@ Kurumu” ibaresi “Siber Güvenlik” şeklinde değiştirilmiştir.
 
 [2]
 29/7/2020 tarihli ve 7253 sayılı Kanunun 1 inci maddesiyle,
-bu bende “IP adresi,” ibaresinden sonra gelmek üzere “port bilgisi,” ibaresi
-eklenmiştir.
+bu bende “IP adresi,” ibaresinden sonra gelmek üzere “port bilgisi,” ibaresi eklenmiştir.
 
 [3]
 
@@ -2310,10 +2314,10 @@ edilmiştir.
 alan “(b) ve (c)” ibaresi “(b), (c), (ç) ve (d)” şeklinde değiştirilmiştir.
 
 [13]
-15/8/2016 tarihli ve 671 sayılı KHK’nin 21 inci
-maddesiyle, bu fıkrada yer alan “Başkanlık” ibaresi “Başkan” şeklinde
-değiştirilmiş olup, daha sonra bu hüküm 9/11/2016 tarihli ve 6757 sayılı Kanunun
-18 inci maddesiyle aynen kabul edilerek kanunlaşmıştır.
+15/8/2016 tarihli ve 671 sayılı KHK’nin 21 inci maddesiyle,
+bu fıkrada yer alan “Başkanlık” ibaresi “Başkan” şeklinde değiştirilmiş olup,
+daha sonra bu hüküm 9/11/2016 tarihli ve 6757 sayılı Kanunun 18 inci maddesiyle
+aynen kabul edilerek kanunlaşmıştır.
 
 [14]
 13/10/2022 tarihli ve 7418 sayılı Kanunun 31 inci
@@ -2402,15 +2406,15 @@ aynı fıkraya “yirmidört saat içinde” ibaresinden sonra gelmek üzere “
 sağlayıcı tarafından” ibaresi eklenmiştir.
 
 [25]
-15/8/2016 tarihli ve 671 sayılı KHK’nin 21 inci
-maddesiyle, 8 inci maddenin altıncı ve onbirinci fıkralarında yer alan
-“Başkanlık” ibareleri “Başkan” şeklinde; yedinci ve sekizinci fıkralarında yer alan
-“Başkanlığa” ibareleri “Kuruma” şeklinde; onüçüncü fıkrasında yer alan
-“Başkanlığa” ibaresi “Kuruma”, “Başkanlıkça” ibaresi “Kurum tarafından”
-şeklinde değiştirilmiş; onbirinci fıkrasında yer alan “ise Başkanlığın talebi
-üzerine” ibaresi ile onikinci fıkrasında yer alan “Başkanlık veya” ibaresi
-yürürlükten kaldırılmış olup, daha sonra bu hüküm 9/11/2016 tarihli ve 6757
-sayılı Kanunun 18 inci maddesiyle aynen kabul edilerek kanunlaşmıştır.
+15/8/2016 tarihli ve 671 sayılı KHK’nin 21 inci maddesiyle,
+8 inci maddenin altıncı ve onbirinci fıkralarında yer alan “Başkanlık” ibareleri
+“Başkan” şeklinde; yedinci ve sekizinci fıkralarında yer alan “Başkanlığa” ibareleri
+“Kuruma” şeklinde; onüçüncü fıkrasında yer alan “Başkanlığa” ibaresi “Kuruma”,
+“Başkanlıkça” ibaresi “Kurum tarafından” şeklinde değiştirilmiş; onbirinci
+fıkrasında yer alan “ise Başkanlığın talebi üzerine” ibaresi ile onikinci fıkrasında
+yer alan “Başkanlık veya” ibaresi yürürlükten kaldırılmış olup, daha sonra bu
+hüküm 9/11/2016 tarihli ve 6757 sayılı Kanunun 18 inci maddesiyle aynen kabul
+edilerek kanunlaşmıştır.
 
 [26]
 17/10/2019 tarihli ve 7188 sayılı Kanunun 36 ncı
@@ -2505,11 +2509,11 @@ alan “Başbakanlık” ibareleri “Cumhurbaşkanlığı”şeklinde değişti
 
 [39]
 15/8/2016 tarihli ve 671 sayılı KHK’nin 21 inci
-maddesiyle, 8/A maddesinin dördüncü fıkrasında yer alan “Başkanlık” ibaresi
-“Başkan” şeklinde değiştirilmiş; beşinci fıkrasına “yer sağlayıcılara”
-ibaresinden sonra gelmek üzere “Başkan tarafından” ibaresi eklenmiş olup, daha
-sonra bu hüküm 9/11/2016 tarihli ve 6757 sayılı Kanunun 18 inci maddesiyle
-aynen kabul edilerek kanunlaşmıştır.
+maddesiyle, 8/A maddesinin dördüncü fıkrasında yer alan “Başkanlık” ibaresi “Başkan”
+şeklinde değiştirilmiş; beşinci fıkrasına “yer sağlayıcılara” ibaresinden sonra
+gelmek üzere “Başkan tarafından” ibaresi eklenmiş olup, daha sonra bu hüküm
+9/11/2016 tarihli ve 6757 sayılı Kanunun 18 inci maddesiyle aynen kabul
+edilerek kanunlaşmıştır.
 
 [40]
 Bu maddenin başlığı “İçeriğin yayından çıkarılması ve
@@ -2578,8 +2582,8 @@ Bakanlıklar
 ”
 ve “Kurumca” ibaresi “
 Başkanlık tarafından
-”
-şeklinde değiştirilmiştir.
+” şeklinde
+değiştirilmiştir.
 
 [48]
 6518 sayılı Kanunun 95 inci maddesiyle bu bentte yer
@@ -2666,11 +2670,11 @@ ve diğer fıkra buna göre teselsül ettirilmiştir.
 24/7/2026 tarihli ve 7590 sayılı Kanunun 27 nci
 maddesiyle bu maddenin
 birinci,
-ikinci, dördüncü, onüçüncü, onsekizinci ve yirmibirinci fıkralarında yer alan
-“Kurum” ibareleri “Başkanlık” şeklinde, birinci, ikinci, dördüncü, beşinci,
-onuncu, onbirinci ve ondokuzuncu fıkralarında yer alan “Kuruma” ibareleri
-“Başkanlığa” şeklinde, dördüncü ve onbeşinci fıkralarında yer alan “Kurumla”
-ibareleri “Başkanlıkla” şeklinde değiştirilmiştir.
+ikinci, dördüncü, onüçüncü, onsekizinci ve yirmibirinci fıkralarında yer alan “Kurum”
+ibareleri “Başkanlık” şeklinde, birinci, ikinci, dördüncü, beşinci, onuncu,
+onbirinci ve ondokuzuncu fıkralarında yer alan “Kuruma” ibareleri “Başkanlığa”
+şeklinde, dördüncü ve onbeşinci fıkralarında yer alan “Kurumla” ibareleri
+“Başkanlıkla” şeklinde değiştirilmiştir.
 
 [60]
 
@@ -2689,7 +2693,14 @@ kararları ile yirmiüçüncü fıkranın” şeklinde değiştirilmiştir.
 
 22/4/2026 tarihli ve 7578 sayılı Kanunun 22 nci maddesiyle bu fıkrada yer
 alan “en geç üç ay” ibaresi “derhâl ve onbeş günü geçmemek üzere Kurum
-tarafından belirlenecek süre” şeklinde değiştirilmiştir.
+tarafından belirlenecek süre” şeklinde değiştirilmiştir. Daha sonra
+
+24/7/2026 tarihli ve 7590 sayılı Kanunun 27 nci maddesiyle
+22/4/2026
+tarihli ve 7578 sayılı Sosyal Hizmetler Kanunu ve Bazı Kanunlarda Değişiklik
+Yapılmasına Dair Kanunun; 22 nci maddesinde yer alan “Kurum” ibareleri
+“Başkanlık” şeklinde ve “Kuruma” ibaresi “Başkanlığa” şeklinde
+değiştirilmiştir.
 
 [63]
 
@@ -2702,14 +2713,31 @@ teselsül ettirilmiştir.
 22/4/2026 tarihli ve 7578 sayılı Kanunun 22 nci maddesiyle bu fıkrada yer
 alan “ve ondokuzuncu” ibaresi “, ondokuzuncu, yirminci, yirmibirinci ve yirmiüçüncü”
 şeklinde değiştirilmiştir.
+Daha sonra
+
+24/7/2026 tarihli ve 7590 sayılı Kanunun 27 nci maddesiyle
+22/4/2026
+tarihli ve 7578 sayılı Sosyal Hizmetler Kanunu ve Bazı Kanunlarda Değişiklik
+Yapılmasına Dair Kanunun; 22 nci maddesinde yer alan “Kurum” ibareleri
+“Başkanlık” şeklinde ve “Kuruma” ibaresi “Başkanlığa” şeklinde
+değiştirilmiştir.
 
 [65]
+
+24/7/2026 tarihli ve 7590 sayılı Kanunun 27 nci maddesiyle
+22/4/2026
+tarihli ve 7578 sayılı Sosyal Hizmetler Kanunu ve Bazı Kanunlarda Değişiklik
+Yapılmasına Dair Kanunun; 23 üncü maddesinde yer alan “Kurum” ibareleri
+“Başkanlık” şeklinde, “Kuruma” ibareleri “Başkanlığa” şeklinde
+değiştirilmiştir.
+
+[66]
 27/3/2015 tarihli ve 6639 sayılı Kanunun 30 uncu
 maddesiyle bu fıkrada yer alan “mevcut internet servis sağlayıcıları” ibaresi
 “bu maddenin yürürlük tarihi itibarıyla abonesi bulunan mevcut internet servis
 sağlayıcıları” şeklinde değiştirilmiştir.
 
-[66]
+[67]
 5/11/2008 tarihli ve 5809 sayılı Kanunun 67 nci
 maddesiyle, 2813 sayılı Kanuna eklenen Geçici 9 uncu maddenin “2813 sayılı
 Kanuna 1/3/2006 tarihli ve 5467 sayılı Kanunun 9 uncu maddesiyle eklenen ekli
