@@ -12010,7 +12010,7 @@ hakkında birinci fıkranın (b) bendi hükümleri uygulanır.
 Sigortalı ve işveren
 hisselerine ait sigorta primlerinin Devlet tarafından karşılandığı durumlarda işverenin
 ödeyeceği sigorta priminin İşsizlik Sigortası Fonunca karşılanacak tutardan az olması
-hâlinde sadece sigorta prim borcu kadar ashup işlemi yapılır.
+hâlinde sadece sigorta prim borcu kadar mahsup işlemi yapılır.
 
 3213 sayılı Kanunun
 ek 9 uncu maddesi uyarınca ücretleri asgarî ücretin iki katından az olamayacağı
@@ -12629,19 +12629,20 @@ defa bu Kanun kapsamına alınan işyerlerinden bildirilen sigortalılara ilişk
 toplam prim ödeme gün sayısının,
 
 2023 yılı Ocak ilâ
-Haziran ayları/dönemi için günlük 13,33 Türk lirası ile çarpımı sonucu
-bulunacak tutar, bu işverenlerin Kuruma ödeyecekleri sigorta primlerinden
-mahsup edilir ve bu tutar İşsizlik Sigortası Fonundan karşılanır. Ancak (a)
-bendinde belirtilen prime esas günlük kazanç tutarı 6356 sayılı Kanun hükümleri
-uyarınca toplu iş sözleşmesine tabi özel sektör işverenlerine ait işyerleri
-için 500 Türk lirası olarak esas alınır.
+Haziran ayları/dönemi için günlük 13,33 Türk lirası ile çarpımı sonucu bulunacak
+tutar, bu işverenlerin Kuruma ödeyecekleri sigorta primlerinden mahsup edilir
+ve bu tutar İşsizlik Sigortası Fonundan karşılanır. Ancak (a) bendinde
+belirtilen prime esas günlük kazanç tutarı 6356 sayılı Kanun hükümleri uyarınca
+toplu iş sözleşmesine tabi özel sektör işverenlerine ait işyerleri için 500
+Türk lirası olarak esas alınır.
 
 Bu madde kapsamında
 destekten yararlanılacak ayda/dönemde, 2022 yılı Ocak ilâ Aralık
 aylarında/döneminde aylık prim ve hizmet belgesi veya muhtasar ve prim hizmet
 beyannamesi ile 4 üncü maddenin birinci fıkrasının (a) bendi kapsamında uzun
 vadeli sigorta kollarından en az sigortalı bildirimi yapılan aydaki/dönemdeki
-sigortalı sayısının altında bildirimde bulunulması hâlinde bu madde hükümleri uygulanmaz.
+sigortalı sayısının altında bildirimde bulunulması hâlinde bu madde hükümleri
+uygulanmaz.
 
 Mevcut bir işletmenin
 kapatılarak değişik bir ad ve unvan altında ya da bir iş birimi olarak açılması
@@ -12807,8 +12808,8 @@ Sigortası Fonunca karşılanan tutar, gecikme cezası ve gecikme zammıyla birl
 geri alınır ve bu işyerleri hakkında bu madde hükümleri uygulanmaz. Ancak,
 ilgili ayda 2023 yılı Temmuz ila Aralık aylarına/dönemine ait aylık brüt asgari
 ücretin onda birini geçmeyecek tutarda eksik prime esas kazanç bildirimi
-yapıldığının tespiti durumunda Kurumca yapılacak ihtar üzerine on beş günlük süre
-içinde söz konusu eksikliği gideren işyerleri hakkında bu madde hükümleri
+yapıldığının tespiti durumunda Kurumca yapılacak ihtar üzerine on beş günlük
+süre içinde söz konusu eksikliği gideren işyerleri hakkında bu madde hükümleri
 uygulanmaya devam eder.
 
 İşverenlerin çalıştırdıkları
@@ -12832,8 +12833,7 @@ belgesi veya muhtasar ve prim hizmet beyannamesi verilmemiş olması hâlinde
 bildirim yapılmış takip eden ilk aya ilişkin aylık prim ve hizmet belgesindeki
 veya muhtasar ve prim hizmet beyannamesindeki bildirimler esas alınır. 2022
 yılından önce bu Kanun kapsamına alınmış ancak 2022 yılında sigortalı
-çalıştırmamış işyerleri hakkında birinci fıkranın (b) bendi hükümleri
-uygulanır.
+çalıştırmamış işyerleri hakkında birinci fıkranın (b) bendi hükümleri uygulanır.
 
 Sigortalı ve işveren hisselerine ait
 sigorta primlerinin Devlet tarafından karşılandığı durumlarda işverenin
@@ -12846,10 +12846,10 @@ uyarınca ücretleri asgari ücretin iki katından az olamayacağı hükme bağl
 için birinci fıkranın uygulanmasında (a) bendi uyarınca belirlenecek günlük
 kazanç 863 Türk lirası olarak ve 2022 yılının aynı ayına ilişkin Kuruma verilen
 aylık prim ve hizmet belgelerinde veya muhtasar ve prim hizmet beyannamelerinde
-bildirilen prim ödeme gün sayısının bir buçuk katını geçmemek üzere, 2023
-yılında cari aya ilişkin verilen aylık prim ve hizmet belgelerinde veya
-muhtasar ve prim hizmet beyannamelerinde bildirilen sigortalılara ilişkin
-toplam prim ödeme gün sayısı dikkate alınır.
+bildirilen prim ödeme gün sayısının bir buçuk katını geçmemek üzere, 2023 yılında
+cari aya ilişkin verilen aylık prim ve hizmet belgelerinde veya muhtasar ve
+prim hizmet beyannamelerinde bildirilen sigortalılara ilişkin toplam prim ödeme
+gün sayısı dikkate alınır.
 
 Bu madde hükümleri, 5018 sayılı Kanuna
 ekli (I), (II), (III) ve (IV) sayılı cetvellerde sayılan kamu idarelerine ait
@@ -13091,11 +13091,10 @@ maddenin birinci fıkrası uyarınca İşsizlik Sigortası Fonu tarafından
 karşılanacak tutarlar bu idarelerce işverenlerin hak edişinden kesilerek
 Türkiye İş Kurumuna iade edilir.
 
-2024 Ocak ila Aralık
-aylarına/dönemine ilişkin yasal süresi dışında Kuruma verilen aylık prim ve
-hizmet belgelerinde veya Hazine ve Maliye Bakanlığına verilecek muhtasar ve
-prim hizmet beyannamelerinde kayıtlı sigortalılar için bu madde hükümleri
-uygulanmaz.
+2024 Ocak ila Aralık aylarına/dönemine
+ilişkin yasal süresi dışında Kuruma verilen aylık prim ve hizmet belgelerinde
+veya Hazine ve Maliye Bakanlığına verilecek muhtasar ve prim hizmet
+beyannamelerinde kayıtlı sigortalılar için bu madde hükümleri uygulanmaz.
 
 Bu maddenin uygulanmasına ilişkin
 usul ve esaslar Çalışma ve Sosyal Güvenlik Bakanlığı ve Türkiye İş Kurumunun
@@ -13104,13 +13103,13 @@ görüşleri alınmak suretiyle Kurum tarafından belirlenir.
 GEÇİCİ MADDE 102-
 (Ek: 25/1/2024-7495/7 md.)
 
-4 üncü maddenin birinci fıkrasının (a) ve (b) bentleri kapsamındaki
-sigortalı ve hak sahiplerine; 2024 yılı başından önce bağlanmış gelir ve
-aylıklar ile 2024 yılında bağlanacak malullük, yaşlılık veya ölüm aylıklarının
-bu Kanunun 27 nci, 29 uncu, 33 üncü ve geçici 2 nci maddelerine
-göre 2024 yılı Ocak ayı itibarıyla hesaplanan aylık tutarları dosya bazında
-ödenmesi gereken miktar esas alınmak kaydıyla 2024 yılı Ocak ayından geçerli
-olmak üzere %49,25 oranında artırılır.
+4 üncü maddenin birinci fıkrasının (a) ve (b) bentleri kapsamındaki sigortalı
+ve hak sahiplerine; 2024 yılı başından önce bağlanmış gelir ve aylıklar ile
+2024 yılında bağlanacak malullük, yaşlılık veya ölüm aylıklarının bu Kanunun
+27 nci, 29 uncu, 33 üncü ve geçici 2 nci maddelerine göre 2024
+yılı Ocak ayı itibarıyla hesaplanan aylık tutarları dosya bazında ödenmesi
+gereken miktar esas alınmak kaydıyla 2024 yılı Ocak ayından geçerli olmak üzere
+%49,25 oranında artırılır.
 
 Birinci fıkrada belirtilen şekilde artırılan gelir ve aylıklar, 2024 yılı
 Ocak ayında bu maddede belirtilen artış dışında 55 inci maddeye göre ayrıca
@@ -13151,8 +13150,8 @@ istinaf başvurularından vazgeçilmiş sayılır.
 
 Bu madde kapsamına
 girenlere daha önce ödenmiş olan emekli aylıkları ve emekli ikramiyeleri ile
-bunlardan uzun vadeli sigorta kollarına tabi olarak çalışmaları nedeniyle
-ilgililer adına ödenmiş olan sigorta primleri sosyal güvenlik destek primine
+bunlardan uzun vadeli sigorta kollarına tabi olarak çalışmaları nedeniyle ilgililer
+adına ödenmiş olan sigorta primleri sosyal güvenlik destek primine
 dönüştürülerek, ilgili mevzuat uyarınca bu maddenin yürürlüğe girdiği tarihten
 önce yararlanılan prim teşvik, destek ve indirimler usulüne uygun olarak
 ödenmiş ve yararlanılmış sayılır.
@@ -13400,9 +13399,9 @@ hükümleri uygulanan sigortalıları çalıştıran özel sektör işverenlerin
 a) 2025 yılının aynı
 ayına ilişkin Kuruma verilen aylık prim ve hizmet belgelerinde veya muhtasar ve
 prim hizmet beyannamelerinde prime esas günlük kazancı 1.300 Türk lirası ve
-altında bildirilen sigortalıların toplam prim ödeme gün sayısını geçmemek
-üzere, 2026 yılında cari aya ilişkin verilen aylık prim ve hizmet belgelerinde
-veya muhtasar ve prim hizmet beyannamelerinde bildirilen sigortalılara ilişkin
+altında bildirilen sigortalıların toplam prim ödeme gün sayısını geçmemek üzere,
+2026 yılında cari aya ilişkin verilen aylık prim ve hizmet belgelerinde veya
+muhtasar ve prim hizmet beyannamelerinde bildirilen sigortalılara ilişkin
 toplam prim ödeme gün sayısının,
 
 b) 2026 yılı içinde ilk
@@ -13452,10 +13451,10 @@ süresi içinde verilmediği, sigorta primlerinin yasal süresinde ödenmediği,
 Kuruma prim, idari para cezası ve bunlara ilişkin gecikme cezası ve gecikme
 zammı borcunun bulunması hâllerinde bu maddeye ilişkin hükümler
 uygulanmaz. Ancak Kuruma olan prim, idari para cezası ve bunlara ilişkin
-gecikme cezası ve gecikme zammı borçlarını 6183 sayılı Kanunun 48 inci maddesine
-göre tecil ve taksitlendiren ya da ilgili diğer kanunlar uyarınca yapılandıran
-işverenler bu tecil ve taksitlendirme veya yapılandırma devam ettiği sürece bu
-madde hükümlerinden yararlandırılır.
+gecikme cezası ve gecikme zammı borçlarını 6183 sayılı Kanunun 48 inci
+maddesine göre tecil ve taksitlendiren ya da ilgili diğer kanunlar uyarınca
+yapılandıran işverenler bu tecil ve taksitlendirme veya yapılandırma devam
+ettiği sürece bu madde hükümlerinden yararlandırılır.
 
 Birinci fıkranın (a)
 bendinin uygulanmasında, bir önceki yılın aynı ayına ilişkin olarak aylık prim
@@ -13499,6 +13498,36 @@ işverenlerin hak edişinden kesilerek Türkiye İş Kurumuna iade edilir.
 Bu maddenin uygulanmasına
 ilişkin usul ve esaslar Çalışma ve Sosyal Güvenlik Bakanlığı ve Türkiye İş
 Kurumunun görüşleri alınmak suretiyle Kurum tarafından belirlenir.
+
+GEÇİCİ
+MADDE 113-
+
+(Ek:3/12/2026-7599/9
+md.)
+
+2026 yılında
+götürü bedel üzerinden hizmet alım sözleşmesi yapılmış kamu üniversite sağlık
+hizmeti sunucularının Kuruma 31/12/2026 tarihine kadar bu sözleşme kapsamında
+verdikleri tedavi hizmetlerine ilişkin toplam tahakkuk tutarının götürü bedel
+sözleşme tutarından düşük olması durumunda, aradaki fark terkin edilir. Terkin
+edilen tutar, Bakanlık bütçesine bu amaçla tahsis edilecek ödenekten
+karşılanır.
+
+Bu maddeye
+ilişkin usul ve esaslar Hazine ve Maliye Bakanlığının görüşü alınarak Kurumca
+belirlenir.
+
+GEÇİCİ
+MADDE 114-
+(Ek:3/12/2026-7599/10
+md.)
+
+Bu Kanunun 60
+ıncı maddesinin birinci fıkrasının (g) bendi kapsamında 1/1/2017 tarihinden
+önceye ait olup ödenmemiş genel sağlık sigortası primleri ile gecikme cezası ve
+gecikme zammı gibi ferî alacaklarının tamamının tahsilinden vazgeçilir. Bu
+maddenin yayımlandığı tarihe kadar söz konusu süreler için ödenmiş olan primler
+iade ve mahsup edilmez.
 
 Yürürlük
 
@@ -13677,8 +13706,8 @@ Ek Madde 3
 
 19/6/2010
 
-Geçici Madde 4, Geçici Madde
-12/4,12/5, Geçici Madde 18
+Geçici Madde 4, Geçici Madde 12/4,12/5,
+Geçici Madde 18
 
 1/10/2008 tarihinden
 geçerli olmak üzere 19/6/2010
@@ -13715,14 +13744,14 @@ Geçici Madde 34
 
 1/1/2011 tarihinden geçerli olmak üzere 25/2/2011
 
-Madde 18, Madde 41,
-Madde 51, Madde 67’deki diğer hükümler, Madde 86, Madde 96, Madde 102’ye
-eklenen (l) bendi haricindeki değişiklikler,
+Madde 18, Madde 41, Madde
+51, Madde 67’deki diğer hükümler, Madde 86, Madde 96, Madde 102’ye eklenen
+(l) bendi haricindeki değişiklikler,
 Geçici Madde 7, Geçici Madde 12’nin
 Sekizinci Fıkrasına Eklenen Cümle
-, Geçici Madde
-16, Geçici Madde 19, Geçici Madde 28, Geçici Madde 31, Geçici Madde 33,
-Geçici Madde 35, Geçici Madde 36
+, Geçici Madde 16, Geçici
+Madde 19, Geçici Madde 28, Geçici Madde 31, Geçici Madde 33, Geçici Madde 35,
+Geçici Madde 36
 
 25/2/2011
 
@@ -13863,8 +13892,8 @@ Madde 81 (i) Bendi
 
 2/8/2013
 
-5, 47, Geçici Madde 14, Geçici
-Madde 52
+5, 47, Geçici Madde 14, Geçici Madde
+52
 
 Ağustos 2013 ödeme döneminden geçerli
 olmak üzere 1/1/2014
@@ -14700,6 +14729,12 @@ Geçici Madde 18
 
 28/11/2026
 
+7599
+
+Geçici Madde 113, Geçici Madde 114
+
+10/12/2026
+
 [1]
 13/2/2011 tarihli ve 6111 sayılı Kanunun 23 üncü
 maddesiyle, (10) numaralı bentte yer alan “Bu Kanunun 60 ıncı maddesinin
@@ -14717,8 +14752,8 @@ maddesiyle bu bentte yer alan “60 ıncı maddenin birinci fıkrasının (c) be
 ıncı maddenin birinci fıkrasının (c) bendinin (1), (2) ve (7) numaralı alt
 bentleri ile yedinci, sekizinci ve onikinci” şeklinde 1/3/2017 tarihinden
 geçerli olmak üzere değiştirilmiş; daha sonra bu hüküm 1/2/2018 tarihli ve 7073
-sayılı Kanunun 72 nci maddesiyle aynen kabul edilerek 1/3/2017 tarihinde
-yürürlüğe girmek üzere kanunlaşmıştır.
+sayılı Kanunun 72 nci maddesiyle aynen kabul edilerek 1/3/2017 tarihinde yürürlüğe
+girmek üzere kanunlaşmıştır.
 
 [3]
 17/1/2019 tarihli ve 7161 sayılı Kanunun 40 ıncı
@@ -14729,8 +14764,8 @@ Sahil Güvenlik Akademisi öğrenci adayları” şeklinde değiştirilmiştir.
 
 [4]
 25/3/2020 tarihli ve 7226 sayılı Kanunun 44 üncü
-maddesiyle bu fıkrada yer alan “alanlar ve bu Kanunun ek 9 uncu maddesinin
-birinci fıkrasına tabi olarak çalışanlardan” ibaresi “alanlardan” şeklinde
+maddesiyle bu fıkrada yer alan “alanlar ve bu Kanunun ek 9 uncu maddesinin birinci
+fıkrasına tabi olarak çalışanlardan” ibaresi “alanlardan” şeklinde
 değiştirilmiştir.
 
 [5]
@@ -14765,14 +14800,14 @@ projelerde görevli bursiyerler” ibaresi eklenmiştir.
 2/12/2016 tarihli ve 6764 sayılı Kanunun 54 üncü
 maddesiyle, bu bentte yer alan alan “meslek liselerinde okumakta iken veya
 yüksek öğrenimleri sırasında staja tabi tutulan öğrenciler” ibaresi “meslekî ve
-teknik ortaöğretim ile yükseköğrenimleri sırasında staja tabi tutulan
-öğrenciler, mesleki ve teknik ortaöğretim sırasında tamamlayıcı eğitim ya da
-alan eğitimi gören öğrenciler” şeklinde değiştirilmiştir.
+teknik ortaöğretim ile yükseköğrenimleri sırasında staja tabi tutulan öğrenciler,
+mesleki ve teknik ortaöğretim sırasında tamamlayıcı eğitim ya da alan eğitimi
+gören öğrenciler” şeklinde değiştirilmiştir.
 
 [11]
 4/4/2015 tarihli ve 6645 sayılı Kanunun 44 üncü
-maddesiyle, bu bentte yer alan “bunlardan bakmakla yükümlü olunan kişi
-durumunda olmayanlar hakkında ayrıca” ibaresi madde metninden çıkarılmıştır.
+maddesiyle, bu bentte yer alan “bunlardan bakmakla yükümlü olunan kişi durumunda
+olmayanlar hakkında ayrıca” ibaresi madde metninden çıkarılmıştır.
 
 [12]
 10/9/2014 tarihli ve 6552 sayılı Kanunun 40 ıncı
@@ -14850,15 +14885,14 @@ ibarelerinden sonra gelmek üzere “bir gün öncesinden” ibareleri eklenmiş
 
 [23]
 17/4/2008 tarihli ve 5754 sayılı Kanunun 65 inci
-maddesiyle; 12 nci maddesinin üçüncü fıkrasında yer alan “üçüncü” ibaresi
-“dördüncü”olarak değiştirilmiş; aynı Kanunun 66 ncı maddesiyle “işçi
-sendikaları” ibaresinden sonra gelmek üzere “ve konfederasyonları” ibaresi
-eklenmiştir.
+maddesiyle; 12 nci maddesinin üçüncü fıkrasında yer alan “üçüncü” ibaresi “dördüncü”olarak
+değiştirilmiş; aynı Kanunun 66 ncı maddesiyle “işçi sendikaları” ibaresinden
+sonra gelmek üzere “ve konfederasyonları” ibaresi eklenmiştir.
 
 [24]
 Bu bölüm başlığı “Kısa Vadeli Sigorta Hükümleri”
-iken, 17/4/2008 tarihli ve 5754 sayılı Kanunun 65 inci maddesiyle metne
-işlendiği şekilde değiştirilmiştir.
+iken, 17/4/2008 tarihli ve 5754 sayılı Kanunun 65 inci maddesiyle metne işlendiği
+şekilde değiştirilmiştir.
 
 [25]
 25/4/2013 tarihli ve 6462 sayılı Kanunun 1 inci
@@ -14935,8 +14969,7 @@ alan “özürlülük” ibaresi “engellilik” şeklinde değiştirilmiştir.
 [37]
 17/4/2008 tarihli ve 5754
 sayılı Kanunun 12 nci maddesiyle bu fıkrada yer alan “prim ve her türlü
-borçlarının” ibaresi “prim ve prime ilişkin her türlü borçlarının” şeklinde
-değiştirilmiştir.
+borçlarının” ibaresi “prim ve prime ilişkin her türlü borçlarının” şeklinde değiştirilmiştir.
 
 [38]
 25/4/2013 tarihli ve 6462 sayılı Kanunun 1 inci
@@ -14944,9 +14977,9 @@ maddesiyle, bu fıkrada yer alan “özürlerin” ibaresi “engellilik hâller
 şeklinde değiştirilmiştir.
 
 [39]
-17/4/2008 tarihli ve 5754 sayılı Kanunun 65 inci
-maddesiyle bu fıkrada yer alan “prim ve her türlü borçlarının” ibaresi “prim ve
-prime ilişkin her türlü borçlarının” şeklinde değiştirilmiştir.
+17/4/2008 tarihli ve 5754 sayılı Kanunun 65 inci maddesiyle
+bu fıkrada yer alan “prim ve her türlü borçlarının” ibaresi “prim ve prime
+ilişkin her türlü borçlarının” şeklinde değiştirilmiştir.
 
 [40]
 17/4/2008 tarihli ve 5754 sayılı Kanunun 65 inci
@@ -14959,9 +14992,9 @@ maddesiyle, bu fıkrada yer alan “özrü” ibaresi “engelliliği” şeklin
 değiştirilmiştir.
 
 [42]
-25/4/2013 tarihli ve 6462 sayılı Kanunun 1 inci
-maddesiyle, bu fıkrada yer alan “özürleri” ibaresi “engellilik hâlleri”
-şeklinde değiştirilmiştir.
+25/4/2013 tarihli ve 6462 sayılı Kanunun 1 inci maddesiyle,
+bu fıkrada yer alan “özürleri” ibaresi “engellilik hâlleri” şeklinde
+değiştirilmiştir.
 
 [43]
 25/6/2019 tarihli ve 7179 sayılı Kanunun 62 nci
@@ -15007,12 +15040,11 @@ takip eden ödeme dönemi başında yürürlüğe gireceği adı geçen Kanunun 
 maddesi ile hüküm altına alınmıştır.
 
 [51]
-29/1/2016 tarihli ve 6663 sayılı Kanunun 24 üncü
-maddesiyle bu bentte yer alan “bendinin (4) numaralı alt” ve “veya işyerini
-kapatarak” ibareleri madde metninden çıkarılmış olup, söz konusu değişikliğin,
-Kanunun yayımı tarihi olan 10/2/2016 tarihini takip eden ödeme dönemi başında
-yürürlüğe gireceği adı geçen Kanunun 35 inci maddesi ile hüküm altına
-alınmıştır.
+29/1/2016 tarihli ve 6663 sayılı Kanunun 24 üncü maddesiyle
+bu bentte yer alan “bendinin (4) numaralı alt” ve “veya işyerini kapatarak”
+ibareleri madde metninden çıkarılmış olup, söz konusu değişikliğin, Kanunun
+yayımı tarihi olan 10/2/2016 tarihini takip eden ödeme dönemi başında yürürlüğe
+gireceği adı geçen Kanunun 35 inci maddesi ile hüküm altına alınmıştır.
 
 [52]
 17/4/2008 tarihli ve 5754 sayılı Kanunun 20 nci
@@ -15046,9 +15078,9 @@ erbaşlar” ibaresi “, uzman erbaşlar ve sözleşmeli erbaş ve erler” şe
 değiştirilmiştir.
 
 [57]
-25/6/2019 tarihli ve 7179 sayılı
-Kanunun 62 nci maddesiyle bu satıra “astsubay,” ibaresinden sonra gelmek üzere
-“yedek astsubay,” ibaresi eklenmiştir.
+25/6/2019 tarihli ve 7179 sayılı Kanunun
+62 nci maddesiyle bu satıra “astsubay,” ibaresinden sonra gelmek üzere “yedek
+astsubay,” ibaresi eklenmiştir.
 
 [58]
 17/4/2017 tarihli ve 690 sayılı
@@ -15081,14 +15113,14 @@ Yönetmeliğine” ibaresi “Basın Kanununa” şeklinde değiştirilmiştir.
 2/7/2018 tarihli
 ve 703 sayılı Kanun Hükmünde Kararnamenin 203 üncü maddesiyle (18) numaralı
 bentte yer alan “Türkiye Büyük Millet Meclisi” ibaresinden sonra gelmek üzere
-“ile Cumhurbaşkanlığı” ibaresi eklenmiş ve “dışarıdan atanan” ibaresi
-“Cumhurbaşkanı yardımcıları ve” şeklinde değiştirilmiştir.
+“ile Cumhurbaşkanlığı” ibaresi eklenmiş ve “dışarıdan atanan” ibaresi “Cumhurbaşkanı
+yardımcıları ve” şeklinde değiştirilmiştir.
 
 [63]
 10/1/2013 tarihli ve 6385 sayılı Kanunun 15 inci
 maddesiyle, bu fıkrada yer alan “Bu sürelerin, üç yılı geçmemek üzere yarısı”
-ibaresi, “Bu sürelerin, üç yılı geçmemek üzere; (18) numaralı sırasında
-bulunanlar için tamamı diğerleri için yarısı” şeklinde değiştirilmiştir.
+ibaresi, “Bu sürelerin, üç yılı geçmemek üzere; (18) numaralı sırasında bulunanlar
+için tamamı diğerleri için yarısı” şeklinde değiştirilmiştir.
 
 [64]
 10/1/2013 tarihli ve 6385 sayılı Kanunun 15 inci
@@ -15162,10 +15194,10 @@ oranında” ibaresi “115.225 gösterge rakamının memur aylık katsayısı i
 sonucu bulunacak tutarda” şeklinde değiştirilmiştir.
 
 [75]
-17/4/2008 tarihli ve 5754 sayılı Kanunun 65 inci
-maddesiyle; bu fıkrada yer alan “göreve başlaması için tanınan sürelerde”
-ibaresi “göreve başlaması için tanınan süreler ile bir yıl ve daha az süreyle
-aylıksız izne ayrılanların aylıksız izin sürelerinde” şeklinde değiştirilmiştir.
+17/4/2008 tarihli ve 5754 sayılı Kanunun 65 inci maddesiyle;
+bu fıkrada yer alan “göreve başlaması için tanınan sürelerde” ibaresi “göreve
+başlaması için tanınan süreler ile bir yıl ve daha az süreyle aylıksız izne
+ayrılanların aylıksız izin sürelerinde” şeklinde değiştirilmiştir.
 
 [76]
 2/1/2017 tarihli ve 680 sayılı KHK’nin 74 üncü
@@ -15188,9 +15220,9 @@ eklenmiştir.
 
 [78]
 
-4/12/2025 tarihli ve 7566 sayılı
-Kanunun 21 inci maddesiyle bu fıkrada yer alan “kazancı” ibaresi “kazancının
-%45’i” şeklinde değiştirilmiştir.
+4/12/2025 tarihli ve 7566 sayılı Kanunun
+21 inci maddesiyle bu fıkrada yer alan “kazancı” ibaresi “kazancının %45’i”
+şeklinde değiştirilmiştir.
 
 [79]
 Bu madde başlığı "Vazife malûllüğü, harp
@@ -15201,8 +15233,8 @@ değiştirilmiştir.
 
 [80]
 2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde
-Kararnamenin 203 üncü maddesiyle bu bentte yer alan “Kanun, tüzük” ibaresi
-“Mevzuat” şeklinde değiştirilmiştir.
+Kararnamenin 203 üncü maddesiyle bu bentte yer alan “Kanun, tüzük” ibaresi “Mevzuat”
+şeklinde değiştirilmiştir.
 
 [81]
 17/4/2017 tarihli ve 690 sayılı
@@ -15264,14 +15296,13 @@ Kanunun 22 nci maddesiyle bu fıkrada yer alan “%32’sidir” ibaresi “%33�
 “%20’si” ibaresi “%21’i” şeklinde değiştirilmiştir.
 
 [90]
-17/4/2017 tarihli ve 690 sayılı KHK’nin 40 ıncı
-maddesiyle, bu maddenin birinci fıkrasında yer alan “diğer sigortalılık durumu”
-ibaresinden sonra gelmek üzere “, 4 üncü maddenin birinci fıkrasının (b) bendi
-kapsamında muhtar sigortalılığı ile aynı maddenin birinci fıkrasının (b)
-bendindeki diğer sigortalılık statülerine aynı anda tabi olacak şekilde
-çalışılması durumunda muhtar sigortalılığı” ibaresi eklenmiş, daha sonra bu
-hüküm 1/2/2018 tarihli ve 7077 sayılı Kanunun 36 ncı maddesiyle aynen kabul
-edilerek kanunlaşmıştır.
+17/4/2017 tarihli ve 690 sayılı KHK’nin 40 ıncı maddesiyle,
+bu maddenin birinci fıkrasında yer alan “diğer sigortalılık durumu” ibaresinden
+sonra gelmek üzere “, 4 üncü maddenin birinci fıkrasının (b) bendi kapsamında
+muhtar sigortalılığı ile aynı maddenin birinci fıkrasının (b) bendindeki diğer
+sigortalılık statülerine aynı anda tabi olacak şekilde çalışılması durumunda
+muhtar sigortalılığı” ibaresi eklenmiş, daha sonra bu hüküm 1/2/2018 tarihli ve
+7077 sayılı Kanunun 36 ncı maddesiyle aynen kabul edilerek kanunlaşmıştır.
 
 [91]
 13/2/2011 tarihli ve 6111 sayılı Kanunun 33 üncü
@@ -15338,10 +15369,10 @@ gireceği hüküm altına alınmıştır.
 [101]
 2/1/2017 tarihli ve 681 sayılı KHK’nin 74 üncü
 maddesiyle bu fıkrada yer alan “6 ncı maddenin birinci fıkrasının (d),” ibaresi
-“6 ncı maddenin birinci fıkrasının” şeklinde 1/3/2017 tarihinden geçerli olmak
-üzere değiştirilmiş; daha sonra bu hüküm 1/2/2018 tarihli ve 7073 sayılı
-Kanunun 73 üncü maddesiyle aynen kabul edilerek 1/3/2017 tarihinde yürürlüğe
-girmek üzere kanunlaşmıştır.
+“6 ncı maddenin birinci fıkrasının” şeklinde 1/3/2017 tarihinden geçerli olmak üzere
+değiştirilmiş; daha sonra bu hüküm 1/2/2018 tarihli ve 7073 sayılı Kanunun 73
+üncü maddesiyle aynen kabul edilerek 1/3/2017 tarihinde yürürlüğe girmek üzere
+kanunlaşmıştır.
 
 [102]
 9/1/2025 tarihli ve 7538 sayılı Kanunun 6 ncı maddesi
@@ -15392,14 +15423,14 @@ eğitim sevk tarihi,” ibaresi eklenmiştir.
 18/2/2021 tarihli ve 7281 sayılı Kanunun 37 nci
 maddesiyle, bu fıkraya “başlangıç eğitimine başladıkları tarih” ibaresinden
 sonra gelmek üzere “, devre kaybeden askerî öğrenciler ve Jandarma ve Sahil
-Güvenlik Akademisi öğrencilerinin genel sağlık sigortası bildirimi devre
-kaybının başladığı tarih” ibaresi eklenmiştir.
+Güvenlik Akademisi öğrencilerinin genel sağlık sigortası bildirimi devre kaybının
+başladığı tarih” ibaresi eklenmiştir.
 
 [109]
 Bu madde başlığı “Kurumca sağlanmayacak sağlık
 hizmetleri “ iken, 17/4/2008 tarihli ve 5754 sayılı Kanunun 41 inci maddesiyle
-metne işlendiği şekilde değiştirilmiş ve birinci fıkrasına “Kurumca”
-ibaresinden sonra gelmek üzere “finansmanı” ibaresi eklenmiştir.
+metne işlendiği şekilde değiştirilmiş ve birinci fıkrasına “Kurumca” ibaresinden
+sonra gelmek üzere “finansmanı” ibaresi eklenmiştir.
 
 [110]
 10/9/2014 tarihli ve 6552 sayılı Kanunun 46 ncı
@@ -15441,9 +15472,8 @@ kanunlaşmıştır.
 16/6/2010 tarihli ve 5997 sayılı Kanunun 9 uncu
 maddesiyle, bu bentte yer alan “60 günden fazla prim ve prime ilişkin” ibaresi
 “21/7/1953 tarihli ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında
-Kanunun 48 inci maddesine göre tecil ve taksitlendirilerek tecil ve
-taksitlendirmeleri devam edenler hariç 60 günden fazla prim ve prime ilişkin”
-olarak değiştirilmiştir.
+Kanunun 48 inci maddesine göre tecil ve taksitlendirilerek tecil ve taksitlendirmeleri
+devam edenler hariç 60 günden fazla prim ve prime ilişkin” olarak değiştirilmiştir.
 
 [117]
 1/3/2012 tarihli ve 6283 sayılı Kanunun 1 inci
@@ -15454,8 +15484,8 @@ eklenmiştir.
 [118]
 13/2/2011 tarihli ve 6111 sayılı Kanunun 36 ncı
 maddesiyle, bu fıkranın ikinci cümlesinde yer alan “zorunlu
-sigortalılıklarından sonraki genel sağlık sigortalılıklarından dolayı prim
-borcu olup olmadığına bakılmaksızın” ibaresi madde metninden çıkarılmıştır.
+sigortalılıklarından sonraki genel sağlık sigortalılıklarından dolayı prim borcu
+olup olmadığına bakılmaksızın” ibaresi madde metninden çıkarılmıştır.
 
 [119]
 9/1/2025 tarihli ve 7538 sayılı Kanunun 9 uncu
@@ -15515,8 +15545,7 @@ alan “Bakanlar Kurulu” ibareleri “Cumhurbaşkanı” şeklinde değiştiri
 [127]
 10/1/2013 tarihli ve 6385 sayılı Kanunun 8 inci
 maddesiyle, bu fıkranın üçüncü cümlesinde yer alan “kamu idaresi sağlık hizmeti
-sunucuları tarafından sevk edilmesi halinde” ibaresi madde metninden
-çıkarılmıştır.
+sunucuları tarafından sevk edilmesi halinde” ibaresi madde metninden çıkarılmıştır.
 
 [128]
 21/5/2013 tarihli ve 6486 sayılı Kanunun 4 üncü
@@ -15558,14 +15587,14 @@ maddesiyle, bu alt bentte yer alan “657 sayılı Devlet Memurları Kanununun 1
 nci maddesi uyarınca ödenen tazminatlar (bölge, kurum, birim, çalışma mahalli,
 görevin niteliği ve benzeri kriterlere dayalı olarak asıl tazminatlara ilave,
 ek veya ayrıca ödenen tazminatlar hariç)” ibaresi “657 sayılı Devlet Memurları
-Kanununun 152 nci maddesi uyarınca (bölge, kurum, birim, çalışma mahalli,
-görevin niteliği ve benzeri kriterlere dayalı olarak asıl tazminatlara ilave,
-ek veya ayrıca ödenen tazminatlar hariç) ödenen tazminatlar (375 sayılı Kanun
-Hükmünde Kararname eki (III) sayılı Cetvelin 1 inci ve 2 nci sıralarında
-sayılanlar ile düzenleyici ve denetleyici kurumların emsali personeli için, 152
-nci maddenin “II- Tazminatlar” kısmının “A- Özel Hizmet Tazminatı” bölümünün
-(ğ) bendi ile “F- Denetim Tazminatı” bölümünün (b) bendinde yer alan
-tazminatlar esas alınır)” şeklinde değiştirilmiştir.
+Kanununun 152 nci maddesi uyarınca (bölge, kurum, birim, çalışma mahalli, görevin
+niteliği ve benzeri kriterlere dayalı olarak asıl tazminatlara ilave, ek veya
+ayrıca ödenen tazminatlar hariç) ödenen tazminatlar (375 sayılı Kanun Hükmünde
+Kararname eki (III) sayılı Cetvelin 1 inci ve 2 nci sıralarında sayılanlar ile
+düzenleyici ve denetleyici kurumların emsali personeli için, 152 nci maddenin
+“II- Tazminatlar” kısmının “A- Özel Hizmet Tazminatı” bölümünün (ğ) bendi ile
+“F- Denetim Tazminatı” bölümünün (b) bendinde yer alan tazminatlar esas alınır)”
+şeklinde değiştirilmiştir.
 
 [135]
 11/10/2011 tarihli ve 666 sayılı KHK’nin 5 inci
@@ -15588,9 +15617,9 @@ eklenmiştir.
 
 [138]
 2/1/2017 tarihli ve 681 sayılı KHK’nin 83 üncü
-maddesiyle bu fıkrada yer alan “60 ıncı maddenin birinci fıkrasının (c)
-bendinde belirtilen kişiler için asgari ücret” ibaresi “60 ıncı maddenin
-birinci fıkrasının (c) bendi ile onikinci, onüçüncü ve ondördüncü fıkralarında
+maddesiyle bu fıkrada yer alan “60 ıncı maddenin birinci fıkrasının (c) bendinde
+belirtilen kişiler için asgari ücret” ibaresi “60 ıncı maddenin birinci
+fıkrasının (c) bendi ile onikinci, onüçüncü ve ondördüncü fıkralarında
 belirtilen kişiler için asgari ücret” şeklinde 1/3/2017 tarihinden geçerli
 olmak üzere değiştirilmiş; daha sonra bu hüküm 1/2/2018 tarihli ve 7073 sayılı
 Kanunun 82 nci maddesiyle aynen kabul edilerek 1/3/2017 tarihinde yürürlüğe
@@ -15605,16 +15634,14 @@ değiştirilmiştir.
 [140]
 2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde
 Kararnamenin 203 üncü maddesiyle 81 inci maddenin birinci fıkrasının (c) ve (f)
-bentlerinde yer alan “Bakanlar Kurulu” ibareleri “Cumhurbaşkanı” şeklinde
-değiştirilmiştir.
+bentlerinde yer alan “Bakanlar Kurulu” ibareleri “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 
 [141]
 
 4/12/2025 tarihli ve 7566 sayılı
 Kanunun 23 üncü maddesiyle bu fıkranın (a) bendinin birinci cümlesinde yer alan
 “%20’sidir.” ibaresi “%21’idir.”, ikinci cümlesinde yer alan “%11’i” ibaresi
-“%12’si”, (b) bendinde yer alan “%20” ibareleri “%21” şeklinde
-değiştirilmiştir.
+“%12’si”, (b) bendinde yer alan “%20” ibareleri “%21” şeklinde değiştirilmiştir.
 
 [142]
 
@@ -15639,16 +15666,16 @@ belirlenmiştir. Bu değişiklik yayımı tarihini takip eden ay başında yür�
 girer.
 
 [145]
-31/7/2008 tarihli ve 5797 sayılı Kanunun 2 nci
-maddesiyle; bu bentte yer alan “29/7/2003 tarihli ve 4958 sayılı Sosyal
-Güvenlik Prim Alacaklarının Yeniden Yapılandırılması ve Bazı Kanunlarda
-Değişiklik Yapılması Hakkında Kanuna göre yapılandırılan işverenler bu tecil ve
-taksitlendirme ile yapılandırmaları devam ettiği sürece” ibaresi “29/7/2003
-tarihli ve 4958 sayılı Sosyal Sigortalar
-Kurumu
-Kanununa ve 22/2/2006 tarihli ve 5458 sayılı Sosyal Güvenlik Prim Alacaklarının
-Yeniden Yapılandırılması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun
-ile diğer taksitlendirme ve yapılandırma Kanunlarına göre taksitlendiren ve
+31/7/2008 tarihli ve 5797 sayılı Kanunun 2 nci maddesiyle;
+bu bentte yer alan “29/7/2003 tarihli ve 4958 sayılı Sosyal Güvenlik Prim
+Alacaklarının Yeniden Yapılandırılması ve Bazı Kanunlarda Değişiklik Yapılması
+Hakkında Kanuna göre yapılandırılan işverenler bu tecil ve taksitlendirme ile
+yapılandırmaları devam ettiği sürece” ibaresi “29/7/2003 tarihli ve 4958 sayılı
+Sosyal Sigortalar
+Kurumu Kanununa ve 22/2/2006
+tarihli ve 5458 sayılı Sosyal Güvenlik Prim Alacaklarının Yeniden
+Yapılandırılması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun ile
+diğer taksitlendirme ve yapılandırma Kanunlarına göre taksitlendiren ve
 yapılandıran işverenler bu tecil, taksitlendirme ve yapılandırmaları devam
 ettiği sürece” şeklinde değiştirilmiştir.
 
@@ -15663,11 +15690,11 @@ ve 2886 sayılı Devlet İhale Kanununa, 4/1/2002 tarihli ve 4734 sayılı Kamu
 İhale Kanununa ve uluslararası anlaşma hükümlerine istinaden yapılan alım ve
 yapım işleri ile 4734 sayılı Kanundan istisna olan alım ve yapım işlerine
 ilişkin işyerleri, sosyal güvenlik destek primine tabi çalışanlar ve yurt
-dışında çalışan sigortalılar hakkında uygulanmaz.” Şeklinde, aynı bentte yer
-alan “Bu fıkrayla düzenlenen destek unsurundan diğer ilgili mevzuat uyarınca
-ayrıca yararlanmakta olan işverenler aynı dönem için ve mükerrer olarak bu
-destek unsurundan yararlanamaz. Bu durumda, işverenlerin tercihleri dikkate
-alınmak suretiyle uygulama, destek unsurlarından sadece biriyle sınırlı olarak
+dışında çalışan sigortalılar hakkında uygulanmaz.” Şeklinde, aynı bentte yer alan
+“Bu fıkrayla düzenlenen destek unsurundan diğer ilgili mevzuat uyarınca ayrıca
+yararlanmakta olan işverenler aynı dönem için ve mükerrer olarak bu destek
+unsurundan yararlanamaz. Bu durumda, işverenlerin tercihleri dikkate alınmak
+suretiyle uygulama, destek unsurlarından sadece biriyle sınırlı olarak
 yapılır.” Cümleleri “Bu fıkra ve diğer ilgili mevzuatla sağlanan sigorta prim
 desteklerinin aynı dönem için birlikte uygulanması halinde, bu destek öncelikle
 uygulanır.” şeklinde değiştirilmiştir.
@@ -15734,8 +15761,8 @@ maddesiyle, bu fıkrada yer alan “6,5” ibaresi 1/1/2017 tarihinden geçerli 
 
 [156]
 
-4/12/2025 tarihli ve 7566 sayılı
-Kanunun 24 üncü maddesiyle bu fıkrada yer alan “7,5” ibaresi “9” şeklinde
+4/12/2025 tarihli ve 7566 sayılı Kanunun
+24 üncü maddesiyle bu fıkrada yer alan “7,5” ibaresi “9” şeklinde
 değiştirilmiştir.
 
 [157]
@@ -15744,8 +15771,8 @@ iken, 17/4/2008 tarihli ve 5754 sayılı Kanunun 49 uncu maddesiyle metne
 işlendiği şekilde değiştirilmiş, aynı maddenin ikinci ve beşinci fıkralarında
 yer alan “döner sermayeli kuruluşlar,” ibaresinden sonra gelmek üzere “kanunla
 kurulan kurum ve kuruluşlar” ibaresi, dokuzuncu fıkrasında yer alan “yapılacak
-yerinde tespit kriterleri,” ibaresinden sonra gelmek üzere “uzlaşma
-komisyonlarının oluşumu, çalışma usûl ve esasları” ibaresi eklenmiştir.
+yerinde tespit kriterleri,” ibaresinden sonra gelmek üzere “uzlaşma komisyonlarının
+oluşumu, çalışma usûl ve esasları” ibaresi eklenmiştir.
 
 [158]
 15/7/2016 tarihli ve 6728 sayılı Kanunun 48 inci
@@ -15791,24 +15818,24 @@ tabi tutulan” ibaresinden sonra gelmek üzere “veya işletmelerde meslekî e
 gören” ibaresi eklenmiştir.
 
 [164]
-2/1/2017 tarihli ve 681 sayılı KHK’nin 85 inci
-maddesiyle bu fıkrada yer alan “(g) bentleri” ibaresinden sonra gelmek üzere
-“ile aynı maddenin onikinci, onüçüncü ve ondördüncü fıkraları” ibaresi 1/3/2017
+2/1/2017 tarihli ve 681 sayılı KHK’nin 85 inci maddesiyle
+bu fıkrada yer alan “(g) bentleri” ibaresinden sonra gelmek üzere “ile aynı
+maddenin onikinci, onüçüncü ve ondördüncü fıkraları” ibaresi 1/3/2017
 tarihinden geçerli olmak üzere eklenmiş; daha sonra bu hüküm 1/2/2018 tarihli
 ve 7073 sayılı Kanunun 84 üncü maddesiyle aynen kabul edilerek 1/3/2017
 tarihinde yürürlüğe girmek üzere kanunlaşmıştır.
 
 [165]
 25/3/2020 tarihli ve 7226 sayılı Kanunun 45 inci
-maddesiyle bu fıkranın birinci cümlesinde yer alan “çalışanlar,” ibaresi
-“çalışanlar ile” şeklinde, “alanlar” ibaresi “alanlardan” şeklinde, “yirmi”
-ibaresi “sekiz” şeklinde değiştirilmiş ve “ile bu Kanunun ek 9 uncu maddesinin
-birinci fıkrasına tabi olanlardan” ibaresi madde metninden çıkarılmıştır.
+maddesiyle bu fıkranın birinci cümlesinde yer alan “çalışanlar,” ibaresi “çalışanlar
+ile” şeklinde, “alanlar” ibaresi “alanlardan” şeklinde, “yirmi” ibaresi “sekiz”
+şeklinde değiştirilmiş ve “ile bu Kanunun ek 9 uncu maddesinin birinci
+fıkrasına tabi olanlardan” ibaresi madde metninden çıkarılmıştır.
 
 [166]
-9/1/2025 tarihli ve 7538 sayılı Kanunun 11 inci
-maddesi ile bu fıkrada yer alan “(c) ve (d) bentlerinde” ibaresi “(c), (d) ve
-(g) bentleri ile 60 ıncı maddenin sekizinci ve onuncu fıkralarında”
+9/1/2025 tarihli ve 7538 sayılı Kanunun 11 inci maddesi
+ile bu fıkrada yer alan “(c) ve (d) bentlerinde” ibaresi “(c), (d) ve (g)
+bentleri ile 60 ıncı maddenin sekizinci ve onuncu fıkralarında”
 şeklinde değiştirilmiştir.
 
 [167]
@@ -15849,10 +15876,10 @@ yer alan “Bakanlar Kurulu” ibaresi “Cumhurbaşkanı” şeklinde değişti
 
 [173]
 13/2/2011 tarihli ve 6111 sayılı
-Kanunun 43 üncü maddesiyle, bu fıkranın ilk cümlesinde geçen “daha önce
-başlayıp devam eden nakdi olmayanlar” ibaresinden sonra gelmek üzere “ile kamu
-kurum ve kuruluşları tarafından proje ve faaliyetleri karşılığında kamu kurum
-ve kuruluşlarına sağlananlar” ibaresi eklenmiştir.
+Kanunun 43 üncü maddesiyle, bu fıkranın ilk cümlesinde geçen “daha önce başlayıp
+devam eden nakdi olmayanlar” ibaresinden sonra gelmek üzere “ile kamu kurum ve
+kuruluşları tarafından proje ve faaliyetleri karşılığında kamu kurum ve
+kuruluşlarına sağlananlar” ibaresi eklenmiştir.
 
 [174]
 Bu madde başlığı “Afet durumunda belgelerin verilme
@@ -15899,8 +15926,7 @@ maddesiyle; bu fıkrada yer alan “meslek hastalığı” ibaresinden sonra gel
 
 [182]
 10/9/2014 tarihli ve 6552 sayılı Kanunun 53 üncü
-maddesiyle, bu fıkrada yer alan “altı ay” ibaresi “on iki ay” şeklinde
-değiştirilmiştir.
+maddesiyle, bu fıkrada yer alan “altı ay” ibaresi “on iki ay” şeklinde değiştirilmiştir.
 
 [183]
 20/7/2025 tarihli ve 7555 sayılı Kanunun 26 ncı
@@ -15974,9 +16000,9 @@ Kanunun 22 nci maddesiyle bu fıkrada yer alan “%32,5’i” ibaresi “%33,5�
 “%20’si” ibaresi “%21’i” şeklinde değiştirilmiştir.
 
 [195]
-Bu maddenin “Ev hizmetlerinde çalışanların
-sigortalılığı” olan başlığı, 21/3/2018 tarihli ve 7103 sayılı Kanunun 68 inci
-maddesiyle metne işlendiği şekilde değiştirilmiştir.
+Bu maddenin “Ev hizmetlerinde çalışanların sigortalılığı”
+olan başlığı, 21/3/2018 tarihli ve 7103 sayılı Kanunun 68 inci maddesiyle metne
+işlendiği şekilde değiştirilmiştir.
 
 [196]
 21/3/2018 tarihli ve 7103 sayılı Kanunun 68 inci
@@ -15998,8 +16024,8 @@ değiştirilmiştir.
 
 [199]
 
-29/4/2021 tarihli ve 7318 sayılı Kanunun 14 üncü maddesiyle, bu fıkrada yer
-alan “1.000” ibaresi “1.100” şeklinde değiştirilmiştir.
+29/4/2021 tarihli ve 7318 sayılı Kanunun 14 üncü maddesiyle, bu fıkrada yer alan
+“1.000” ibaresi “1.100” şeklinde değiştirilmiştir.
 
 [200]
 30/3/2023 tarihli ve 7447 sayılı Kanunun 11
@@ -16033,8 +16059,7 @@ değiştirilmiştir.
 
 [206]
 12/1/2023 tarihli ve 7431 sayılı Kanunun 3 üncü
-maddesiyle bu fıkrada yer alan “3.500” ibaresi “5.500” şeklinde
-değiştirilmiştir.
+maddesiyle bu fıkrada yer alan “3.500” ibaresi “5.500” şeklinde değiştirilmiştir.
 
 [207]
 30/3/2023 tarihli ve 7447 sayılı Kanunun 12 nci
@@ -16043,8 +16068,7 @@ değiştirilmiştir.
 
 [208]
 25/1/2024 tarihli ve 7495 sayılı Kanunun 5 inci
-maddesiyle, bu fıkrada yer alan “7.500” ibaresi “10.000” şeklinde
-değiştirilmiştir.
+maddesiyle, bu fıkrada yer alan “7.500” ibaresi “10.000” şeklinde değiştirilmiştir.
 
 [209]
 28/7/2024 tarihli ve 7524 sayılı Kanunun 29 uncu
@@ -16105,8 +16129,7 @@ işlendiği şekilde değiştirilmiştir.
 25/4/2013 tarihli ve 6462 sayılı Kanunun 1 inci
 maddesiyle, bu maddenin başlığında yer alan “sakatlık” ibaresi “engellilik”,
 birinci fıkrasında yer alan “özrü” ibaresi “engeli”, ikinci ve üçüncü
-fıkralarında yer alan “sakatlığı” ibareleri “engelliliği” şeklinde
-değiştirilmiştir.
+fıkralarında yer alan “sakatlığı” ibareleri “engelliliği” şeklinde değiştirilmiştir.
 
 [220]
 9/1/2025 tarihli ve 7538 sayılı Kanunun 15 inci
@@ -16154,8 +16177,8 @@ Kanunun yayımı tarihi olan 10/2/2016 tarihini takip eden ödeme dönemi başı
 yürürlüğe gireceği adı geçen Kanunun 35 inci maddesi ile hüküm altına alınmıştır.
 
 [227]
-29/1/2016 tarihli ve 6663 sayılı Kanunun 31 inci
-maddesiyle bu bendin birinci ve üçüncü cümlelerinde yer alan “ve (b)” ibareleri
+29/1/2016 tarihli ve 6663 sayılı Kanunun 31 inci maddesiyle
+bu bendin birinci ve üçüncü cümlelerinde yer alan “ve (b)” ibareleri
 yürürlükten kaldırılmış olup, söz konusu değişikliğin, 6663 sayılı Kanunun
 yayımı tarihi olan 10/2/2016 tarihini takip eden ödeme dönemi başında yürürlüğe
 gireceği adı geçen Kanunun 35 inci maddesi ile hüküm altına alınmıştır.
@@ -16166,8 +16189,8 @@ maddesiyle, Geçici 14 üncü maddenin birinci fıkrasının (d) bendinde geçen
 sayılı Kanuna göre” ibaresi ile ikinci fıkrasında geçen “3713 sayılı Kanun
 kapsamında” ibaresi “2330 sayılı Nakdi Tazminat ve Aylık Bağlanması Hakkında
 Kanun veya 2330 sayılı Kanun hükümleri uygulanarak aylık bağlanmasını
-gerektiren kanunlar veya 5434 sayılı Kanunun 56 ve mülga 64 üncü maddeleri
-kapsamında” şeklinde değiştirilmiştir.
+gerektiren kanunlar veya 5434 sayılı Kanunun 56 ve mülga 64 üncü maddeleri kapsamında”
+şeklinde değiştirilmiştir.
 
 [229]
 31/7/2008 tarihli ve 5797 sayılı
@@ -16176,8 +16199,8 @@ tarafından düzenlenen kurslarda usta öğretici olarak çalıştırılanlar”
 metinden çıkarılmıştır.
 
 [230]
-15/5/2008 tarihli ve 5763 sayılı
-Kanunun 25 inci maddesiyle bu madde başlığı “Kendi adına ve hesabına tarımsal
+15/5/2008 tarihli ve 5763 sayılı Kanunun
+25 inci maddesiyle bu madde başlığı “Kendi adına ve hesabına tarımsal
 faaliyette bulunan sigortalılara ilişkin geçiş hükmü” iken 1/10/2008 tarihinden
 geçerli olmak üzere metne işlendiği şekilde değiştirilmiştir.
 
@@ -16206,13 +16229,12 @@ Kararnamenin 203 üncü maddesiyle bu fıkrada yer alan “Bakanlar Kurulu” ib
 “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 
 [235]
-2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde
-Kararnamenin 203 üncü maddesiyle bu fıkrada yer alan “Sosyal Güvenlik Kurumu,
-Maliye Bakanlığı, Hazine Müsteşarlığı, Devlet Plânlama Teşkilatı Müsteşarlığı,
-Bankacılık Düzenleme ve Denetleme Kurumu, Tasarruf Mevduatı Sigorta Fonu,
-Sandık iştirakçilerini istihdam eden kuruluşlar ile sandıkların görüş ve
-önerileri alınarak Bakanlar Kurulu” ibaresi “Cumhurbaşkanı” şeklinde
-değiştirilmiştir.
+2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin
+203 üncü maddesiyle bu fıkrada yer alan “Sosyal Güvenlik Kurumu, Maliye
+Bakanlığı, Hazine Müsteşarlığı, Devlet Plânlama Teşkilatı Müsteşarlığı,
+Bankacılık Düzenleme ve Denetleme Kurumu, Tasarruf Mevduatı Sigorta Fonu, Sandık
+iştirakçilerini istihdam eden kuruluşlar ile sandıkların görüş ve önerileri
+alınarak Bakanlar Kurulu” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 
 [236]
 
@@ -16297,17 +16319,17 @@ sürelerin bitiminden itibaren bir ay uzatılmıştır.
 31/3/2015 tarihli ve 29312 sayılı Resmi Gazete’de
 yayımlanan 23/3/2015 tarihli ve 2015/7470 sayılı Bakanlar Kurulu Kararı Eki
 Kararın 1 inci maddesiyle, bu maddede yer alan başvuru süresi ile ilk taksit
-ödeme süresinin aynı maddenin birinci fıkrasının (d) bendinde belirtilen
-borçlular yönünden maddede belirtilen sürelerin bitiminden itibaren altı ay
-uzatılması kararlaştırılmıştır.
+ödeme süresinin aynı maddenin birinci fıkrasının (d) bendinde belirtilen borçlular
+yönünden maddede belirtilen sürelerin bitiminden itibaren altı ay uzatılması
+kararlaştırılmıştır.
 
 [249]
 15/7/2016 tarihli ve 6728 sayılı Kanunun 54 üncü
-maddesiyle, bu maddenin birinci fıkrasının (a) bendinde yer alan “2016 yılında
-cari aya ilişkin verilen aylık prim ve hizmet belgelerinde” ibaresinden sonra
-gelmek üzere “veya muhtasar ve prim hizmet beyannamelerinde” ibaresi, aynı
-maddenin üçüncü fıkrasında yer alan “aylık prim ve hizmet belgelerini” ibaresinden
-sonra gelmek üzere “veya muhtasar ve prim hizmet beyannamelerini” ibaresi
+maddesiyle, bu maddenin birinci fıkrasının (a) bendinde yer alan “2016 yılında cari
+aya ilişkin verilen aylık prim ve hizmet belgelerinde” ibaresinden sonra gelmek
+üzere “veya muhtasar ve prim hizmet beyannamelerinde” ibaresi, aynı maddenin
+üçüncü fıkrasında yer alan “aylık prim ve hizmet belgelerini” ibaresinden sonra
+gelmek üzere “veya muhtasar ve prim hizmet beyannamelerini” ibaresi
 eklenmiştir.
 
 [250]
@@ -16319,8 +16341,8 @@ prim hizmet beyannamelerinde” ibaresi eklenmiştir.
 [251]
 15/7/2016 tarihli ve 6728 sayılı Kanunun 54 üncü
 maddesiyle, bu fıkrada yer alan “aylık prim ve hizmet belgelerinde” ibaresinden
-sonra gelmek üzere “veya Maliye Bakanlığına verilecek muhtasar ve prim hizmet
-beyannamelerinde” ibaresi eklenmiştir.
+sonra gelmek üzere “veya Maliye Bakanlığına verilecek muhtasar ve prim hizmet beyannamelerinde”
+ibaresi eklenmiştir.
 
 [252]
 Bu bendin 2017 yılında uygulanması ile ilgili
