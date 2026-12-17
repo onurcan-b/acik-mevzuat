@@ -1303,11 +1303,17 @@ işletmeler için üçte ikisi, yirmi ve üzerinde personel çalıştıran işle
 üçte biri; mesleki eğitim merkezi programına devam eden öğrencilere ödenebilecek
 en az ücretin ise tamamı 25/8/1999 tarihli ve 4447 sayılı İşsizlik Sigortası Kanununun
 53 üncü maddesinin üçüncü fıkrasının (B) bendinin (h) alt bendi için ayrılan tutardan
-Devlet katkısı olarak ödenir. Bu kapsamda yapılacak ödemeleri on eğitim ve öğretim
-yılına kadar uzatmaya Cumhurbaşkanı yetkilidir. Staj yapacak işletme bulunamaması
-nedeniyle stajını okulda yapan ortaöğretim öğrencileri ile öğretim programı gereği
-staj yapmak zorunda olmayan yükseköğretim öğrencilerinin yaptıkları stajlar bu fıkra
-hükmü kapsamı dışındadır. Kamu kurum ve kuruluşlarına Devlet katkısı ödenmez.
+Devlet katkısı olarak ödenir. Bu kapsamda yapılacak ödemeleri
+her defasında bir eğitim
+ve öğretim yılı olmak üzere on beş
+
+eğitim ve öğretim yılına kadar uzatmaya Cumhurbaşkanı yetkilidir. Staj yapacak
+işletme bulunamaması nedeniyle stajını okulda yapan ortaöğretim öğrencileri ile
+öğretim programı gereği staj yapmak zorunda olmayan yükseköğretim öğrencilerinin
+yaptıkları stajlar bu fıkra hükmü kapsamı dışındadır. Kamu kurum ve kuruluşlarına
+Devlet katkısı ödenmez.
+
+[22]
 
 (Ek ikinci fıkra:21/12/2021-7346/14
 md.)
@@ -1323,7 +1329,12 @@ bu fıkrayı düzenleyen Kanunla yapılan değişiklikler sebebiyle 2021-2022 e�
 Devlet katkısı ödemesi yapılmaz.
 
 Bu maddenin uygulanmasına
-ilişkin usul ve esaslar Bakanlık ve Türkiye İş Kurumu tarafından belirlenir.
+ilişkin usul ve esaslar
+Cumhurbaşkanı
+
+tarafından
+belirlenir.
+[23]
 
 Geçici Madde 13 – (Ek:
 9/5/2018-7141/9 md.)
@@ -1530,7 +1541,18 @@ sonucunda Cumhurbaşkanının andiçerek göreve başladığı tarihte
 Geçici Madde 12
 
 6/9/2021 tarihinden itibaren geçerli
-olmak üzere yayımı tarihinde (25/12/2021)
+olmak üzere yayımı tarihinde
+
+(25/12/2021)
+
+7599
+
+Geçici Madde 12
+
+14/9/2026 tarihinden itibaren
+geçerli olmak üzere yayımı tarihinde
+
+(10/12/2026)
 
 [1]
 29/6/2001 tarihli ve 4702 sayılı Kanunun 22 nci
@@ -1563,8 +1585,8 @@ ve Mesleki Eğitim Kuruluna yapılmış sayılacağı hüküm altına alınmış
 
 [5]
 2/12/2016 tarihli ve 6764 sayılı Kanunun 36 ncı
-maddesiyle bu fıkraya “okullarda” ibaresinden sonra gelmek üzere “,
-yükseköğretim kurumlarında” ibaresi eklenmiştir.
+maddesiyle bu fıkraya “okullarda” ibaresinden sonra gelmek üzere “, yükseköğretim
+kurumlarında” ibaresi eklenmiştir.
 
 [6]
 2/12/2016 tarihli ve 6764 sayılı Kanunun 37 nci
@@ -1583,8 +1605,8 @@ maddesiyle bu fıkrada yer alan "eğitilirler" ibaresi,
 "eğitilebilirler" olarak değiştirilmiştir.
 
 [9]
-2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin
-193 üncü maddesiyle bu fıkrada yer alan “Bakanlar Kurulu” ibaresi
+2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde
+Kararnamenin 193 üncü maddesiyle bu fıkrada yer alan “Bakanlar Kurulu” ibaresi
 “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 
 [10]
@@ -1607,9 +1629,9 @@ hüküm 1/1/2002 tarihinde yürürlüğe girecektir.
 
 [13]
 18/6/2017 tarihli ve 7033 sayılı Kanunun 32 nci
-maddesiyle, bu fıkrada yer alan “ortaöğretim” ibaresinden sonra gelmek üzere
-“öğrencileri ile yükseköğretim kurumları ve birimlerinde yapan yükseköğretim”
-ibaresi eklenmiştir.
+maddesiyle, bu fıkrada yer alan “ortaöğretim” ibaresinden sonra gelmek üzere “öğrencileri
+ile yükseköğretim kurumları ve birimlerinde yapan yükseköğretim” ibaresi
+eklenmiştir.
 
 [14]
 21/12/2021 tarihli ve 7346 sayılı Kanunun 12 nci
@@ -1642,9 +1664,9 @@ belirlenecek süre kadar çalışmış ve ustalık eğitimi kurslarını” ibar
 14/1/2015 tarihli ve 6585 sayılı Kanunun 19 uncu
 maddesiyle bu fıkrada yer alan “açacaklardan, meslek odaları ise işyeri sahibi
 olarak üye kaydı yaptıracaklardan, ustalık belgesi istemek zorundadır.” ibaresi
-“açılışında, esnaf ve sanatkârlar ile tacirlerin kendilerinden veya işyerinde
-her bir meslek dalında çalıştırdıkları en az birer çalışanından ustalık belgesi
-ya da en az ön lisans diploması istemek zorundadır.” şeklinde değiştirilmiştir.
+“açılışında, esnaf ve sanatkârlar ile tacirlerin kendilerinden veya işyerinde her
+bir meslek dalında çalıştırdıkları en az birer çalışanından ustalık belgesi ya
+da en az ön lisans diploması istemek zorundadır.” şeklinde değiştirilmiştir.
 
 [19]
 Ustalık belgesi ile ilgili olarak 18/5/2004 tarihli
@@ -1659,3 +1681,20 @@ ile” ibaresi madde metninden çıkarılmıştır.
 2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde
 Kararnamenin 193 üncü maddesiyle bu fıkrada yer alan “tüzükle” ibaresi
 “Cumhurbaşkanınca çıkarılan yönetmelikle” şeklinde değiştirilmiştir.
+
+[22]
+
+3/12/2026 tarihli ve 7599 sayılı Kanunun 2 nci maddesi ile bu fıkranın
+üçüncü cümlesinde yer alan “on” ibaresi “
+her
+defasında bir eğitim ve öğretim yılı olmak üzere on beş
+” şeklinde
+değiştirilmiştir.
+
+[23]
+
+3/12/2026 tarihli ve 7599 sayılı Kanunun 2 nci maddesi ile bu fıkrada yer
+alan
+“Bakanlık ve Türkiye İş Kurumu” ibaresi “
+Cumhurbaşkanı
+” şeklinde değiştirilmiştir.

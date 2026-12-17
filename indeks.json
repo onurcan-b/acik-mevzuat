@@ -2144,7 +2144,7 @@
       "type": "KANUN",
       "path": "kanunlar/3308-mesleki-egitim-kanunu",
       "source_mevzuat_id": "104448",
-      "content_sha256": "d205be6fe6691f71ea378b1ce1cb29b3ceab5b55522aa596a0288f3abf02c116",
+      "content_sha256": "2c96b340a737bf4f1b8f77b83ec35aa3d15c9179517dd12f45e31f27480e9f31",
       "fetch_status": "ok"
     },
     {
@@ -5177,7 +5177,7 @@
       "type": "KANUN",
       "path": "kanunlar/5520-kurumlar-vergisi-kanunu",
       "source_mevzuat_id": "102961",
-      "content_sha256": "c0721e1f50ebd512c2f8ed4c064495c1484491722b6786afdd3eea443bd13398",
+      "content_sha256": "fab0a9bbcc25d2bfcceb2c3673782d541826ea798bdcce0821e212ca85cfdc8c",
       "fetch_status": "ok"
     },
     {
