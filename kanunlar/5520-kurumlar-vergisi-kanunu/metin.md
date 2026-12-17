@@ -2649,12 +2649,17 @@ ettikleri kazançlarına da bu indirim uygulanır.
 md.)
 
 (Değişik:21/5/2026-7582/8 md.)
-Kurumlar vergisi oranı, sanayi
-sicil belgesini haiz ve fiilen üretim faaliyetiyle iştigal eden kurumların
-münhasıran üretim faaliyetlerinden elde ettikleri kazançları ile zirai üretim
-faaliyetiyle iştigal eden kurumların münhasıran bu üretim faaliyetlerinden elde
-ettikleri kazançlarına %12,5 olarak uygulanır. Bu fıkra kapsamında indirimli
-orandan faydalanılan kazançlar için yedinci fıkra kapsamında ayrıca indirim uygulanmaz.
+Kurumlar vergisi oranı,
+(kıymetli maden
+rafinerileri, petrol rafinerileri, tütün mamulleri ve alkollü içki üreticileri
+hariç)
+sanayi sicil
+belgesini haiz ve fiilen üretim faaliyetiyle iştigal eden kurumların münhasıran
+üretim faaliyetlerinden elde ettikleri kazançları ile zirai üretim faaliyetiyle
+iştigal eden kurumların münhasıran bu üretim faaliyetlerinden elde ettikleri
+kazançlarına %12,5 olarak uygulanır. Bu fıkra kapsamında indirimli orandan
+faydalanılan kazançlar için yedinci fıkra kapsamında ayrıca indirim uygulanmaz.
+[53]
 
 (9)
 (Ek:19/1/2022-7351/15
@@ -2681,8 +2686,8 @@ dönemi %60 indirimli olarak uygulanır.
 
 Ancak, kazanç bulunmasına rağmen yararlanılmayan
 yatırıma katkı tutarları müteakip dönemlerde dikkate alınmaz.
-[53]
 [54]
+[55]
 
 (2)
 (Değişik:20/7/2025-7555/18
@@ -2750,7 +2755,7 @@ ikinci ve üçüncü fıkrada belirtilen şartların sağlanamadığının tespi
 söz konusu vergilendirme döneminde indirimli vergi oranı uygulanması nedeniyle zamanında
 tahakkuk ettirilmemiş vergiler, vergi ziyaı cezası uygulanmaksızın gecikme faiziyle
 birlikte tahsil olunur.
-[55]
+[56]
 
 (
 6) Yatırımın faaliyete geçmesinden önce devri halinde, devralan kurum, aynı
@@ -2764,7 +2769,7 @@ yatırımın tamamlanıp işletilmeye geçilmemesi durumunda üçüncü fıkran�
 bendi uyarınca indirimli vergi oranı uygulanması nedeniyle zamanında
 tahakkuk ettirilmemiş vergiler, vergi ziyaı cezası uygulanmaksızın
 gecikme faiziyle birlikte tahsil edilir.
-55
+56
 
 (7) Yatırımın kısmen veya
 tamamen faaliyete geçmesinden sonra devri halinde indirimli vergi oranından devir
@@ -2774,7 +2779,7 @@ getirmek kaydıyla yatırıma katkı tutarının kalan kısmı için yararlanır
 (8)
 (Ek:14/10/2021-7338/60
 md.)
-[56]
+[57]
 
 Yatırım teşvik belgesi bazında yapılan yatırım harcamasına yatırıma katkı
 oranının uygulanmasıyla belirlenen tutarın %10’luk kısmı, kurumlar vergisi beyannamesinin
@@ -2796,7 +2801,7 @@ mükellefleri hakkında da uygulanır.
 
 (10) Bu maddenin uygulanmasına
 ilişkin usul ve esasları belirlemeye Hazine ve Maliye Bakanlığı yetkilidir.
-[57]
+[58]
 
 Sermaye azaltımında
 vergileme
@@ -2812,10 +2817,10 @@ konu edilmesi durumunda, nakdî veya ayni sermaye ile sermayeye eklenen diğer
 unsurların toplam sermayeye oranlanması suretiyle azaltıma konu edilen tutar
 içerisindeki sermaye unsurları tespit olunur. Söz konusu oranın tespitinde;
 
-a) Sermayeye ilave
-dışında başka bir hesaba nakledilmesi, işletmeden çekilmesi veya sermaye
-hesabından başka hesaplara aktarımı kurumlar vergisine ve kâr dağıtımına veya
-ana merkeze aktarılan tutara bağlı vergi kesintisine tabi tutulacak öz sermaye
+a) Sermayeye ilave dışında
+başka bir hesaba nakledilmesi, işletmeden çekilmesi veya sermaye hesabından
+başka hesaplara aktarımı kurumlar vergisine ve kâr dağıtımına veya ana merkeze
+aktarılan tutara bağlı vergi kesintisine tabi tutulacak öz sermaye
 kalemlerinin,
 
 b) Sadece kâr dağıtımına
@@ -2852,8 +2857,8 @@ bu tutar üzerinden Kanunun 15 inci ve 30 uncu maddeleri ile 193 sayılı Kanunu
 (5) Geçmiş yıl
 zararlarının mahsubu suretiyle sermaye azaltılması durumunda, bu şekilde azaltıma
 konu edilen sermaye unsurları birinci, ikinci ve üçüncü fıkra hükümlerine göre
-tespit edilir ancak bu tutarlar üzerinden dördüncü fıkra kapsamında vergi
-kesintisi yapılmaz.
+tespit edilir ancak bu tutarlar üzerinden dördüncü fıkra kapsamında vergi kesintisi
+yapılmaz.
 
 (6) Hazine ve Maliye
 Bakanlığı bu maddenin uygulamasına ilişkin usul ve esasları belirlemeye
@@ -2883,7 +2888,7 @@ istisna kazançlar,
 
 b) 10 uncu
 maddenin birinci fıkrasının; (g), (h), (i) ve (j) bentleri kapsamındaki indirimler,
-[58]
+[59]
 
 c) 16/12/1999 tarihli
 ve 4490 sayılı Türk Uluslararası Gemi Sicili Kanunu ile 491 sayılı Kanun
@@ -3072,7 +3077,7 @@ MADDE 36-
 Vergisi Kanunu ile ek ve değişiklikleri yürürlükten kaldırılmıştır.
 
 BEŞİNCİ KISIM
-[59]
+[60]
 
 Yerel ve Küresel Asgari Tamamlayıcı
 Kurumlar Vergisi ve Geçici Maddeler
@@ -3394,7 +3399,7 @@ yapılamaz
 .
 
 İKİNCİ BÖLÜM
-[60]
+[61]
 
 Vergi Yükünün
 Hesaplanması, Asgari Tamamlayıcı Kurumlar Vergisi Matrahı,
@@ -3906,7 +3911,7 @@ yetersiz vergilendirilen ödemeler esası kapsamında küresel asgari tamamlayı
 kurumlar vergisi beş hesap dönemi boyunca sıfır olarak kabul edilir.
 
 ÜÇÜNCÜ BÖLÜM
-[61]
+[62]
 
 Küresel Asgari
 Tamamlayıcı Kurumlar Vergisinin Mükellefi, Vergilendirme Dönemi,
@@ -4059,7 +4064,7 @@ zamanı ile tahsiline ilişkin usul ve esasları belirlemeye, bildirim ve belgel
 yükümlülüğü getirmeye ve buna ilişkin usul ve esasları belirlemeye yetkilidir.
 
 DÖRDÜNCÜ BÖLÜM
-[62]
+[63]
 
 Yerel Asgari Tamamlayıcı
 Kurumlar Vergisinin Mükellefi, Vergilendirme Dönemi, Beyanı, Tarhı ve Ödenmesi
@@ -4121,7 +4126,7 @@ ile tahsiline ilişkin usul ve esasları belirlemeye, bildirim ve belgelendirme
 yükümlülüğü getirmeye ve buna ilişkin usul ve esasları belirlemeye yetkilidir.
 
 BEŞİNCİ BÖLÜM
-[63]
+[64]
 
 Diğer Hükümler
 
@@ -4505,9 +4510,9 @@ md.)
 
 (1) 1/1/2008-31/12/2035 tarihleri arasında;
 
-[64]
 [65]
 [66]
+[67]
 
 a) Dernek veya vakıflarca elde edilen Gelir Vergisi Kanununun
 94 üncü maddesinin (5) numaralı bendi ve geçici 67 nci maddesi kapsamında kesinti
@@ -4548,7 +4553,7 @@ yetkilidir.
 
 GEÇİCİ MADDE 5 – (Ek: 16/6/2009-5904/7
 md.)
-[67]
+[68]
 
 (1) Küçük ve Orta Büyüklükteki
 İşletmelerin bu madde kapsamında 31/12/2009 tarihine kadar yapılan birleşmelerinde;
@@ -4703,8 +4708,8 @@ için, bu Kanunun 32/A maddesinin ikinci fıkrasının (b) bendinde “%55”, �
 “%90” şeklinde yer alan kanuni oranlar sırasıyla “%70”, “%80” ve “%100” şeklinde
 ve (c) bendinde “%50” şeklinde yer alan kanuni oran ise “%100” şeklinde uygulanır.
 
-[68]
 [69]
+[70]
 
 (2)
 (Ek: 17/1/2019-7161/43 md.)
@@ -4722,7 +4727,7 @@ hesap dönemlerine) ait kurum kazançları için %22 olarak uygulanır.
 
 (2) Cumhurbaşkanı, birinci
 fıkrada yazılı %22 oranını %20 oranına kadar indirmeye yetkilidir.
-[70]
+[71]
 
 GEÇİCİ MADDE 11- (Ek:18/1/2019-7162/12
 md.)
@@ -4733,8 +4738,8 @@ ettikleri kazanç ve iratları dolayısıyla Avrupa Futbol Federasyonları Birli
 katılımcı futbol kulüpleri ve organizasyonda görevli tüzel kişilerden işyeri, kanuni
 ve iş merkezi Türkiye’de bulunmayanlar gelir ve kurumlar vergisinden muaftır. Bu
 muafiyet, tevkif yoluyla alınan vergileri de kapsar.
-[71]
 [72]
+[73]
 
 GEÇİCİ MADDE 12 – (Ek:17/7/2019-7186/19
 md.)
@@ -4778,9 +4783,9 @@ kazançları için kurumlar vergisi %25 oranında alınır.
 GEÇİCİ MADDE 14
 -
 (Ek: 20/1/2022-7352/2 md.)
-[73]
-
 [74]
+
+[75]
 
 (1) 14/1/1970 tarihli ve 1211
 sayılı Türkiye Cumhuriyet Merkez Bankası Kanununun 4 üncü maddesinin üçüncü fıkrasının
@@ -4831,7 +4836,7 @@ ile diğer kazançlar kurumlar vergisinden müstesnadır.
 (4)
 (Ek:26/5/2022-7407/12
 md.)
-[75]
+[76]
 
 Kurumların 31/3/2022 tarihli bilançolarında yer alan yabancı
 paralarını
@@ -4850,7 +4855,7 @@ Cumhurbaşkanı bu istisnayı
 tarihine kadar her bir geçici vergi veya yıllık hesap dönemleri
 sonu itibarıyla kurumların bilançolarında yer alan yabancı paralar için ayrı
 ayrı veya birlikte uygulatmaya yetkilidir.
-[76]
+[77]
 
 (5)
 (Ek:26/5/2022-7407/12
@@ -4873,7 +4878,7 @@ hakkında da uygulanır.
 (8) Türk lirası mevduat veya
 katılma hesabından vadeden önce çekim yapılması durumunda bu madde kapsamında istisna
 edilen tutarlar nedeniyle zamanında tahakkuk ettirilmeyen vergiler, (…)
-[77]
+[78]
 
 gecikme faiziyle birlikte tahsil olunur.
 
@@ -5129,9 +5134,9 @@ altın, döviz, menkul kıymet ve diğer sermaye piyasası araçları 31/7/2027 
 kadar banka veya aracı kurumlara bildirilir.
 
 (2) Birinci fıkra
-uyarınca bildirilen varlıkların, bildirimin yapıldığı tarihten itibaren iki ay
-içinde Türkiye’deki banka ya da aracı kurumlarda adlarına açılan hesaplara
-transfer edilmesi veya yurt dışından fiziki olarak getirilenlerin bu hesaplara
+uyarınca bildirilen varlıkların, bildirimin yapıldığı tarihten itibaren iki ay içinde
+Türkiye’deki banka ya da aracı kurumlarda adlarına açılan hesaplara transfer
+edilmesi veya yurt dışından fiziki olarak getirilenlerin bu hesaplara
 yatırılması gerekir. Fiziki olarak yurt dışından getirilen varlıkların yurda
 getirildiği, Gümrük İdaresine yapılacak beyana ilişkin belgeler ile tevsik
 olunur. Gümrük İdaresi, bu kapsamda aldığı beyanları, alındığı ayı takip eden
@@ -5215,12 +5220,12 @@ edilen vergilerin süresinde ödenmemesi, taahhütlere uyulmaması ve bu maddede
 yer alan diğer şartların yerine getirilmemesi hallerinde sekizinci fıkra
 hükmünden yararlanılamaz. Ayrıca, zamanında tahakkuk ettirilmeyen vergiler,
 vergi ziyaı cezası uygulanmaksızın gecikme faiziyle birlikte tahsil
-olunur. Vergi incelemesine başlanılan veya takdir komisyonuna sevk edilen
-tarihten sonra bu madde kapsamında yapılan bildirim dolayısıyla söz konusu
-inceleme veya takdir komisyonu kararları sonucunda yapılacak tarhiyatlar için
-de sekizinci fıkra hükmü uygulanmaz. Tahakkuk eden verginin vadesinde
-ödenmemesi vergi aslının gecikme zammı ile birlikte 6183 sayılı Kanun uyarınca
-takip ve tahsiline engel teşkil etmez. Tahsil edilmiş olan vergiler red ve
+olunur. Vergi incelemesine başlanılan veya takdir komisyonuna sevk edilen tarihten
+sonra bu madde kapsamında yapılan bildirim dolayısıyla söz konusu inceleme veya
+takdir komisyonu kararları sonucunda yapılacak tarhiyatlar için de sekizinci
+fıkra hükmü uygulanmaz. Tahakkuk eden verginin vadesinde ödenmemesi vergi
+aslının gecikme zammı ile birlikte 6183 sayılı Kanun uyarınca takip ve
+tahsiline engel teşkil etmez. Tahsil edilmiş olan vergiler red ve
 iade edilmez.
 
 (10) Bildirim süresi sona
@@ -5874,6 +5879,18 @@ için geçerli olmak üzere yayımı tarihinde
 
 (31/7/2026)
 
+7599
+
+32
+
+2027 yılı ve izleyen
+vergilendirme dönemlerinde elde edilen kazançlara, özel hesap dönemine tabi
+olan kurumların ise 2027 yılında başlayan özel hesap dönemi ve izleyen
+vergilendirme dönemlerinde elde edilen kazançlarına uygulanmak üzere yayımı
+tarihinde
+
+(10/12/2026)
+
 [1]
 2/7/2018 tarihli ve 700 sayılı KHK’nin 173 üncü maddesiyle,
 bu fıkrada yer alan “kanunlarında,” ibaresinden sonra gelmek üzere “Cumhurbaşkanlığı
@@ -5909,17 +5926,17 @@ için kefalet vermek amacıyla kurulan Katılım Finans Kefalet Anonim Şirketi.
 
 [6]
 
-14/7/2023 tarihli ve 7456 sayılı Kanunun 19 uncu maddesiyle bu maddenin
-birinci fıkrasının; (a) bendinin; (3) numaralı alt bendinde yer alan “ile
-katılma paylarının fona iadesinden doğan gelirler.” ibaresi “ve katılma
-paylarının fona iadesinden doğan gelirler ile bu fonların katılma paylarının
-213 sayılı Vergi Usul Kanununun 279 uncu maddesi kapsamında değerlenmesinden
-kaynaklanan değer artış kazançları,” şeklinde değiştirilmiş olup aynı fıkranın
-(e) bendinin; birinci paragrafında yer alan “kısmı ile aynı süreyle
-aktiflerinde yer alan taşınmazların satışından doğan kazançların %50’lik” ibaresi,
-beşinci paragrafının ilk cümlesindeki “taşınmazlar,” ibaresi yürürlükten kaldırılmış
-ve altıncı paragrafında yer alan “Menkul kıymet veya taşınmaz ticareti ve
-kiralanmasıyla” ibaresi “Menkul kıymet ticaretiyle” şeklinde değiştirilmiştir.
+14/7/2023 tarihli ve 7456 sayılı Kanunun 19 uncu maddesiyle bu maddenin birinci
+fıkrasının; (a) bendinin; (3) numaralı alt bendinde yer alan “ile katılma
+paylarının fona iadesinden doğan gelirler.” ibaresi “ve katılma paylarının fona
+iadesinden doğan gelirler ile bu fonların katılma paylarının 213 sayılı Vergi
+Usul Kanununun 279 uncu maddesi kapsamında değerlenmesinden kaynaklanan değer
+artış kazançları,” şeklinde değiştirilmiş olup aynı fıkranın (e) bendinin; birinci
+paragrafında yer alan “kısmı ile aynı süreyle aktiflerinde yer alan taşınmazların
+satışından doğan kazançların %50’lik” ibaresi, beşinci paragrafının ilk
+cümlesindeki “taşınmazlar,” ibaresi yürürlükten kaldırılmış ve altıncı
+paragrafında yer alan “Menkul kıymet veya taşınmaz ticareti ve kiralanmasıyla”
+ibaresi “Menkul kıymet ticaretiyle” şeklinde değiştirilmiştir.
 
 [7]
 8/4/2022 tarihli ve 7394 sayılı Kanunun 22 nci
@@ -5971,12 +5988,11 @@ kiralama işlemlerinde kiracının temerrüdü sebebiyle kanuni takipteki finans
 kiralama alacakları karşılığında tarafların karşılıklı mutabakatıyla kiralayanın
 her türlü tasarruf hakkını devraldığı finansal kiralama konusu taşınmazlar
 dâhil) satışından doğan kazançların %50’lik, diğerlerinin satışından doğan kazançların
-%75’lik kısmı” şeklinde değiştirilmiş olup, 7061 sayılı Kanunun 123 üncü
-maddesiyle; bu bentte yer alan “Bankalara borçları”, “bankalara veya” ibarelerine
-yönelik değişiklik ile “söz konusu kıymetlerin satışından doğan kazançların
-%75’lik kısmı” ibaresine yönelik değişikliğin parantez içi hükmünün,
-“bankaların” ibaresinden sonra eklenen hükmün 1/1/2018 tarihinde yürürlüğe
-girmesi hüküm altına alınmıştır.
+%75’lik kısmı” şeklinde değiştirilmiş olup, 7061 sayılı Kanunun 123 üncü maddesiyle;
+bu bentte yer alan “Bankalara borçları”, “bankalara veya” ibarelerine yönelik
+değişiklik ile “söz konusu kıymetlerin satışından doğan kazançların %75’lik
+kısmı” ibaresine yönelik değişikliğin parantez içi hükmünün, “bankaların” ibaresinden
+sonra eklenen hükmün 1/1/2018 tarihinde yürürlüğe girmesi hüküm altına alınmıştır.
 
 [14]
 20/8/2016 tarihli ve 6745 sayılı Kanunun 64 üncü
@@ -5987,8 +6003,8 @@ eklenmiştir.
 
 [15]
 2/7/2018 tarihli ve 700 sayılı KHK’nin 173 üncü
-maddesiyle, bu bentte yer alan “Bakanlar Kurulunca” ibaresi “Cumhurbaşkanınca”
-şeklinde değiştirilmiştir.
+maddesiyle, bu bentte yer alan “Bakanlar Kurulunca” ibaresi “Cumhurbaşkanınca” şeklinde
+değiştirilmiştir.
 
 [16]
 2/7/2018 tarihli ve 700 sayılı KHK’nin 173 üncü
@@ -6038,9 +6054,9 @@ Kurulu” ibaresi “Cumhurbaşkanı” şeklinde, (h) bendinde yer alan “Baka
 Kurulu” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 
 [24]
-31/5/2012 tarihli ve 6322 sayılı Kanunun 36 ncı
-maddesiyle bu bentte yer alan “Türkiye Kızılay Derneğine” ibaresinden sonra
-gelmek üzere “ve Türkiye Yeşilay Cemiyetine” ibaresi eklenmiştir.
+31/5/2012 tarihli ve 6322 sayılı Kanunun 36 ncı maddesiyle
+bu bentte yer alan “Türkiye Kızılay Derneğine” ibaresinden sonra gelmek üzere “ve
+Türkiye Yeşilay Cemiyetine” ibaresi eklenmiştir.
 
 [25]
 22/4/2026 tarihli ve 7578 sayılı Kanunun 20 nci
@@ -6103,10 +6119,10 @@ maddesiyle, bu fıkrada yer alan “Bakanlar Kurulunca” ibaresi “Cumhurbaşk
 
 [34]
 4/6/2008 tarihli ve 5766 sayılı Kanunun 21 inci maddesiyle
-(7) numaralı fıkra eklenmiş ve mevcut yedinci fıkra (8) olarak teselsül
-ettirilmiştir. Daha sonra 15/7/2016 tarihli ve 6728 sayılı Kanunun 59 uncu
-maddesi ile yedinci fıkrasından sonra gelmek üzere (8) numaralı fıkra eklenmiş
-ve mevcut sekizinci fıkra buna göre teselsül ettirilmiştir.
+(7) numaralı fıkra eklenmiş ve mevcut yedinci fıkra (8) olarak teselsül ettirilmiştir.
+Daha sonra 15/7/2016 tarihli ve 6728 sayılı Kanunun 59 uncu maddesi ile yedinci
+fıkrasından sonra gelmek üzere (8) numaralı fıkra eklenmiş ve mevcut sekizinci fıkra
+buna göre teselsül ettirilmiştir.
 
 [35]
 2/7/2018 tarihli ve 700 sayılı KHK’nin 173 üncü
@@ -6245,11 +6261,20 @@ projelerde sözleşmenin tarafı olarak faaliyette bulunan şirketlerin” şekl
 değiştirilmiştir.
 
 [53]
+
+3/12/2026 tarihli ve 7599 sayılı Kanunun 11 inci
+maddesi ile bu fıkrada
+yer alan “vergisi oranı,”
+ibaresinden sonra gelmek üzere “(kıymetli maden rafinerileri, petrol
+rafinerileri, tütün mamulleri ve alkollü içki üreticileri hariç)” ibaresi
+eklenmiştir.
+
+[54]
 31/5/2012 tarihli ve 6322 sayılı Kanunun 39 uncu
 maddesiyle bu fıkrada yer alan “Hazine Müsteşarlığı” ibaresi “Ekonomi
 Bakanlığı” şeklinde değiştirilmiştir.
 
-[54]
+[55]
 
 20/7/2025 tarihli ve 7555
 sayılı Kanunun 18 inci maddesiyle bu fıkrada yer alan
@@ -6267,28 +6292,28 @@ kullanılabileceği ilk hesap dönemi dahil en fazla on hesap dönemi %60 indiri
 olarak uygulanır
 ” şeklinde değiştirilmiştir.
 
-[55]
+[56]
 20/7/2025 tarihli ve 7555 sayılı Kanunun 18 inci maddesiyle
 bu maddenin beşinci fıkrasına “ikinci” ibaresinden sonra gelmek üzere “ve
 üçüncü” ibaresi eklenmiş ve altıncı fıkrasında yer alan “ikinci” ibaresi
 “üçüncü” şeklinde değiştirilmiştir.
 
-[56]
+[57]
 14/10/2021 tarihli ve 7338 sayılı Kanunun 60 ıncı
 maddesiyle yedinci fıkradan sonra gelmek üzere sekizinci fıkra eklenmiş ve diğer
 fıkralar buna göre teselsül ettirilmiştir.
 
-[57]
+[58]
 20/7/2025 tarihli ve 7555 sayılı Kanunun 18 inci
 maddesiyle bu fıkraya “belirlemeye” ibaresinden sonra gelmek üzere “Hazine ve”
 ibaresi eklenmiştir.
 
-[58]
+[59]
 21/5/2026 tarihli ve7582 sayılı Kanunun 9 uncu maddesiyle
 bu bentte yer alan “(g) ve (h)” ibaresi “(g), (h), (i) ve (j)” şeklinde
 değiştirilmiştir.
 
-[59]
+[60]
 
 28/7/2024 tarihli ve 7524 sayılı Kanunun 37 nci
 maddesiyle;
@@ -6298,103 +6323,103 @@ maddesinden
 sonra gelmek üzere bu kısım ve bölüm başlığı ile birlikte ek madde 1
 eklenmiştir.
 
-[60]
+[61]
 
 28/7/2024 tarihli ve 7524 sayılı Kanunun 40
 ıncı maddesiyle
 bu bölüm başlığı ile birlikte ek
 madde 4 eklenmiştir.
 
-[61]
+[62]
 
 28/7/2024 tarihli ve 7524 sayılı Kanunun 43
 üncü maddesiyle;
 bu bölüm başlığı ile birlikte ek
 madde 7 eklenmiştir.
 
-[62]
+[63]
 
 28/7/2024 tarihli ve 7524 sayılı Kanunun 45 inci
 maddesiyle;
 bu bölüm başlığı ile birlikte ek madde 9 eklenmiştir.
 
-[63]
+[64]
 
 28/7/2024 tarihli ve 7524 sayılı Kanunun 47
 nci maddesiyle, bu
 bölüm başlığı ile birlikte ek
 madde 11 eklenmiştir.
 
-[64]
+[65]
 25/12/2015 tarihli ve 6655 sayılı Kanunun 7 nci maddesiyle
 bu maddenin birinci fıkrasında yer alan “31/12/2015” ibaresi “31/12/2020” şeklinde
 değiştirilmiştir.
 
-[65]
+[66]
 11/11/2020 tarihli ve 7256 sayılı Kanunun 36 ncı
 maddesiyle bu fıkrada yer alan “31/12/2020” ibaresi “31/12/2025” şeklinde
 değiştirilmiştir.
 
-[66]
+[67]
 4/12/2025 tarihli ve 7566 sayılı Kanunun 29 uncu
 maddesiyle bu fıkrada yer alan “31/12/2025” ibaresi “31/12/2035” şeklinde değiştirilmiştir.
 
-[67]
+[68]
 Bu madde kapsamında yapılacak birleşmelerde
 uygulanacak indirimli kurumlar vergisi oranı ile ilgili olarak; 5/9/2009
 tarihli ve 27340 sayılı Resmi Gazete’de yayımlanan 13/8/2009 tarihli ve 2009/15386
 sayılı Bakanlar Kurulu Kararı Eki Karara bakınız.
 
-[68]
+[69]
 28/11/2017 tarihli ve 7061 sayılı Kanunun 90 ıncı
 maddesiyle, bu maddenin birinci fıkrasında yer alan “2017 takvim yılında”
 ibaresi “2017 ve 2018 takvim yıllarında” şeklinde değiştirilmiştir.
 
-[69]
+[70]
 17/1/2019 tarihli ve 7161 sayılı Kanunun 43 üncü maddesiyle,
 bu maddenin birinci fıkrasında yer alan “2017 ve 2018” ibaresi “2017, 2018 ve
 2019” şeklinde değiştirilmiştir.
 
-[70]
+[71]
 2/7/2018 tarihli ve 700 sayılı KHK’nin 173 üncü
 maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu” ibaresi “Cumhurbaşkanı” şeklinde
 değiştirilmiştir.
 
-[71]
+[72]
 11/11/2020 tarihli ve 7256 sayılı Kanunun 37 nci
 maddesiyle bu fıkrada yer alan “2020” ibaresi “2021” şeklinde değiştirilmiştir.
 
-[72]
+[73]
 12/1/2023 tarihli ve 7431 sayılı Kanunun 2 nci
 maddesiyle bu fıkrada yer alan 2019 UEFA Süper Kupa Finali ve 2021 UEFA Şampiyonlar
 Ligi Finali müsabakalarının” ibaresi “2023 UEFA Şampiyonlar Ligi Finali müsabakasının”
 şeklinde değiştirilmiştir.
 
-[73]
+[74]
 
 3/11/2022 tarihli ve 7420 sayılı Kanunun 23 üncü maddesiyle bu maddenin
 ikinci, üçüncü, dördüncü ve beşinci fıkralarında yer alan “2022 yılı sonuna”
 ibareleri “31/12/2023 tarihine” şeklinde, yedinci fıkrasında yer alan “ve
 üçüncü” ibaresi “, üçüncü ve dördüncü” şeklinde değiştirilmiştir.
 
-[74]
+[75]
 
 27/12/2023 tarihli ve 7491 sayılı Kanunun 63 üncü maddesi
 ile bu maddede yer alan “31/12/2023” ibareleri “30/6/2024” şeklinde değiştirilmiştir.
 
-[75]
+[76]
 
 26/5/2022 tarihli ve 7407 sayılı Kanunun 12 nci maddesiyle maddeye üçüncü fıkradan
 sonra gelmek üzere fıkralar eklenmiş ve müteakip fıkralar teselsül
 ettirilmiştir.
 
-[76]
+[77]
 
 29/7/2023 tarihli ve 32263 sayılı Resmî Gazete’de yayımlanan 7408 sayılı Cumhurbaşkanı
 Kararı ile bu fıkrada yer alan istisnanın, kurumların 30/6/2023 tarihli bilançolarında
 yer alan yabancı paralar itibarıyla da uygulanmasına karar verilmiştir.
 
-[77]
+[78]
 
 Anayasa Mahkemesinin 23/1/2024 Tarihli ve
 E: 2022/34, K: 2024/16 Sayılı Kararı ile bu fıkrada
