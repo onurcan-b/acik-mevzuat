@@ -3720,8 +3720,8 @@ biralar
 63
 61
 
-12,4849
-61
+17,8270
+[63]
 
 22.04
 
@@ -4093,13 +4093,13 @@ sigaralar
 
 4
 2
-[63]
+[64]
 
 2,2953
-63
+64
 
 23,7404
-63
+64
 
 2402.90.00.00.00
 
@@ -4130,13 +4130,13 @@ geçen maddelerden yapılmış purolar, uçları açık purolar ve sigarillolar
 0,2429
 
 42
-63
+64
 
 2,2953
-63
+64
 
 23,7404
-63
+64
 
 24.03
 
@@ -4152,13 +4152,13 @@ Diğer mamul tütün ve mamul tütün yerine geçen maddeler;
 0,2429
 
 42
-63
+64
 
 2,2953
-63
+64
 
 23,7404
-63
+64
 
 2403.11.00.00.00
 
@@ -4226,13 +4226,13 @@ ve çiğnemeye mahsus tütün
 0,2429
 
 42
-63
+64
 
 2,2953
-63
+64
 
 23,7404
-63
+64
 
 4813.10.00.80.00
 
@@ -4564,8 +4564,7 @@ Diğerleri (Bir soğutucu
 ünite içermeyen, sivil hava taşıtlarında kullanılmaya, binek otolarına, diğer
 karayolu taşıtlarına mahsus olmayan, pencere ve duvar tipi olmayan motorlu
 taşıtlarda şahıslar için kullanılmayan klima cihazı); 8415.90.00.90.11 (Split
-sistemlerin dış üniteleri) ve 8415.90.00.90.12 (Split sistemlerin iç
-üniteleri)]
+sistemlerin dış üniteleri) ve 8415.90.00.90.12 (Split sistemlerin iç üniteleri)]
 
 6,7
 
@@ -4760,17 +4759,17 @@ telsiz telefon cihazları
 vergisi matrahı 1.200 TL
 (4.500 TL
 )
-[64]
+[65]
 ’yi aşmayanlar
 
 - Özel tüketim
 vergisi matrahı 1.200 TL’yi
 (4.500 TL)
-64
+65
 ’yi aşıp, 2.400
 TL’yi
 (9.000 TL)
-64
+65
 ’yi
 
 aşmayanlar
@@ -6660,8 +6659,8 @@ Ekli (II) Sayılı Liste
 
 24/7/2025
 
-Anayasa Mahkemesinin 22/4/2025 tarihli
-ve E.:2024/240; K.:2025/100 sayılı Kararı
+Anayasa Mahkemesinin 22/4/2025
+tarihli ve E.:2024/240; K.:2025/100 sayılı Kararı
 
 7
 
@@ -6788,7 +6787,8 @@ eşya ile (12) numaralı bendinin (a) alt bendi” şeklinde değiştirilmiştir
 [16]
 28/11/2017
 tarihli ve 7061 sayılı Kanunun 72 nci maddesi ile eklenen bu fıkranın yürürlüğe
-gireceği tarih, aynı Kanunun 123 üncü maddesi ile 1/1/2018 olarak belirlenmiştir.
+gireceği tarih, aynı Kanunun 123 üncü maddesi ile 1/1/2018 olarak
+belirlenmiştir.
 
 [17]
 4/6/2008 tarihli
@@ -6829,11 +6829,11 @@ değiştirilmiştir.
 
 [22]
 28/11/2017
-tarihli ve 7061 sayılı Kanunun 73 üncü maddesi ile bu bentte yer alan
-“perakende satışa sunulan sigaraların birim ambalajı içinde yer alan her bir
-sigara,” ibaresi “perakende satışa sunulan sigaraların ve makaronların birim
-ambalajı içinde yer alan her bir sigara veya her bir makaron,” şeklinde ve “20
-adet sigaradan” ibaresi “20 adet sigaradan, 50 adet makarondan” şeklinde
+tarihli ve 7061 sayılı Kanunun 73 üncü maddesi ile bu bentte yer alan “perakende
+satışa sunulan sigaraların birim ambalajı içinde yer alan her bir sigara,”
+ibaresi “perakende satışa sunulan sigaraların ve makaronların birim ambalajı
+içinde yer alan her bir sigara veya her bir makaron,” şeklinde ve “20 adet
+sigaradan” ibaresi “20 adet sigaradan, 50 adet makarondan” şeklinde
 değiştirilmiştir.
 
 [23]
@@ -6966,12 +6966,12 @@ maddesiyle “31/12/2019” şeklinde değiştirilmiştir.
 [42]
 21/3/2018
 tarihli ve 7103 sayılı Kanunun 62 nci maddesiyle, bu maddede yer alan
-“2710.19.61.00.11, 2710.19.63.00.11, 2710.19.65.00.11 ve 2710.19.69.00.11
-G.T.İ.P. numaralı” ibaresi “2710.19.62.00.10, 2710.19.62.00.11,
-2710.19.64.00.10, 2710.19.64.00.11 ve 2710.19.68.00.11 G.T.İ.P. numaralı”
-şeklinde ve “2710.19.41.00.11, 2710.19.41.00.13 ve 2710.19.45.00.12 G.T.İ.P.
-numaralı” ibaresi “2710.19.43.00.11 ve 2710.20.11.00.11 G.T.İ.P. numaralı”
-şeklinde değiştirilmiştir.
+“2710.19.61.00.11, 2710.19.63.00.11, 2710.19.65.00.11 ve 2710.19.69.00.11 G.T.İ.P.
+numaralı” ibaresi “2710.19.62.00.10, 2710.19.62.00.11, 2710.19.64.00.10,
+2710.19.64.00.11 ve 2710.19.68.00.11 G.T.İ.P. numaralı” şeklinde ve “2710.19.41.00.11,
+2710.19.41.00.13 ve 2710.19.45.00.12 G.T.İ.P. numaralı” ibaresi
+“2710.19.43.00.11 ve 2710.20.11.00.11 G.T.İ.P. numaralı” şeklinde
+değiştirilmiştir.
 
 [43]
 24/5/2013 tarihli ve 6487 sayılı
@@ -7102,9 +7102,9 @@ tutarları ile maktu vergi tutarları 31/12/2025 tarihli ve 33124 (5.Mükerrer)
 sayılı Resmî Gazete’de yayımlanan 31/12/2025 tarihli ve 10799 sayılı
 Cumhurbaşkanı Kararının 1 inci maddesiyle yayımı tarihinde yürürlüğe girmek
 üzere metne işlendiği şekilde tespit edilmiş, aynı Karar ile vergi oran ve
-tutarları yeniden tespit edilen bu malların asgari maktu ve maktu vergi
-tutarları hakkında bu Kanunun 12 nci maddesinin (3) numaralı fıkrası hükmünün
-2026 yılı Ocak-Haziran dönemi için uygulanmayacağı hükme bağlanmıştır.
+tutarları yeniden tespit edilen bu malların asgari maktu ve maktu vergi tutarları
+hakkında bu Kanunun 12 nci maddesinin (3) numaralı fıkrası hükmünün 2026 yılı Ocak-Haziran
+dönemi için uygulanmayacağı hükme bağlanmıştır.
 
 [62]
 17/1/2019
@@ -7115,6 +7115,14 @@ sütleri, bebek ve devam sütleri sayılanlar” şeklinde değiştirilmiştir.
 
 [63]
 
+Bu
+mala ilişkin asgari maktu vergi tutarları 13/12/2026 tarihli ve 33459 sayılı
+Resmî Gazete’de yayımlanan 12/12/2026 tarihli ve 12129 sayılı Cumhurbaşkanı
+Kararının 1 inci maddesiyle yayımı tarihinde yürürlüğe girmek üzere metne
+işlendiği şekilde tespit edilmiştir.
+
+[64]
+
 Bu mallara ilişkin asgari
 maktu vergi tutarları ile maktu vergi tutarları 3/7/2026 tarihli ve 33299 (Mükerrer)
 sayılı Resmî Gazete’de yayımlanan 3/7/2026 tarihli ve 11489 sayılı
@@ -7124,7 +7132,7 @@ tutarları yeniden tespit edilen bu malların asgari maktu ve maktu vergi
 tutarları hakkında bu Kanunun 12 nci maddesinin (3) numaralı fıkrası hükmünün
 2026 yılı Temmuz-Aralık dönemi için uygulanmayacağı hükme bağlanmıştır.
 
-[64]
+[65]
 24/10/2025 tarihli ve 33057 sayılı
 Resmî Gazete’de yayımlanan 23/10/2025 tarihli ve 10521 sayılı Cumhurbaşkanı
 Kararının 1 inci maddesiyle bu malların özel tüketim vergisi oranlarına esas

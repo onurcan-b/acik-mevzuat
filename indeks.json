@@ -3710,7 +3710,7 @@
       "type": "KANUN",
       "path": "kanunlar/4652-polis-yuksek-ogretim-kanunu",
       "source_mevzuat_id": "103117",
-      "content_sha256": "57e9a902e2f42e0c7328f49785268072749a41113fec81e967e4e766b3df0cc1",
+      "content_sha256": "daac00e183256bb44fd26cf4e9399927006949087b29bce9e1287934c79f49f4",
       "fetch_status": "ok"
     },
     {
@@ -3962,7 +3962,7 @@
       "type": "KANUN",
       "path": "kanunlar/4760-ozel-tuketim-vergisi-kanunu",
       "source_mevzuat_id": "103107",
-      "content_sha256": "2d327bd54fe3e12ca09620c0ba5d38e7d7b3f5d965eb076861206bd7d7894fc6",
+      "content_sha256": "9250239d651cd2820161411cc932164b4dd5b6ba6d036c954c90bddca21eadf3",
       "fetch_status": "ok"
     },
     {
