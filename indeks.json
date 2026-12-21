@@ -3359,7 +3359,7 @@
       "type": "KANUN",
       "path": "kanunlar/4447-issizlik-sigortasi-kanunu-sosyal-sigortalar-kanunu-tarim-iscileri-sosyal-sigortalar-kanunu-turkiye-cumhuriyeti-emekli-sandigi-kanunu-103043",
       "source_mevzuat_id": "103043",
-      "content_sha256": "c27b3509196359b90219368b7f8066ab9d22f20bfec09d12d4138c81d6ab8558",
+      "content_sha256": "7d5506686b9e237bd02b7389a55b7bf2361d85db48b63d09bbec396f83c0e79c",
       "fetch_status": "ok"
     },
     {
@@ -8120,7 +8120,7 @@
       "type": "KANUN",
       "path": "kanunlar/7578-sosyal-hizmetler-kanunu-ve-bazi-kanunlarda-degisiklik-yapilmasina-dair-kanun",
       "source_mevzuat_id": "352103",
-      "content_sha256": "cbdf51e8f78f3fe2b74e7451f42cea022427589a5303ded31d1b3fd9ee77024c",
+      "content_sha256": "87f016a87744edb45ce609887def4eae0b5bf430b3b0d9a75a451bfc6ed7746a",
       "fetch_status": "ok"
     },
     {
