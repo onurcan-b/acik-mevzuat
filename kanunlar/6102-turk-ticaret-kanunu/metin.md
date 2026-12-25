@@ -800,7 +800,7 @@ md.)
 Sicil müdürünce verilen süre içinde tescil isteminde bulunmayan ve kaçınma
 sebeplerini de bildirmeyen kişi, sicil müdürünün teklifi üzerine mahallin en büyük
 mülki amiri tarafından bin
-(22.194)
+(28.370)
 Türk Lirası idari para cezasıyla cezalandırılır.
 [16]
 
@@ -917,7 +917,7 @@ MADDE 38
 26/6/2012-6335/5 md.)
 Tescil ve kayıt için gerçeğe aykırı beyanda bulunanlar,
 ikibin
-(44.443)
+(56.811)
 Türk Lirası idari para cezasıyla cezalandırılır.
 
 Gerçeğe
@@ -1195,7 +1195,7 @@ edildiğini veya kullanıldığını öğrenirlerse durumu yetkili makamlara bil
 
 39 ilâ 45 inci veya 48
 inci maddeleri ihlal edenler, ikibin
-(44.443)
+(56.811)
 Türk Lirası idari para cezasıyla
 cezalandırılır.
 [21]
@@ -11814,12 +11814,12 @@ e) 66 ncı maddesindeki usule aykırı olarak envanter çıkaranlar,
 f) 86 ncı maddesine göre belgeleri ibraz etmeyenler,
 
 dörtbin
-(88.997)
+(113.764)
 Türk Lirası idari para cezasıyla
 cezalandırılır.
 
 (2) 88 inci maddeye aykırı hareket edenler dörtbin
-(88.997)
+(113.764)
 
 Türk Lirası idari para cezasıyla cezalandırılır.
 
@@ -11879,7 +11879,7 @@ Bu Kanunun;
 
 a) 486 ncı maddesinin ikinci fıkrası uyarınca bildirimde
 bulunmayanlar yirmi bin
-(173.801)
+(222.169)
 Türk lirası,
 
 b)
@@ -30791,7 +30791,7 @@ MADDE 1534
 
 Kenar başlıkları metne
 dâhil olan bu Kanun 1/7/2012 tarihinde; (…)
-117
+118
 yürürlüğe girer. 1524
 üncü madde, bu Kanunun yürürlüğe girdiği tarihten itibaren bir yıl sonra yürürlüğe
 girer. Türk Ticaret Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanun hükümleri
@@ -30820,7 +30820,7 @@ Tasarruf ve Yatırım Sistemi Kanununda tanımlanan emeklilik şirketleri,
 bakımından 1/1/2013 tarihinde yürürlüğe girer.
 
 (3) (…)
-117
+118
 bu maddenin ikinci fıkrasında
 sayılanlar dışında kalan her ölçüdeki gerçek ve tüzel kişi tacirler için yayımlanan
 ve yayımlanacak olan özel Türkiye Muhasebe Standartları 1/1/2013 tarihinde yürürlüğe
@@ -31165,10 +31165,10 @@ metne işlendiği şekilde değiştirilmiştir.
 
 [3]
 26/6/2012
-tarihli ve 6335 sayılı Kanunun 1 inci maddesiyle, bu maddenin birinci fıkrasında
-yer alan “doğan hukuk davaları” ibarelerinden sonra gelmek üzere “ve çekişmesiz
-yargı işleri” ibareleri ve “ticari dava” ibaresinden sonra gelmek üzere “ve
-ticari nitelikte çekişmesiz yargı işi” ibaresi eklenmiştir.
+tarihli ve 6335 sayılı Kanunun 1 inci maddesiyle, bu maddenin birinci
+fıkrasında yer alan “doğan hukuk davaları” ibarelerinden sonra gelmek üzere “ve
+çekişmesiz yargı işleri” ibareleri ve “ticari dava” ibaresinden sonra gelmek
+üzere “ve ticari nitelikte çekişmesiz yargı işi” ibaresi eklenmiştir.
 
 [4]
 22/7/2020 tarihli ve 7251 sayılı
@@ -31193,8 +31193,8 @@ ile ticari nitelikteki çekişmesiz yargı işlerine” şeklinde değiştirilmi
 [8]
 28/3/2023 tarihli ve 7445
 sayılı Kanunun 31 inci maddesiyle bu fıkrada yer alan “paranın ödenmesi
-olan alacak ve tazminat talepleri hakkında” ibaresi “para olan alacak,
-tazminat, itirazın iptali, menfi tespit ve istirdat davalarında,” şeklinde
+olan alacak ve tazminat talepleri hakkında” ibaresi “para olan alacak, tazminat,
+itirazın iptali, menfi tespit ve istirdat davalarında,” şeklinde
 değiştirilmiştir.
 
 [9]
@@ -31243,10 +31243,10 @@ tarihli ve 6335 sayılı Kanunun 40 ıncı maddesiyle, bu fıkrada yer alan
 
 [16]
 
-17/12/2025
-tarihli ve 33110 sayılı Resmî Gazete’de yayımlanan Ticaret Bakanlığının 6102
-Sayılı Türk Ticaret Kanununa Göre 2026 Yılında Uygulanacak Olan İdari Para
-Cezalarına İlişkin Tebliği ile bu fıkradaki 1/1/2026 ile 31/12/2026 tarihleri
+10/12/2026
+tarihli ve 33456 sayılı Resmî Gazete’de yayımlanan Ticaret Bakanlığının 6102
+Sayılı Türk Ticaret Kanununa Göre 2027 Yılında Uygulanacak Olan İdari Para
+Cezalarına İlişkin Tebliği ile bu fıkradaki 1/1/2027 ile 31/12/2027 tarihleri
 arasında uygulanacak idari para cezası miktarı metne parantez içinde siyah
 puntolarla işlenmiştir.
 
@@ -31257,10 +31257,10 @@ ncı maddesine göre çıkarılacak yönetmelikte” şeklinde değiştirilmişt
 
 [18]
 
-17/12/2025 tarihli ve
-33110 sayılı Resmî Gazete’de yayımlanan Ticaret Bakanlığının 6102 Sayılı Türk
-Ticaret Kanununa Göre 2026 Yılında Uygulanacak Olan İdari Para Cezalarına
-İlişkin Tebliği ile bu fıkradaki 1/1/2026 ile 31/12/2026 tarihleri arasında uygulanacak
+10/12/2026 tarihli ve 33456
+sayılı Resmî Gazete’de yayımlanan Ticaret Bakanlığının 6102 Sayılı Türk Ticaret
+Kanununa Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin
+Tebliği ile bu fıkradaki 1/1/2027 ile 31/12/2027 tarihleri arasında uygulanacak
 idari para cezası miktarı metne parantez içinde siyah puntolarla işlenmiştir.
 
 [19]
@@ -31275,11 +31275,11 @@ Cumhuriyet savcılığına” ibaresi “makamlara” şeklinde değiştirilmiş
 
 [21]
 
-17/12/2025 tarihli ve
-33110 sayılı Resmî Gazete’de yayımlanan Ticaret Bakanlığının 6102 Sayılı Türk
-Ticaret Kanununa Göre 2026 Yılında Uygulanacak Olan İdari Para Cezalarına
-İlişkin Tebliği ile bu bentteki 1/1/2026 ile 31/12/2026 tarihleri arasında
-uygulanacak idari para cezası miktarı metne parantez içinde siyah puntolarla işlenmiştir.
+10/12/2026 tarihli ve 33456
+sayılı Resmî Gazete’de yayımlanan Ticaret Bakanlığının 6102 Sayılı Türk Ticaret
+Kanununa Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin
+Tebliği ile bu fıkradaki 1/1/2027 ile 31/12/2027 tarihleri arasında uygulanacak
+idari para cezası miktarı metne parantez içinde siyah puntolarla işlenmiştir.
 
 [22]
 15/2/2018
@@ -31319,9 +31319,10 @@ Kanunun 40 ıncı maddesiyle, bu fıkrada yer alan “küçük” ibaresi “kü
 şeklinde değiştirilmiştir.
 
 [29]
-26/6/2012 tarihli ve 6335 sayılı Kanunun
-40 ıncı maddesiyle, bu fıkrada yer alan “, 148 inci maddede yeralan birleşme
-sözleşmesini denetletme hakkı ile” ibaresi “ve” şeklinde değiştirilmiştir.
+26/6/2012 tarihli ve 6335 sayılı
+Kanunun 40 ıncı maddesiyle, bu fıkrada yer alan “, 148 inci maddede yeralan
+birleşme sözleşmesini denetletme hakkı ile” ibaresi “ve” şeklinde
+değiştirilmiştir.
 
 [30]
 Bu üst başlık “3. Bölünme
@@ -31334,9 +31335,9 @@ Kanunun 40 ıncı maddesiyle, bu fıkrada yer alan “küçük” ibaresi “kü
 orta”şeklinde değiştirilmiştir.
 
 [32]
-26/6/2012 tarihli ve 6335 sayılı Kanunun
-41 inci maddesiyle, bu fıkrada yer alan “tirajı ellibinin üstünde olan ve yurt
-düzeyinde dağıtımı yapılan en az üç gazetede” ibaresi madde metninden
+26/6/2012 tarihli ve 6335 sayılı
+Kanunun 41 inci maddesiyle, bu fıkrada yer alan “tirajı ellibinin üstünde olan
+ve yurt düzeyinde dağıtımı yapılan en az üç gazetede” ibaresi madde metninden
 çıkarılmıştır.
 
 [33]
@@ -31406,9 +31407,9 @@ ibaresinden sonra gelmek üzere “veya ticaret sicili müdürü yahut yardımc�
 huzurunda imzaladığı” ibaresi eklenmiştir.
 
 [44]
-15/7/2016 tarihli ve 6728 sayılı Kanunun
-73 üncü maddesiyle, bu fıkrada yer alan “kurucular beyanı” ibaresi yürürlükten
-kaldırılmıştır.
+15/7/2016 tarihli ve 6728 sayılı
+Kanunun 73 üncü maddesiyle, bu fıkrada yer alan “kurucular beyanı” ibaresi
+yürürlükten kaldırılmıştır.
 
 [45]
 26/6/2012 tarihli ve 6335 sayılı
@@ -31491,9 +31492,9 @@ Standartları Kurumu” şeklinde değiştirilmiştir.
 
 [58]
 26/6/2012 tarihli ve 6335 sayılı
-Kanunun 21 inci maddesiyle, bu fıkrada yer alan “bir bağımsız denetleme kuruluşu”
-ibaresi “bağımsız denetim yapmak üzere yetkilendirilen bir sermaye şirketi”
-şeklinde değiştirilmiştir.
+Kanunun 21 inci maddesiyle, bu fıkrada yer alan “bir bağımsız denetleme
+kuruluşu” ibaresi “bağımsız denetim yapmak üzere yetkilendirilen bir sermaye
+şirketi” şeklinde değiştirilmiştir.
 
 [59]
 26/6/2012 tarihli ve 6335 sayılı
@@ -31605,11 +31606,11 @@ eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiştir.
 
 [79]
 
-17/12/2025 tarihli ve 33110
+10/12/2026 tarihli ve 33456
 sayılı Resmî Gazete’de yayımlanan Ticaret Bakanlığının 6102 Sayılı Türk Ticaret
-Kanununa Göre 2026 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin
-Tebliği ile 1/1/2026 ile 31/12/2026 tarihleri arasında uygulanacak idari para
-cezası miktarı metne parantez içinde siyah puntolarla işlenmiştir.
+Kanununa Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin
+Tebliği ile bu fıkradaki 1/1/2027 ile 31/12/2027 tarihleri arasında uygulanacak
+idari para cezası miktarı metne parantez içinde siyah puntolarla işlenmiştir.
 
 [80]
 15/7/2016 tarihli ve 6728 sayılı
@@ -31781,8 +31782,8 @@ Kanunun 40 ıncı maddesiyle, bu fıkrada yer alan “tüzükte” ibaresi
 
 [108]
 26/6/2012 tarihli ve 6335 sayılı
-Kanunun 40 ıncı maddesiyle, bu fıkrada yer alan “tüzükte” ibaresi
-“yönetmelikte” şeklinde değiştirilmiştir.
+Kanunun 40 ıncı maddesiyle, bu fıkrada yer alan “tüzükte” ibaresi “yönetmelikte”
+şeklinde değiştirilmiştir.
 
 [109]
 26/6/2012 tarihli ve 6335 sayılı

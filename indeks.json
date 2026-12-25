@@ -1910,7 +1910,7 @@
       "type": "KANUN",
       "path": "kanunlar/3194-imar-kanunu",
       "source_mevzuat_id": "103150",
-      "content_sha256": "f1b88d386b602315732a49dc8f90389e811331ca3c32d96b0eb5b4f7e71c49d6",
+      "content_sha256": "defe9d90d319b564d38b31971ab08ade4f593024d6ca0d8ad46a605bd3e2a7c3",
       "fetch_status": "ok"
     },
     {
@@ -2396,7 +2396,7 @@
       "type": "KANUN",
       "path": "kanunlar/3516-olculer-ve-ayar-kanunu",
       "source_mevzuat_id": "103046",
-      "content_sha256": "4e81349910364e061c856ac43d3f68c7a17d06767b252524da602e2ddac36a48",
+      "content_sha256": "ac25fac2f3453676b7baa9672f98576eabf9b7afc89eeb08a5bcb6f94dc00d7d",
       "fetch_status": "ok"
     },
     {
@@ -3413,7 +3413,7 @@
       "type": "KANUN",
       "path": "kanunlar/4458-gumruk-kanunu",
       "source_mevzuat_id": "103044",
-      "content_sha256": "14b7cf804454ecf9450ed3c12920f0a5de8c0aa7ad53810624fca44d71ecfd42",
+      "content_sha256": "9b0ef3a26420052f299e693dfa1ec9c6230c53eec0f717ec928d9386bea12763",
       "fetch_status": "ok"
     },
     {
@@ -3962,7 +3962,7 @@
       "type": "KANUN",
       "path": "kanunlar/4760-ozel-tuketim-vergisi-kanunu",
       "source_mevzuat_id": "103107",
-      "content_sha256": "9250239d651cd2820161411cc932164b4dd5b6ba6d036c954c90bddca21eadf3",
+      "content_sha256": "8562cfa1efa8e034487773c9526fbf09cca6717880f82f94f4ce7d61457a4281",
       "fetch_status": "ok"
     },
     {
@@ -6014,7 +6014,7 @@
       "type": "KANUN",
       "path": "kanunlar/6102-turk-ticaret-kanunu",
       "source_mevzuat_id": "103039",
-      "content_sha256": "823e07f54e7efe8fbf6a6b953012e469f97c9edeed84872f13f62dc4fe6cb797",
+      "content_sha256": "13329da2db8bf519e7ad907c6d43d573f1a9240f669f6df878bd37a6adee9931",
       "fetch_status": "ok"
     },
     {
@@ -6752,7 +6752,7 @@
       "type": "KANUN",
       "path": "kanunlar/6585-perakende-ticaretin-duzenlenmesi-hakkinda-kanun",
       "source_mevzuat_id": "102925",
-      "content_sha256": "8ba6e84d489531d9176ccbcb60e8c5a628109c37c49bb89e633b2a3f0fed3375",
+      "content_sha256": "f4b465f7d89b0962c6d4432f4acc704c34461cb0a892de1509e721775280d273",
       "fetch_status": "ok"
     },
     {
@@ -8039,7 +8039,7 @@
       "type": "KANUN",
       "path": "kanunlar/7512-disisleri-teskilatini-guclendirme-vakfi-kanunu",
       "source_mevzuat_id": "328134",
-      "content_sha256": "1596482ec2c5503c9187a8613d4a29611c621cab86a9c9ef16d3aeaa7c456ecb",
+      "content_sha256": "7f0cb190d5e878fec797558b9167bfdf04a5d98767eab539fc9159f32d5f6aec",
       "fetch_status": "ok"
     },
     {

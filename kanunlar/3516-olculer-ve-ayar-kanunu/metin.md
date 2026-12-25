@@ -781,10 +781,10 @@ Ticaret Bakanlığının teklifi üzerine” ibaresi “Cumhurbaşkanı,” şek
 değiştirilmiştir.
 
 [3]
-Bu maddenin 1/1/2017 tarihinden itibaren uygulanması
-ile ilgili olarak, 29/12/2016 tarihli ve 29933 sayılı Resmî Gazete’de
-yayımlanan Bilim, Sanayi ve Teknoloji Bakanlığının MSGM-2016/22 sayılı
-Tebliğine bakınız.
+Bu maddenin 1/1/2027 tarihinden itibaren uygulanması
+ile ilgili olarak, 24/12/2026 tarihli ve 33470 sayılı Resmî Gazete’de
+yayımlanan Sanayi ve Teknoloji Bakanlığının MSÜGGM – 2026/1 sayılı Tebliğine
+bakınız.
 
 [4]
 14/2/2019 tarihli ve 7164 sayılı Kanunun 24 üncü

@@ -578,19 +578,22 @@ yönetmelikle belirlenir.
 
 Ceza hükümleri
 [5]
+[6]
 
 MADDE 18 –
 (1) Bu Kanunun;
-[6]
+[7]
 
 a) 6 ncı maddesinin ikinci fıkrasının;
-[7]
+[8]
 
 1)
 (Ek:26/1/2023-7435/16 md.)
 (a), (c) ve (ç)
-bentlerine aykırı hareket edenlere, her bir aykırılık için yirmi bin Türk
-lirası,
+bentlerine aykırı hareket edenlere, her bir aykırılık için yirmi bin
+(73.171)
+
+Türk lirası,
 
 2)
 (Ek:26/1/2023-7435/16 md.)
@@ -602,7 +605,7 @@ bendine aykırı hareket edenlere, yansıtılan maliyet tutarında,
 
 b)
 (Ek:26/1/2023-7435/16 md.)
-[8]
+[9]
 
 7 nci maddesinin ikinci ve üçüncü fıkralarına aykırı hareket
 edenlere; süresinde ödenmeyen tutarı geçmemek üzere otuz güne kadar süre
@@ -611,20 +614,29 @@ aşımında her bir gün için süresinde ödenmeyen tutarın yüzde biri oranı
 
 c) 8 inci maddesinin birinci fıkrasına aykırı hareket
 eden büyük mağaza ve zincir mağazalara, her bir mağaza ya da şubesindeki her
-bir ürün grubu için on bin Türk lirası,
+bir ürün grubu için on bin
+(230.642)
+Türk lirası,
 
 ç) 9 uncu maddesinin birinci fıkrası ile 10 uncu
-maddesinin ikinci fıkrasına aykırı hareket edenlere beş bin Türk lirası,
+maddesinin ikinci fıkrasına aykırı hareket edenlere beş bin
+(115.296)
+Türk
+lirası,
 
 d) 11 inci maddesinin birinci fıkrasına aykırı hareket
 edenlere, ayrılması gereken alandan ayrılmayan her bir metrekare için yirmi bin
-Türk lirası, aykırılığın otuz günden az olmamak üzere Bakanlıkça verilen süre
-içinde giderilmemesi hâlinde bu tutarın iki katı,
+
+(461.318)
+Türk lirası, aykırılığın otuz günden az olmamak üzere
+Bakanlıkça verilen süre içinde giderilmemesi hâlinde bu tutarın iki katı,
 
 e) 11 inci maddesinin ikinci fıkrasına aykırı hareket
-edenlere, her bir aykırılık için elli bin Türk lirası, aykırılığın otuz günden
-az olmamak üzere Bakanlıkça verilen süre içinde giderilmemesi hâlinde bu
-tutarın iki katı,
+edenlere, her bir aykırılık için elli bin Türk
+(1.153.353)
+lirası,
+aykırılığın otuz günden az olmamak üzere Bakanlıkça verilen süre içinde
+giderilmemesi hâlinde bu tutarın iki katı,
 
 f)
 (Ek:26/1/2023-7435/16 md.)
@@ -640,7 +652,12 @@ g)
 11 inci
 maddesinin altıncı fıkrasında belirtilen ortak gelir ve gider raporunu usulüne
 uygun hazırlamayanlara veya perakende işletmelere göndermeyenlere, alışveriş
-merkezindeki her bir perakende işletme için yirmi bin Türk lirası,
+merkezindeki her bir perakende işletme için yirmi bin
+(73.171
+)
+
+Türk
+lirası,
 
 ğ) 12 nci maddesinin birinci ve ikinci fıkralarına
 aykırı hareket eden alışveriş merkezlerine, ayrılması gereken yerden ayrılmayan
@@ -649,12 +666,16 @@ otuz günden az olmamak üzere Bakanlıkça verilen süre içinde giderilmemesi
 hâlinde bu tutarın iki katı,
 
 h) 12 nci maddesinin üçüncü fıkrasına aykırı hareket
-edenlere, her bir mağazası ya da şubesi için yirmi bin Türk lirası, aykırılığın
-otuz günden az olmamak üzere Bakanlıkça verilen süre içinde giderilmemesi
-hâlinde bu tutarın iki katı,
+edenlere, her bir mağazası ya da şubesi için yirmi bin
+(461.318)
+Türk
+lirası, aykırılığın otuz günden az olmamak üzere Bakanlıkça verilen süre içinde
+giderilmemesi hâlinde bu tutarın iki katı,
 
 ı) 13 üncü maddesine göre belirlenen çalışma
-saatlerine aykırı hareket edenlere bin Türk lirası,
+saatlerine aykırı hareket edenlere bin
+(22.994)
+Türk lirası,
 
 i)
 (Değişik:3/11/2022-7420/34
@@ -664,14 +685,20 @@ mesleki davranış kurallarına ve yapılan düzenlemelere aykırı hareket eden
 ile bu maddede ayrı bir idari para cezası öngörülmemiş olması durumunda, aynı
 fıkranın (ç) bendine veya bu Kanunun diğer maddelerine göre Bakanlıkça alınan
 tedbirlere ve yapılan ikincil düzenlemelere uymayanlara her bir aykırılık için
-on bin Türk lirasından üç yüz bin Türk lirasına kadar,
-[9]
+on bin Türk lirasından üç yüz bin
+(36.584-1.097.573)
+Türk lirasına
+kadar,
+[10]
 
 j) Denetime yetkili olanlarca istenilen defter, belge
 ve diğer kayıtlar ile bunlara ilişkin bilgileri vermeyenlere veya eksik
 verenlere ya da denetim elemanlarının görevlerini yapmalarını engelleyenlere elli
-bin Türk lirasından iki yüz elli bin Türk lirasına kadar,
-[10]
+bin Türk lirasından iki yüz elli bin
+(182.927-914.644)
+Türk lirasına
+kadar,
+[11]
 
 k)
 (Ek:16/4/2020-7244/13 md.)
@@ -679,9 +706,14 @@ k)
 (Değişik:23/5/2024-7511/21
 md.)
 Ek 1 inci maddesinin birinci fıkrasına aykırı hareket edenlere her bir
-aykırılık için yüz bin Türk lirasından bir milyon Türk lirasına kadar; ikinci
-fıkrasına aykırı hareket edenlere ise her bir aykırılık için bir milyon Türk
-lirasından on iki milyon Türk lirasına kadar,
+aykırılık için yüz bin Türk lirasından bir milyon
+(230.882-2.308.836)
+Türk
+lirasına kadar; ikinci fıkrasına aykırı hareket edenlere ise her bir aykırılık
+için bir milyon Türk lirasından on iki milyon
+(2.308.836-27.706.040
+) Türk
+lirasına kadar,
 
 idari para cezası verilir.
 
@@ -689,12 +721,12 @@ idari para cezası verilir.
 öngörülen cezalar; fiilin büyük mağaza ve zincir mağaza tarafından işlenmesi
 hâlinde beş katı, alışveriş merkezi tarafından işlenmesi hâlinde ise on katı
 uygulanır.
-[11]
+[12]
 
 (3) Birinci fıkranın (ı) bendinde öngörülen ceza;
 fiilin büyük mağaza ve zincir mağaza tarafından işlenmesi hâlinde yirmi katı,
 alışveriş merkezi tarafından işlenmesi hâlinde ise elli katı uygulanır.
-[12]
+[13]
 
 (4)
 (Değişik:16/4/2020-7244/13 md.)
@@ -703,7 +735,7 @@ birinci fıkrasının (k) bendinde öngörülen idari para cezalarını uygulama
 yetkisi Haksız Fiyat Değerlendirme Kuruluna, bu maddede öngörülen diğer idari
 para cezalarını uygulama yetkisi ise Bakanlığa aittir. Bakanlığa ait olan idari
 para cezası uygulama yetkisi taşra birimlerine devredilebilir.
-[13]
+[14]
 
 (5)
 (Değişik:26/1/2023-7435/16 md.)
@@ -721,7 +753,7 @@ işletmelerin iş yerlerini altı güne kadar kapatmaya yetkilidir.
 
 (6)
 (Ek:3/11/2022-7420/34 md.)
-[14]
+[15]
 
 Bu maddede alt ve üst sınırları belirtilen idari para cezalarının
 uygulanmasında Bakanlıkça ceza tutarı belirlenirken, işlenen kabahatin
@@ -731,17 +763,24 @@ hususlar dikkate alınır.
 
 (7)
 (Ek:26/1/2023-7435/16 md.)
-[15]
+[16]
 
 Bu maddede belirtilen idari para cezalarının bir takvim yılına ilişkin toplam
-tutarı; işletmenin küçük ölçekli olması durumunda yirmi milyon Türk lirasından,
-orta ölçekli olması durumunda iki yüz milyon Türk lirasından, büyük ölçekli
-olması durumunda bir milyar Türk lirasından fazla olamaz. Bu tutar, her yıl,
-Hazine ve Maliye Bakanlığı tarafından bir önceki yıla ilişkin
-olarak 4/1/1961 tarihli ve 213 sayılı Vergi Usul Kanununun mükerrer
-298 inci maddesi uyarınca tespit ve ilân edilen yeniden değerleme oranında, takvim
-yılı başından geçerli olmak üzere artırılır.
-[16]
+tutarı; işletmenin küçük ölçekli olması durumunda yirmi milyon
+(46.176.735)
+
+Türk lirasından, orta ölçekli olması durumunda iki yüz milyon
+(461.767.357)
+
+Türk lirasından, büyük ölçekli olması durumunda bir milyar
+(2.308.836.787)
+
+Türk lirasından fazla olamaz. Bu tutar, her yıl, Hazine ve Maliye Bakanlığı
+tarafından bir önceki yıla ilişkin olarak 4/1/1961 tarihli ve 213
+sayılı Vergi Usul Kanununun mükerrer 298 inci maddesi uyarınca tespit ve ilân
+edilen yeniden değerleme oranında, takvim yılı başından geçerli olmak üzere
+artırılır.
+[17]
 
 (8) Bu Kanuna göre verilen idari para cezaları, tebliğ
 tarihinden itibaren bir ay içinde ödenir.
@@ -800,7 +839,7 @@ bulunulamaz.
 
 (3) Üretici, tedarikçi ve
 perakende işletmelerin fahiş fiyat artışı ve stokçuluk uygulamalarına yönelik (…)
-[17]
+[18]
 
 gerektiğinde denetim ve incelemelerde bulunarak
 idari para cezası uygulamak ve her türlü tedbiri almak amacıyla Haksız Fiyat
@@ -942,17 +981,13 @@ MADDE 27 –
 (1) Bu Kanun hükümlerini Bakanlar
 Kurulu yürütür.
 
-6585 SAYILI
-PERAKENDE TİCARETİN DÜZENLENMESİ HAKKINDA
+6585 SAYILI PERAKENDE TİCARETİN DÜZENLENMESİ HAKKINDA
 
-KANUNUN 18
-İNCİ MADDESİNE GÖRE 2026 YILINDA
+KANUNUN 18 İNCİ MADDESİNE GÖRE 2026 YILINDA
 
-UYGULANACAK
-OLAN İDARİ PARA
+UYGULANACAK OLAN İDARİ PARA
 
-CEZALARINA
-İLİŞKİN TABLO
+CEZALARINA İLİŞKİN TABLO
 
 6585 sayılı Kanunun 18 inci maddesinde düzenlenen 1/1/2026 ile
 31/12/2026 tarihleri arasında uygulanacak idari para cezası miktarları; Ticaret
@@ -1120,8 +1155,8 @@ uygulanmak üzere yayımı tarihinde
 
 (1/2/2023)
 
-Anayasa Mahkemesinin 1/6/2023
-tarihli ve E.:2020/56, K.:2023/108 sayılı Kararı
+Anayasa Mahkemesinin 1/6/2023 tarihli
+ve E.:2020/56, K.:2023/108 sayılı Kararı
 
 Ek Madde 1
 
@@ -1171,12 +1206,21 @@ bakınız.
 
 [6]
 
+16/12/2026 tarihli ve 33462
+sayılı Resmî Gazete’de yayımlanan Ticaret Bakanlığının 6585 sayili Perakende Ticaretin
+Düzenlenmesi Hakkinda Kanunun 18 inci Maddesine Göre 2027 Yilinda Uygulanacak
+Olan İdari Para Cezalarina İlişkin Tebliğ ile bu maddedeki 1/1/2027 ile
+31/12/2027 tarihleri arasında uygulanacak idari para cezaları miktarı metne
+parantez içinde siyah puntolarla işlenmiştir.
+
+[7]
+
 26/1/2023
 tarihli ve 7435 sayılı Kanunun 16 ncı maddesiyle bu fıkrada yer alan “Diğer
 kanunlara göre daha ağır bir cezayı gerektirmediği takdirde, bu Kanunun;” ibaresi
 “Bu Kanunun;” şeklinde değiştirilmiştir.
 
-[7]
+[8]
 
 26/1/2023 tarihli ve
 7435 sayılı Kanunun 16 ncı maddesiyle bu bentte yer alan
@@ -1185,26 +1229,26 @@ kanunlara göre daha ağır bir cezayı gerektirmediği takdirde, bu Kanunun;”
 tutarında,” ibaresi “6 ncı maddesinin ikinci fıkrasının;” şeklinde
 değiştirilmiştir.
 
-[8]
+[9]
 
 26/1/2023
 tarihli ve 7434 sayılı Kanunun 16 ncı maddesiyle fıkraya (a) bendinden sonra
 gelmek üzere bent eklenmiş, diğer bentler buna göre teselsül ettirilmiştir.
 
-[9]
+[10]
 
 26/1/2023 tarihli ve 7435 sayılı Kanunun 16 ncı
 maddesiyle bu bende “aynı fıkranın (ç) bendine” ibaresinden sonra gelmek üzere
 “veya bu Kanunun diğer maddelerine” ibaresi eklenmiştir.
 
-[10]
+[11]
 3/11/2022 tarihli ve 7420 sayılı Kanunun 34 üncü
 maddesiyle bu bentte yer alan “Bu Kanun çerçevesinde Bakanlıkça alınan
 tedbirlere ve yapılan ikincil düzenlemelere uymayanlara ve denetime” ibaresi
 “Denetime” şeklinde, “iki bin Türk lirası” ibaresi “elli bin Türk lirasından
 iki yüz elli bin Türk lirasına kadar” şeklinde değiştirilmiştir.
 
-[11]
+[12]
 
 26/1/2023 tarihli ve 7435 sayılı Kanunun 16
 ncı maddesiyle
@@ -1213,7 +1257,7 @@ bu fıkrada yer alan
 zincir mağaza, bayi işletme ve özel yetkili işletme” ibaresi “büyük mağaza ve
 zincir mağaza” şeklinde değiştirilmiştir.
 
-[12]
+[13]
 
 26/1/2023 tarihli ve 7435 sayılı Kanunun 16
 ncı maddesiyle
@@ -1222,7 +1266,7 @@ bu fıkrada yer alan “(g)” ibaresi “(ı)” şeklinde,
 “büyük mağaza, zincir mağaza, bayi işletme ve özel yetkili işletme” ibaresi
 “büyük mağaza ve zincir mağaza” şeklinde değiştirilmiştir.
 
-[13]
+[14]
 
 26/1/2023 tarihli ve
 7435 sayılı Kanunun 16 ncı maddesiyle
@@ -1230,18 +1274,18 @@ bu fıkrada yer alan “(g)” ibaresi “(ı)” şeklinde,
 bu
 fıkrada yer alan “(ı)” ibaresi “(k)” şeklinde değiştirilmiştir.
 
-[14]
+[15]
 3/11/2022 tarihli ve 7420 sayılı Kanunun 34 üncü
 maddesiyle bu maddeye beşinci fıkrasından sonra gelmek üzere fıkra eklenmiş,
 diğer fıkra buna göre teselsül ettirilmiştir.
 
-[15]
+[16]
 
 26/1/2023 tarihli ve 7435 sayılı Kanunun 16 ncı
 maddesiyle bu maddeye altıncı fıkrasından sonra gelmek üzere yedinci fıkra
 eklenmiş ve diğer fıkra buna göre teselsül ettirilmiştir.
 
-[16]
+[17]
 
 23/5/2024
 tarihli 7511 sayılı Kanunun 21 nci maddesi ile bu fıkranın birinci cümlesinde
@@ -1249,7 +1293,7 @@ yer alan “beş” ibaresi “yirmi” şeklinde, “durumunda elli” ibaresi 
 iki yüz” şeklinde ve “iki yüz elli milyon” ibaresi “bir milyar” şeklinde
 değiştirilmiştir.
 
-[17]
+[18]
 
 Anayasa Mahkemesinin 1/6/2023 tarihli ve E.:2020/56, K.:2023/108
 sayılı Kararı ile bu fıkrada yer alan “düzenlemeler yapmak,” ibaresi iptal

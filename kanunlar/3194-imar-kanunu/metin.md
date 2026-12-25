@@ -642,14 +642,13 @@ kamu hizmetlerine ayrılan yerler:
 Madde
 13 – (Başlığı ile Birlikte Değişik:4/7/2019-7181/7 md.)
 
-Özel hukuk kişilerinin
-mülkiyetinde olup uygulama imar planında düzenleme ortaklık payına konu kullanımlarda
-yer alan taşınmazlar;
+Özel hukuk kişilerinin mülkiyetinde
+olup uygulama imar planında düzenleme ortaklık payına konu kullanımlarda yer alan
+taşınmazlar;
 [14]
 
-a) Bu kullanımlardan
-umumi hizmetlere ayrılan alanlar öncelikle 18 inci maddeye göre arazi ve arsa düzenlemesi
-yapılarak,
+a) Bu kullanımlardan umumi hizmetlere
+ayrılan alanlar öncelikle 18 inci maddeye göre arazi ve arsa düzenlemesi yapılarak,
 
 b)
 (Ek:
@@ -668,11 +667,13 @@ aktarımı yapılarak,
 
 ç)
 4/11/1983
-tarihli ve 2942 sayılı Kamulaştırma Kanunu kapsamında
-sırasıyla, ilgisine göre Hazine veya ilgili idarelerin mülkiyetindeki taşınmazlar
-ile trampa yapılmak veya satın alınmak suretiyle,
 
-kamu mülkiyetine geçirilir
+tarihli ve 2942 sayılı Kamulaştırma Kanunu kapsamında sırasıyla, ilgisine göre Hazine
+veya ilgili idarelerin mülkiyetindeki taşınmazlar ile trampa yapılmak veya satın
+alınmak suretiyle,
+
+kamu mülkiyetine
+geçirilir
 .
 [15]
 
@@ -715,32 +716,31 @@ alıcı parselin metrekare birim değerinin verici parselden daha fazla olmamas�
 kaydıyla ve verici parselin ilgili idare veya kurum lehine bedelsiz
 devredilmesi suretiyle gerçekleştirilir.
 
-Düzenleme ortaklık
-payına konu kullanımlardan yol, meydan, ibadet yerleri, park ve çocuk bahçeleri
-hariç olmak üzere yapı yapılabilecek diğer alanlarda; alanların kamuya geçişi sağlanıncaya
-kadar maliklerinin talebi hâlinde ilgili kamu kuruluşunun uygun görüşü alınarak
-plandaki kullanım amacına uygun özel tesis yapılabilir.
+Düzenleme ortaklık payına konu kullanımlardan
+yol, meydan, ibadet yerleri, park ve çocuk bahçeleri hariç olmak üzere yapı yapılabilecek
+diğer alanlarda; alanların kamuya geçişi sağlanıncaya kadar maliklerinin talebi
+hâlinde ilgili kamu kuruluşunun uygun görüşü alınarak plandaki kullanım amacına
+uygun özel tesis yapılabilir.
 
-İlgili mevzuat uyarınca hiçbir şekilde yapı yapılamayacak alanlarda muvakkat
-da olsa yapı yapılmasına izin verilmez. Mevcut yapılar kamulaştırılıncaya kadar
-korunabilir. Bu alanlarda beş yıllık imar programı süresi içinde, bu madde
-hükümlerine göre işlem tesis edilerek parsel, kamu mülkiyetine geçirilmek zorundadır.
-Bu süre en fazla bir yıl uzatılabilir.
+İlgili mevzuat
+uyarınca hiçbir şekilde yapı yapılamayacak alanlarda muvakkat da olsa yapı yapılmasına
+izin verilmez. Mevcut yapılar kamulaştırılıncaya kadar korunabilir. Bu alanlarda
+beş yıllık imar programı süresi içinde, bu madde hükümlerine göre işlem tesis edilerek
+parsel, kamu mülkiyetine geçirilmek zorundadır. Bu süre en fazla bir yıl uzatılabilir.
 [16]
 
-Parsel maliklerinin
-hisselerini idareye hibe etmeleri veya bedelsiz devretmeleri durumunda, idare devir
-işlemlerini bedel almaksızın gerçekleştirmekle yükümlüdür. Bu işlemler için parsel
-maliklerinden hiçbir vergi, resim, harç, döner sermaye ücreti ve herhangi bir ad
-altında bedel alınmaz.
+Parsel maliklerinin hisselerini idareye
+hibe etmeleri veya bedelsiz devretmeleri durumunda, idare devir işlemlerini bedel
+almaksızın gerçekleştirmekle yükümlüdür. Bu işlemler için parsel maliklerinden hiçbir
+vergi, resim, harç, döner sermaye ücreti ve herhangi bir ad altında bedel alınmaz.
 
-Kamu kullanımına
-ait sosyal, kültürel ve teknik altyapı alanlarının, Hazine veya kamu mülkiyetindeki
-alanlarla trampa yapılması hâlinde, şahıs veya özel hukuk kişilerinden hiçbir vergi,
-resim, harç, ücret, döner sermaye ücreti ve herhangi bir ad altında bedel alınmaz.
+Kamu kullanımına ait sosyal, kültürel
+ve teknik altyapı alanlarının, Hazine veya kamu mülkiyetindeki alanlarla trampa
+yapılması hâlinde, şahıs veya özel hukuk kişilerinden hiçbir vergi, resim, harç,
+ücret, döner sermaye ücreti ve herhangi bir ad altında bedel alınmaz.
 
-Bu maddenin uygulanmasına ilişkin usul ve esaslar Bakanlıkça hazırlanan yönetmelikle
-belirlenir.
+Bu maddenin uygulanmasına
+ilişkin usul ve esaslar Bakanlıkça hazırlanan yönetmelikle belirlenir.
 
 İrtifak hakları:
 
@@ -772,13 +772,11 @@ fıkra:4/7/2019-7181/8 md.)
 İmar planı bulunan alanlarda,
 ifraz ve tevhit işlemleri, parselasyon planı tescil edilmiş alanlarda yapılabilir.
 
-(Ek fıkra:4/7/2019-7181/8
-md.)
-Parselasyon planı tescil edilmiş yerlerde
-yapılacak ifraz veya tevhidin imar planlarına ve imar mevzuatına uygun olması şarttır.
+(Ek fıkra:4/7/2019-7181/8 md.)
+Parselasyon planı tescil edilmiş yerlerde yapılacak ifraz veya
+tevhidin imar planlarına ve imar mevzuatına uygun olması şarttır.
 
-(Ek fıkra:4/7/2019-7181/8
-md.)
+(Ek fıkra:4/7/2019-7181/8 md.)
 10/12/2003
 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununda
 belirtilen merkezî yönetim kapsamındaki kamu idarelerinin yetkisi içindeki kamu
@@ -788,13 +786,12 @@ büyük bir kısmı uygulama imar planına uygun şekilde oluşan imar adaların
 kalan kısımlarında bu maddenin birinci ve ikinci fıkralarında yer alan hükümlerde
 belirtilen şartlar aranmaz.
 
-(Ek fıkra:4/7/2019-7181/8
-md.)
-Mevcut hâliyle yapılaşmaya elverişli olmayan
-imar parsellerinde; maliklerden birinin talebi üzerine veya doğrudan, parsel maliklerine
-kendi aralarında anlaşmaları için yapacağı tebliğden itibaren üç ay içerisinde maliklerce
-anlaşma sağlanamaması hâlinde, resen tevhit ve fiilî duruma göre ifraz yoluyla işlem
-yapmaya ilgili idare yetkilidir.
+(Ek fıkra:4/7/2019-7181/8 md.)
+Mevcut hâliyle yapılaşmaya elverişli olmayan imar parsellerinde;
+maliklerden birinin talebi üzerine veya doğrudan, parsel maliklerine kendi aralarında
+anlaşmaları için yapacağı tebliğden itibaren üç ay içerisinde maliklerce anlaşma
+sağlanamaması hâlinde, resen tevhit ve fiilî duruma göre ifraz yoluyla işlem yapmaya
+ilgili idare yetkilidir.
 
 İmar
 planlarında parsel cepheleri tayin edilmeyen yerlerde yapılacak ifrazların, asgari
@@ -884,18 +881,19 @@ yüzde kırk beşini geçemez.
 
 (Değişik fıkra:4/7/2019-7181/9 md.)
 
-(Değişik birinci cümle:
-5/12/2024-7534/6
-md.
+(Değişik
+birinci cümle:
+5/12/2024-7534/6 md.
 )
-Düzenleme ortaklık payları, düzenlemeye tabi tutulan yerler ile
-bölgenin ihtiyacı olan yol, meydan, park, otopark, çocuk bahçesi/parkı, yeşil
-saha, ibadet yeri ve karakol, Milli Eğitim Bakanlığına bağlı öğretime yönelik
-eğitim tesis alanları, kamuya ait kreş ve gündüz bakım evleri, pazar yeri, semt
-spor alanı, toplu taşıma istasyonları ve durakları, Sağlık Bakanlığına bağlı
-sağlık tesis alanları, otoyol hariç erişme kontrolünün uygulandığı yol, su
-yolu, bölgenin geneline hizmet veren spor alanı, belediye hizmet alanı, sosyal
-ve kültürel tesis alanı, kamu hizmeti için planlanan teknik altyapı ve trafo
+
+Düzenleme ortaklık payları, düzenlemeye tabi tutulan yerler ile bölgenin
+ihtiyacı olan yol, meydan, park, otopark, çocuk bahçesi/parkı, yeşil saha,
+ibadet yeri ve karakol, Milli Eğitim Bakanlığına bağlı öğretime yönelik eğitim
+tesis alanları, kamuya ait kreş ve gündüz bakım evleri, pazar yeri, semt spor
+alanı, toplu taşıma istasyonları ve durakları, Sağlık Bakanlığına bağlı sağlık
+tesis alanları, otoyol hariç erişme kontrolünün uygulandığı yol, su yolu,
+bölgenin geneline hizmet veren spor alanı, belediye hizmet alanı, sosyal ve
+kültürel tesis alanı, kamu hizmeti için planlanan teknik altyapı ve trafo
 alanları, özel tesis yapılmasına konu olmayan ağaçlandırılacak alan, rekreasyon
 alanı olarak ayrılan parseller ve mesire alanları, resmî kurum alanı, uygulama
 imar planı kararı ile getirilen diğer umumi ve kamu hizmet alanları, otogar
@@ -912,18 +910,15 @@ orana kadar taşkın kontrol tesisi için de ayrıca pay ayrılır. Kapanan imar
 yollarının öncelikle düzenleme ortaklık payına ayrılan toplam alandan düşülmesi
 esastır.
 
-(Ek fıkra:4/7/2019-7181/9
-md.)
-Üçüncü fıkrada belirtilen, bölgenin ihtiyacına
-ayrılan alanlardan belediye hizmetleri ile ilgili olanlar bu amaçlarla kullanılmak
-kaydıyla ilgili belediyesi adına, diğer alanlar ise imar planındaki kullanım amacı
-doğrultusunda bu amacı gerçekleştirecek olan idareye tahsis edilmek üzere Hazine
-adına tescil edilir.
+(Ek fıkra:4/7/2019-7181/9 md.)
+Üçüncü fıkrada belirtilen, bölgenin ihtiyacına ayrılan alanlardan
+belediye hizmetleri ile ilgili olanlar bu amaçlarla kullanılmak kaydıyla ilgili
+belediyesi adına, diğer alanlar ise imar planındaki kullanım amacı doğrultusunda
+bu amacı gerçekleştirecek olan idareye tahsis edilmek üzere Hazine adına tescil
+edilir.
 
-(Değişik
-fıkra:
-5/12/2024-7534/6
-md.
+(Değişik fıkra:
+5/12/2024-7534/6 md.
 )
 
 Düzenleme sahasında üçüncü fıkrada sözü geçen umumi
@@ -1025,6 +1020,7 @@ Düzenleme alanında
 bulunan imar adalarında, asgari parsel büyüklüğünü karşılamak kaydıyla, imar uygulama
 alanında kalan hisseli arsa ve araziler; hisse sahiplerinin muvafakati hâlinde veya
 fiilî kullanım esasına göre müstakil hâle getirilebilir.
+[24]
 
 (Ek
 fıkra:4/7/2019-7181/9 md.)
@@ -1083,8 +1079,8 @@ imar parselleri üzerinden yeni parselasyon işlemi yapılarak uygulama sahası 
 idarece uygun bir yer tahsis edilir veya anlaşma olmaması halinde davacı hak sahibinin
 kök parseldeki yeri dikkate alınarak uygulamadaki düzenleme ortaklık payı kesintisi
 düşüldükten sonraki taşınmazın rayiç bedeli üzerinden değeri ödenir.
-[24]
 [25]
+[26]
 
 (Ek fıkra:4/7/2019-7181/9
 md.)
@@ -1137,7 +1133,7 @@ Madde 21 –
 Bu Kanunun
 kapsamına giren bütün yapılar için 26 ncı maddede belirtilen istisna dışında belediye
 veya valiliklerden (....)
-[26]
+[27]
 yapı ruhsatiyesi alınması mecburidir.
 
 Ruhsat alınmış yapılarda herhangi bir değişiklik yapılması
@@ -1161,7 +1157,7 @@ Ruhsat alma şartları:
 Madde
 22 –
 Yapı ruhsatiyesi almak için belediye, valilik (....)
-[27]
+[28]
 
 bürolarına yapı sahipleri veya kanuni vekillerince dilekçe ile müracaat edilir.
 Dilekçeye sadece tapu (istisnai hallerde tapu senedi yerine geçecek belge), mimari
@@ -1170,7 +1166,7 @@ veya yoksa, ebatlı kroki eklenmesi gereklidir.
 
 Belediyeler
 veya valiliklerce (....)
-[28]
+[29]
 
 ruhsat ve ekleri incelenerek eksik ve yanlış bulunmuyorsa müracaat tarihinden itibaren
 en geç otuz gün içinde yapı ruhsatiyesi verilir.
@@ -1202,7 +1198,7 @@ Ancak,
 bunlardan parselasyon planları tasdik edilmiş olmakla beraber yolu, pis ve içme
 suyu şebekeleri gibi teknik alt yapısı henüz yapılmamış olan yerlerde, ilgili idarenin
 izni halinde ve ilgili idarece hazırlanacak projeye uygun olarak yaptıranlara (…)
-[29]
+[30]
 
 yapı ruhsatı verilir. Kanalizasyon tesisinin yapı bitirilip kullanılmaya başlanacağı
 tarihe kadar yapılmaması halinde, fosseptik veya benzeri geçici bir tesis yaptırılması
@@ -1297,7 +1293,7 @@ Kararı ile.)
 
 Köylerde yapılacak yapılar
 ve uyulacak esaslar
-[30]
+[31]
 
 Madde 27 –
 (Değişik: 12/7/2013-6495/73 md.)
@@ -1322,7 +1318,7 @@ kalan ve entegre tesis niteliğinde olmayan ve imar planı gerektirmeyen tarım 
 hayvancılık amaçlı yapıların yapı ruhsatı alınarak inşa edilmesi zorunludur. Tarım
 ve hayvancılık amaçlı yapıların denetimine yönelik fennî mesuliyet 28 inci madde
 hükümlerine göre mimar ve mühendislerce üstlenilir.
-[31]
+[32]
 
 (Ek
 fıkra:4/7/2019-7181/10 md.)
@@ -1366,14 +1362,14 @@ tabi olmaksızın ifraz hattı olarak kabul edilir.
 Çevre düzeni planında açıkça
 belirtilmediği takdirde, ihtiyaç duyulması hâlinde, köyün gelişme potansiyeli ve
 gelişme düzeyi de dikkate alınarak (…)
-32
+33
 
 özel kanunlara ilişkin hükümler saklı kalmak kaydıyla bu alanlarda
 yapılaşma kararı ve ifraz şartları belediye sınırı il sınırı olan yerlerde büyükşehir
 belediye meclisi, diğer yerlerde il genel meclisi kararı ile belirlenir. Tespitler
 kadastro paftasına işlenerek tapu sicilinde belirtilir. İhtiyaç duyulması hâlinde
 mevcut köy yerleşik alan sınırları il genel meclislerince yeniden belirlenebilir.
-[32]
+[33]
 
 İmar
 planı olmayan köy yerleşik alanı sınırları içerisinde köyün ihtiyacına yönelik olarak
@@ -1396,7 +1392,7 @@ ilişkin hususlar Bakanlıkça hazırlanan yönetmelikle belirlenir.
 
 Müelliflik, fenni mesuliyet, şantiye
 şefliği, yapı müteahhitliği ve kayıtlar:
-[33]
+[34]
 
 Madde
 28 – (Değişik: 9/12/2009-5940/1 md.)
@@ -1485,7 +1481,7 @@ ve özel hukuk tüzel kişilerine yapı inşa eden müteahhitlerin kayıtları, 
 için ayrı ayrı tutulur. Bu kayıtların birer nüshası, ilgili yapı müteahhidinin yetki
 belgelendirmesi işlemlerinde değerlendirilmek üzere Bakanlığa gönderilir. Müteahhitlere
 yetki belgesi verilmesi işlemleri, bu kayıtlar da değerlendirilerek Bakanlıkça yürütülür.
-[34]
+[35]
 
 Fenni mesullerce denetime
 ilişkin mimarlık ve mühendislik raporları hazırlanan, yapı sahibi, fenni mesuller
@@ -1549,7 +1545,7 @@ Madde
 Yapı tamamen bittiği takdirde tamamının, kısmen kullanılması
 mümkün kısımları tamamlandığı takdirde bu kısımlarının kullanılabilmesi için inşaat
 ruhsatını veren belediye, valilik (...)
-[35]
+[36]
 
 bürolarından; 27 nci maddeye göre ruhsata tabi olmayan yapıların tamamen veya kısmen
 kullanılabilmesi için ise ilgili belediye ve valilikten izin alınması mecburidir.
@@ -1558,12 +1554,12 @@ fen bakımından mahzur görülmediğinin tespiti gerekir.
 
 Belediyeler,
 valilikler (...)
-[36]
+[37]
 
 mal sahiplerinin müracaatlarını en geç otuz gün içinde neticelendirmek mecburiyetindedir.
 Aksi halde bu müddetin sonunda yapının tamamının veya biten kısmının kullanılmasına
 izin verilmiş sayılır.(...)
-36
+37
 
 Bu maddeye göre verilen izin yapı sahibini kanuna, ruhsat
 ve eklerine riayetsizlikten doğacak mesuliyetten kurtarmayacağı gibi her türlü vergi,
@@ -1588,7 +1584,7 @@ ve ilgili mevzuatına
 
 aykırı yapı yapıldığı ilgili idarece tespiti, fenni
 mesulce (...)
-[37]
+[38]
 
 tespiti ve ihbarı veya herhangi bir şekilde bu duruma muttali olunması üzerine,
 belediye veya valiliklerce o andaki inşaat durumu tespit edilir. Yapı mühürlenerek
@@ -1600,7 +1596,7 @@ imar mevzuatına aykırı olduğuna dair bilgi, tapu kayıtlarının beyanlar ha
 kaydedilmek üzere ilgili idaresince tapu dairesine en geç yedi gün içinde yazılı
 olarak bildirilir. Aykırılığın giderildiğine dair ilgili idaresince tapu dairesine
 bildirim yapılmadan beyanlar hanesindeki kayıt kaldırılamaz.
-[38]
+[39]
 
 Durdurma,
 yapı tatil zaptının yapı yerine asılmasıyla yapı sahibine tebliğ edilmiş sayılır.
@@ -1791,27 +1787,25 @@ deruhte ederler.
 
 Yıkılacak derecede tehlikeli yapılar:
 
-Madde 39 – (Değişik fıkra:4/7/2019-7181/12
-md.)
-Genel güvenlik ve asayiş bakımından
-tehlike arz ettiği valilikçe tespit edilen metruk yapılar ile bir kısmı veya tamamının
-yıkılacak derecede tehlikeli olduğu belediye veya valilik tarafından tespit edilen
-yapıların sahiplerinin adrese dayalı nüfus kayıt sistemindeki adreslerine tehlike
-derecesine göre bunun izalesi için belediye veya valilikçe üç gün içinde tebligat
-yapılır.
-Yapı sahibine bu şekilde tebligat
-yapılamaması hâlinde bu durum tebligat yapan idarenin internet sayfasında 30 gün
-süre ile ilan edilir ve tebligat varakası tebliğ yerine kaim olmak üzere tehlikeli
-yapıya asılır ve keyfiyet muhtarla birlikte bir zabıtla tespit edilir. Malik dışında
-binada ikamet amacıyla oturanlara da ayrıca tahliye için tebligat yapılır.
+Madde 39 – (Değişik fıkra:4/7/2019-7181/12 md.)
+Genel güvenlik ve asayiş bakımından tehlike
+arz ettiği valilikçe tespit edilen metruk yapılar ile bir kısmı veya tamamının yıkılacak
+derecede tehlikeli olduğu belediye veya valilik tarafından tespit edilen yapıların
+sahiplerinin adrese dayalı nüfus kayıt sistemindeki adreslerine tehlike derecesine
+göre bunun izalesi için belediye veya valilikçe üç gün içinde tebligat yapılır.
 
-(Değişik fıkra:4/7/2019-7181/12
-md.)
-Tebligatı veya ilanı müteakip 30 günü
-geçmemek üzere ilgili idarece belirlenen süre içinde yapı sahibi tarafından tehlikeli
-durumun ortadan kaldırılmaması hâlinde, tehlikenin giderilmesi veya yıkım işleri
-belediye veya valilikçe yapılır ve masrafı % 20 fazlası ile yapı sahibinden tahsil
-edilir.
+Yapı sahibine bu şekilde tebligat yapılamaması
+hâlinde bu durum tebligat yapan idarenin internet sayfasında 30 gün süre ile ilan
+edilir ve tebligat varakası tebliğ yerine kaim olmak üzere tehlikeli yapıya asılır
+ve keyfiyet muhtarla birlikte bir zabıtla tespit edilir. Malik dışında binada ikamet
+amacıyla oturanlara da ayrıca tahliye için tebligat yapılır.
+
+(Değişik fıkra:4/7/2019-7181/12 md.)
+
+Tebligatı veya ilanı müteakip 30 günü geçmemek
+üzere ilgili idarece belirlenen süre içinde yapı sahibi tarafından tehlikeli durumun
+ortadan kaldırılmaması hâlinde, tehlikenin giderilmesi veya yıkım işleri belediye
+veya valilikçe yapılır ve masrafı % 20 fazlası ile yapı sahibinden tahsil edilir.
 
 Alakalının
 fakruhali tevsik olunursa masraf belediye veya valilikçe bütçesinden karşılanır.
@@ -1855,7 +1849,7 @@ uyulmaması halinde belediye veya valilikçe gereği yapılarak masrafı arsa sa
 tahsil edilir.
 
 İdari müeyyideler:
-[39]
+[40]
 
 Madde
 42 – (Değişik: 9/12/2009-5940/2 md.)
@@ -1979,7 +1973,7 @@ göre aykırılıktan sorumlu olan yapı sahibine ve yapı müteahhidine verilen
 ayrıca ilave edilir. Bu fıkraya göre verilen idari para cezasının ilgilisine tebliğinden
 itibaren bir ay içinde aykırılığın giderilmesi ve yapının mevzuata uygun hale getirilmesi
 halinde bu bent uyarınca ilave edilen para cezası tahsil edilmez.
-[40]
+[41]
 
 18, 28, 32, 33, 34, 35, 36,
 37, 40 ve 41 inci maddelerde belirtilen mükellefiyetleri yerine getirmeyen veya
@@ -1991,8 +1985,8 @@ müteahhidine, şantiye şefine, enerji kimlik belgesi uzmanına ve yangın güv
 uzmanına, ilgisine göre ayrı ayrı olmak üzere ikibin Türk Lirası, bu fiillerin çevre
 ve sağlık şartlarına aykırı olması halinde dörtbin Türk Lirası, can ve mal emniyetini
 tehdit etmesi halinde altıbin Türk Lirası idari para cezası verilir.
-[41]
 [42]
+[43]
 
 Yapıldığı tarih itibarıyla
 plana ve mevzuata uygun olmakla beraber, mevcut haliyle veya öngörülen bir afet
@@ -2001,16 +1995,16 @@ ilgili idare veya mahkeme kararı ile tespit olunan yapılara, ilgili idarenin y
 ikazına rağmen idarece tanınan süre içinde eksiklikleri gidermeyen, takviyede bulunmayan
 veya bu yapıları 39 uncu madde uyarınca yıkmayan yapı sahibine onbin Türk Lirası
 idari para cezası verilir.
-[43]
+[44]
 
 27 nci maddeye göre (…)
-44
+45
 belirlenmiş köy yerleşik alanı ve civarı sınırları içinde köyün nüfusuna
 kayıtlı olan ve köyde sürekli oturanlar tarafından, projeleri (…)
-44
+45
 
 (…)
-44
+45
 fen, sanat ve sağlık şartlarına uygun olmasına rağmen valilik onayı alınmadan
 ve muhtarlığa bildirim yapılmadan konut ve zatî maksatlı tarım ve hayvancılık yapısı
 inşa edilmesi halinde yapı sahibine bin Türk Lirası idari para cezası verilir. Bu
@@ -2018,13 +2012,13 @@ yapılardaki diğer aykırılıklar ve ruhsata tabi tarım ve hayvancılık maks
 aykırılıklar için verilecek olan idari para cezası, bin Türk Lirasından az olmamak
 üzere, ikinci fıkraya göre hesaplanan toplam ceza miktarı uygulanır.
 
-[44]
+[45]
 
 Yukarıdaki fıkralarda belirtilen
 fiil ve hallerin, yapının inşa edilmesi veya yangın güvenliği açısından
 kullanım süreci içinde tekrarı halinde, idari para cezaları bir kat artırılarak
 uygulanır.
-[45]
+[46]
 
 Yukarıdaki fıkralar uyarınca
 tahsil olunan idari para cezaları, aynı fiil nedeniyle 26/9/2004 tarihli ve 5237
@@ -2067,7 +2061,7 @@ gerçeğe aykırı belge kullanılarak temin edilen müteahhitlik sınıflandır
 belgesi ile başlanılan yapının ruhsatı iptal edilir ve yapı mühürlenir
 
 ve beş yıl süre ile belge numarası iptal edilir.
-[46]
+[47]
 
 (Ek fıkra:7/5/2026-7579/14 md.)
 Ruhsata tabi olup ruhsat alınmaksızın veya 27 nci madde
@@ -2228,7 +2222,7 @@ değiştirilmesi ile ilgili olup mezkür kanundaki yerlerine işlenmişlerdir.)
 
 Ek
 Madde 1 – (Ek : 30/5/1997 - KHK - 572/1 md.)
-[47]
+[48]
 
 Fiziksel
 çevrenin engelliler için ulaşılabilir ve yaşanılabilir kılınması için, imar planları
@@ -2262,7 +2256,7 @@ veya kuruluşlardan görüş alınarak çevre imar bütünlüğünü bozmayacak 
 plan, imar planı ile değişiklik ve revizyonları müellifi şehir plancısı olmak üzere
 Başbakanlık Özelleştirme İdaresi Başkanlığınca yapılarak veya yaptırılarak Özelleştirme
 Yüksek Kurulunca onaylanmak ve Resmi Gazetede yayımlanmak suretiyle kesinleşir (…)
-[48]
+[49]
 
 yürürlüğe girer. İlgili kuruluşlar bu madde kapsamında yapılan planları devir tarihinden
 itibaren beş yıl süreyle değiştiremezler. Bu süre içerisinde imar planlarına ilişkin
@@ -2276,7 +2270,7 @@ plan ve imar planlarında 2863 sayılı Kültür ve Tabiat Varlıklarını Korum
 uygulamasına ilişkin parselasyon planları Özelleştirme İdaresi Başkanlığı tarafından
 yapılır veya yaptırılır. Bu parselasyon planları Özelleştirme İdaresi Başkanlığınca
 onaylanır (…)
-48
+49
 Bu planlara göre yapılacak yapılarda her türlü ruhsat ve diğer
 belgeler ile izinler, ilgili mevzuat çerçevesinde yetkili kurum ve kuruluşlarca
 verilir.
@@ -2360,7 +2354,7 @@ md.
 
 Ancak bir fonksiyon,
 parsel bazında konut kullanımına dönüştürülemez.
-[49]
+[50]
 
 Bin metrekareden
 az olmamak kaydıyla oluşmuş adalarda; ada bazında nüfusu, yapı yoğunluğunu, kat
@@ -2414,7 +2408,7 @@ artış payı ödenmeden yapı ruhsatı düzenlenemez.
 Değer artış payı
 tutarları taşınmaz maliklerince; Hazine ve Maliye Bakanlığınca yetkilendirilen
 bankalara ve/veya ilgili muhasebe birimine yatırılır. Yatırılan tutarların;
-[50]
+[51]
 
 a) Büyükşehir
 belediyesinin olduğu illerde; %25’i büyükşehir belediyesinin ilgili hesabına, %25’i
@@ -2465,7 +2459,7 @@ birinci fıkrasının (b) bendinde belirtilen usullere göre yapılacak plan de�
 iptal gerekçeleri doğrultusunda mahkeme kararını yerine getirmeye yönelik tesis
 edilecek imar planı ve 2942 sayılı Kanunun ek 1 inci maddesi kapsamındaki imar
 planı değişikliklerinde bu madde hükümleri uygulanmaz.
-[51]
+[52]
 
 Bu maddenin uygulanmasına
 ilişkin usul ve esaslar Bakanlıkça belirlenir.
@@ -2851,7 +2845,7 @@ belediyeden dağıtım şirketlerine elektriğin kesilmesi talebinin söz konusu
 halinde aboneliği iptal edileceğinden, su ve/veya elektrik bağlanması herhangi bir
 kazanılmış hak teşkil etmez. Ancak, yapı (inşaat) ruhsatı alınmış ve buna göre yapılmış
 olma şartı 31/12/2021 tarihinden önce yapılmış olan yapılarla ilgili olarak uygulanmaz.
-[52]
+[53]
 
 Bu maddenin yürürlüğe
 girdiği tarihten önce yapılan abonelikler de ait olduğu gruba dönüştürülür.
@@ -2911,7 +2905,7 @@ tarihinden önce yapılmış yapılara ilişkin olarak uygulanır.
 Geçici Madde 16-
 
 (Ek: 11/5/2018-7143/16 md.)
-[53]
+[54]
 
 Afet risklerine hazırlık kapsamında
 ruhsatsız veya ruhsat ve eklerine aykırı yapıların kayıt altına alınması ve imar
@@ -2946,7 +2940,7 @@ yapılarla ilgili bu Kanun
 ve E.:2019/21; K.:2020/51 sayılı Kararı ile)
 (…) uyarınca alınmış yıkım kararları
 ile tahsil edilemeyen idari para cezaları iptal edilir.
-[54]
+[55]
 
 Yapı ruhsatı alıp da yapı
 kullanma izin belgesi almamış veya yapı ruhsatı bulunmayan yapılarda, Yapı Kayıt
@@ -2991,8 +2985,8 @@ edilen kısımlarından yapı kayıt belgesi tarihi ile satış tarihi arasında
 için ecrimisil alınmaz, tahakkuk ettirilen ecrimisiller terkin edilir, satış tarihi
 itibarıyla tahsil edilen ecrimisil tutarı satış bedelinden mahsup edilir, bu tutardan
 fazlası iade edilmez.
-[55]
 [56]
+[57]
 
 Yapı Kayıt Belgesi alınan
 yapıların belediyelere ait taşınmazlar üzerine inşa edilmiş olması halinde, Yapı
@@ -3197,7 +3191,7 @@ beşinci fıkrasında yer alan yöntem ile hesaplanan bedelin ödenmesi şartıy
 haberleşme istasyonlarına mahsus kule ve direkler ile bunların zorunlu altyapı
 unsurları için izin veya ruhsat verilmiş sayılır. Bu ücret dışında herhangi bir
 harç, ücret veya bedel alınmaz.
-[57]
+[58]
 
 (Değişik fıkra:
 5/12/2024-7534/10
@@ -3219,7 +3213,7 @@ istasyonlarının kurulumuna mahsus kule ve direkler için 32 nci ve 42 nci madd
 uyarınca alınmış
 
 (…)
-[58]
+[59]
 
 idari para cezaları tahsil edilmez.
 Ancak ödenmiş olan idari para cezaları iade edilmez.
@@ -3726,6 +3720,13 @@ gerçekleştirilebilmesi için yapılacak kamulaştırmada kullanılmak üzere�
 madde metninden çıkarılmıştır.
 
 [24]
+Anayasa Mahkemesinin 28/7/2026 tarihli ve E.:2026/22,
+K.:2026/179 sayılı Kararı ile bu fıkrada yer alan “…veya fiilî kullanım esasına
+göre…” ibaresi iptal edilmiştir. Kararın Resmî Gazete’de yayımlanmasından
+başlayarak dokuz ay sonra (17/9/2027) yürürlüğe gireceği hüküm altına
+alınmıştır.
+
+[25]
 
 5/12/2024 tarihli ve
 7534 sayılı Kanunun 6 ncı maddesiyle, bu fıkrada yer alan “tespiti halinde,
@@ -3735,7 +3736,7 @@ Bunun mümkün olmaması durumunda” ibaresi, “muvafakati alınmak kaydıyla�
 ibaresinden sonra gelmek üzere “tescilli imar parselleri üzerinden yeni
 parselasyon işlemi yapılarak” ibaresi eklenmiştir.
 
-[25]
+[26]
 
 Anayasa
 Mahkemesinin 4/6/2026 tarihli ve E.: 2025/237, K.: 2026/130 sayılı Kararı ile
@@ -3743,22 +3744,22 @@ bu fıkra iptal edilmiştir. Bu Kararın Resmî Gazete’de yayımlanmasından
 başlayarak dokuz ay sonra (27/8/2027) yürürlüğe gireceği hüküm altına
 alınmıştır.
 
-[26]
+[27]
 Anayasa Mahkemesinin 11/12/1986 tarih ve E. 1985/11,
 K. 1986/29 sayılı kararı ile bu fıkrada yer alan "...veya yeminli serbest
 mimarlık ve mühendislik bürolarından..." ibaresi iptal edilmiştir.
 
-[27]
+[28]
 Anayasa Mahkemesinin 11/12/1986 tarih ve E. 1985/11,
 K. 1986/29 sayılı kararı ile bu fıkrada yer alan ".... veya yeminli
 serbest mimarlık ve mühendislik ..." ibaresi iptal edilmiştir.
 
-[28]
+[29]
 Anayasa Mahkemesinin 11/12/1986 tarih ve E. 1985/11,
 K. 1986/29 sayılı kararı ile bu fıkrada yer alan "... veya yeminli serbest
 mimarlık ve mühendislik bürolarınca..." ibaresi iptal edilmiştir.
 
-[29]
+[30]
 Anayasa Mahkemesinin 3/6/2025 tarihli ve
 E.: 2024/211, K.: 2025/123 sayılı Kararı ile bu fıkranın birinci cümlesinin
 “...veya parselleri hizasına rastlayan ve yönetmelikte belirtildiği şekilde
@@ -3766,42 +3767,42 @@ hissesine düşen teknik alt yapı bedelini % 25 peşin ödeyip geri kalan % 75 
 alt yapı hizmetinin ilgili idaresince tamamlanacağı tarihten en geç altı ay
 içinde ödemeyi taahhüt edenlere de..." bölümü iptal edilmiştir.
 
-[30]
+[31]
 Bu madde başlığı “Ruhsata tabi olmayan yapılar ve
 uyacakları esaslar” iken 8/8/2011 tarihli ve 648 sayılı KHK’nın 22 nci
 maddesiyle “Köylerde yapılacak yapılar ve uyulacak esaslar” şeklinde
 değiştirilmiş olup, daha sonra da bu madde başlığı 12/7/2013 tarihli ve 6495
 sayılı Kanunun 73 üncü maddesiyle metne işlendiği şekilde değiştirilmiştir.
 
-[31]
+[32]
 14/2/2020 tarihli ve 7221 sayılı Kanunun 8 inci
 maddesiyle, bu fıkranın ikinci cümlesinde yer alan “projelerinin valilikçe
 incelenmesi, muhtarlıktan yazılı izin alınması” ibaresi “projelerin valilik
 onayını müteakip muhtarlığa bildirimi” şeklinde değiştirilmiştir.
 
-[32]
+[33]
 14/2/2020 tarihli ve 7221 sayılı Kanunun 8 inci
 maddesiyle, bu fıkranın birinci cümlesinde yer alan “İl çevre düzeni” ibaresi
 “Çevre düzeni” şeklinde değiştirilmiş ve cümlede yer alan “köy yerleşik alan
 sınırları ve” ibaresi madde metninden çıkarılmıştır.
 
-[33]
+[34]
 Bu madde başlığı “Fenni mesuller ve mesuliyetleri ile
 müteahhit sicilleri:” iken, 9/12/2009 tarihli ve 5940 sayılı Kanunun 1 inci
 maddesiyle metne işlendiği şekilde değiştirilmiştir.
 
-[34]
+[35]
 29/11/2018 tarihli ve 7153 sayılı
 Kanunun 14 üncü maddesiyle bu fıkraya “yetkilendirilmiş idareden” ibaresinden
 sonra gelmek üzere “uygun sınıfta” ibaresi ve “geçici veya” ibaresinden sonra
 gelmek üzere “sınıflandırma yapılarak” ibaresi eklenmiştir.
 
-[35]
+[36]
 Anayasa Mahkemesinin 11/12/1986 tarih
 ve E. 1985/11, K. 1986/29 sayılı kararı ile bu fıkrada yer alan "... veya
 yeminli serbest mimarlık veya mühendislik ..." ibaresi iptal edilmiştir.
 
-[36]
+[37]
 , Anayasa Mahkemesinin 11/12/1986 tarih ve E.
 1985/11, K. 1986/29 sayılı kararı ile bu fıkrada yer alan "... veya
 yeminli serbest mimarlık ve mühendislik büroları ..." ibaresi ile bu
@@ -3810,35 +3811,35 @@ mühendislik bürosuna yapılmış ise bu hüküm uygulanmaz. Yeminli büro, mü
 bu süre içerisinde müsbet veya menfi mutlaka sonuçlandırmak zorundadır
 ..." biçimindeki son iki cümle iptal edilmiştir.
 
-[37]
+[38]
 Anayasa Mahkemesinin (1) nolu dipnotda yazılı Kararı
 ile bu fıkrada yer alan "... veya yeminli serbest mimarlık ve mühendislik
 bürosunca .." ibaresi iptal edilmiştir.
 
-[38]
+[39]
 29/11/2018 tarihli ve 7153 sayılı Kanunun 15 inci
 maddesiyle bu fıkraya “ruhsat ve eklerine” ibaresinden sonra gelmek üzere “veya
 ruhsat alınmadan yapılabilecek yapılarda projelerine ve ilgili mevzuatına”
 ibaresi eklenmiş, fıkrada yer alan “ruhsat alınmadan yapılabilecek yapılar
 hariç” ibaresi madde metninden çıkarılmıştır.
 
-[39]
+[40]
 Bu madde başlığı “Ceza hükümleri:” iken, 9/12/2009
 tarihli ve 5940 sayılı Kanunun 2 nci maddesiyle metne işlendiği şekilde
 değiştirilmiştir.
 
-[40]
-10/6/2022 tarihli ve 7410 sayılı Kanunun 11 inci maddesiyle
-bu bendin birinci cümlesine “yukarıdaki bentlere göre” ibaresinden sonra gelmek
-üzere “aykırılıktan sorumlu olan yapı sahibine ve yapı müteahhidine” ibaresi
-eklenmiştir.
-
 [41]
+10/6/2022 tarihli ve 7410 sayılı Kanunun 11 inci
+maddesiyle bu bendin birinci cümlesine “yukarıdaki bentlere göre” ibaresinden
+sonra gelmek üzere “aykırılıktan sorumlu olan yapı sahibine ve yapı
+müteahhidine” ibaresi eklenmiştir.
+
+[42]
 14/2/2020 tarihli ve 7221 sayılı Kanunun 11 inci
 maddesiyle, bu fıkraya “müelliflerine” ibaresinden sonra gelmek üzere “ve
 gözetmenlerine” ibaresi eklenmiştir.
 
-[42]
+[43]
 
 7/5/2026
 tarihli ve 7579 sayılı Kanunun 14 üncü maddesiyle
@@ -3853,14 +3854,14 @@ yer alan
 ”
 şeklinde değiştirilmiştir.
 
-[43]
+[44]
 
 7/5/2026 tarihli ve 7579 sayılı Kanunun 14 üncü
 maddesiyle bu fıkraya “bir afet” ibaresinden sonra gelmek üzere “veya yangın”
 ibaresi, “idarece tanınan süre içinde” ibaresinden sonra gelmek üzere
 “eksiklikleri gidermeyen,” ibaresi eklenmiştir.
 
-[44]
+[45]
 14/2/2020 tarihli ve 7221 sayılı Kanunun 11 inci
 maddesiyle, bu fıkranın birinci cümlesinde yer alan “il özel idaresince”
 ibareleri ve “incelenerek” ibaresi madde metninden çıkarılmış, “yerleşme alanı”
@@ -3870,31 +3871,31 @@ ikinci cümlesinde yer alan “ceza miktarının beşte biri olarak” ibaresi �
 miktarı” şeklinde ve fıkrada yer alan “üçyüz” ibareleri “bin” şeklinde
 değiştirilmiştir.
 
-[45]
+[46]
 
 7/5/2026 tarihli ve 7579 sayılı Kanunun 14 üncü
 maddesiyle bu fıkraya “yapının inşa edilmesi” ibaresinden sonra gelmek üzere
 “veya yangın güvenliği açısından kullanım” ibaresi eklenmiştir.
 
-[46]
+[47]
 
 7/5/2026 tarihli ve 7579 sayılı Kanunun 14 üncü
 maddesiyle bu fıkranın ikinci cümlesinde yer alan “ve diğer sorumluluklarını
 yerine getirmemesi hallerinde” ibaresi “halinde” şeklinde değiştirilmiş,
-cümleye “Bakanlıkça” ibaresinden sonra gelmek üzere “veya Bakanlıkça yetkilendirilmiş
-idare tarafından” ibaresi, dördüncü cümlesinde yer alan “Yetki belgeli yapı
-müteahhidi olmaksızın” ibaresinden sonra gelmek üzere “ya da sahte veya gerçeğe
-aykırı belge kullanılarak temin edilen müteahhitlik sınıflandırma belgesi ile”
-ibaresi, “yapı mühürlenir” ibaresinden sonra gelmek üzere “ve beş yıl süre ile
-belge numarası iptal edilir” ibaresi
+cümleye “Bakanlıkça” ibaresinden sonra gelmek üzere “veya Bakanlıkça
+yetkilendirilmiş idare tarafından” ibaresi, dördüncü cümlesinde yer alan “Yetki
+belgeli yapı müteahhidi olmaksızın” ibaresinden sonra gelmek üzere “ya da sahte
+veya gerçeğe aykırı belge kullanılarak temin edilen müteahhitlik sınıflandırma
+belgesi ile” ibaresi, “yapı mühürlenir” ibaresinden sonra gelmek üzere “ve beş
+yıl süre ile belge numarası iptal edilir” ibaresi
 eklenmiştir.
 
-[47]
+[48]
 25/4/2013 tarihli ve 6462 sayılı Kanunun 1 inci
 maddesiyle, bu maddede yer alan “özürlüler” ibaresi “engelliler” şeklinde
 değiştirilmiştir.
 
-[48]
+[49]
 Anayasa Mahkemesi’nin 9/6/2011 tarihli ve E.:
 2008/87, K.: 2011/95 sayılı Kararı ile bu maddenin birinci cümlesinde yer alan
 “… ve bu Kanunun 8 inci maddesinde yer alan ilan ve askıya dair hükümlerden
@@ -3902,13 +3903,13 @@ muaf olarak …” ibaresi, yedinci cümlesinde yer alan “… ve 19 uncu madde
 belirtilen ilan ve askıya dair hükümlerden muaf olarak kesinleşir ve yürürlüğe
 girer.” ibaresi iptal edilmiştir.
 
-[49]
+[50]
 
 5/12/2024 tarihli ve
 7534 sayılı Kanunun 7 nci maddesiyle, bu fıkrada yer alan “Parsel” ibaresi
 “Fonksiyon değişikliği hariç olmak üzere, parsel” şeklinde değiştirilmiştir.
 
-[50]
+[51]
 
 5/12/2024 tarihli ve
 7534 sayılı Kanunun 7 nci maddesiyle,
@@ -3922,7 +3923,7 @@ Dönüşüm Projeleri Özel Hesabına” şeklinde değiştirilmiş, fıkrada ye
 iş günü içerisinde aktarılır” ibaresinden önce gelmek üzere “ilgili
 defterdarlıklarca” ibaresi eklenmiştir.
 
-[51]
+[52]
 
 5/12/2024 tarihli ve
 7534 sayılı Kanunun 7 nci maddesiyle, bu fıkranın başına “Riskli yapının
@@ -3933,43 +3934,45 @@ gerekçeleri doğrultusunda mahkeme kararını yerine getirmeye yönelik tesis
 edilecek imar planı ve 2942 sayılı Kanunun ek 1 inci maddesi kapsamındaki imar
 planı değişikliklerinde” ibaresi eklenmiştir.
 
-[52]
+[53]
 1/7/2022 tarihli ve 7417 sayılı Kanunun 39 uncu
 maddesiyle bu fıkrada yer alan “Bu maddenin yürürlüğe girdiği tarihe kadar”
 ibaresi “1/7/2022 tarihine kadar” şeklinde, fıkrada yer alan “12/10/2004”
 ibaresi “31/12/2021” şeklinde değiştirilmiştir.
 
-[53]
+[54]
 Bu maddede yer alan ekli kroki ile listede sınır ve
 koordinatları gösterilen alanlar için 18/5/2018 tarihli ve 30425 sayılı Resmi
 Gazete’ye bakınız.
 
-[54]
+[55]
 27/12/2018 tarihli ve 7159 sayılı Kanunun 4 üncü
 maddesiyle bu fıkraya “bu Kanun” ibaresinden sonra gelmek üzere “ve 2960 sayılı
 Kanun” ibaresi eklenmiştir.
 
-[55]
-4/7/2019 tarihli ve 7181 sayılı Kanunun 14 üncü maddesiyle
-bu fıkranın ikinci cümlesine “akdi haleflerinin” ibaresinden sonra gelmek üzere
-“31/12/2019 tarihine kadar yapacakları satın alma” ibaresi eklenmiş, dördüncü
-cümlesinde yer alan “beşinci fıkrası” ibaresi “beşinci fıkrası, yapı ve
-tesisler hakkında ise onbirinci fıkrası” şeklinde değiştirilmiştir.
-
 [56]
+4/7/2019 tarihli ve 7181 sayılı Kanunun 14 üncü
+maddesiyle bu fıkranın ikinci cümlesine “akdi haleflerinin” ibaresinden sonra
+gelmek üzere “31/12/2019 tarihine kadar yapacakları satın alma” ibaresi
+eklenmiş, dördüncü cümlesinde yer alan “beşinci fıkrası” ibaresi “beşinci
+fıkrası, yapı ve tesisler hakkında ise onbirinci fıkrası” şeklinde
+değiştirilmiştir.
+
+[57]
 8/4/2022 tarihli ve 7394 sayılı Kanunun 13 üncü
 maddesiyle bu fıkranın ikinci cümlesinde yer alan “31/12/2019” ibaresi
 “31/12/2022” şeklinde değiştirilmiş ve fıkranın mevcut üçüncü cümlesinde yer
 alan “Bu durumda elde edilen gelirler” ibaresi “Kalanı ise” şeklinde
 değiştirilmiştir.
 
-[57]
+[58]
 
 5/12/2024 tarihli ve
 7534 sayılı Kanunun 10 uncu maddesiyle, bu fıkrada yer alan “altyapı unsurları
-için ruhsat” ibaresi “altyapı unsurları için izin veya ruhsat” şeklinde değiştirilmiştir.
+için ruhsat” ibaresi “altyapı unsurları için izin veya ruhsat” şeklinde
+değiştirilmiştir.
 
-[58]
+[59]
 Anayasa Mahkemesinin 1/6/2023 tarihli ve E.:2021/5;
 K.:2023/109 sayılı Kararı ile bu fıkranın birinci cümlesinde yer alan “…tüm
 idari yaptırım kararları iptal edilmiş sayılır ve yıkım kararları uygulanmaz,…”

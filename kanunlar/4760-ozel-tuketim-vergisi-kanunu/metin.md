@@ -1383,7 +1383,7 @@ Kurşunsuz benzin 95 oktan
 
 2,3765
 
-14,8277
+16,2777
 47
 48
 
@@ -1403,7 +1403,7 @@ Kurşunsuz benzin 95 oktan
 
 2,3765
 
-14,8277
+16,2777
 47
 48
 
@@ -1422,7 +1422,7 @@ Diğerleri
 
 2,3765
 
-14,8277
+16,2777
 47
 48
 
@@ -1441,7 +1441,7 @@ Kurşunsuz benzin 98 oktan
 
 2,4985
 
-15,5437
+16,9937
 47
 49
 
@@ -1461,7 +1461,7 @@ Kurşunsuz benzin 98 oktan
 
 2,4985
 
-15,5437
+16,9937
 47
 49
 
@@ -1480,7 +1480,7 @@ Diğerleri
 
 2,4985
 
-15,5437
+16,9937
 47
 49
 
@@ -1551,7 +1551,7 @@ Motorin
 
 1,7945
 
-12,0000
+16,0166
 [50]
 
 Litre
@@ -1703,7 +1703,7 @@ Motorin
 
 1,7945
 
-12,0000
+16,0166
 50
 
 Litre
@@ -7006,28 +7006,27 @@ yayımlanan 31/12/2025 tarihli ve 10799 sayılı Cumhurbaşkanı Kararı eki Kar
 [48]
 
 Bu kurşunsuz benzin 95
-oktan türü mallara ilişkin ÖTV tutarları 1/10/2026 tarihli ve 33387 sayılı
-Resmî Gazete’de yayımlanan 30/9/2026 tarihli ve 11822 sayılı Cumhurbaşkanı
-Kararı eki Kararın 1 inci maddesiyle yayımı tarihinde yürürlüğe girmek üzere
-tespit edilmiştir. Tutarları görmek için Kararın yayımlandığı Resmî Gazete’ye
-bakınız.
+oktan türü mallara ilişkin ÖTV tutarları 16/12/2026 tarihli ve 33462 sayılı
+Resmî Gazete’de yayımlanan 15/12/2026 tarihli ve 12131 sayılı Cumhurbaşkanı
+Kararı ile metne işlendiği şekilde tespit edilmiştir. Tutarları görmek için
+Kararın yayımlandığı Resmî Gazete’ye bakınız.
 
 [49]
 
 Bu kurşunsuz benzin 98
-oktan türü mallara ilişkin ÖTV tutarları 1/10/2026 tarihli ve 33387 sayılı
-Resmî Gazete’de yayımlanan 30/9/2026 tarihli ve 11822 sayılı Cumhurbaşkanı
-Kararı eki Kararın 1 inci maddesiyle yayımı tarihinde yürürlüğe girmek üzere
-tespit edilmiştir. Tutarları görmek için Kararın yayımlandığı Resmî Gazete’ye
-bakınız.
+oktan türü mallara ilişkin ÖTV tutarları 16/12/2026 tarihli ve 33462 sayılı
+Resmî Gazete’de yayımlanan 15/12/2026 tarihli ve 12131 sayılı Cumhurbaşkanı
+Kararı ile metne işlendiği şekilde tespit edilmiştir. Tutarları görmek için
+Kararın yayımlandığı Resmî Gazete’ye bakınız.
 
 [50]
 
-Bu motorin türü mallara ilişkin ÖTV tutarları 13/8/2026 tarihli ve
-33339 sayılı Resmî Gazete’de yayımlanan 12/8/2026 tarihli ve 11606 sayılı
-Cumhurbaşkanı Kararı eki Kararın 1 inci maddesiyle yayımı tarihinde yürürlüğe
-girmek üzere tespit edilmiştir. Tutarları görmek için Kararın yayımlandığı
-Resmî Gazete’ye bakınız.
+Bu mallara ilişkin ÖTV tutarı 16/12/2026 tarihli ve 33462 sayılı
+Resmî Gazete’de yayımlanan 15/12/2026 tarihli ve 12131 sayılı Cumhurbaşkanı
+Kararı ile metne işlendiği şekilde tespit edilmiştir.
+
+Tutarları
+görmek için Kararın yayımlandığı Resmî Gazete’ye bakınız.
 
 [51]
 14/10/2021 tarihli ve 7338 sayılı
@@ -7079,8 +7078,8 @@ eklenmiştir.
 
 [58]
 20/7/2025 tarihli ve 7555 sayılı
-Kanunun 15 inci maddesiyle “- Diğerleri” satırından sonra gelmek üzere
-karşısında gösterilen oranıyla birlikte satır eklenmiştir.
+Kanunun 15 inci maddesiyle “- Diğerleri” satırından sonra gelmek üzere karşısında
+gösterilen oranıyla birlikte satır eklenmiştir.
 
 [59]
 Bu mallara ilişkin ÖTV tutarları
@@ -7102,9 +7101,9 @@ tutarları ile maktu vergi tutarları 31/12/2025 tarihli ve 33124 (5.Mükerrer)
 sayılı Resmî Gazete’de yayımlanan 31/12/2025 tarihli ve 10799 sayılı
 Cumhurbaşkanı Kararının 1 inci maddesiyle yayımı tarihinde yürürlüğe girmek
 üzere metne işlendiği şekilde tespit edilmiş, aynı Karar ile vergi oran ve
-tutarları yeniden tespit edilen bu malların asgari maktu ve maktu vergi tutarları
-hakkında bu Kanunun 12 nci maddesinin (3) numaralı fıkrası hükmünün 2026 yılı Ocak-Haziran
-dönemi için uygulanmayacağı hükme bağlanmıştır.
+tutarları yeniden tespit edilen bu malların asgari maktu ve maktu vergi
+tutarları hakkında bu Kanunun 12 nci maddesinin (3) numaralı fıkrası hükmünün 2026
+yılı Ocak-Haziran dönemi için uygulanmayacağı hükme bağlanmıştır.
 
 [62]
 17/1/2019
