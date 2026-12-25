@@ -6243,8 +6243,8 @@ devredebilir.
 2.
 (Ek: 10/9/2014-6552/113
 md.)
-Bakanlıkça belirlenen
-devir yöntemine göre değer tespiti işlemleri; Bakanlık tarafından
+Bakanlıkça
+belirlenen devir yöntemine göre değer tespiti işlemleri; Bakanlık tarafından
 görevlendirilecek bir Daire Başkanının başkanlığında, Gümrük ve Ticaret Uzmanı,
 Mali Hizmetler Uzmanı, Mühendis ve Gümrük Müdürü olmak üzere beş asil ve beş
 yedek üyeden oluşan Değer Tespit Komisyonu tarafından 4046 sayılı Kanunun 18
@@ -6273,8 +6273,8 @@ geçerli mazereti nedeniyle toplantıya katılamaması durumunda yerine vekili v
 yedek üye katılır. Kararlar çoğunlukla alınır ve kararlarda çekimser kalınamaz.
 Kararlar imzalanan bir tutanakla tespit edilir. Karara muhalefet eden üye karşı
 oy gerekçesini yazarak imzalar. Komisyonlarca alınan kararlar Bakan onayına
-sunulur. Komisyonların sekreterya işlemleri Destek Hizmetleri Dairesi Başkanlığınca
-yürütülür.
+sunulur. Komisyonların sekreterya işlemleri Destek Hizmetleri Dairesi
+Başkanlığınca yürütülür.
 
 5.
 (Ek: 10/9/2014-6552/113
@@ -6291,9 +6291,9 @@ kararı verilen şirket ile Bakanlık arasında sözleşme imzalanır. Ancak,
 görevlendirme kararı verilen şirketin ortakları arasında şirket sermayesine en
 az yüzde elli bir oranında iştirak eden kamu kurumu niteliğinde meslek kuruluşu
 veya üst kuruluşu olması hâlinde sözleşme, Bakanlık ile ilgili kamu kurumu
-niteliğindeki meslek kuruluşu ve görevlendirme kararı verilen şirket arasında
-imzalanır. Sözleşme tutarının yüzde altısı oranında kesin teminat alınır. Bu
-madde kapsamında yapılan sözleşmelere konu alanlarda yürütülen faaliyetlerden elde
+niteliğindeki meslek kuruluşu ve görevlendirme kararı verilen şirket arasında imzalanır.
+Sözleşme tutarının yüzde altısı oranında kesin teminat alınır. Bu madde
+kapsamında yapılan sözleşmelere konu alanlarda yürütülen faaliyetlerden elde
 edilen toplam yıllık hasılattan genel bütçeye gelir kaydedilmek üzere yüzde bir
 oranında pay alınır.
 
@@ -6358,16 +6358,16 @@ bulunulduğunda, yazılı olarak yapılacak bu talep, işin yapılacağı gümr�
 idarelerince yerinde görülürse, gerekli önlemler alınmak ve çalışacak
 personelin fazla çalışma ücreti ve varsa hak sahibine ödenecek kanunî
 yollukları karşılığı tutarlar, talep sahipleri tarafından ilgili muhasebe
-birimi hesabına yatırılmak koşuluyla kabul edilir. Fazla çalışma ücretinden yararlanan
-personel, bu suretle kendilerine verilecek işleri yapmakla görevlidir. Gümrük
-idare amirleri normal çalışma saatleri dışında verilecek hizmetleri düzenler ve
-kontrol eder.
+birimi hesabına yatırılmak koşuluyla kabul edilir. Fazla çalışma ücretinden
+yararlanan personel, bu suretle kendilerine verilecek işleri yapmakla
+görevlidir. Gümrük idare amirleri normal çalışma saatleri dışında verilecek
+hizmetleri düzenler ve kontrol eder.
 [128]
 
 Normal çalışma saatleri
 içinde veya dışında olduğuna bakılmaksızın, çalışma ücretinin yatırılması
-halinde, özel kurye taşımacılığı gümrük hizmeti ile özel yolcu servisi
-taleplerinin yetkili gümrük idarelerince karşılanması mümkündür.
+halinde, özel kurye taşımacılığı gümrük hizmeti ile özel yolcu servisi taleplerinin
+yetkili gümrük idarelerince karşılanması mümkündür.
 
 (Değişik üçüncü fıkra:
 12/7/2013-6495/73 md.)
@@ -6482,11 +6482,10 @@ eşyanın sadece transit işlemlerini doğrudan temsil yoluyla takip edebilirler
 
 (Ek
 paragraf: 18/6/2009-5911/54 md.)
-Doğrudan veya dolaylı
-temsilcilerin bu Kanunda öngörülen faaliyetlerini yapmalarına engel
-hastalığının bulunmaması gerekir. Tereddüt edilmesi halinde, Müsteşarlık
-tarafından tam teşekküllü resmi sağlık kurumlarından sağlık raporu talep
-edilebilir.
+Doğrudan veya dolaylı temsilcilerin
+bu Kanunda öngörülen faaliyetlerini yapmalarına engel hastalığının bulunmaması
+gerekir. Tereddüt edilmesi halinde, Müsteşarlık tarafından tam teşekküllü resmi
+sağlık kurumlarından sağlık raporu talep edilebilir.
 
 Madde
 226 –
@@ -6578,9 +6577,9 @@ olabilirler.
 
 3. Yukarıda belirtilen koşulları yerine getirenlere
 gerekli müracaat belgelerinin tamamlanmasından itibaren altmış gün içinde
-Gümrük Müsteşarlığı tarafından Gümrük Müşavir Yardımcılığı İzin Belgesi
-verilir. Gümrük müşavir yardımcıları ancak bu izin belgesini aldıktan sonra
-mesleki faaliyette bulunabilirler.
+Gümrük Müsteşarlığı tarafından Gümrük Müşavir Yardımcılığı İzin Belgesi verilir.
+Gümrük müşavir yardımcıları ancak bu izin belgesini aldıktan sonra mesleki
+faaliyette bulunabilirler.
 
 Madde
 228 –
@@ -6595,10 +6594,10 @@ olan kişiler, gümrük müşavirliği yapmaya hak kazanır.
 a) Gümrük idaresinde on yıl çalışmış olup, bunun üç yılını şube müdürü, gümrük
 müdürü, gümrük muhafaza müdürü, gümrük başmüdür yardımcısı ve gümrük muhafaza
 başmüdür yardımcısı görevlerinden geçirenlerden, görevlerinden, istifa eden
-veya emekliye ayrılanlar 227 nci maddenin 1 inci fıkrasında belirtilen
-koşulları taşımaları halinde, staj koşuluna tabi tutulmaksızın gümrük
-müşavirliği sınavına girebilirler. Bu kişilere, talep halinde sınav ve staj
-koşulu aranmaksızın Gümrük Müşavir Yardımcısı İzin Belgesi verilir.
+veya emekliye ayrılanlar 227 nci maddenin 1 inci fıkrasında belirtilen koşulları
+taşımaları halinde, staj koşuluna tabi tutulmaksızın gümrük müşavirliği
+sınavına girebilirler. Bu kişilere, talep halinde sınav ve staj koşulu
+aranmaksızın Gümrük Müşavir Yardımcısı İzin Belgesi verilir.
 
 b)
 Gümrük idaresinde gümrük başmüdürü, gümrük muhafaza başmüdürü, gümrük uzmanı,
@@ -6616,8 +6615,8 @@ bulunabilirler.
 Madde
 229 –
 1. Gümrük müşavirleri tebligat adreslerinde
-kullanılacak çalışma yerlerini, bu yerin bağlı bulunduğu Gümrük ve Muhafaza
-Başmüdürlüğüne yazı ile bildirirler.
+kullanılacak çalışma yerlerini, bu yerin bağlı bulunduğu Gümrük ve Muhafaza Başmüdürlüğüne
+yazı ile bildirirler.
 
 2.
 
@@ -6641,12 +6640,11 @@ Gümrük müşavirleri, kanunlara göre tutmaya mecbur
 oldukları ticari veya kanuni defterlerini, vekaletname ve sözleşmelerini,
 işlerine dair yazdıkları ve aldıkları mektup, faks, telgraf ve benzeri belgeler
 ile düzenledikleri fatura, makbuz ve masraflarına ilişkin belgelerin asıllarını
-ve örneklerini özel kanunlardaki hükümler saklı kalmak kaydıyla beş yıl
-muhafaza etmeye; bunları gümrük müfettişi, gümrük müfettiş yardımcısı,
-kontrolör, stajyer kontrolör ve yetkili gümrük amir ve memurlarına göstermeye;
-bunların incelenmesine, denetlenmesine izin vermeye ve gerektiğinde yazılı
-istek üzerine bunları yukarıda belirtilen görevlilere ibraz etmeye
-mecburdurlar.
+ve örneklerini özel kanunlardaki hükümler saklı kalmak kaydıyla beş yıl muhafaza
+etmeye; bunları gümrük müfettişi, gümrük müfettiş yardımcısı, kontrolör,
+stajyer kontrolör ve yetkili gümrük amir ve memurlarına göstermeye; bunların
+incelenmesine, denetlenmesine izin vermeye ve gerektiğinde yazılı istek üzerine
+bunları yukarıda belirtilen görevlilere ibraz etmeye mecburdurlar.
 [136]
 
 ONBİRİNCİ KISIM
@@ -6666,8 +6664,8 @@ açılmış olmak kaydıyla, idari yaptırım kararları Türk Ceza Kanunundaki 
 ceza zamanaşımı süreleri içerisinde uygulanır.
 
 2. Gümrük
-vergileri alacağına bağlı idari para cezalarının zamanaşımı, bu idari para
-cezalarına ilişkin gümrük vergilerinin zamanaşımına tabidir.
+vergileri alacağına bağlı idari para cezalarının zamanaşımı, bu idari para cezalarına
+ilişkin gümrük vergilerinin zamanaşımına tabidir.
 
 3.
 (Ek:24/10/2019-7190/10
@@ -6679,8 +6677,8 @@ yönelik itirazlar hakkında bu Kısım ve Onikinci Kısım hükümleri uygulan�
 (Ek:24/10/2019-7190/10
 md.)
 Mülkiyetinin kamuya geçirilmesine karar verilen eşyanın bulunamaması
-hâlinde kaim değer olarak eşyanın gümrüklenmiş değerinin kamuya geçirilmesine karar
-verilir.
+hâlinde kaim değer olarak eşyanın gümrüklenmiş değerinin kamuya geçirilmesine
+karar verilir.
 
 5.
 (Ek:24/10/2019-7190/10
@@ -6703,8 +6701,8 @@ edilir ve aynı zamanda ödenir.
 (Ek: 28/3/2013-6455/7 md.)
 Konusu ve
 yükümlüsünün aynı olması, aralarında maddi veya hukuki yönden bağlılık
-bulunması şartıyla; birden fazla işleme veya beyannameye ilişkin gümrük
-vergileri ve para cezalarına tek tahakkuk ve ceza kararı düzenlenebilir.
+bulunması şartıyla; birden fazla işleme veya beyannameye ilişkin gümrük vergileri
+ve para cezalarına tek tahakkuk ve ceza kararı düzenlenebilir.
 
 3.
 Bu Kanun uyarınca idari yaptırım kararları gümrük idarelerinin amirleri veya yardımcıları
@@ -6728,9 +6726,9 @@ Madde
 [138]
 
 1.
-Serbest dolaşıma giriş rejimi veya kısmi muafiyet suretiyle geçici ithalat rejimine
-tabi tutulan eşyaya ilişkin olarak, yapılan beyan ile muayene ve denetleme veya
-teslimden sonra kontrol sonucunda;
+Serbest dolaşıma giriş rejimi veya kısmi muafiyet suretiyle geçici ithalat
+rejimine tabi tutulan eşyaya ilişkin olarak, yapılan beyan ile muayene ve
+denetleme veya teslimden sonra kontrol sonucunda;
 
 a)
 15 inci maddede belirtilen Gümrük Tarifesini oluşturan unsurlarda veya
@@ -6823,9 +6821,9 @@ eşya yurtdışı edilir.
 c)
 (Değişik:24/10/2019-7190/12 md.)
 Eşyanın ithali, belli kuruluşların
-vereceği ve gümrük idaresine ibrazı veya beyanı zorunlu olan lisans, izin,
-uygunluk belgesi veya bu belgeler yerine geçen bilgiye bağlı olmasına rağmen,
-eşya belge veya bilgiye tabi değilmiş ya da belge veya bilgi alınmış gibi beyanda
+vereceği ve gümrük idaresine ibrazı veya beyanı zorunlu olan lisans, izin, uygunluk
+belgesi veya bu belgeler yerine geçen bilgiye bağlı olmasına rağmen, eşya belge
+veya bilgiye tabi değilmiş ya da belge veya bilgi alınmış gibi beyanda
 bulunulduğunun tespit edilmesi hâlinde, varsa eşyanın fark gümrük vergilerinin
 alınmasının yanı sıra, gümrüklenmiş değerinin iki katı idari para cezası
 verilir.
@@ -6846,8 +6844,8 @@ sonuçlandığının bildirilmesi hâlinde, 241 inci maddenin birinci fıkrası
 uyarınca idari para cezası verilir.
 
 2. İhracat
-rejimine tabi tutulan eşyaya ilişkin olarak, yapılan beyan ile muayene ve
-denetleme veya kontrol sonucunda;
+rejimine tabi tutulan eşyaya ilişkin olarak, yapılan beyan ile muayene ve denetleme
+veya kontrol sonucunda;
 
 a) Eşyanın
 genel düzenleyici idari işlemlerle ihracının yasaklanmış olduğunun tespiti
@@ -6875,8 +6873,8 @@ maddenin birinci fıkrası uyarınca idari para cezası verilir.
 gümrük mevzuatına göre kişisel ve hediyelik eşya kapsamı dışında olup
 beyanlarına aykırı olarak üzerlerinde, eşyası arasında veya taşıma araçlarında
 çıkan ya da başkasına ait olduğu halde kendi eşyasıymış gibi gösterdikleri
-eşyanın gümrük vergileri iki kat olarak alınır ve eşya sahibine teslim edilir.
-Gümrük vergileri ödenmediği takdirde, eşya gümrüğe terk edilmiş sayılır.
+eşyanın gümrük vergileri iki kat olarak alınır ve eşya sahibine teslim edilir. Gümrük
+vergileri ödenmediği takdirde, eşya gümrüğe terk edilmiş sayılır.
 
 4.
 (Değişik:24/10/2019-7190/12 md.)
@@ -6953,9 +6951,9 @@ Teminat alınmış olsa bile, gümrük işlemlerine başlanmadan veya bu
 işlemler bitirilip gümrük idaresinin izni alınmadan gümrük antrepoları veya
 gümrük idaresince eşya konulmasına izin verilen yerlerden kısmen veya tamamen
 eşya çıkarılması veya buralardaki eşyanın değiştirilmesi ya da yapılan
-sayımlarda kayıtlara göre eşyanın bir kısmının noksan olduğunun anlaşılması
-hallerinde, bu eşyanın gümrük vergilerinin yanı sıra gümrüklenmiş değerinin iki
-katı idari para cezası verilir.
+sayımlarda kayıtlara göre eşyanın bir kısmının noksan olduğunun anlaşılması hallerinde,
+bu eşyanın gümrük vergilerinin yanı sıra gümrüklenmiş değerinin iki katı idari
+para cezası verilir.
 
 2. Gümrük antrepolarında
 veya gümrük idaresince eşya konulmasına izin verilen yerlerde yapılan
@@ -6982,8 +6980,8 @@ cezası verilir.
 md.)
 Eşyanın gümrük antrepo rejimine tabi tutulmasına
 ilişkin beyanının kontrolü veya muayenesi neticesinde antrepo beyannamesinde
-beyan edilenden belirgin bir şekilde farklı cinste eşya olduğunun tahlil,
-teknik inceleme ve araştırmaya gerek olmaksızın tespiti hâlinde;
+beyan edilenden belirgin bir şekilde farklı cinste eşya olduğunun tahlil, teknik
+inceleme ve araştırmaya gerek olmaksızın tespiti hâlinde;
 
 a)
 Farklı çıkan eşyanın gümrük vergileri toplamının beyan edilen eşyanın gümrük
@@ -7056,10 +7054,10 @@ yapılır.
 6.
 (Değişik:
 28/3/2013-6455/14 md.)
-Türkiye Gümrük Bölgesine giriş yapan taşıt içerisinde özet
-beyan verilmeksizin eşya getirildiğinin gümrük idaresince belirlendiği veya
-eşyanın boşaltılmasına izin verilmesinden sonra gümrük idaresine bildirildiği ve
-bu eşyanın verilmiş olan özet beyanlardan biri ile ilişkili olmadığının
+Türkiye Gümrük Bölgesine giriş yapan taşıt içerisinde özet beyan
+verilmeksizin eşya getirildiğinin gümrük idaresince belirlendiği veya eşyanın
+boşaltılmasına izin verilmesinden sonra gümrük idaresine bildirildiği ve bu
+eşyanın verilmiş olan özet beyanlardan biri ile ilişkili olmadığının
 anlaşıldığı hallerde, söz konusu eşya için özet beyan vermekle yükümlü olan
 kişinin tespit edilmesi halinde bu kişi, tespit edilememesi halinde ise eşyayı
 Türkiye Gümrük Bölgesine getiren kişi tarafından, eşyanın yanlışlıkla
@@ -7111,8 +7109,8 @@ d)
 kapsamında ithal edilen eşyanın süresi içerisinde gümrükçe onaylanmış başka bir
 işlem veya kullanıma tabi tutulmaması durumunda gümrük vergileri ile rejime
 ilişkin beyannamenin tescil tarihinden tespitin yapıldığı tarihe kadar geçen
-süre için 6183 sayılı Kanuna göre tespit edilen gecikme zammı oranında faizin
-toplamı kadar,
+süre için 6183 sayılı Kanuna göre tespit edilen gecikme zammı oranında faizin toplamı
+kadar,
 
 idari
 para cezası verilir.
@@ -7174,14 +7172,15 @@ Bu
 Kanunda ayrı bir ceza tayin edilmiş haller saklı kalmak üzere, bu Kanuna (…)
 [147]
 aykırı hareket edenlere
-söz konusu düzenlemelerde açıkça öngörülmüş olması kaydıyla altmış TL usulsüzlük
-cezası uygulanır.
+söz konusu düzenlemelerde açıkça öngörülmüş olması kaydıyla altmış TL
+usulsüzlük cezası uygulanır.
 [148]
 
 2.
 1 inci fıkrada belirtilen miktar, her yıl, bir önceki yıla ilişkin olarak 213
 sayılı Vergi Usul Kanunu uyarınca belirlenen yeniden değerleme oranında
-artırılır, bu hesaplamada 1.000.000 TL'sına kadar olan tutarlar dikkate alınmaz.
+artırılır, bu hesaplamada 1.000.000 TL'sına kadar olan tutarlar dikkate
+alınmaz.
 
 3.
 Usulsüzlük cezası aşağıdaki hallerde 1 inci fıkrada belirtilen miktarın iki
@@ -7189,7 +7188,8 @@ katı olarak uygulanır:
 
 a)
 6 ve 7 nci maddelere göre, gümrük idarelerince verilen kararlara dayanak
-oluşturan belge ve bilgilerin, ilgili kişiler tarafından yanlış olarak verilmesi,
+oluşturan belge ve bilgilerin, ilgili kişiler tarafından yanlış olarak
+verilmesi,
 
 b)
 Vergi kaybı doğurmamasına karşın, 24 üncü maddeye göre birbirleriyle ilişkisi
@@ -7237,8 +7237,8 @@ j)
 
 (Değişik: 18/6/2009-5911/63 md.)
 Kaçakçılıkla Mücadele Kanunu hükümleri
-saklı kalmak kaydıyla, ihraç eşyasının yapılan beyan ve eki belgelere göre miktar
-veya cinsinde %10’dan fazla farklılık çıkması,
+saklı kalmak kaydıyla, ihraç eşyasının yapılan beyan ve eki belgelere göre
+miktar veya cinsinde %10’dan fazla farklılık çıkması,
 
 k)
 Serbest bölgelerde çalışan veya buralara giren ve çıkan kişilerin bu Kanunla
@@ -7277,8 +7277,8 @@ c)
 (Değişik: 18/6/2009-5911/63 md.)
 45 inci maddenin birinci fıkra
 hükümlerine aykırı olarak taşıtlardan eşya boşaltılması, özet beyan veya özet
-beyan olarak kullanılan ticari ve resmi belgelerde kayıtlı eşyanın cinsinin yanlış
-beyan edilmesi veya kapların türleri ile üzerlerinde kayıtlı numara ve
+beyan olarak kullanılan ticari ve resmi belgelerde kayıtlı eşyanın cinsinin
+yanlış beyan edilmesi veya kapların türleri ile üzerlerinde kayıtlı numara ve
 işaretlerin özet beyan kayıtlarına uygun olmaması,
 
 d) Türkiye Gümrük Bölgesinde karayoluyla transit eşya
@@ -7288,8 +7288,8 @@ kadar aşması,
 e)
 Genel antrepo ve serbest bölgelere getirilen parlayıcı, patlayıcı veya bir
 arada bulundukları eşya için tehlikeli olan ya da korunmaları özel düzenek ve
-yapılara gerek gösteren eşyanın 94 ve 154 üncü madde hükümlerine aykırı olarak genel
-amaçlı eşya konulan yerlerde depolanması,
+yapılara gerek gösteren eşyanın 94 ve 154 üncü madde hükümlerine aykırı olarak
+genel amaçlı eşya konulan yerlerde depolanması,
 
 f)
 Gümrük antrepolarında bulunan eşyanın gümrük idarelerinin izni olmaksızın 102
@@ -7298,10 +7298,10 @@ nci maddede belirtilen elleçlemelere tabi tutulması.
 g)
 
 (Ek: 18/6/2009-5911/63 md.)
-Geçici ithalat rejimi kapsamında Türkiye Gümrük
-Bölgesine getirilen eşyanın verilen sürenin bitimini takiben iki ayı aşmayan
-sürede yeniden ihraç edilmesi veya gümrükçe onaylanmış bir işlem veya kullanıma
-tabi tutulması,
+Geçici ithalat rejimi kapsamında Türkiye
+Gümrük Bölgesine getirilen eşyanın verilen sürenin bitimini takiben iki ayı
+aşmayan sürede yeniden ihraç edilmesi veya gümrükçe onaylanmış bir işlem veya
+kullanıma tabi tutulması,
 
 h)
 
@@ -7340,8 +7340,8 @@ Türkiye Gümrük Bölgesine
 giren gemilerin rota
 değiştirmesi, yolda durması, başka gemilerle temas etmesi, gümrük gözetimi
 yapılması için yol kesmemesi veya gümrük idaresi bulunmayan yerlere yanaşması
-ile yükü bulunmadığı durumlarda, yük almadığının veya yükünün başka bir limana çıkarıldığının
-veya avarya olduğunun kanıtlanamaması,
+ile yükü bulunmadığı durumlarda, yük almadığının veya yükünün başka bir limana
+çıkarıldığının veya avarya olduğunun kanıtlanamaması,
 [151]
 
 b)
@@ -7385,8 +7385,8 @@ Madde 242 – (Değişik:
 
 1. Yükümlüler kendilerine
 tebliğ edilen gümrük vergileri, cezalar ve idari kararlara karşı tebliğ
-tarihinden itibaren onbeş gün içinde bir üst makama, üst makam yoksa aynı makama
-verecekleri bir dilekçe ile itiraz edebilir.
+tarihinden itibaren onbeş gün içinde bir üst makama, üst makam yoksa aynı
+makama verecekleri bir dilekçe ile itiraz edebilir.
 
 2.
 İdareye intikal eden itirazlar otuz gün içinde karara bağlanarak ilgili kişiye
@@ -7415,8 +7415,8 @@ bir gözlemci kimyagerin de ikinci tahlilde hazır bulunmasına izin verirler.
 
 Üç
 kimyagerden fazla kimyager bulunmayan gümrük laboratuarında yapılan tahlile
-itiraz edilmesi halinde, ikinci tahlil enaz iki kimyager bulunan en yakın gümrük
-idaresine ait laboratuarda yaptırılır.
+itiraz edilmesi halinde, ikinci tahlil enaz iki kimyager bulunan en yakın
+gümrük idaresine ait laboratuarda yaptırılır.
 
 (Mülga:
 18/6/2009-5911/67 md.)
@@ -7446,8 +7446,7 @@ tarafından tespit edilmesinden önce beyan sahibi tarafından bildirilen
 farklılıklara ilişkin tebliğ edilen gümrük vergileri alacakları,
 
 c) Bu Kanun ve ilgili
-diğer kanunlar uyarınca gümrük idaresi tarafından düzenlenen idari para
-cezaları,
+diğer kanunlar uyarınca gümrük idaresi tarafından düzenlenen idari para cezaları,
 
 girer. Uzlaşma talebi,
 henüz itiraz başvurusu yapılmamış veya itiraz edilmiş olmakla birlikte itirazı
@@ -7481,8 +7480,8 @@ işlemlere ilişkin usul ve esaslar yönetmelikle düzenlenir.
 Gümrük uzlaşma komisyonlarının
 çalışmaları gizlidir. Uzlaşma tutanakları kesin olup gereği idarece derhal
 yerine getirilir. Vergi yükümlüsü veya ceza muhatabı, üzerinde uzlaşılan ve
-tutanakla tespit olunan hususlar hakkında dava açamaz ve hiçbir mercie şikâyette
-bulunamaz.
+tutanakla tespit olunan hususlar hakkında dava açamaz ve hiçbir mercie
+şikâyette bulunamaz.
 
 5.
 
@@ -7501,9 +7500,9 @@ indiriminden yararlanılamaz.
 
 7.
 (Ek: 8/8/2011-649-KHK/59 md.)
-Uzlaşma
-komisyonlarının başkan ve üyelerine, bu komisyonlardaki çalışmaları dolayısıyla
-verilecek ücret Cumhurbaşkanı kararıyla belirlenir.
+Uzlaşma komisyonlarının
+başkan ve üyelerine, bu komisyonlardaki çalışmaları dolayısıyla verilecek ücret
+Cumhurbaşkanı kararıyla belirlenir.
 [152]
 
 Madde
@@ -7599,11 +7598,12 @@ Geçici
 Madde 5 –
 1. Bu Kanunun yürürlüğe girmesinden önce gümrük
 komisyoncu yardımcısı karnesine sahip olanlar, Kanunun yürürlüğe girmesinden
-itibaren iki yıl içinde Gümrük Müsteşarlığına müracaat etmeleri halinde, öğrenim
-şartı hariç olmak üzere 227 nci maddede belirtilen koşulları taşımaya devam
-ettiklerinin anlaşılması durumunda, kendilerine Gümrük Müşavir Yardımcısı İzin
-Belgesi verilir. Bu şekilde gümrük müşavir yardımcısı olanlar en az lise mezunu
-olmaları halinde, gümrük müşavirliği için açılacak ilk üç sınava girebilirler.
+itibaren iki yıl içinde Gümrük Müsteşarlığına müracaat etmeleri halinde,
+öğrenim şartı hariç olmak üzere 227 nci maddede belirtilen koşulları taşımaya
+devam ettiklerinin anlaşılması durumunda, kendilerine Gümrük Müşavir Yardımcısı
+İzin Belgesi verilir. Bu şekilde gümrük müşavir yardımcısı olanlar en az lise
+mezunu olmaları halinde, gümrük müşavirliği için açılacak ilk üç sınava
+girebilirler.
 
 2. Bu Kanunun yürürlüğe girmesinden önce gümrük
 komisyoncusu karnesine sahip olanlar, Kanunun yürürlüğe girmesinden itibaren
@@ -7688,13 +7688,12 @@ da bu Kanunda yer alan mesleğin genel prensiplerine aykırı harekette bulunan
 meslek mensupları için geçici olarak mesleki faaliyetten alıkoyma cezası
 uygulanır.
 
-Sahte belgelere dayanılarak yanlış beyanda
-bulunulduğunun, ancak bu durumun gümrük müşavirinin bilgisi dışında olduğunun,
-bununla birlikte, bir araştırma sonucunda gerçek durumun öğrenilebileceğinin
-Gümrük Müsteşarlığı merkez denetim elemanlarınca rapora bağlandığı durumlarda,
-ilgili gümrük müşavirine ilk defasında kınama cezası verilir. Bu hususun
-tekerrür etmesi halinde geçici olarak mesleki faaliyetten alıkoyma cezası
-uygulanır.
+Sahte belgelere dayanılarak yanlış beyanda bulunulduğunun,
+ancak bu durumun gümrük müşavirinin bilgisi dışında olduğunun, bununla
+birlikte, bir araştırma sonucunda gerçek durumun öğrenilebileceğinin Gümrük
+Müsteşarlığı merkez denetim elemanlarınca rapora bağlandığı durumlarda, ilgili
+gümrük müşavirine ilk defasında kınama cezası verilir. Bu hususun tekerrür
+etmesi halinde geçici olarak mesleki faaliyetten alıkoyma cezası uygulanır.
 
 7.1.1932
 tarihli ve 1918 sayılı Kaçakçılığın Men ve Takibine Dair Kanun hükümlerine göre
@@ -7702,15 +7701,16 @@ kaçakçılık suçundan mahkumiyet kararı kesinleşen meslek mensuplarına, me
 çıkarma cezası verilir.
 
 4.
-Üç yıllık dönem içinde iki veya daha fazla disiplin cezasını gerektiren davranışta
-bulunan meslek mensubuna, her yeni suçu için bir öncekinden daha ağır ceza
-uygulanabilir. Beş yıllık dönem içinde iki defa mesleki faaliyetten alıkoyma
-cezası ile cezalandırılmasından sonra bu cezayı gerektiren fiili yeniden
-işleyen meslek mensupları hakkında meslekten çıkarma cezası uygulanır.
+Üç yıllık dönem içinde iki veya daha fazla disiplin cezasını gerektiren
+davranışta bulunan meslek mensubuna, her yeni suçu için bir öncekinden daha
+ağır ceza uygulanabilir. Beş yıllık dönem içinde iki defa mesleki faaliyetten
+alıkoyma cezası ile cezalandırılmasından sonra bu cezayı gerektiren fiili
+yeniden işleyen meslek mensupları hakkında meslekten çıkarma cezası uygulanır.
 
 Disiplin kurulları bir derece ağır veya bir derece hafif
 disiplin cezasının uygulanmasına karar verebilirler. Takibat ve hüküm tesisi,
-disiplin soruşturması yapılmasına ve disiplin cezası uygulanmasına engel değildir.
+disiplin soruşturması yapılmasına ve disiplin cezası uygulanmasına engel
+değildir.
 
 5.
 Meslek mensubu hakkında savunması alınmadan disiplin cezası verilemez. Yetkili
@@ -7721,9 +7721,9 @@ Disiplin
 cezaları kesinleşme tarihinden itibaren uygulanır.
 
 6.
-Gümrük müşavirleri ve gümrük müşavir yardımcıları, görevleri sırasında veya
-görevleri sebebiyle işledikleri suçlardan dolayı fillerinin niteliğine göre
-Türk Ceza Kanununun Devlet memurlarına ait hükümleri uyarınca cezalandırılır.
+Gümrük müşavirleri ve gümrük müşavir yardımcıları, görevleri sırasında veya görevleri
+sebebiyle işledikleri suçlardan dolayı fillerinin niteliğine göre Türk Ceza
+Kanununun Devlet memurlarına ait hükümleri uyarınca cezalandırılır.
 
 7.
 Disiplin cezaları bir dava sonucuna bağlı olmaksızın mevzuat hükümlerine
@@ -7751,8 +7751,8 @@ birlikte izin belgesinin alınmasını izleyen günde Bakanlığa bildirilir. Bu
 şekilde izin belgeleri alınanlar hakkında geçici mesleki faaliyetten alıkoyma
 cezası verilmesi hâlinde, tedbir mahiyetinde izin belgelerinin alındığı süre
 verilen cezadan mahsup edilir. 3713 sayılı Kanun kapsamında haklarında
-kovuşturma başlatılanların izin belgeleri kovuşturma sonuçlanıncaya kadar tedbiren
-geri alınır.
+kovuşturma başlatılanların izin belgeleri kovuşturma sonuçlanıncaya kadar
+tedbiren geri alınır.
 
 10.
 (Ek:
@@ -7768,12 +7768,12 @@ Geçici Madde 7 – (Ek:
 12/11/2008-5810/9 md.)
 
 Bu Kanunun 152 nci,
-birinci fıkrasının (a) bendi hariç olmak üzere 157 nci, 158 inci ve bölgede
-faaliyette bulunan işletmelerin ihtiyaçlarıyla sınırlı olarak 185 inci
-maddelerinin 3218 sayılı Serbest Bölgeler Kanununa aykırı olan hükümleri,
-Avrupa Birliğine tam üyeliğin gerçekleştiği tarihe kadar uygulanmaz. Ancak 158
-inci ve 185 inci madde hükümleri, 4760 sayılı Özel Tüketim Vergisi Kanunu
-yönünden uygulanmaya devam olunur.
+birinci fıkrasının (a) bendi hariç olmak üzere 157 nci, 158 inci ve bölgede faaliyette
+bulunan işletmelerin ihtiyaçlarıyla sınırlı olarak 185 inci maddelerinin 3218
+sayılı Serbest Bölgeler Kanununa aykırı olan hükümleri, Avrupa Birliğine tam
+üyeliğin gerçekleştiği tarihe kadar uygulanmaz. Ancak 158 inci ve 185 inci
+madde hükümleri, 4760 sayılı Özel Tüketim Vergisi Kanunu yönünden uygulanmaya
+devam olunur.
 
 Bu maddenin yürürlüğe
 girdiği tarihten önceki dönemler için 4760 sayılı Kanuna göre tarhiyat
@@ -7823,10 +7823,10 @@ maddesi uyarınca mevcut bir soruşturma kapsamında bulunan veya el konularak
 mülkiyetin kamuya geçirilmesi kararı verilen kara ulaşım araçları ile ilgili
 olarak 31/12/2019tarihine kadar ilgili gümrük idaresine başvurulması ve taşıtın
 ilk iktisabında ödenmesi gereken özel tüketim vergisinin %25’ine tekabül eden
-tutarın, başvuru sahibine tebliğ edildiği tarihten itibaren bir ay içinde ilgili
-tahsil dairesine ödenmesi hâlinde, araç hakkında el konularak mülkiyetin kamuya
-geçirilmesi kararı verilmez, mevcut kararlar kaldırılır ve el konulan araç
-sahibine iade edilir. İadesi talep edilen ulaşım araçlarının muhafazasına
+tutarın, başvuru sahibine tebliğ edildiği tarihten itibaren bir ay içinde
+ilgili tahsil dairesine ödenmesi hâlinde, araç hakkında el konularak mülkiyetin
+kamuya geçirilmesi kararı verilmez, mevcut kararlar kaldırılır ve el konulan
+araç sahibine iade edilir. İadesi talep edilen ulaşım araçlarının muhafazasına
 ilişkin masraflar araç sahibince ödenir.
 
 Bu karar gümrük idaresi
@@ -7835,8 +7835,8 @@ ulaşım araçları için bu fıkra kapsamında başvurular kabul edilmez.
 
 Birinci
 fıkrada belirtilen oran, bu maddenin yürürlüğe girdiği tarihten önce serbest
-dolaşıma giriş rejimine tabi tutularak ilk iktisabı gerçekleşmiş kara ulaşım araçları
-ile ilgili olarak, bu Kanunun 235 inci maddesi kapsamında el konularak
+dolaşıma giriş rejimine tabi tutularak ilk iktisabı gerçekleşmiş kara ulaşım
+araçları ile ilgili olarak, bu Kanunun 235 inci maddesi kapsamında el konularak
 mülkiyetin kamuya geçirilmesi kararı verilmesi gereken fiilin gümrük idaresince
 tespit edilmesinden önce ve birinci fıkrada belirtilen süre içinde
 kendiliğinden bildirilmesi durumunda %15 olarak uygulanır.
@@ -7941,9 +7941,9 @@ Madde 7
 
 3, 4, 5, 5/A,
 6, 7, 8, 9, 10,10/A, 12, 13, 14, 15,18,19,21, 22, 24, 25, 26, 27, 28, 30, 34,
-35/A, 35/B, 35/C, 37, 38, 39, 42, 43, 44, 45, 46, 48, 50, 54, 56,57, 59, 60, 61,
-63, 65, 66, 69, 70, 72, 74, 76, 77, 79, 81, 84, 85, 86, 88, 92, 93, 94, 95,
-97, 100, 106, 107, 109, 110, 111, 115, 116, 117, 119, 121, 123, 124, 125,
+35/A, 35/B, 35/C, 37, 38, 39, 42, 43, 44, 45, 46, 48, 50, 54, 56,57, 59, 60,
+61, 63, 65, 66, 69, 70, 72, 74, 76, 77, 79, 81, 84, 85, 86, 88, 92, 93, 94,
+95, 97, 100, 106, 107, 109, 110, 111, 115, 116, 117, 119, 121, 123, 124, 125,
 141, 145, 151, 152, 153, 155, 158, 159, 160, 161, 165, 165/A, 165/B, 165/C,
 165/D, 166, 167, 168, 171, 173, 176, 177, 178, 179, 180, 181, 183, 184, 186,
 187, 188, 190, 191, 191/A, 193, 194, 197, 198, 202, 204, 207, 210, 217, 218,
@@ -8118,8 +8118,8 @@ Madde 6
 
 7420
 
-241,
-Geçici Madde 11
+241, Geçici
+Madde 11
 
 9/11/2022
 
@@ -8154,8 +8154,8 @@ yayımlanmasından başlayarak dokuz ay sonra (30/9/2026)
 
 [1]
 27/6/2000 tarihli ve 4587 sayılı Kanunun Geçici 2 nci
-maddesiyle bu Kanunda geçen "Avrupa Topluluğu " ibareleri
-"Avrupa Birliği" olarak değiştirilmiştir.
+maddesiyle bu Kanunda geçen "Avrupa Topluluğu " ibareleri "Avrupa
+Birliği" olarak değiştirilmiştir.
 
 [2]
 18/6/2009 tarihli ve 5911 sayılı Kanunun 67 nci
@@ -8166,8 +8166,8 @@ ibareleri “gümrük ve muhafaza başmüdürlüğü”, “gümrük başmüdür
 [3]
 18/6/2009 tarihli ve 5911 sayılı Kanunun 67 nci
 maddesiyle; bu maddenin (4) numaralı bendinin (a) alt bendinde yer alan “kanuni
-ikametgâhı” ibaresi “yerleşim yeri”, (11) numaralı bendinde yer alan
-“yükümlülüklerini” ibaresi “yükümlülüğünü” şeklinde değiştirilmiştir.
+ikametgâhı” ibaresi “yerleşim yeri”, (11) numaralı bendinde yer alan “yükümlülüklerini”
+ibaresi “yükümlülüğünü” şeklinde değiştirilmiştir.
 
 [4]
 18/6/2009 tarihli ve 5911 sayılı Kanunun 67 nci
@@ -8235,8 +8235,8 @@ değiştirilmiş ve metne işlenmiştir.
 
 [15]
 2/7/2018 tarihli ve 700 sayılı KHK’nin 126 ncı
-maddesiyle, beşinci fıkrasının (b) bendinde ve altıncı fıkrasının (b) bendinde yer
-alan “Bakanlar Kurulu” ibareleri “Cumhurbaşkanı” şeklinde değiştirilmiştir.
+maddesiyle, beşinci fıkrasının (b) bendinde ve altıncı fıkrasının (b) bendinde
+yer alan “Bakanlar Kurulu” ibareleri “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 
 [16]
 2/7/2018 tarihli ve 700 sayılı KHK’nin 126 ncı
@@ -8257,8 +8257,8 @@ ncı maddesiyle, bu fıkrada yer alan “Bakanlar Kurulunca” ibaresi
 
 [19]
 2/7/2018 tarihli ve 700 sayılı KHK’nin 126 ncı
-maddesiyle, bu bentte yer alan “Bakanlar Kurulu” ibaresi “Cumhurbaşkanı” şeklinde
-değiştirilmiştir.
+maddesiyle, bu bentte yer alan “Bakanlar Kurulu” ibaresi “Cumhurbaşkanı”
+şeklinde değiştirilmiştir.
 
 [20]
 18/6/2009 tarihli ve 5911 sayılı Kanunun 67 nci
@@ -8337,9 +8337,9 @@ maddesiyle, bu fıkrada yer alan “Bakanlar Kurulunun” ibaresi “Cumhurbaşk
 şeklinde değiştirilmiştir.
 
 [35]
-18/6/2009 tarihli ve 5911 sayılı Kanunun 67 nci maddesiyle
-bu bölüm başlığı “Eşyanın Türkiye Gümrük Bölgesine Girmesi” iken, metne
-işlendiği şekilde değiştirilmiştir.
+18/6/2009 tarihli ve 5911 sayılı Kanunun 67 nci
+maddesiyle bu bölüm başlığı “Eşyanın Türkiye Gümrük Bölgesine Girmesi” iken,
+metne işlendiği şekilde değiştirilmiştir.
 
 [36]
 18/6/2009 tarihli ve 5911 sayılı Kanunun 67 nci
@@ -8391,8 +8391,8 @@ maddesiyle, bu fıkralarda yer alan “Bakanlar Kurulu” ibareleri “Cumhurba�
 
 [45]
 2/7/2018 tarihli ve 700 sayılı KHK’nin 126 ncı
-maddesiyle, bu bentte yer alan “Cumhurbaşkanlığı Genel Sekreterliğinden” ibaresi
-“Cumhurbaşkanlığından” şeklinde değiştirilmiştir.
+maddesiyle, bu bentte yer alan “Cumhurbaşkanlığı Genel Sekreterliğinden”
+ibaresi “Cumhurbaşkanlığından” şeklinde değiştirilmiştir.
 
 [46]
 18/6/2009 tarihli ve 5911 sayılı Kanunun 13 üncü
@@ -8432,8 +8432,8 @@ değiştirilmiştir.
 
 [52]
 2/7/2018 tarihli ve 700 sayılı KHK’nin 126 ncı
-maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu” ibaresi “Cumhurbaşkanı” şeklinde
-değiştirilmiştir.
+maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu” ibaresi “Cumhurbaşkanı”
+şeklinde değiştirilmiştir.
 
 [53]
 18/6/2009 tarihli ve 5911 sayılı Kanunun 67 nci
@@ -8448,8 +8448,8 @@ değiştirilmiştir.
 [55]
 18/6/2009 tarihli ve 5911 sayılı Kanunun 67 nci
 maddesiyle; bu maddenin birinci fıkrasının (a) bendinde yer alan “Rejim”
-ibaresi “Şartlı muafiyet düzenlemesi” ve aynı fıkrada yer alan “Düzenlemelerinin”
-ibaresi “rejimlerinin”şeklinde değiştirilmiştir.
+ibaresi “Şartlı muafiyet düzenlemesi” ve aynı fıkrada yer alan
+“Düzenlemelerinin” ibaresi “rejimlerinin”şeklinde değiştirilmiştir.
 
 [56]
 2/7/2018 tarihli ve 700 sayılı KHK’nin 126 ncı
@@ -8523,8 +8523,8 @@ maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu” ibaresi “Cumhurbaşkan�
 şeklinde değiştirilmiştir.
 
 [69]
-2/7/2018 tarihli ve 700 sayılı KHK’nin 126 ncı
-maddesiyle, bu maddenin ikinci fıkrasında yer alan “Bakanlar Kurulu” ibaresi
+2/7/2018 tarihli ve 700 sayılı KHK’nin 126 ncı maddesiyle,
+bu maddenin ikinci fıkrasında yer alan “Bakanlar Kurulu” ibaresi
 “Cumhurbaşkanı” şeklinde, üçüncü fıkrasında yer alan “Bakanlar Kurulunca”
 ibaresi ‘’Cumhurbaşkanınca” şeklinde değiştirilmiştir.
 
@@ -8575,9 +8575,9 @@ gümrükçe onaylanmış bir işlem ve kullanıma tabi tutulabileceği istisnai
 durumlar ve özel şartlar” ibaresi eklenmiştir.
 
 [78]
-18/6/2009 tarihli ve 5911 sayılı Kanunun 66 ncı
-maddesiyle; bu maddede yer alan “süreler” ibaresinden sonra gelmek üzere “,
-rejimin ibrası” ibaresi eklenmiştir.
+18/6/2009 tarihli ve 5911 sayılı Kanunun 66 ncı maddesiyle;
+bu maddede yer alan “süreler” ibaresinden sonra gelmek üzere “, rejimin ibrası”
+ibaresi eklenmiştir.
 
 [79]
 2/7/2018 tarihli ve 700 sayılı KHK’nin 126 ncı
@@ -8644,7 +8644,8 @@ imha,” ibaresi “eşyanın imhası”şeklinde değiştirilmiştir.
 
 [91]
 18/6/2009 tarihli ve 5911 sayılı Kanunun 67 nci
-maddesiyle; bu maddede yer alan “denetimlere” ibaresi “kontrollere” şeklinde değiştirilmiştir.
+maddesiyle; bu maddede yer alan “denetimlere” ibaresi “kontrollere” şeklinde
+değiştirilmiştir.
 
 [92]
 24/10/2019 tarihli ve 7190 sayılı Kanunun 3 üncü
@@ -8667,9 +8668,10 @@ maddesiyle, bu alt bentte yer alan “sakatların” ibaresi “engellilerin” 
 değiştirilmiştir.
 
 [96]
-2/7/2018 tarihli ve 700 sayılı KHK’nin 126 ncı maddesiyle,
-bu fıkralarda yer alan “Bakanlar Kurulu” ibaresi “Cumhurbaşkanı” şeklinde ve
-“Bakanlar Kurulunca” ibareleri “Cumhurbaşkanınca” şeklinde değiştirilmiştir.
+2/7/2018 tarihli ve 700 sayılı KHK’nin 126 ncı
+maddesiyle, bu fıkralarda yer alan “Bakanlar Kurulu” ibaresi “Cumhurbaşkanı”
+şeklinde ve “Bakanlar Kurulunca” ibareleri “Cumhurbaşkanınca” şeklinde
+değiştirilmiştir.
 
 [97]
 18/6/2009 tarihli ve 5911 sayılı Kanunun 67 nci
@@ -8728,7 +8730,8 @@ değiştirilmiştir.
 
 [107]
 18/6/2009 tarihli ve 5911 sayılı Kanunun 67 nci
-maddesiyle; bu bentte yer alan “doğar” ibaresi “başlar” şeklinde değiştirilmiştir.
+maddesiyle; bu bentte yer alan “doğar” ibaresi “başlar” şeklinde
+değiştirilmiştir.
 
 [108]
 18/6/2009 tarihli ve 5911 sayılı Kanunun 67 nci
@@ -8759,8 +8762,7 @@ ibareleri “nihai”şeklinde değiştirilmiştir.
 
 [111]
 18/6/2009 tarihli ve 5911 sayılı Kanunun 67 nci
-maddesiyle; bu bentte yer alan “doğar” ibaresi “başlar” şeklinde
-değiştirilmiştir.
+maddesiyle; bu bentte yer alan “doğar” ibaresi “başlar” şeklinde değiştirilmiştir.
 
 [112]
 18/6/2009 tarihli ve 5911 sayılı Kanunun 68 inci
@@ -8775,8 +8777,8 @@ ibareleri “başladığı” şeklinde, ikinci fıkrasında yer alan “doğdu�
 
 [114]
 2/7/2018 tarihli ve 700 sayılı KHK’nin 126 ncı
-maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu” ibaresi “Cumhurbaşkanı” şeklinde
-değiştirilmiştir.
+maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu” ibaresi “Cumhurbaşkanı”
+şeklinde değiştirilmiştir.
 
 [115]
 2/7/2018 tarihli ve 700 sayılı KHK’nin 126 ncı
@@ -8884,8 +8886,7 @@ edilmiştir.
 
 [134]
 28/3/2013 tarihli ve 6455 sayılı Kanunun 9 uncu
-maddesiyle, bu bentte yer alan “üç yıl” ibaresi “bir yıl” şeklinde
-değiştirilmiştir.
+maddesiyle, bu bentte yer alan “üç yıl” ibaresi “bir yıl” şeklinde değiştirilmiştir.
 
 [135]
 28/3/2013 tarihli ve 6455 sayılı Kanunun 9 uncu
@@ -8962,9 +8963,9 @@ ve bu Kanunda tanınan yetkilere dayanılarak
 edilmiştir.
 
 [148]
-17/12/2025 tarihli ve 33110 sayılı Resmi Gazete’de
-yayımlanan Ticaret Bakanlığının 217 seri numaralı Gümrük Genel Tebliği ile bu fıkrada
-yer alan usulsüzlük cezasının 1/1/2026 tarihinden itibaren 1.494,00 TL olarak
+10/12/2026 tarihli ve 33456 sayılı Resmi Gazete’de
+yayımlanan Ticaret Bakanlığının 219 seri numaralı Gümrük Genel Tebliği ile bu
+fıkrada yer alan usulsüzlük cezasının 1/1/2027 tarihinden itibaren 1.909,00 TL olarak
 uygulanacağı hüküm altına alınmıştır.
 
 [149]
@@ -8975,8 +8976,8 @@ donatan veya işleten veya acentası” şeklinde değiştirilmiştir.
 
 [150]
 18/6/2009 tarihli ve 5911 sayılı Kanunun 67 nci
-maddesiyle; bu bentte yer alan “42 nci maddeye” ibaresi “35/A maddesine” şeklinde
-değiştirilmiştir.
+maddesiyle; bu bentte yer alan “42 nci maddeye” ibaresi “35/A maddesine”
+şeklinde değiştirilmiştir.
 
 [151]
 28/3/2013 tarihli ve 6455 sayılı Kanunun 17 nci
