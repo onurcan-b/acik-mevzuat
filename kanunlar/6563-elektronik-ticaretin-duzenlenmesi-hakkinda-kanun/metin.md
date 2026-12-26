@@ -1115,8 +1115,8 @@ UYGULANACAK OLAN İDARİ PARA
 CEZALARINA İLİŞKİN TABLO
 
 6563 sayılı Kanunun 12 nci maddesinde
-düzenlenen 1/1/2026 ile 31/12/2026 tarihleri arasında uygulanacak idari
-para cezası miktarları; Ticaret Bakanlığının 25/12/2025 tarihli ve 33118 sayılı
+düzenlenen 1/1/2027 ile 31/12/2027 tarihleri arasında uygulanacak idari
+para cezası miktarları; Ticaret Bakanlığının 16/12/2026 tarihli ve 33462 sayılı
 Resmî Gazete’de yayımlanan Tebliği ile aşağıdaki şekilde düzenlenmiştir.
 
 6563 sayılı Kanunun 12 nci maddesinin;
@@ -1126,100 +1126,100 @@ TL
 Birinci fıkrasının (a) bendindeki
 cezanın alt ve üst sınırları
 
-2.859-14.309
+3.654-18.291
 
 Birinci fıkrasının (b) bendindeki
 cezanın alt ve üst sınırları
 
-2.859-28.620
+3.654-36.584
 
 Birinci fıkrasının (c) bendindeki
 cezanın alt ve üst sınırları
 
-5.723-42.930
+7.315-54.877
 
 Birinci fıkrasının (ç) bendindeki
 cezanın alt ve üst sınırları
 
-28.620-286.206
+36.584-365.857
 
 Birinci fıkrasının (d) bendindeki
 cezanın alt ve üst sınırları
 
-28.620-286.206
+36.584-365.857
 
 Birinci fıkrasının (e) bendindeki
 cezanın alt ve üst sınırları
 
-143.102-715.516
+182.927-914.644
 
 Birinci fıkrasının (f) bendindeki
 cezanın alt ve üst sınırları
 
-143.102-715.516
+182.927-914.644
 
-Birinci fıkrasının (g) bendindeki
-cezanın alt ve üst sınırları
+Birinci fıkrasının (g) bendindeki cezanın
+alt ve üst sınırları
 
-28.620-286.206
+36.584-365.857
 
 Birinci fıkrasındaki ceza tutarları
 
 (ğ) bendi
 
-En az 28.620
+En az 36.584
 
 (h) bendi
 
-1.431.033
+1.829.289
 
 (ı) bendi
 
-28.620
+36.584
 
 (j) bendi
 
-858.620
+1.097.573
 
 (l) bendi
 
-En az 286.206
+En az 365.857
 
 (m) bendi
 
-28.620
+36.584
 
 (o) bendi
 
-28.620.688
+36.585.825
 
 (ö) bendi
 
-2.862.067
+3.658.580
 
 (p) bendi
 
-2.862.067
+3.658.580
 
 (s) bendi
 
-715.516
+914.644
 
 (ş) bendi
 
-57.241.378
+73.171.653
 
 Üçüncü fıkrasındaki ceza tutarları
 
-28.620.688
+36.585.825
 
-57.241.378
+73.171.653
 
-114.482.758
+146.343.309
 
 Altıncı fıkrasındaki ceza tutarı
 
-En fazla 1.431.034.488
+En fazla 1.829.291.386
 
 6563 SAYILI KANUNA EK VE DEĞİŞİKLİK GETİREN MEVZUATIN
 VEYA ANAYASA MAHKEMESİ TARAFINDAN İPTAL EDİLEN HÜKÜMLERİN YÜRÜRLÜĞE GİRİŞ
@@ -1304,6 +1304,6 @@ gelmek üzere fıkralar eklenmiş ve mevcut üçüncü fıkra buna göre tesels�
 ettirilmiştir.
 
 [5]
-Bu maddedeki 1/1/2026 ile 31/12/2026 tarihleri
+Bu maddedeki 1/1/2027 ile 31/12/2027 tarihleri
 arasında uygulanacak idari para cezası tutarları ile ilgili olarak Kanunun
 sonundaki tabloya bakınız.

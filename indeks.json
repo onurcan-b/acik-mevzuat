@@ -3701,7 +3701,7 @@
       "type": "KANUN",
       "path": "kanunlar/4646-dogal-gaz-piyasasi-kanunu-elektrik-piyasasi-kanununda-degisiklik-yapilmasi-ve-dogal-gaz-piyasasi-hakkinda-kanun",
       "source_mevzuat_id": "103050",
-      "content_sha256": "aaf30e32554e0784e462035539fc1c97c85606368f63a2cc6eecae046af9e57f",
+      "content_sha256": "6851b7331ed15fa87a47fbb7c8f09c2ab1c2d66c3c69b86252da068271f08c9d",
       "fetch_status": "ok"
     },
     {
@@ -6500,7 +6500,7 @@
       "type": "KANUN",
       "path": "kanunlar/6362-sermaye-piyasasi-kanunu",
       "source_mevzuat_id": "104117",
-      "content_sha256": "4fc6d40fb6bca8e12395c5402dc802d16976b5e96e89792c1573157cbf165ce7",
+      "content_sha256": "628d3d3278e35bf004057dea23763ad36e7c62c5571a409fd32e95c03d826ae7",
       "fetch_status": "ok"
     },
     {
@@ -6698,7 +6698,7 @@
       "type": "KANUN",
       "path": "kanunlar/6563-elektronik-ticaretin-duzenlenmesi-hakkinda-kanun",
       "source_mevzuat_id": "103057",
-      "content_sha256": "e5ce1ab041b4c94c9dd19332de33145b0e706e20e920c38fed04a29668889adc",
+      "content_sha256": "4cab1f3eb3f11549780e5ddc4fa4ef9d3640e6ebbf34c472674f90ca42e36736",
       "fetch_status": "ok"
     },
     {
