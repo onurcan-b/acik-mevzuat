@@ -1855,13 +1855,12 @@ uygulanır. Bu tarifenin uygulan- masına, dağıtım şirketinin hisselerinin
 özelleştirilmesine dair hisse satış sözleşmesinin imza tarihini takip eden
 sekiz yıl süresince devam edilir.
 
-Şirketin
-asgari yüzde 80 hissesi bu bendin yürürlüğe girdiği tarihten itibaren en geç
-iki yıl içinde 4046 sayılı Kanun hükümleri uyarınca Ankara Büyükşehir
-Belediyesi tarafından özelleştirilir. Bu bent uyarınca yapılacak
-özelleştirmeden sağlanan kazanç kurumlar vergisinden, hisse devri ise katma
-değer vergisi dahil her türlü vergi, resim ve harçtan müstesnadır. Bu tarihe
-kadar özelleştirmenin gerçekleştirilmemesi durumunda, dağıtım şirketinin
+Şirketin asgari yüzde 80 hissesi bu bendin yürürlüğe girdiği
+tarihten itibaren en geç iki yıl içinde 4046 sayılı Kanun hükümleri uyarınca
+Ankara Büyükşehir Belediyesi tarafından özelleştirilir. Bu bent uyarınca
+yapılacak özelleştirmeden sağlanan kazanç kurumlar vergisinden, hisse devri ise
+katma değer vergisi dahil her türlü vergi, resim ve harçtan müstesnadır. Bu
+tarihe kadar özelleştirmenin gerçekleştirilmemesi durumunda, dağıtım şirketinin
 hisselerinin yüzde 80’i Özelleştirme İdaresi Başkanlığı tarafından özelleştirilir.
 
 (Mülga son cümle: 4/7/2012-6353/23 md.) (…)
@@ -2089,50 +2088,60 @@ Maddesindeki Para Cezası
 Miktarları ile İlgili Tablo
 
 (Enerji Piyasası
-Düzenleme Kurumunun 25/12/2025 tarihli ve 33118 sayılı Resmî Gazete’de
+Düzenleme Kurumunun 25/12/2026 tarihli ve 33471 sayılı Resmî Gazete’de
 yayımlanan Tebliği ile 4646 sayılı Elektrik Piyasası Kanununda Değişiklik
 Yapılması ve Doğalgaz Piyasası Hakkında Kanunun 9 uncu maddesinde yer alan para
-cezası miktarları, 1/1/2026 tarihinden itibaren aşağıdaki şekilde düzenlenmiştir.)
+cezası miktarları, 1/1/2027 tarihinden itibaren aşağıdaki şekilde düzenlenmiştir.)
 
-4646 SAYILI KANUNUN
+4646
+SAYILI KANUNUN
 
-9 UNCU MADDESİNİN
+9
+UNCU MADDESİNİN
 
-İLGİLİ HÜKMÜ
+İLGİLİ
+HÜKMÜ
 
-2026 YILINDA UYGULANACAK
+2027
+YILINDA UYGULANACAK
 
-İDARİ PARA CEZALARI
+İDARİ
+PARA CEZALARI (TL)
 
-(TL)
+9 uncu maddenin birinci
+fıkrasının (a) bendi
 
-9 uncu maddenin birinci fıkrasının (a) bendi
+13.538.408
 
-10.590.948
+9 uncu maddenin birinci
+fıkrasının (b) bendi
 
-9 uncu maddenin birinci fıkrasının (b) bendi
+11.604.293
 
-9.077.911
+9 uncu maddenin birinci
+fıkrasının (c) bendi
 
-9 uncu maddenin birinci fıkrasının (c) bendi
+13.538.408
 
-10.590.948
+9 uncu maddenin birinci
+fıkrasının (d) bendi
 
-9 uncu maddenin birinci fıkrasının (d) bendi
+19.340.594
 
-15.129.934
+9 uncu maddenin birinci
+fıkrasının (e) bendi
 
-9 uncu maddenin birinci fıkrasının (e) bendi
+19.340.594
 
-15.129.934
+9 uncu maddenin birinci
+fıkrasının (f) bendi
 
-9 uncu maddenin birinci fıkrasının (f) bendi
+23.208.755
 
-18.155.954
+9 uncu maddenin birinci
+fıkrasının (g) bendi
 
-9 uncu maddenin birinci fıkrasının (g) bendi
-
-18.155.954
+23.208.755
 
 4646 SAYILI KANUNA EK VE DEĞİŞİKLİK
 GETİREN MEVZUATIN VEYA
@@ -2344,7 +2353,7 @@ ile bu bentte yer alan
 “…Kurul tarafından belirlenecek kapsamda,…” ibaresi iptal edilmiştir.
 
 [4]
-Bu maddede yer alan para cezası miktarlarının 1/1/2026
+Bu maddede yer alan para cezası miktarlarının 1/1/2027
 tarihinden itibaren uygulanması ile ilgili olarak Kanunun sonundaki tabloya
 bakınız.
 
