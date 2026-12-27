@@ -1137,10 +1137,10 @@ SAYILI KANUNUN 16 NCI MADDESİNDEKİ PARA CEZASI
 MİKTARLARIYLA
 İLGİLİ TABLO
 
-(Enerji Piyasası Düzenleme Kurumunun 26/12/2024 tarihli ve 32764 sayılı
+(Enerji Piyasası Düzenleme Kurumunun 25/12/2026 tarihli ve 33471 sayılı
 Resmî Gazete’de yayımlanan Tebliği ile 5307 sayılı Sıvılaştırılmış Petrol Gazları
 (LPG) Piyasası Kanunu ve Elektrik Piyasası Kanununda Değişiklik Yapılmasına Dair
-Kanunun 16 ncı maddesinde yer alan para cezası miktarları, 1/1/2025 tarihinden itibaren
+Kanunun 16 ncı maddesinde yer alan para cezası miktarları, 1/1/2027 tarihinden itibaren
 aşağıdaki tabloda gösterildiği gibi uygulanacaktır.)
 
 5307
@@ -1149,43 +1149,43 @@ SAYILI KANUNUN 16 NCI MADDESİNİN
 
 İLGİLİ HÜKMÜ
 
-2025 YILINDA
+2027 YILINDA
 
 UYGULANACAK İDARİ
 
-PARA
-CEZALARININ ALT
+PARA CEZALARININ ALT
 
 VE ÜST LİMİTLERİ (TL)
 
 16 ncı maddenin birinci
 fıkrasının (a) bendi
 
-4.630.953-92.619.134
+7.428.689-148.573.934
 
 16 ncı maddenin birinci
 fıkrasının (b) bendi
 
-2.315.468-25.470.255
+3.714.330-40.857.819
 
 16 ncı maddenin birinci
 fıkrasının (c) bendi
 
-926.186-4.630.953
+1.485.729-7.428.689
 
 16 ncı maddenin birinci
 fıkrasının (ç) bendi
 
-926.186-4.630.953
+1.485.729-7.428.689
 
 16 ncı maddenin birinci
 fıkrasının (d) bendi
 
-2.300
+3.689
 
-16 ncı maddenin ikinci fıkrası
+16 ncı maddenin ikinci
+fıkrası
 
-92.610-463.089
+148.558-742.858
 
 5307
 SAYILI KANUNUN 16 NCI MADDESİNDEKİ PARA CEZALARININ UYGULANACAĞI MİKTARLAR HAKKINDAKİ
@@ -1300,6 +1300,24 @@ Numarası
 32412
 
 1/1/2024
+
+26/12/2024
+
+32764
+
+1/1/2025
+
+25/12/2025
+
+33118
+
+1/1/2026
+
+25/12/2026
+
+33471
+
+1/1/2027
 
 5307
 SAYILI KANUNA EK VE DEĞİŞİKLİK GETİREN MEVZUATIN VEYA
@@ -1455,7 +1473,7 @@ maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu” ibaresi “Cumhurbaşkan�
 değiştirilmiştir.
 
 [6]
-Bu maddede yer alan para cezası miktarlarının 1/1/2025
+Bu maddede yer alan para cezası miktarlarının 1/1/2027
 tarihinden itibaren uygulanması ile ilgili olarak Kanunun sonundaki tabloya
 bakınız.
 

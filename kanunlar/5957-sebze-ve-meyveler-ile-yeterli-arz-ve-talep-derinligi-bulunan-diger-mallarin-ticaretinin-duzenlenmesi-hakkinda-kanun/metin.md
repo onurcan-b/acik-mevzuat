@@ -1273,9 +1273,9 @@ ncı maddesiyle, bu fıkrada yer alan “Tarım ve Köyişleri” ibaresi “Gı
 ve Hayvancılık” şeklinde değiştirilmiştir.
 
 [5]
-28/3/2013 tarihli ve 6455 sayılı Kanunun 69
-uncu maddesiyle, bu fıkrada yer alan “standartlar” ibaresinden sonra gelmek
-üzere “Bakanlıkça uygun görülmesi halinde” ibaresi eklenmiştir.
+28/3/2013 tarihli ve 6455 sayılı Kanunun 69 uncu
+maddesiyle, bu fıkrada yer alan “standartlar” ibaresinden sonra gelmek üzere
+“Bakanlıkça uygun görülmesi halinde” ibaresi eklenmiştir.
 
 [6]
 28/3/2013 tarihli ve 6455 sayılı
@@ -1321,15 +1321,15 @@ inci maddesiyle bu fıkrada yer alan “İçişleri” ibaresi “Çevre ve Şeh
 
 [12]
 
-17/12/2025
-tarihli ve 33110
+15/12/2026
+tarihli ve 33461
 sayılı
 Resmî Gazete’de yayımlanan Ticaret Bakanlığı’nın Tebliği ile bu fıkralarda yer
 alan parasal sınır
-1/1/2026
+1/1/2027
 tarihinde yürürlüğe girmek üzere
 
-1.113.108,48
+1.422.886,56
 
 Türk Lirası olarak tespit
 edilmiştir.
