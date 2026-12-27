@@ -3173,77 +3173,73 @@ MADDE 33 –
 
 MİKTARLARI İLE İLGİLİ TABLO
 
-(Enerji Piyasası Düzenleme Kurumunun 25/12/2025
-tarihli ve 33118 sayılı Resmî Gazete’de yayımlanan Tebliği ile 6446 sayılı
+(Enerji Piyasası Düzenleme Kurumunun 25/12/2026
+tarihli ve 33471 sayılı Resmî Gazete’de yayımlanan Tebliği ile 6446 sayılı
 Elektrik Piyasası Kanununun 16 ncı maddesinde yer alan para cezası miktarları,
-1/1/2026 tarihinden itibaren aşağıdaki tabloda gösterildiği gibi
+1/1/2027 tarihinden itibaren aşağıdaki tabloda gösterildiği gibi
 uygulanacaktır.)
 
 6446 SAYILI KANUNUN 16 NCI
 
 MADDESİNİN İLGİLİ HÜKMÜ
 
-2026 YILINDA UYGULANACAK İDARİ PARA CEZALARI
+2027 YILINDA UYGULANACAK İDARİ PARA CEZALARI
 
 (TL)
 
-16 ncı maddenin birinci fıkrasının (a) bendi
+16
+ncı maddenin birinci fıkrasının (a) bendi
 
-10.325.625
+13.199.246
 
-16 ncı maddenin birinci fıkrasının (b) bendi
+16
+ncı maddenin birinci fıkrasının (b) bendi
 
-10.325.625
+13.199.246
 
-16 ncı maddenin birinci fıkrasının (c) bendi
+16
+ncı maddenin birinci fıkrasının (c) bendi
 
-10.325.625
+13.199.246
 
-16 ncı maddenin birinci fıkrasının (ç) bendi
+16
+ncı maddenin birinci fıkrasının (ç) bendi
 
-16.521.042
+21.118.847
 
-16 ncı maddenin birinci fıkrasının (d) bendi
+16
+ncı maddenin birinci fıkrasının (d) bendi
 
-18.586.156
+23.758.683
 
-16 ncı maddenin birinci fıkrasının (e) bendi
+16
+ncı maddenin birinci fıkrasının (e) bendi
 
-20.651.325
+26.398.588
 
-16 ncı maddenin sekizinci fıkrası
+16
+ncı maddenin sekizinci fıkrası
 
-8.195
+10.475
 
-16 ncı maddenin dokuzuncu fıkrası
+16
+ncı maddenin dokuzuncu fıkrası
 
-(Gerçek kişiler için üst limit tutarı)
+(Gerçek
+kişiler için üst limit tutarı)
 
-2.509.800
+3.208.277
 
-16 ncı maddenin dokuzuncu fıkrası
+16
+ncı maddenin dokuzuncu fıkrası
 
-(Tüzel kişiler için üst limit tutarı)
+(Tüzel
+kişiler için üst limit tutarı)
 
-25.098.000
+32.082.773
 
-6446
-
-SAYILI
-
-KANUNA
-
-EK
-
-VE
-
-DEĞİŞİKLİK
-
-GETİREN
-
-MEVZUATIN
-
-VEYA
+6446 SAYILI KANUNA
+EK VE DEĞİŞİKLİK GETİREN MEVZUATIN VEYA
 
 ANAYASA MAHKEMESİ KARARLARININ
 YÜRÜRLÜĞE GİRİŞ
@@ -3620,7 +3616,7 @@ DSİ” ibareleri “Bakanlık ve Kurum” şeklinde değiştirilmiştir.
 [13]
 
 Bu maddede yer alan para
-cezası miktarlarının 1/1/2026 tarihinden itibaren uygulanması ile ilgili olarak
+cezası miktarlarının 1/1/2027 tarihinden itibaren uygulanması ile ilgili olarak
 Kanunun sonundaki tabloya bakınız.
 
 [14]
