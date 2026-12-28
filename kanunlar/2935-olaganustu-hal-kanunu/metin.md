@@ -103,7 +103,7 @@ Madde 4 –
 Olağanüstü
 hal süresince, Cumhurbaşkanı olağanüstü halin gerekli kıldığı konularda
 Anayasanın 91 inci maddesindeki kısıtlamalara ve usule bağlı olmaksızın, kanun
-hükmünde kararnamemeler çıkarabilir. Bu kararnameler Resmi Gazete'de yayımlanır
+hükmünde kararnameler çıkarabilir. Bu kararnameler Resmi Gazete'de yayımlanır
 ve aynı gün Türkiye Büyük Millet Meclisinin onayına sunulur.
 
 İKİNCİ
@@ -164,9 +164,9 @@ karşılanmaması halinde, imkan ve kaynakları da dikkate alınarak, bölgedeki
 kuruluşlara ve gerçek kişilere ait olanlara yükümlülük konulur.
 
 Yiyecek,
-giyecek, araç, gereç, ilaç ve tıbbi malzemeler gibi zaruri maddeler bölge
-sınırları içinde sağlanamadığı takdirde, bu Kanun hükümleri uygulanmak
-suretiyle en yakın bölgelerden yükümlülük yolu ile sağlanır.
+giyecek, araç, gereç, ilaç ve tıbbi malzemeler gibi zaruri maddeler bölge sınırları
+içinde sağlanamadığı takdirde, bu Kanun hükümleri uygulanmak suretiyle en yakın
+bölgelerden yükümlülük yolu ile sağlanır.
 
 Çalışma yükümlülüğü:
 
@@ -321,9 +321,9 @@ kişiler için kimlik belirleyici belge taşıma mecburiyeti koymak,
 e)
 Gazete, dergi, broşür, kitap, el ve duvar ilanı ve benzerlerinin basılmasını,
 çoğaltılmasını, yayımlanmasını ve dağıtılmasını, bunlardan olağanüstü hal
-bölgesi dışında basılmış veya çoğaltılmış olanların bölgeye sokulmasını ve
-dağıtılmasını yasaklamak veya izne bağlamak; basılması ve neşri yasaklanan
-kitap, dergi, gazete, broşür, afiş ve benzeri matbuayı toplatmak,
+bölgesi dışında basılmış veya çoğaltılmış olanların bölgeye sokulmasını ve dağıtılmasını
+yasaklamak veya izne bağlamak; basılması ve neşri yasaklanan kitap, dergi,
+gazete, broşür, afiş ve benzeri matbuayı toplatmak,
 
 (Ek alt bent: 9/4/1990 - KHK - 413/1 md.; Mülga: 9/5/1990 - KHK - 424/12
 md.)
@@ -555,8 +555,7 @@ verilir. Bunlar için herhangi bir bedel, ücret kira veya tazminat ödenmez.
 Madde 19 –
 Bu
 Kanunun 9 uncu maddesinin (b), (d) ve (e) bentleri ile 11 inci maddesinin (c)
-bendi adli ve askeri kurumlar ile hakim, savcı ve askeri personel hakkında
-uygulanmaz.
+bendi adli ve askeri kurumlar ile hakim, savcı ve askeri personel hakkında uygulanmaz.
 
 Yükümlülüklerin
 konulmasında ve tedbirlerin alınmasında milletlerarası hukukun diplomatik
@@ -632,10 +631,10 @@ yetkileri kullanarak yerine getirir.
 c)
 Güvenlik kuvvetleri ile yardıma gelen askeri kuvvet arasındaki işbirliği ve
 koordinasyon, emir ve komutaya ilişkin esaslar, bölge valisi ile bölgedeki en
-üst askeri komutan tarafından tespit edilir. Ancak, güvenlik kuvvetleri ile
-yardıma gelen askeri birliğin belirli görevleri beraber yapmaları halinde
-komuta, sevk ve idare, görev verilen askeri birliğin komutanı veya askeri
-birliklerin en kıdemli komutanı tarafından üstlenilir.
+üst askeri komutan tarafından tespit edilir. Ancak, güvenlik kuvvetleri ile yardıma
+gelen askeri birliğin belirli görevleri beraber yapmaları halinde komuta, sevk
+ve idare, görev verilen askeri birliğin komutanı veya askeri birliklerin en
+kıdemli komutanı tarafından üstlenilir.
 
 d)
 Askeri kuvvet kullanılan durumların gerektirdiği harcamalar İçişleri Bakanlığı
@@ -654,9 +653,9 @@ b)
 il valileri çıkabilecek toplumsal olaylarla meydana gelen olayları, emrindeki kolluk
 kuvvetleri ile önlemeye ve bastırmaya çalışırlar. Olayları önleyemedikleri veya
 önlenmesini mümkün görmedikleri veya aldıkları tedbirleri bu kuvvetlerle
-uygulayamadıkları veya uygulanmasını mümkün görmedikleri takdirde, bağlı
-oldukları bölge valisine başvururlar. Yardım üzerine gönderilen kolluk
-kuvvetleri il valisinin emrine girer.
+uygulayamadıkları veya uygulanmasını mümkün görmedikleri takdirde, bağlı oldukları
+bölge valisine başvururlar. Yardım üzerine gönderilen kolluk kuvvetleri il
+valisinin emrine girer.
 
 İl valisi, ani ve olağanüstü olaylarla karşılaşması
 halinde veya bölge valisinin göndereceği güçler gelinceye kadar görev yapmak
@@ -1032,11 +1031,11 @@ maddesiyle, bu maddede yer alan “Cumhurbaşkanının başkanlığında toplana
 Bakanlar Kurulu,” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 
 [4]
-2/7/2018 tarihli ve 700 sayılı KHK’nin 84 üncü
-maddesiyle, bu maddenin birinci fıkrasında yer alan “Bakanlar Kurulunca kanun
-hükmünde kararname” ibaresi “Cumhurbaşkanlığı kararnamesi”, ikinci fıkrasında
-yer alan “Bakanlar Kurulu, kanun hükmünde kararnamelerle” ibaresi
-“Cumhurbaşkanı, şeklinde değiştirilmiştir.
+2/7/2018 tarihli ve 700 sayılı KHK’nin 84 üncü maddesiyle,
+bu maddenin birinci fıkrasında yer alan “Bakanlar Kurulunca kanun hükmünde
+kararname” ibaresi “Cumhurbaşkanlığı kararnamesi”, ikinci fıkrasında yer alan
+“Bakanlar Kurulu, kanun hükmünde kararnamelerle” ibaresi “Cumhurbaşkanı,
+şeklinde değiştirilmiştir.
 
 [5]
 2/7/2018 tarihli ve 700 sayılı KHK’nin 84 üncü
@@ -1057,8 +1056,8 @@ maddesiyle, bu bentte yer alan “Başbakanlıkça” ibaresi “Cumhurbaşkanl�
 [8]
 25/4/2013 tarihli ve 6462 sayılı
 Kanunun 1 inci maddesiyle, bu maddenin başlığında yer alan “sakatlanma” ibaresi
-“engelli hâle gelme”, birinci fıkrasında yer alan “sakat kalmaları” ibaresi
-“engelli hâle gelmeleri” şeklinde değiştirilmiştir.
+“engelli hâle gelme”, birinci fıkrasında yer alan “sakat kalmaları” ibaresi “engelli
+hâle gelmeleri” şeklinde değiştirilmiştir.
 
 [9]
 2/7/2018 tarihli
