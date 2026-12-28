@@ -8663,9 +8663,9 @@ veya yetkisizlik kararı veren mahkemece bu konuda resen” şeklinde
 değiştirilmiştir.
 
 [3]
-Anayasa
-Mahkemesinin 26/10/2023 tarihli ve E.: 2020/73; K.: 2023/181 sayılı Kararı ile
-bu fıkrada yer alan "… kişilerin korunmaya değer üstün bir menfaatinin..."
+Anayasa Mahkemesinin
+26/10/2023 tarihli ve E.: 2020/73; K.: 2023/181 sayılı Kararı ile bu fıkrada
+yer alan "… kişilerin korunmaya değer üstün bir menfaatinin..."
 ibaresi iptal edilmiştir.
 
 [4]
@@ -8706,7 +8706,7 @@ iken metne işlendiği şekilde değiştirilmiştir.
 
 [10]
 Bu maddenin birinci fıkrasında yer
-alan tarife ile ilgili olarak 24/10/2023 tarihli ve 32349 sayılı Resmi
+alan tarife ile ilgili olarak 26/12/2026 tarihli ve 33472 sayılı Resmi
 Gazete’de yayımlanan “Hukuk Muhakemeleri Kanunu Gider Avansı Tarifesi”ne
 bakınız.
 
@@ -8722,9 +8722,9 @@ kazanırsa” ibaresi “dava davacı lehine sonuçlanırsa” şeklinde değiş
 
 [13]
 22/7/2020
-tarihli ve 7251 sayılı Kanunun 12 nci maddesiyle, bu fıkraya “başvuran
-davalıya,” ibaresinden sonra gelmek üzere “cevap süresinin bitiminden itibaren
-işlemeye başlamak,” ibaresi eklenmiştir.
+tarihli ve 7251 sayılı Kanunun 12 nci maddesiyle, bu fıkraya “başvuran davalıya,”
+ibaresinden sonra gelmek üzere “cevap süresinin bitiminden itibaren işlemeye
+başlamak,” ibaresi eklenmiştir.
 
 [14]
 7/6/2012
@@ -8784,8 +8784,8 @@ Kanunun 21 inci maddesiyle, bu fıkraya “noterlerce” ibaresinden sonra gelme
 
 [23]
 22/7/2020 tarihli ve 7251 sayılı
-Kanunun 22 nci maddesiyle, bu madde başlığı “Belgelerin halefler aleyhine
-kullanılması” iken metne işlendiği şekilde değiştirilmiştir.
+Kanunun 22 nci maddesiyle, bu madde başlığı “Belgelerin halefler aleyhine kullanılması”
+iken metne işlendiği şekilde değiştirilmiştir.
 
 [24]
 22/7/2020
@@ -8812,7 +8812,7 @@ Kanunun 1 inci maddesiyle, bu fıkrada yer alan “özürlü” ibaresi “engel
 
 [28]
 Bu maddenin birinci fıkrasında yer
-alan tarife ile ilgili olarak 28/10/2025 tarihli ve 33061 sayılı Resmi
+alan tarife ile ilgili olarak 26/12/2026 tarihli ve 33472 sayılı Resmi
 Gazete’de yayımlanan “Hukuk Muhakemeleri Kanunu Tanık Ücret Tarifesi” ne
 bakınız.
 
@@ -8835,8 +8835,8 @@ eklenmiştir.
 
 [32]
 Bu maddede
-yer alan tarife ile ilgili olarak 26/12/2025 tarihli ve 33119 sayılı Resmî
-Gazete’de yayımlanan “2026 Yılı Bilirkişilik Asgari Ücret Tarifesi”ne bakınız.
+yer alan tarife ile ilgili olarak 26/12/2026 tarihli ve 33472 sayılı Resmî
+Gazete’de yayımlanan “2027 Yılı Bilirkişilik Asgari Ücret Tarifesi”ne bakınız.
 
 [33]
 22/7/2020 tarihli ve 7251 sayılı
@@ -8962,8 +8962,8 @@ ibaresi eklenmiştir.
 
 [54]
 Bu maddenin uygulanması ile ilgili
-olarak Kanunun sonundaki “İşlemeyen hükümler” bölümünde yer alan 20/7/2017
-tarihli ve 7035 sayılı Kanunun Geçici 1 inci maddesine bakınız.
+olarak Kanunun sonundaki “İşlemeyen hükümler” bölümünde yer alan 20/7/2017 tarihli
+ve 7035 sayılı Kanunun Geçici 1 inci maddesine bakınız.
 
 [55]
 20/7/2017 tarihli ve 7035 sayılı
@@ -8971,8 +8971,8 @@ Kanunun 31 inci maddesiyle, bu maddenin birinci fıkrasında yer alan “bir ay�
 ibaresi “iki hafta” şeklinde değiştirilmiştir.
 
 [56]
-24/11/2016 tarihli ve 6763 sayılı
-Kanunun 42 nci maddesi ile bu maddenin birinci fıkrasının (a) bendi ile ikinci
+24/11/2016 tarihli ve 6763 sayılı Kanunun
+42 nci maddesi ile bu maddenin birinci fıkrasının (a) bendi ile ikinci
 fıkrasında yer alan “yirmibeşbin” ibareleri “kırk bin” şeklinde
 değiştirilmiştir.
 

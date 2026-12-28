@@ -1490,7 +1490,6 @@ Yönetmelik
 Madde 82 –
 (1) 75 ilâ 81 inci maddelerde öngörülen işlemlerin
 yapılması ile ilgili usuller yönetmelikte gösterilir.
-[9]
 
 Keşif
 
@@ -1667,7 +1666,7 @@ fazla olamaz.
 (2) Gözaltına alma, bu tedbirin soruşturma yönünden zorunlu olmasına ve
 kişinin bir suçu işlediği şüphesini gösteren somut delillerin varlığına
 bağlıdır.
-[10]
+[9]
 
 (3) Toplu olarak işlenen suçlarda, delillerin toplanmasındaki güçlük veya
 şüpheli sayısının çokluğu nedeniyle; Cumhuriyet savcısı gözaltı süresinin, her
@@ -1677,7 +1676,7 @@ edilir.
 
 (4)
 (Ek: 27/3/2015-6638/13 md.)
-[11]
+[10]
 
 Suçüstü hâlleriyle sınırlı olmak kaydıyla; kişi hakkında aşağıdaki
 bentlerde belirtilen suçlarda mülki amirlerce belirlenecek kolluk amirleri
@@ -1862,7 +1861,7 @@ Madde 100 –
 delillerin ve bir tutuklama nedeninin bulunması halinde, şüpheli veya sanık
 hakkında tutuklama kararı verilebilir. İşin önemi, verilmesi beklenen ceza veya
 güvenlik tedbiri ile ölçülü olmaması halinde, tutuklama kararı verilemez.
-[12]
+[11]
 
 (2) Aşağıdaki hallerde bir tutuklama nedeni var sayılabilir:
 
@@ -1882,16 +1881,16 @@ somut
 delillere dayanan
 kuvvetli şüphe sebeplerinin varlığı halinde, tutuklama
 nedeni var sayılabilir:
-[13]
+[12]
 
 a) 26.9.2004 tarihli ve 5237 sayılı Türk Ceza Kanununda yer alan;
-[14]
+[13]
 
 1. Soykırım ve insanlığa karşı suçlar (madde 76, 77, 78),
 
 2.
 (Ek:6/12/2019-7196/58 md.)
-[15]
+[14]
 
 Göçmen kaçakçılığı ve insan ticareti (madde 79, 80)
 
@@ -1899,9 +1898,9 @@ Göçmen kaçakçılığı ve insan ticareti (madde 79, 80)
 
 4.
 (Ek: 6/12/2006 – 5560/17 md.)
-Kasten yaralama (madde 86, fıkra
-3, bent b, e ve f) ve neticesi sebebiyle ağırlaşmış kasten yaralama (madde 87),
-[16]
+Kasten yaralama (madde 86, fıkra 3,
+bent b, e ve f) ve neticesi sebebiyle ağırlaşmış kasten yaralama (madde 87),
+[15]
 
 5. İşkence (madde 94, 95)
 
@@ -1979,7 +1978,7 @@ Sadece adlî para cezasını
 gerektiren suçlarda veya vücut dokunulmazlığına karşı kasten işlenenler hariç
 olmak üzere hapis cezasının üst sınırı iki yıldan fazla olmayan suçlarda
 tutuklama kararı verilemez.
-[17]
+[16]
 
 Tutuklama kararı
 
@@ -2036,7 +2035,7 @@ uzatma süresi toplam üç yılı, 5237 sayılı Türk Ceza Kanununun İkinci Ki
 Dördüncü Kısım Dördüncü, Beşinci, Altıncı ve Yedinci Bölümünde tanımlanan
 suçlar ile 12/4/1991 tarihli ve 3713 sayılı Terörle Mücadele Kanunu kapsamına
 giren suçlarda beş yılı geçemez.
-[18]
+[17]
 
 (3) Bu maddede öngörülen uzatma kararları, Cumhuriyet savcısının, şüpheli
 veya sanık ile müdafiinin görüşleri alındıktan sonra verilir.
@@ -2079,7 +2078,7 @@ Madde 104 –
 
 (2) Şüpheli veya sanığın tutukluluk hâlinin devamına veya salıverilmesine
 hâkim veya mahkemece karar verilir. Bu kararlara itiraz edilebilir.
-[19]
+[18]
 
 (3) Dosya bölge adliye mahkemesine
 veya Yargıtaya geldiğinde salıverilme istemi hakkındaki karar, bölge adliye
@@ -2144,7 +2143,7 @@ bulunduğu süre içinde ve en geç otuzar günlük süreler itibarıyla tutuklu
 hâlinin devamının gerekip gerekmeyeceği hususunda, Cumhuriyet savcısının istemi
 üzerine sulh ceza hâkimi tarafından 100 üncü madde hükümleri göz önünde
 bulundurularak, şüpheli veya müdafii dinlenilmek suretiyle karar verilir.
-[20]
+[19]
 
 (2) Tutukluluk durumunun incelenmesi, yukarıdaki fıkrada öngörülen süre
 içinde şüpheli tarafından da istenebilir.
@@ -2223,7 +2222,7 @@ gitmemek.
 
 (4)
 (Ek: 25/5/2005 – 5353/14 md.)
-[21]
+[20]
 
 (Mülga: 2/7/2012-6352/98 md.) (Yeniden Düzenleme:14/4/2020-7242/15 md.)
 Maruz
@@ -2249,14 +2248,14 @@ uygulanmaz.
 Ancak, (j) bendinde
 belirtilen konutunu terk etmemek yükümlülüğü altında geçen her iki gün, cezanın
 mahsubunda bir gün olarak dikkate alınır.
-[22]
+[21]
 
 (7)
 (Ek: 6/12/2006 – 5560/19 md.)
 Kanunlarda
 öngörülen tutukluluk sürelerinin dolması nedeniyle salıverilenler hakkında adlî
 kontrole ilişkin hükümler uygulanabilir.
-[23]
+[22]
 
 Adlî kontrol kararı ve hükmedecek merciler
 
@@ -2274,7 +2273,7 @@ tutabilir.
 (3) 109 uncu madde ile bu maddenin birinci ve ikinci fıkra hükümleri,
 gerekli görüldüğünde, görevli ve yetkili diğer yargı mercileri tarafından da,
 kovuşturma evresinin her aşamasında uygulanır.
-[24]
+[23]
 
 (4)
 (Ek:8/7/2021-7331/16 md.)
@@ -2398,7 +2397,7 @@ Madde 116 –
 (1) Yakalanabileceği veya suç delillerinin elde
 edilebileceği hususunda makul şüphe varsa; şüphelinin veya sanığın üstü,
 eşyası, konutu, işyeri veya ona ait diğer yerler aranabilir.
-[25]
+[24]
 
 Diğer kişilerle ilgili arama
 
@@ -2433,9 +2432,9 @@ Hâkim
 kararı üzerine veya gecikmesinde sakınca bulunan hâllerde Cumhuriyet
 savcısının, Cumhuriyet savcısına ulaşılamadığı hallerde ise kolluk amirinin
 yazılı emri ile kolluk görevlileri arama yapabilirler. Ancak, konutta,
-işyerinde ve kamuya açık olmayan kapalı alanlarda arama, hâkim kararı veya
-gecikmesinde sakınca bulunan hallerde Cumhuriyet savcısının yazılı emri ile
-yapılabilir. Kolluk amirinin yazılı emri ile yapılan arama sonuçları Cumhuriyet
+işyerinde ve kamuya açık olmayan kapalı alanlarda arama, hâkim kararı veya gecikmesinde
+sakınca bulunan hallerde Cumhuriyet savcısının yazılı emri ile yapılabilir.
+Kolluk amirinin yazılı emri ile yapılan arama sonuçları Cumhuriyet
 Başsavcılığına derhal bildirilir.
 
 (2) Arama karar veya emrinde;
@@ -2463,8 +2462,8 @@ md.)
 Askerî mahallerde yapılacak arama, Cumhuriyet savcısının nezaretinde
 askerî makamların katılımıyla adlî kolluk görevlileri tarafından yerine
 getirilir. Gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısının yazılı
-emriyle de askerî makamların katılımıyla adlî kolluk görevlileri tarafından
-arama yapılabilir.
+emriyle de askerî makamların katılımıyla adlî kolluk görevlileri tarafından arama
+yapılabilir.
 
 Aramada hazır bulunabilecekler
 
@@ -2531,8 +2530,8 @@ elkonulan eşya ya da malvarlığı değerlerinin kıymeti tespit edilir.
 
 Madde 124 –
 (1) 123 üncü maddede yazılı eşya veya diğer malvarlığı
-değerlerini yanında bulunduran kişi, istem üzerine bu şeyi göstermek ve teslim etmekle
-yükümlüdür.
+değerlerini yanında bulunduran kişi, istem üzerine bu şeyi göstermek ve teslim
+etmekle yükümlüdür.
 
 (2) Kaçınma hâlinde bu şeyin zilyedi
 hakkında 60 ıncı maddede yer alan disiplin hapsine ilişkin hükümler uygulanır.
@@ -2632,10 +2631,10 @@ Hazine Müsteşarlığı ve Kamu Gözetimi, Muhasebe ve Denetim Standartları
 Kurumundan, suçtan elde edilen değere ilişkin rapor alınır. Bu rapor en geç üç
 ay içinde hazırlanır. Özel sebepler zorunlu kıldığında bu süre talep üzerine
 iki ay daha uzatılabilir.
-[26]
+[25]
 
 (2) Birinci fıkra hükmü;
-[27]
+[26]
 
 a) Türk Ceza Kanununda tanımlanan;
 
@@ -2826,7 +2825,7 @@ savcısına teslim edilir.
 (3)
 (Ek:20/11/2017-KHK-696/94 md.;
 Aynen kabul: 1/2/2018-7079/89 md.)
-[28]
+[27]
 
 Elkoyma kararı veya emrinin aşağıda
 sayılan suçlarla ilgili olarak verilmesi halinde gönderilerin bulunduğu zarf
@@ -2910,8 +2909,8 @@ gerekli tedbirler alınır.
 (5) Elkonulan eşya, soruşturma evresinde Cumhuriyet Başsavcılığı,
 kovuşturma evresinde mahkeme tarafından, bakım ve gözetimiyle ilgili tedbirleri
 almak ve istendiğinde derhâl iade edilmek koşuluyla, muhafaza edilmek üzere,
-şüpheliye, sanığa veya diğer bir kişiye teslim edilebilir. Bu bırakma, teminat gösterilmesi
-koşuluna da bağlanabilir.
+şüpheliye, sanığa veya diğer bir kişiye teslim edilebilir. Bu bırakma, teminat
+gösterilmesi koşuluna da bağlanabilir.
 
 (6) Elkonulan eşya, delil olarak saklanmasına gerek kalmaması halinde,
 rayiç değerinin derhâl ödenmesi karşılığında, ilgiliye teslim edilebilir. Bu
@@ -2932,7 +2931,7 @@ birlikte ortaklık payları veya menkul kıymetler idare yetkilerinin
 
 tümüyle kayyıma verildiği açıkça belirtilir. Kayyım tayinine ilişkin karar,
 ticaret sicili gazetesinde ve diğer uygun vasıtalarla ilan olunur.
-[29]
+[28]
 
 (2) Hâkim veya mahkemenin kayyım hakkında takdir etmiş bulunduğu ücret,
 şirket bütçesinden karşılanır. Ancak, soruşturma veya kovuşturma konusu suçtan
@@ -2992,9 +2991,9 @@ görevini kötüye kullanan kayyımlara bir yıl içinde rücu eder.
 
 Bilgisayarlarda, bilgisayar programlarında ve kütüklerinde arama,
 kopyalama ve elkoyma
+[29]
 [30]
 [31]
-[32]
 
 Madde 134 –
 (1) Bir suç dolayısıyla yapılan soruşturmada,
@@ -3037,11 +3036,11 @@ BEŞİNCİ BÖLÜM
 Telekomünikasyon Yoluyla Yapılan İletişimin Denetlenmesi
 
 İletişimin tespiti, dinlenmesi ve kayda alınması
+[32]
 [33]
 [34]
 [35]
 [36]
-[37]
 
 Madde 135 –
 (1)
@@ -3064,7 +3063,7 @@ Sürenin dolması veya
 hâkim
 tarafından aksine
 karar verilmesi hâlinde tedbir Cumhuriyet savcısı tarafından derhâl kaldırılır.
-[38]
+[37]
 
 (Mülga son iki cümle: 24/11/2016-6763/26 md.)
 
@@ -3077,7 +3076,7 @@ ve biliniyorsa kullanıcısını gösterir belge veya rapor eklenir.
 (3) Şüpheli veya sanığın tanıklıktan çekinebilecek kişilerle arasındaki
 iletişimi kayda alınamaz. Kayda alma gerçekleştikten sonra bu durumun
 anlaşılması hâlinde, alınan kayıtlar derhâl yok edilir.
-[39]
+[38]
 
 (4) Birinci fıkra hükmüne göre verilen kararda, yüklenen suçun türü,
 hakkında tedbir uygulanacak kişinin kimliği, iletişim aracının türü, telefon
@@ -3099,7 +3098,7 @@ bulunan hallerde Cumhuriyet savcısının kararına istinaden tespit edilebilir.
 hususa ilişkin olarak verilen kararda, mobil telefon numarası ve tespit
 işleminin süresi belirtilir. Tespit işlemi en çok iki ay için yapılabilir; bu
 süre, bir ay daha uzatılabilir.
-[40]
+[39]
 
 (6)
 (Ek: 2/12/2014-6572/42 md.)
@@ -3194,7 +3193,7 @@ c)
 (Ek: 25/5/2005 – 5353/17 md.)
 Bankalar Kanununun 22 nci
 maddesinin (3) ve (4) numaralı fıkralarında tanımlanan zimmet suçu,
-[41]
+[40]
 
 d) Kaçakçılıkla Mücadele Kanununda
 tanımlanan ve hapis cezasını gerektiren suçlar.
@@ -3246,8 +3245,8 @@ başsavcılığı veya mahkeme,
 
 tedbirin nedeni, kapsamı, süresi ve sonucu hakkında ilgilisine yazılı olarak
 bilgi verir.
+[41]
 [42]
-[43]
 
 Tesadüfen elde edilen deliller
 
@@ -3269,7 +3268,7 @@ ALTINCI BÖLÜM
 Gizli Soruşturmacı ve Teknik Araçlarla İzleme
 
 Gizli soruşturmacı görevlendirilmesi
-[44]
+[43]
 
 Madde 139 –
 (1)
@@ -3349,11 +3348,11 @@ kuvvetli şüphe sebepleri
 bulunması ve başka suretle delil elde edilememesi hâlinde, şüpheli veya sanığın
 kamuya açık yerlerdeki faaliyetleri ve işyeri teknik araçlarla izlenebilir, ses
 veya görüntü kaydı alınabilir:
-[45]
+[44]
 
 a) Türk Ceza Kanununda yer alan;
+[45]
 [46]
-[47]
 
 1. Göçmen kaçakçılığı ve insan ticareti (madde 79, 80)
 ile organ veya doku ticareti (madde 91)
@@ -3402,7 +3401,7 @@ birliğini ve ülke bütünlüğünü bozmak (madde 302),
 
 13.
 (Ek: 2/12/2014-6572/43 md.)
-[48]
+[47]
 
 Anayasal Düzene ve Bu Düzenin
 İşleyişine Karşı Suçlar (madde 309, 311, 312, 313, 314, 315, 316),
@@ -3446,7 +3445,7 @@ karar verebilir.
 Teknik araçlarla izleme tedbiri ile birlikte gizli
 soruşturmacı görevlendirilmesi halinde bu fıkrada belirtilen süreler bir kat
 artırılarak uygulanır.
-[49]
+[48]
 
 (4) Elde edilen deliller, yukarıda sayılan suçlarla ilgili soruşturma ve
 kovuşturma dışında kullanılamaz; ceza kovuşturması bakımından gerekli olmadığı
@@ -3469,7 +3468,7 @@ Koruma
 Tedbirleri Nedeniyle Tazminat
 
 Tazminat istemi
-[50]
+[49]
 
 Madde 141 –
 (1) Suç soruşturması veya kovuşturması sırasında;
@@ -3509,7 +3508,7 @@ k)
 Yakalama, adli kontrol veya
 tutuklama işlemine karşı Kanunda öngörülen başvuru imkânlarından
 yararlandırılmayan,
-50
+49
 
 l)
 (Ek:2/3/2024-7499/12 md.)
@@ -3525,7 +3524,7 @@ Kişiler, maddî ve manevî her türlü zararlarını, Devletten isteyebilirler.
 (2) Birinci fıkranın (e), (f) ve (l) bentlerinde belirtilen kararları
 veren merciler, ilgiliye tazminat hakları bulunduğunu bildirirler ve bu husus
 verilen karara geçirilir.
-50
+49
 
 (3)
 (Ek:18/6/2014-6545/70 md.)
@@ -3579,7 +3578,7 @@ yolu açık olmak üzere reddolunur.
 ve eki belgelerin bir örneğini Devlet Hazinesinin kendi yargı çevresindeki
 temsilcisine tebliğ ederek, varsa beyan ve itirazlarını iki hafta içinde yazılı
 olarak bildirmesini ister.
-[51]
+[50]
 
 (6) İstemin ve ispat belgelerinin değerlendirilmesinde ve tazminat
 hukukunun genel prensiplerine göre verilecek tazminat miktarının saptanmasında
@@ -3643,7 +3642,7 @@ Tazminat isteyemeyecek kişiler
 Madde 144 –
 (1) Kanuna uygun olarak yakalanan, adli kontrol altına
 alınan veya tutuklanan kişilerden aşağıda belirtilenler tazminat isteyemezler:
-[52]
+[51]
 
 a)
 (Mülga: 11/4/2013-6459/18 md.)
@@ -3663,7 +3662,7 @@ olmadığına karar verilenler.
 e) Adlî makamlar huzurunda gerçek dışı beyanla suç işlediğini veya suça
 katıldığını bildirerek gözaltına alınmasına, adli kontrol altına alınmasına
 veya tutuklanmasına neden olanlar.
-52
+51
 
 BEŞİNCİ
 KISIM
@@ -3685,15 +3684,15 @@ davetiye ile çağrılır; çağrılma nedeni açıkça belirtilir; gelmezse zor
 getirileceği yazılır.
 
 Zorla getirme
-[53]
+[52]
 
 Madde 146 –
 (1)
 (Değişik: 6/12/2006 – 5560/20 md.)
 Hakkında
-tutuklama kararı verilmesi veya yakalama emri düzenlenmesi için yeterli
-nedenler bulunan veya 145 inci maddeye göre çağrıldığı halde gelmeyen şüpheli
-veya sanığın zorla getirilmesine karar verilebilir.
+tutuklama kararı verilmesi veya yakalama emri düzenlenmesi için yeterli nedenler
+bulunan veya 145 inci maddeye göre çağrıldığı halde gelmeyen şüpheli veya
+sanığın zorla getirilmesine karar verilebilir.
 
 (2) Zorla getirme kararı, şüpheli veya sanığın açıkça kim olduğunu,
 kendisiyle ilgili suçu, gerektiğinde eşkâlini ve zorla getirilmesi nedenlerini
@@ -3851,7 +3850,7 @@ görüşü alınarak çıkarılacak yönetmelikle düzenlenir.
 
 Müdafi görevini yerine getirmediğinde yapılacak işlem ve müdafilik
 görevinden yasaklanma
-[54]
+[53]
 
 Madde 151 –
 (1) 150 nci madde hükmüne göre görevlendirilen müdafi,
@@ -3873,8 +3872,8 @@ fıkrada sayılan suçlar nedeniyle
 
 kovuşturma bulunması halinde
 müdafilik veya vekillik görevini üstlenmekten yasaklanabilir.
+[54]
 [55]
-[56]
 
 (4)
 (Ek:25/5/2005 - 5353/22 md.)
@@ -3891,15 +3890,15 @@ mahkûmiyet dışında bir karar
 verilmesi halinde, kesinleşmesi beklenmeksizin yasaklama
 kararı
 kendiliğinden kalkar.
+[56]
 [57]
-[58]
 
 (5)
 (Ek:25/5/2005 - 5353/22 md.)
 Görevden yasaklama kararı,
 şüpheli, sanık veya hükümlü ile yeni bir müdafi görevlendirilmesi için derhal
 ilgili baro başkanlığına bildirilir.
-[59]
+[58]
 
 (6)
 (Ek:25/5/2005 - 5353/22 md.)
@@ -4059,7 +4058,7 @@ yapılabilir.
 (6
 )
 (Ek: 15/8/2017-KHK-694/145 md.; Aynen kabul: 1/2/2018-7078/140 md.)
-[60]
+[59]
 İhbar ve şikâyet konusu
 fiilin suç oluşturmadığının herhangi bir araştırma yapılmasını gerektirmeksizin
 açıkça anlaşılması veya ihbar ve şikâyetin soyut ve genel nitelikte olması
@@ -4144,7 +4143,7 @@ sayılı Memurlar ve
 Diğer Kamu Görevlilerinin
 Yargılanması Hakkında Kanun hükümleri, en üst dereceli kolluk amirleri hakkında
 ise, hâkimlerin görevlerinden dolayı tâbi oldukları yargılama usulü uygulanır.
-[61]
+[60]
 
 (6)
 (Değişik: 2/1/2017-KHK-680/9 md.; Aynen kabul: 1/2/2018-7072/8
@@ -4215,7 +4214,7 @@ tarihli ve 485 sayılı Gümrük Müsteşarlığının Teşkilat ve Görevleri H
 Kanun Hükmünde Kararnamenin 8 inci maddesi ve 9.7.1982 tarihli ve 2692 sayılı
 Sahil Güvenlik Komutanlığı Kanununun 4 üncü maddesinde belirtilen soruşturma
 işlemlerini yapan güvenlik görevlilerini ifade eder.
-[62]
+[61]
 
 (2) Soruşturma işlemleri, Cumhuriyet savcısının emir ve talimatları
 doğrultusunda öncelikle adlî kolluğa yaptırılır. Adlî kolluk görevlileri,
@@ -4276,7 +4275,7 @@ tutanakta avukatın isim ve imzasına da yer verilir.
 
 (4) Tutanak, işlemin yapıldığı yeri, tarihi, başlama ve bitiş saatini ve
 işleme katılan veya ilgisi bulunan kimselerin isimlerini içerir.
-[63]
+[62]
 
 (5) İşlemde hazır bulunan ilgililerce onanmak üzere tutanağın kendilerini
 ilgilendiren kısımları okunur veya okumaları için kendilerine verilir. Bu husus
@@ -4351,7 +4350,7 @@ Gösterilir.
 oluşturan olaylar, mevcut delillerle ilişkilendirilerek açıklanır; yüklenen
 suçu oluşturan olaylar ve suçun delilleriyle ilgisi bulunmayan bilgilere yer
 verilmez.
-[64]
+[63]
 
 (5) İddianamenin sonuç kısmında, şüphelinin sadece aleyhine olan hususlar
 değil, lehine olan hususlar da ileri sürülür.
@@ -4381,7 +4380,7 @@ ertelenmesine karar verebilir. Suçtan zarar gören veya şüpheli, bu karara 17
 üncü madde hükümlerine göre itiraz edebilir.
 
 (3) Kamu davasının açılmasının ertelenmesine karar verilebilmesi için;
-[65]
+[64]
 
 a) Şüphelinin daha önce kasıtlı bir suçtan dolayı hapis cezası ile mahkûm
 olmamış bulunması,
@@ -4456,18 +4455,18 @@ Avrupa İnsan Hakları Mahkemesine yapılan başvuru hakkında dostane çözüm 
 tek taraflı deklarasyon sonucunda düşme kararı verilmesi üzerine, kararın
 kesinleşmesinden itibaren üç ay içinde talep edilmesi hâlinde yeniden
 soruşturma açılır.
-[66]
+[65]
 
 Cumhuriyet savcısının kararına itiraz
+[66]
 [67]
-[68]
 
 Madde 173 –
 (1) Suçtan zarar gören, kovuşturmaya yer olmadığına
 dair kararın kendisine tebliğ edildiği tarihten itibaren iki hafta içinde, bu
 kararı veren Cumhuriyet savcısının yargı çevresinde görev yaptığı ağır ceza
 mahkemesinin bulunduğu yerdeki sulh ceza hâkimliğine itiraz edebilir.
-[69]
+[68]
 
 (2) İtiraz dilekçesinde, kamu davasının açılmasını gerektirebilecek
 olaylar ve deliller belirtilir.
@@ -4704,8 +4703,8 @@ Ses ve görüntü alıcı aletlerin kullanılması yasağı
 Madde 183 –
 (1) 180 inci maddenin beşinci fıkrası ile 196 ncı
 maddenin dördüncü fıkrası hükmü saklı kalmak üzere, adliye binası içerisinde ve
-duruşma başladıktan sonra duruşma salonunda her türlü sesli veya görüntülü kayıt
-veya nakil olanağı sağlayan aletler kullanılamaz. Bu hüküm, adliye binası
+duruşma başladıktan sonra duruşma salonunda her türlü sesli veya görüntülü
+kayıt veya nakil olanağı sağlayan aletler kullanılamaz. Bu hüküm, adliye binası
 içerisinde ve dışındaki diğer adlî işlemlerin icrasında da uygulanır.
 
 Açıklığın kaldırılması hakkında karar
@@ -4754,7 +4753,7 @@ ettiği hâllerde müdafiin hazır bulunması şarttır.
 Müdafiin
 mazeretsiz olarak duruşmaya gelmemesi veya duruşmayı terk etmesi halinde
 duruşmaya devam edilebilir.
-[70]
+[69]
 
 (2)
 (Mülga: 18/6/2014 - 6545/103 md.)
@@ -4783,9 +4782,9 @@ Duruşmanın başlaması
 
 Madde 191 –
 (1) Sanığın ve müdafiinin hazır bulunup bulunmadığı,
-çağrılmış tanık ve bilirkişilerin gelip gelmedikleri saptanarak duruşmaya başlanır.
-Sanık, duruşmaya bağsız olarak alınır. Mahkeme başkanı veya hâkim, duruşmanın
-başladığını, iddianamenin kabulü kararını okuyarak açıklar.
+çağrılmış tanık ve bilirkişilerin gelip gelmedikleri saptanarak duruşmaya
+başlanır. Sanık, duruşmaya bağsız olarak alınır. Mahkeme başkanı veya hâkim,
+duruşmanın başladığını, iddianamenin kabulü kararını okuyarak açıklar.
 
 (2) Tanıklar duruşma salonundan dışarı çıkarılırlar.
 
@@ -4853,9 +4852,9 @@ yazılır.
 Sanığın duruşmadan bağışık tutulması
 
 Madde 196 –
-(1) Mahkemece sorgusu yapılmış olan sanık veya bu
-hususta sanık tarafından yetkili kılındığı hâllerde müdafii isterse, mahkeme
-sanığı duruşmada hazır bulunmaktan bağışık tutabilir.
+(1) Mahkemece sorgusu yapılmış olan sanık veya bu hususta
+sanık tarafından yetkili kılındığı hâllerde müdafii isterse, mahkeme sanığı
+duruşmada hazır bulunmaktan bağışık tutabilir.
 
 (2) Sanık, alt sınırı beş yıl ve daha fazla hapis cezasını gerektiren
 suçlar hariç olmak üzere, istinabe suretiyle sorguya çekilebilir. Sorgu için
@@ -4867,17 +4866,18 @@ isteyip istemediği sorulur.
 (3) Sorgu tutanağı duruşmada okunur.
 
 (4)
-(Değişik: 15/8/2017-KHK-694/147 md.; Aynen kabul: 1/2/2018-7078/142
-md.)
-Hâkim veya mahkemenin zorunlu gördüğü durumlarda, aynı anda görüntülü
-ve sesli iletişim tekniğinin kullanılması suretiyle yurt içinde bulunan sanığın
-sorgusu yapılabilir veya duruşmalara katılmasına karar verilebilir.
+(Değişik: 15/8/2017-KHK-694/147 md.; Aynen kabul:
+1/2/2018-7078/142 md.)
+Hâkim veya mahkemenin zorunlu gördüğü durumlarda,
+aynı anda görüntülü ve sesli iletişim tekniğinin kullanılması suretiyle yurt
+içinde bulunan sanığın sorgusu yapılabilir veya duruşmalara katılmasına karar
+verilebilir.
 
 (5) Hastalık veya disiplin önlemi ya da zorunlu diğer nedenlerle
 yargılamanın yapıldığı yargı çevresi dışındaki bir hastahane veya tutukevine
 nakledilmiş olan sanığın, sorgusu yapılmış olmak koşuluyla, hazır
-bulundurulmasına gerek görülmeyen oturumlar için getirilmemesine mahkemece karar
-verilebilir.
+bulundurulmasına gerek görülmeyen oturumlar için getirilmemesine mahkemece
+karar verilebilir.
 
 (6) Yurt dışında bulunan sanığın, belirlenen duruşma tarihinde hazır
 bulunmasının zorluğu halinde, bu tarihten önce duruşma açılarak veya istinabe
@@ -4945,14 +4945,14 @@ ilişkin esaslı noktalar, anlayabilecekleri biçimde anlatılır.
 (3) Birinci ve ikinci fıkra hükümleri, soruşturma evresinde dinlenen
 şüpheli, mağdur veya tanıklar hakkında da uygulanır. Bu evrede tercüman, hâkim
 veya Cumhuriyet savcısı tarafından atanır.
-[71]
+[70]
 
 (4)
 (Ek: 24/1/2013-6411/ 1 md.)
 Ayrıca sanık;
 
 a) İddianamenin anlatılması,
-[72]
+[71]
 
 b) Esas hakkındaki mütalaanın verilmesi,
 
@@ -4967,10 +4967,10 @@ kullanılamaz.
 (Ek: 24/1/2013-6411/ 1 md.)
 Tercümanlar, il adlî yargı adalet
 komisyonlarınca her yıl düzenlenen listede yer alan kişiler arasından
-seçilirler. Cumhuriyet savcıları ve hâkimler yalnız bulundukları il bakımından oluşturulmuş
-listelerden değil, diğer illerde oluşturulmuş listelerden de tercüman
-seçebilirler. Bu listelerin düzenlenmesine ilişkin usul ve esaslar yönetmelikle
-belirlenir.
+seçilirler. Cumhuriyet savcıları ve hâkimler yalnız bulundukları il bakımından
+oluşturulmuş listelerden değil, diğer illerde oluşturulmuş listelerden de
+tercüman seçebilirler. Bu listelerin düzenlenmesine ilişkin usul ve esaslar
+yönetmelikle belirlenir.
 
 ÜÇÜNCÜ
 BÖLÜM
@@ -5058,7 +5058,7 @@ Madde 208 –
 veya hâkimin izniyle duruşma salonundan ayrılabilir.
 
 Duruşmada anlatılması zorunlu belge ve tutanaklar
-[73]
+[72]
 
 Madde 209 –
 (1) Naip veya istinabe yoluyla sorgusu yapılan sanığa
@@ -5130,8 +5130,7 @@ gerekli görülürse belge ve diğer yazılar veya raporda imzası bulunanlar,
 açıklamada bulunmak üzere duruşmaya çağrılabilirler.
 
 (2) Açıklama ve görüş veya rapor bir kurul tarafından verilmişse mahkeme,
-kurulun görüşünü açıklamak üzere görevi, üyelerden birine vermeyi kurula
-önerebilir.
+kurulun görüşünü açıklamak üzere görevi, üyelerden birine vermeyi kurula önerebilir.
 
 (3) Bilimsel görüşlere ilişkin açıklama, bu Kanunun 68 inci madde
 hükümlerine göre yapılır.
@@ -5383,7 +5382,7 @@ bildirimler, sanığa ve varsa müdafie yapılır. Müdafii sanığa tanınan ha
 onun gibi yararlanır. Sanığın dosyada var olan son adresine bildirim
 yapılamaması veya bildirime rağmen duruşmaya gelmemesi halinde müdafie yapılan
 bildirimler yeterli kabul edilir.
-[74]
+[73]
 
 ÜÇÜNCÜ
 BÖLÜM
@@ -5400,7 +5399,7 @@ hâkimler bulunur.
 (2) Mahkeme başkanı, hâkim ve savcı yardımcıları ile mahkemesinde staj
 yapmakta olan avukat adaylarının müzakere sırasında hazır bulunmalarına izin
 verebilir.
-[75]
+[74]
 
 Müzakerenin yönetimi
 
@@ -5433,10 +5432,10 @@ hukuka aykırı yöntemlerle elde edilen delillerin ayrıca ve açıkça göster
 
 c) Ulaşılan kanaat, sanığın suç
 oluşturduğu sabit görülen fiili ve bunun nitelendirilmesi; bu hususta ileri
-sürülen istemleri de dikkate alarak, Türk Ceza Kanununun 61 ve 62 nci
-maddelerinde belirlenen sıra ve esaslara göre cezanın belirlenmesi; yine aynı
-Kanunun 53 ve devamı maddelerine göre, cezaya mahkûmiyet yerine veya cezanın
-yanı sıra uygulanacak güvenlik tedbirinin belirlenmesi.
+sürülen istemleri de dikkate alarak, Türk Ceza Kanununun 61 ve 62 nci maddelerinde
+belirlenen sıra ve esaslara göre cezanın belirlenmesi; yine aynı Kanunun 53 ve
+devamı maddelerine göre, cezaya mahkûmiyet yerine veya cezanın yanı sıra
+uygulanacak güvenlik tedbirinin belirlenmesi.
 
 d) Cezanın ertelenmesine, hapis cezasının adlî para cezasına veya
 tedbirlerden birine çevrilmesine veya ek güvenlik tedbirlerinin uygulanmasına
@@ -5453,7 +5452,7 @@ dayanıldığının gösterilmesi gerekir.
 veya hükmün verilmesi hâlinde bunun nedenleri gerekçede gösterilir.
 
 Hükmün açıklanması ve hükmün açıklanmasının geri bırakılması
-[76]
+[75]
 
 Madde 231 –
 (1) Duruşma sonunda, 232 nci maddede belirtilen
@@ -5605,7 +5604,7 @@ ve varsa karşı oy
 gerekçesi
 , tümüyle tutanağa geçirilmemişse açıklanmasından itibaren en
 geç onbeş gün içinde dava dosyasına konulur.
-[77]
+[76]
 
 (4) Karar ve hükümler bunlara katılan hâkimler tarafından imzalanır.
 
@@ -5648,19 +5647,19 @@ mahkeme başkanı veya hâkim tarafından çağrı kâğıdı ile çağırılıp
 (Ek
 cümleler:8/7/2021-7331/21 md.)
 Kovuşturma evresine geçildiğinde çağrı
-kâğıdına iddianame eklenir. Ayrıca, iddianameye ilişkin bilgiler ve duruşma tarihi;
-telefon, telgraf, faks, elektronik posta gibi iletişim bilgilerinin dosyada
-bulunması hâlinde bu araçlardan yararlanılmak suretiyle de bildirilir.
+kâğıdına iddianame eklenir. Ayrıca, iddianameye ilişkin bilgiler ve duruşma
+tarihi; telefon, telgraf, faks, elektronik posta gibi iletişim bilgilerinin
+dosyada bulunması hâlinde bu araçlardan yararlanılmak suretiyle de bildirilir.
 
 (2) Bu hususta yapılacak çağrı
 ve zorla getirme
 
 bakımından tanıklara ilişkin hükümler uygulanır.
-[78]
+[77]
 
 Mağdur ile
 şikâyetçinin hakları
-[79]
+[78]
 
 Madde 234 –
 (1) Mağdur ile şikâyetçinin hakları şunlardır:
@@ -5675,8 +5674,8 @@ savcısından belge örneği isteme,
 3.
 (Değişik: 24/7/2008-5793/40 md.)
 Vekili bulunmaması halinde, cinsel
-saldırı, çocukların cinsel istismarı veya ısrarlı takip suçları ile kadına
-karşı işlenen kasten yaralama, işkence veya eziyet suçlarında ve alt sınırı beş
+saldırı, çocukların cinsel istismarı veya ısrarlı takip suçları ile kadına karşı
+işlenen kasten yaralama, işkence veya eziyet suçlarında ve alt sınırı beş
 yıldan fazla hapis cezasını gerektiren suçlarda, baro tarafından kendisine
 avukat görevlendirilmesini isteme,
 
@@ -5693,7 +5692,7 @@ b) Kovuşturma evresinde;
 2. Kamu davasına katılma,
 
 3. Tutanak ve belgelerden örnek isteme,
-[80]
+[79]
 
 4. Tanıkların davetini isteme,
 
@@ -5769,12 +5768,12 @@ mağdurların ifade ve beyanları özel ortamda uzmanlar aracılığıyla alın�
 (Ek:17/10/2019-7188/22 md.)
 Türk Ceza Kanununun 103 üncü
 maddesinin ikinci fıkrasında düzenlenen suçlardan mağdur olan çocukların
-soruşturma evresindeki beyanları, bunlara yönelik hizmet veren merkezlerde
-Cumhuriyet savcısının nezaretinde uzmanlar aracılığıyla alınır. Mağdur çocuğun
-beyan ve görüntüleri kayda alınır. Kovuşturma evresinde ise ancak, maddi
-gerçeğin ortaya çıkarılması açısından mağdur çocuğun beyanının alınması veya
-başkaca bir işlem yapılmasında zorunluluk bulunması hâlinde bu işlem, mahkeme
-veya görevlendireceği naip hâkim tarafından bu merkezlerde uzmanlar aracılığıyla
+soruşturma evresindeki beyanları, bunlara yönelik hizmet veren merkezlerde Cumhuriyet
+savcısının nezaretinde uzmanlar aracılığıyla alınır. Mağdur çocuğun beyan ve
+görüntüleri kayda alınır. Kovuşturma evresinde ise ancak, maddi gerçeğin ortaya
+çıkarılması açısından mağdur çocuğun beyanının alınması veya başkaca bir işlem
+yapılmasında zorunluluk bulunması hâlinde bu işlem, mahkeme veya
+görevlendireceği naip hâkim tarafından bu merkezlerde uzmanlar aracılığıyla
 yerine getirilir. Mağdur çocuk yargı çevresi ve mülkî sınırlara bakılmaksızın
 en yakın merkeze götürülmek suretiyle bu fıkrada belirtilen işlemler yerine
 getirilir.
@@ -5788,18 +5787,18 @@ ve görüntülerin kayda alınmasında mağdurun rızası aranır.
 
 (7)
 (Ek:17/10/2019-7188/22 md.)
-Beşinci ve altıncı fıkra kapsamında
-alınan beyan ve görüntü kayıtları dava dosyasında saklanır, kimseye verilmez ve
-gizliliği için gerekli tedbirler alınır.
+Beşinci ve altıncı fıkra
+kapsamında alınan beyan ve görüntü kayıtları dava dosyasında saklanır, kimseye
+verilmez ve gizliliği için gerekli tedbirler alınır.
 
 (8)
 (Ek:17/10/2019-7188/22 md.)
 
 Beşinci ve altıncı fıkra kapsamında alınan beyan ve görüntü kayıtları, yazılı
 tutanağa dönüştürülür. Bu tutanak, talepte bulunan şüpheli, sanık, müdafii,
-mağdur, vekil veya kanuni temsilciye verilir. Beyan ve görüntü kayıtları bu
-kişilere soruşturma ve kovuşturma makamlarının gözetiminde gizliliği korunmak
-suretiyle izletilebilir.
+mağdur, vekil veya kanuni temsilciye verilir. Beyan ve görüntü kayıtları bu kişilere
+soruşturma ve kovuşturma makamlarının gözetiminde gizliliği korunmak suretiyle
+izletilebilir.
 
 (9)
 (Ek:14/11/2024-7532/17
@@ -5818,8 +5817,8 @@ Kamu davasına katılma
 Madde 237 –
 (1) Mağdur, suçtan zarar gören gerçek ve tüzel kişiler
 ile malen sorumlu olanlar, ilk derece mahkemesindeki kovuşturma evresinin her
-aşamasında hüküm verilinceye kadar şikâyetçi olduklarını bildirerek kamu
-davasına katılabilirler.
+aşamasında hüküm verilinceye kadar şikâyetçi olduklarını bildirerek kamu davasına
+katılabilirler.
 
 (2) Kanun yolu muhakemesinde davaya katılma isteğinde bulunulamaz. Ancak,
 ilk derece mahkemesinde ileri sürülüp reddolunan veya karara bağlanmayan
@@ -5853,7 +5852,7 @@ istismarı veya ısrarlı takip suçları ile kadına karşı işlenen kasten ya
 işkence veya eziyet suçlarında ve alt sınırı beş yıldan fazla hapis cezasını
 gerektiren suçlarda, baro tarafından kendisine avukat görevlendirilmesini
 isteyebilir.
-[81]
+[80]
 
 (2) Mağdur veya suçtan zarar görenin çocuk, sağır ve dilsiz veya
 kendisini
@@ -5954,7 +5953,7 @@ Kaçakların
 Yargılanması
 
 Kaçağın tanımı
-[82]
+[81]
 
 Madde 247 –
 (1) Hakkındaki
@@ -5964,12 +5963,11 @@ kovuşturmanın sonuçsuz kalmasını sağlamak amacıyla yurt içinde
 saklanan veya yabancı ülkede bulunan ve bu nedenle
 Cumhuriyet
 savcısı veya
-mahkeme tarafından kendisine ulaşılamayan kişiye kaçak
-denir.
+mahkeme tarafından kendisine ulaşılamayan kişiye kaçak denir.
 
 (2)
 (Ek: 25/5/2005 - 5353/31 md.)
-[83]
+[82]
 Hakkında, 248 inci maddenin
 ikinci fıkrasında belirtilen suçlardan dolayı
 soruşturma
@@ -5996,7 +5994,7 @@ gösterilen tedbirlere hükmedilebileceğini ayrıca açıklar,
 b) Bu işlemlerin yerine getirildiğinin bir tutanak ile saptanmasından
 itibaren onbeş gün içinde başvurmayan şüpheli veya sanığın kaçak olduğuna karar
 verir.
-[84]
+[83]
 
 (3)
 (İptal fıkra: Anayasa Mahkemesinin 22/3/2023 Tarihli ve E:
@@ -6012,7 +6010,7 @@ istendiğini belirterek yargılamanın yenilenmesini talep edebilir.
 bir avukat görevlendirilmesini ister.
 
 Zorlama amaçlı elkoyma ve teminat belgesi
-[85]
+[84]
 
 Madde 248 –
 (1) Kaçağın
@@ -6024,7 +6022,7 @@ Cumhuriyet savcısının istemi üzerine sulh ceza hâkimi veya
 
 mahkeme kararıyla elkonulabilir ve gerektiğinde idaresi için kayyım atanır.
 Elkoyma ve kayyım atama kararı müdafiine bildirilir.
-[86]
+[85]
 
 (2) Birinci fıkra hükmü;
 
@@ -6085,8 +6083,8 @@ tanımlanan zimmet suçu,
 d) Kaçakçılıkla Mücadele Kanununda tanımlanan ve hapis cezasını
 gerektiren suçlar,
 
-e) Kültür ve Tabiat Varlıklarını Koruma Kanununun 68 ve 74 üncü maddelerinde
-tanımlanan suçlar,
+e) Kültür ve Tabiat Varlıklarını Koruma Kanununun 68 ve 74 üncü
+maddelerinde tanımlanan suçlar,
 
 Hakkında uygulanır.
 
@@ -6096,7 +6094,7 @@ hükümler uygulanır. Tedbirlere ilişkin kararların özetinin bir gazetede il
 sulh ceza hâkimince veya
 mahkemece karar
 verilebilir.
-[87]
+[86]
 
 (4) Kaçak yakalandığında veya kendiliğinden gelerek teslim olduğunda
 elkoymanın kaldırılmasına karar verilir.
@@ -6111,7 +6109,7 @@ elkoymaya karar verdiğinde, kaçağın yasal olarak bakmakla yükümlü bulundu
 yakınlarının alınan tedbirler nedeniyle yoksulluğa düşebileceklerini saptarsa,
 bunların geçimlerini sağlamak üzere, elkonulan mal varlığından sosyal durumları
 ile orantılı miktarda yardımda bulunulması konusunda kayyıma izin verir.
-[88]
+[87]
 
 (7) 246 ncı madde hükmü kaçaklar hakkında da uygulanır.
 
@@ -6162,7 +6160,7 @@ a) Türk Ceza Kanununda yer alan;
 madde
 170, birinci ve üçüncü fıkra
 ),
-[89]
+[88]
 
 3. Trafik güvenliğini tehlikeye sokma (madde 179, ikinci ve üçüncü
 fıkra),
@@ -6185,7 +6183,7 @@ suçları.
 b) 10/7/1953 tarihli ve 6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer
 Aletler Hakkında Kanunun 13 üncü maddesinin üçüncü fıkrası ile 15 inci
 maddesinin birinci, ikinci ve üçüncü fıkralarında belirtilen suçlar.
-[90]
+[89]
 
 c) 31/8/1956 tarihli ve 6831 sayılı Orman Kanununun 93 üncü maddesinin
 birinci fıkrasında belirtilen suç.
@@ -6209,7 +6207,7 @@ fıkrasında belirtilen hususları göz önünde bulundurarak, suçun kanuni tan
 koşulları bulunduğu takdirde zincirleme suça ilişkin hükümler uygulandıktan
 sonra belirlenen cezadan yarı oranında indirim uygulamak suretiyle yaptırımı
 belirler.
-[91]
+[90]
 
 (5) Dördüncü fıkra uyarınca sonuç olarak belirlenen hapis cezası
 Cumhuriyet savcısı tarafından, koşulları bulunması hâlinde Türk Ceza Kanununun
@@ -6258,8 +6256,8 @@ gerçekleşmediği ya da teklif edilen cezanın mahiyetine uygun bir güvenlik
 tedbiri belirtilmediği anlaşılan talep yazısı, eksikliklerin tamamlanması
 amacıyla mahkemece Cumhuriyet başsavcılığına iade edilir.
 Cumhuriyet savcısı tarafından eksiklikler tamamlandıktan ve
-hatalı noktalar düzeltildikten sonra talep yazısı yeniden düzenlenerek
-mahkemeye gönderilir.
+hatalı noktalar düzeltildikten sonra talep yazısı yeniden düzenlenerek mahkemeye
+gönderilir.
 
 (9) Mahkeme, şüpheliyi müdafii huzurunda dinledikten sonra üçüncü
 fıkradaki
@@ -6272,7 +6270,7 @@ hüküm kurar; aksi takdirde talebi reddeder ve
 soruşturmanın genel hükümlere göre sonuçlandırılması amacıyla dosyayı
 Cumhuriyet başsavcılığına gönderir. Mazeretsiz olarak mahkemeye gelmeyen
 şüpheli, bu usulden vazgeçmiş sayılır.
-[92]
+[91]
 
 (10) Seri muhakeme usulünün herhangi bir sebeple tamamlanamaması veya
 soruşturmanın genel hükümlere göre sonuçlandırılması amacıyla Cumhuriyet
@@ -6289,13 +6287,13 @@ suçun, kapsama girmeyen başka bir suçla birlikte işlenmiş olması hâlinde
 uygulanmaz.
 
 (12) Seri muhakeme usulü, yaş küçüklüğü ve akıl hastalığı (…)
-[93]
+[92]
 
 hâllerinde uygulanmaz.
 
 (13) Resmî mercilere beyan edilmiş olup da soruşturma dosyasında yer alan
 adreste bulunmama veya yurt dışında olma (…)
-[94]
+[93]
 
 hâlinde, seri muhakeme usulü uygulanmaz.
 
@@ -6312,8 +6310,8 @@ Basit yargılama usulü
 
 Madde 251 –
 
-(Mülga: 2/7/2012-6352/105 md.) (Başlığı ile Birlikte
-Yeniden Düzenleme:17/10/2019-7188/24 md.)
+(Mülga: 2/7/2012-6352/105 md.) (Başlığı ile
+Birlikte Yeniden Düzenleme:17/10/2019-7188/24 md.)
 
 (1) Asliye ceza mahkemesince,
 iddianamenin kabulünden sonra adli para cezasını ve/veya üst sınırı iki yıl
@@ -6329,7 +6327,7 @@ mahkemece iddianame; sanık, mağdur ve şikâyetçiye tebliğ edilerek, beyan v
 savunmalarını iki hafta içinde yazılı olarak bildirmeleri istenir. Tebligatta
 duruşma yapılmaksızın hüküm verilebileceği hususu da belirtilir. Ayrıca,
 toplanması gereken belgeler, ilgili kurum ve kuruluşlardan talep edilir.
-[95]
+[94]
 
 (3) Beyan ve savunma için verilen süre dolduktan sonra mahkemece duruşma
 yapılmaksızın ve Cumhuriyet savcısının görüşü alınmaksızın, Türk Ceza Kanununun
@@ -6349,7 +6347,7 @@ verilinceye kadar her aşamada duruşma açmak suretiyle genel hükümler uyarı
 yargılamaya devam edilebilir.
 
 (7) Basit yargılama usulü, yaş küçüklüğü, akıl hastalığı, (…)
-[96]
+[95]
 
 hâlleri ile soruşturma veya kovuşturma yapılması izne ya da talebe bağlı olan
 suçlar hakkında uygulanmaz.
@@ -6375,13 +6373,13 @@ Süresi içinde itiraz edilmeyen hükümler kesinleşir.
 mahkemece dosya, o yerde birden fazla asliye ceza mahkemesi bulunması hâlinde
 tevzi kriterlerine göre belirlenen asliye ceza mahkemesine gönderilir ve bu
 mahkemece duruşma açılarak genel hükümlere göre yargılamaya devam olunur. Tek
-asliye ceza mahkemesinin bulunduğu yerlerde ise, aynı mahkemede yetkili başka bir
-hakim varsa bu hakim tarafından; aksi hâlde adli yargı ilk derece mahkemesi
+asliye ceza mahkemesinin bulunduğu yerlerde ise, aynı mahkemede yetkili başka
+bir hakim varsa bu hakim tarafından; aksi hâlde adli yargı ilk derece mahkemesi
 adalet komisyonu başkanınca görevlendirilen hakim tarafından duruşma açılır ve
 genel hükümlere göre yargılamaya devam olunur. Taraflar gelmese bile duruşma
 yapılır ve yokluklarında 223 üncü madde uyarınca hüküm verilebilir. Taraflara
-gönderilecek davetiyede bu husus yazılır. Duruşmadan önce itirazdan
-vazgeçilmesi hâlinde duruşma yapılmaz ve itiraz edilmemiş sayılır.
+gönderilecek davetiyede bu husus yazılır. Duruşmadan önce itirazdan vazgeçilmesi
+hâlinde duruşma yapılmaz ve itiraz edilmemiş sayılır.
 
 (3)
 (Değişik:2/3/2024-7499/17 md.)
@@ -6430,9 +6428,9 @@ BÖLÜM
 Uzlaşma
 
 Uzlaştırma
+[96]
 [97]
 [98]
-[99]
 
 Madde 253 –
 
@@ -6445,7 +6443,7 @@ a) Soruşturulması ve kovuşturulması şikâyete bağlı suçlar.
 
 b) Şikâyete bağlı olup olmadığına bakılmaksızın, Türk Ceza Kanununda yer
 alan;
-[100]
+[99]
 
 1. Kasten yaralama (üçüncü fıkra hariç, madde 86; madde 88),
 
@@ -6453,8 +6451,8 @@ alan;
 
 3.
 (Ek: 24/11/2016-6763/34 md.)
-Tehdit (madde
-106, birinci fıkra),
+Tehdit
+(madde 106, birinci fıkra),
 
 4. Konut dokunulmazlığının ihlali (madde 116),
 
@@ -6474,7 +6472,7 @@ Hırsızlık
 Güveni kötüye kullanma (
 üçüncü fıkra hariç, madde 155
 ),
-[101]
+[100]
 
 8.
 (Ek: 24/11/2016-6763/34 md.)
@@ -6502,7 +6500,7 @@ veya suçtan zarar görenin gerçek veya özel hukuk tüzel kişisi olması koş
 adli süreçteki
 çocuklar bakımından ayrıca, üst sınırı üç yılı geçmeyen
 hapis veya adli para cezasını gerektiren suçlar.
-[102]
+[101]
 
 (2) Soruşturulması ve kovuşturulması şikâyete bağlı olanlar hariç olmak
 üzere; diğer kanunlarda yer alan suçlarla ilgili olarak uzlaştırma yoluna
@@ -6523,10 +6521,10 @@ hâlinde de uzlaşma hükümleri uygulanmaz.
 Ancak önödeme kapsamına giren bir suç ile uzlaştırma kapsamına
 giren bir suçun birlikte aynı mağdura karşı işlenmiş olması hâlinde uzlaştırma
 kapsamındaki suç bakımından uzlaşma hükümleri uygulanır.
+[102]
 [103]
 [104]
 [105]
-[106]
 
 (4) Soruşturma konusu suçun uzlaşmaya
 tâbi olması
@@ -6542,8 +6540,8 @@ veya istinabe yoluyla da yapabilir. Şüpheli, mağdur veya suçtan zarar gören
 kendisine uzlaşma teklifinde bulunulduktan itibaren yedi gün içinde kararını
 bildirmediği takdirde, teklifi reddetmiş sayılır.
 
-105
-[107]
+104
+[106]
 
 (5) Uzlaşma teklifinde bulunulması halinde, kişiye uzlaşmanın mahiyeti ve
 uzlaşmayı kabul veya reddetmesinin hukukî sonuçları anlatılır.
@@ -6573,7 +6571,7 @@ Cumhuriyet savcısınca uygun görülen belgelerin birer örneği verilir.
 Uzlaştırma bürosu
 uzlaştırmacıya, soruşturmanın
 gizliliği ilkesine uygun davranmakla yükümlü olduğunu hatırlatır.
-[108]
+[107]
 
 (12) Uzlaştırmacı, dosya içindeki belgelerin birer örneği kendisine
 verildikten itibaren en geç otuz gün içinde uzlaştırma işlemlerini
@@ -6620,19 +6618,19 @@ gidilemez.
 edimini def’aten yerine getirmesi halinde, hakkında kovuşturmaya yer olmadığı
 kararı verilir. Edimin yerine getirilmesinin ileri tarihe bırakılması, takside
 bağlanması veya süreklilik arzetmesi halinde, 171 inci maddedeki şartlar
-aranmaksızın, şüpheli hakkında kamu davasının açılmasının ertelenmesi kararı
-verilir. Erteleme süresince zamanaşımı işlemez. Kamu davasının açılmasının
-ertelenmesi kararından sonra, uzlaşmanın gereklerinin yerine getirilmemesi
-halinde, 171 inci maddenin dördüncü fıkrasındaki şart aranmaksızın, kamu davası
-açılır. (…)
+aranmaksızın, şüpheli hakkında kamu davasının açılmasının ertelenmesi kararı verilir.
+Erteleme süresince zamanaşımı işlemez. Kamu davasının açılmasının ertelenmesi
+kararından sonra, uzlaşmanın gereklerinin yerine getirilmemesi halinde, 171
+inci maddenin dördüncü fıkrasındaki şart aranmaksızın, kamu davası açılır. (…)
+[108]
+Uzlaşmanın sağlanması
+halinde, uzlaşma anında tespit edilemeyen veya uzlaşmadan sonra ortaya çıkan
+zararlar hariç, soruşturma konusu suç nedeniyle tazminat davası açılamaz; açılmış
+olan davadan feragat edilmiş sayılır. Şüphelinin, edimini yerine getirmemesi
+halinde uzlaşma raporu veya belgesi, 9/6/1932 tarihli ve 2004 sayılı İcra ve
+İflas Kanununun 38 inci maddesinde yazılı ilam mahiyetini haiz belgelerden
+sayılır.
 [109]
-Uzlaşmanın sağlanması halinde, uzlaşma
-anında tespit edilemeyen veya uzlaşmadan sonra ortaya çıkan zararlar hariç,
-soruşturma konusu suç nedeniyle tazminat davası açılamaz; açılmış olan davadan
-feragat edilmiş sayılır. Şüphelinin, edimini yerine getirmemesi halinde uzlaşma
-raporu veya belgesi, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununun 38
-inci maddesinde yazılı ilam mahiyetini haiz belgelerden sayılır.
-[110]
 
 (20) Uzlaştırma müzakereleri sırasında yapılan açıklamalar, herhangi bir
 soruşturma ve kovuşturmada ya da davada delil olarak kullanılamaz.
@@ -6652,7 +6650,8 @@ Uzlaştırmacıya Adalet
 Bakanlığı tarafından belirlenen tarifeye göre ücret ödenir.
 Uzlaştırmacı
 ücreti ve diğer uzlaştırma giderleri, yargılama giderlerinden sayılır.
-Uzlaşmanın gerçekleşmesi halinde bu giderler Devlet Hazinesi tarafından karşılanır.
+Uzlaşmanın gerçekleşmesi halinde bu giderler Devlet Hazinesi tarafından
+karşılanır.
 
 (23) Uzlaşma sonucunda verilecek kararlarla ilgili olarak bu Kanunda
 öngörülen kanun yollarına başvurulabilir.
@@ -6666,7 +6665,7 @@ aldığı, Adalet Bakanlığı tarafından belirlenen uzlaştırmacı listelerin
 görevlendirilir. Uzlaştırmacı, hazırladığı raporu, tutanakları ve varsa yazılı
 anlaşmayı büroya gönderir. Uzlaştırma süreci sonunda soruşturma dosyaları,
 uzlaştırma bürosunda görevli Cumhuriyet savcıları tarafından sonuçlandırılır.
-[111]
+[110]
 
 (25)
 (Ek: 24/11/2016-6763/34 md.)
@@ -6676,8 +6675,8 @@ ve kuruluşların nitelikleri ve denetimleri ile uzlaştırmacı sicili,
 uzlaştırmacılar ve eğitim kurumlarının listelerinin düzenlenmesi, Cumhuriyet
 başsavcılığı bünyesinde kurulan uzlaştırma bürolarının çalışma usul ve
 esasları, uzlaştırma teklifi ile müzakere usulü, uzlaştırma anlaşması ve
-raporda yer alacak konular ile uygulamaya dair diğer hususlara ilişkin usul ve
-esaslar, Adalet Bakanlığınca çıkarılan yönetmelikle düzenlenir.
+raporda yer alacak konular ile uygulamaya dair diğer hususlara ilişkin usul ve esaslar,
+Adalet Bakanlığınca çıkarılan yönetmelikle düzenlenir.
 
 Mahkeme tarafından uzlaştırma
 
@@ -6692,7 +6691,7 @@ kovuşturma dosyası, uzlaştırma işlemlerinin
 maddede belirtilen esas ve usûle
 göre yerine
 getirilmesi için uzlaştırma bürosuna gönderilir.
-[112]
+[111]
 
 (2)
 (Değişik:7/11/2024-7531/17 md.)
@@ -6701,15 +6700,14 @@ Uzlaşma gerçekleştiği takdirde, mahkeme, uzlaşma sonucunda sanığın
 edimini def’aten yerine getirmesi halinde, davanın düşmesine karar
 verir. Edimin yerine getirilmesinin ileri tarihe bırakılması, takside
 bağlanması veya süreklilik arzetmesi halinde durma kararı verilir.
-Durma süresince zamanaşımı işlemez. Uzlaşmanın gereklerinin yerine
-getirilmemesi halinde, mahkemece yargılamaya kaldığı yerden devam olunur.
+Durma süresince zamanaşımı işlemez. Uzlaşmanın gereklerinin yerine getirilmemesi
+halinde, mahkemece yargılamaya kaldığı yerden devam olunur.
 
 Birden çok fail bulunması hâlinde uzlaşma
 
 Madde 255 –
 (1) Aralarında iştirak ilişkisi olsun veya olmasın
-birden çok kişi tarafından işlenen suçlarda, ancak uzlaşan kişi uzlaşmadan
-yararlanır.
+birden çok kişi tarafından işlenen suçlarda, ancak uzlaşan kişi uzlaşmadan yararlanır.
 
 İKİNCİ
 BÖLÜM
@@ -6725,10 +6723,10 @@ davası açılmamış veya kamu davası açılmış olup da esasla beraber bir k
 verilmemişse; karar verilmesi için, Cumhuriyet savcısı veya katılan, davayı
 görmeye yetkili mahkemeye başvurabilir.
 
-(2) Kamu davası açılmış olup da iade edilmesi gereken eşya veya malvarlığı
-değerleri ile ilgili olarak esasla birlikte bir karar verilmemiş olması
-durumunda, mahkemece re'sen veya ilgililerin istemi üzerine bunların iadesine
-karar verilir.
+(2) Kamu davası açılmış olup da iade edilmesi gereken eşya veya
+malvarlığı değerleri ile ilgili olarak esasla birlikte bir karar verilmemiş
+olması durumunda, mahkemece re'sen veya ilgililerin istemi üzerine bunların
+iadesine karar verilir.
 
 Duruşma ve karar
 
@@ -6782,8 +6780,8 @@ surette suçtan zarar görmüş bulunanlar için kanun yolları açıktır.
 md.)
 Ağır ceza mahkemelerinde bulunan Cumhuriyet savcıları, ağır ceza
 mahkemesinin yargı çevresindeki asliye ceza mahkemelerinin; bölge adliye
-mahkemesinde bulunan Cumhuriyet savcıları, bölge adliye mahkemelerinin kararlarına
-karşı kanun yollarına başvurabilirler.
+mahkemesinde bulunan Cumhuriyet savcıları, bölge adliye mahkemelerinin
+kararlarına karşı kanun yollarına başvurabilirler.
 
 (3) Cumhuriyet savcısı, sanık lehine olarak da kanun yollarına
 başvurabilir.
@@ -6883,7 +6881,7 @@ ayrıca hüküm koymadığı hâllerde 35 inci maddeye göre ilgililerin kararı
 dilekçe veya tutanağa geçirilmek koşulu ile zabıt kâtibine beyanda bulunmak
 suretiyle yapılır. Tutanakla tespit edilen beyanı ve imzayı mahkeme başkanı
 veya hâkim onaylar. 263 üncü madde hükmü saklıdır.
-[113]
+[112]
 
 (2) Kararına itiraz edilen hâkim veya
 mahkeme, itirazı yerinde görürse kararını düzeltir; yerinde görmezse en çok üç
@@ -6897,29 +6895,29 @@ Sulh ceza hâkimliği
 kararlarına yapılan itirazların incelenmesi, o yerde birden fazla sulh ceza
 hâkimliğinin bulunması hâlinde, numara olarak kendisini izleyen hâkimliğe; son
 numaralı hâkimlik için bir numaralı hâkimliğe; ağır ceza mahkemesinin
-bulunmadığı yerlerde tek sulh ceza hâkimliği varsa, yargı çevresinde görev
-yaptığı ağır ceza mahkemesinin bulunduğu yerdeki sulh ceza hâkimliğine; ağır
-ceza mahkemesinin bulunduğu yerlerde tek sulh ceza hâkimliği varsa, en yakın
-ağır ceza mahkemesinin bulunduğu yerdeki sulh ceza hâkimliğine aittir.
+bulunmadığı yerlerde tek sulh ceza hâkimliği varsa, yargı çevresinde görev yaptığı
+ağır ceza mahkemesinin bulunduğu yerdeki sulh ceza hâkimliğine; ağır ceza
+mahkemesinin bulunduğu yerlerde tek sulh ceza hâkimliği varsa, en yakın ağır
+ceza mahkemesinin bulunduğu yerdeki sulh ceza hâkimliğine aittir.
 
 b)
 (Değişik:8/7/2021-7331/24 md.)
 Sulh ceza hâkimliğinin tutuklama
 ve adli kontrole ilişkin verdiği kararlara karşı yapılan itirazların
 incelenmesi, yargı çevresinde bulunduğu asliye ceza mahkemesi hâkimine aittir.
-İtirazı incelemeye yetkili mercilerin farklı olduğu hâllerde, itirazların
-gecikmeksizin incelenmesi amacıyla, kararına itiraz edilen sulh ceza hâkimliği
-tarafından gerekli tedbirler alınır. Sulh ceza hâkimliği işleri, asliye ceza
-hâkimi tarafından görülüyorsa itirazı inceleme yetkisi ağır ceza mahkemesi
-başkanına aittir.
+İtirazı incelemeye yetkili mercilerin farklı olduğu hâllerde, itirazların gecikmeksizin
+incelenmesi amacıyla, kararına itiraz edilen sulh ceza hâkimliği tarafından
+gerekli tedbirler alınır. Sulh ceza hâkimliği işleri, asliye ceza hâkimi
+tarafından görülüyorsa itirazı inceleme yetkisi ağır ceza mahkemesi başkanına
+aittir.
 
 c) Asliye ceza mahkemesi hâkimi tarafından verilen kararlara yapılacak
 itirazların incelenmesi, yargı çevresinde bulundukları ağır ceza mahkemesine ve
 bu mahkeme ile başkanı tarafından verilen kararlar hakkındaki itirazların
 incelenmesi, o yerde ağır ceza mahkemesinin birden çok dairesinin bulunması
-hâlinde, numara olarak kendisini izleyen daireye; son numaralı daire için birinci
-daireye; o yerde ağır ceza mahkemesinin tek dairesi varsa, en yakın ağır ceza
-mahkemesine aittir.
+hâlinde, numara olarak kendisini izleyen daireye; son numaralı daire için
+birinci daireye; o yerde ağır ceza mahkemesinin tek dairesi varsa, en yakın
+ağır ceza mahkemesine aittir.
 
 d) Naip hâkim kararlarına yapılacak itirazların incelenmesi, mensup
 oldukları ağır ceza mahkemesi başkanına, istinabe olunan mahkeme kararlarına
@@ -6995,7 +6993,7 @@ a)
 Hapis cezasından çevrilen adlî
 para cezaları hariç olmak üzere, sonuç olarak belirlenen onbeşbin Türk Lirası
 dâhil adlî para cezasına mahkûmiyet hükümlerine,
-[114]
+[113]
 
 b) Üst sınırı beşyüz günü geçmeyen adlî para cezasını gerektiren
 suçlardan beraat hükümlerine,
@@ -7017,7 +7015,7 @@ dilekçe verilmesi veya zabıt kâtibine bir beyanda bulunulması suretiyle
 yapılır; beyan tutanağa geçirilir ve tutanak hâkime onaylattırılır. Tutuklu
 sanık hakkında 263 üncü madde hükmü saklıdır.
 
-[115]
+[114]
 
 (2)
 (Mülga:2/3/2024-7499/18 md.)
@@ -7029,7 +7027,7 @@ Ağır ceza mahkemelerinde bulunan Cumhuriyet savcıları, mahkemelerinin
 yargı çevresi içerisindeki asliye mahkemelerinin hükümlerine karşı, kararın o
 yer Cumhuriyet başsavcılığına geliş tarihinden itibaren iki hafta içinde
 istinaf yoluna başvurabilirler.
-115
+114
 
 (4) Sanık ve bu Kanuna göre katılan sıfatını almış olanlar ile katılma
 isteği karara bağlanmamış, reddedilmiş veya katılan sıfatını alabilecek surette
@@ -7040,16 +7038,16 @@ nedenlerin gösterilmemesi inceleme yapılmasına engel olmaz.
 gerekçeleriyle birlikte yazılı isteminde açıkça gösterir. Bu istem ilgililere
 tebliğ edilir. İlgililer, tebliğ tarihinden itibaren iki hafta içinde bu
 husustaki cevaplarını bildirebilirler.
-115
+114
 
 Eski hâle getirme süresi içinde istinaf süresinin işlemesi
 
 Madde 274 –
 (1) Sanık, yokluğunda aleyhine verilen hükümlere
 karşı eski hâle getirme isteminde bulunabilir. Eski hâle getirme süresi içinde
-de istinaf süresi işler. Sanığın eski hâle getirme isteminde bulunduğu
-hâllerde, ayrıca istinaf isteminde bulunması gerekir. Bu hâlde istinaf istemi
-ile ilişkili işler, eski hâle getirme istemi hakkında karar verilinceye kadar
+de istinaf süresi işler. Sanığın eski hâle getirme isteminde bulunduğu hâllerde,
+ayrıca istinaf isteminde bulunması gerekir. Bu hâlde istinaf istemi ile
+ilişkili işler, eski hâle getirme istemi hakkında karar verilinceye kadar
 ertelenir.
 
 İstinaf başvurusunun etkisi
@@ -7074,7 +7072,7 @@ kararının kendilerine tebliğinden itibaren iki hafta içinde bölge adliye
 mahkemesinden bu hususta bir karar vermesini isteyebilirler. Bu takdirde dosya
 bölge adliye mahkemesine gönderilir. Ancak, bu nedenle hükmün infazı
 ertelenemez.
-[116]
+[115]
 
 İstinaf
 isteminin tebliği ve cevabı
@@ -7084,17 +7082,17 @@ Madde 277 –
 reddedilmeyen istinaf dilekçesi veya beyana ilişkin tutanağın bir örneği karşı
 tarafa tebliğ olunur. Karşı taraf, tebliğ tarihinden itibaren iki hafta içinde
 yazılı olarak cevabını verebilir.
-116
+115
 
 (2) Karşı taraf sanık ise, bir tutanağa bağlanmak üzere zabıt kâtibine
 yapılacak bir beyanla da cevabını verebilir. Cevap verildikten veya bunun için
 belirli süre bittikten sonra dava dosyası, bölge adliye mahkemesine gönderilir.
-[117]
+[116]
 
 (3) 262 ve 263 üncü madde hükümleri saklıdır.
 
 Dosyanın bölge adliye mahkemesinde tevzii
-[118]
+[117]
 
 Madde 278 –
 
@@ -7114,9 +7112,9 @@ a) Bölge adliye mahkemesinin yetkili olmadığının anlaşılması hâlinde
 dosyanın yetkili bölge adliye mahkemesine gönderilmesine,
 
 b) Bölge adliye mahkemesine başvurunun süresi içinde yapılmadığının,
-incelenmesi istenen kararın bölge adliye mahkemesinde incelenebilecek kararlardan
-olmadığının, başvuranın buna hakkı bulunmadığının anlaşılması hâlinde istinaf
-başvurusunun reddine,
+incelenmesi istenen kararın bölge adliye mahkemesinde incelenebilecek
+kararlardan olmadığının, başvuranın buna hakkı bulunmadığının anlaşılması
+hâlinde istinaf başvurusunun reddine,
 
 Karar verilir.
 (Ek cümle: 18/6/2014-6545/76 md.)
@@ -7128,17 +7126,16 @@ Bölge adliye mahkemesinde inceleme ve kovuşturma
 Madde 280 –
 (1) Bölge adliye mahkemesi, dosyayı ve dosyayla
 birlikte sunulmuş olan delilleri inceledikten sonra;
+[118]
 [119]
 [120]
-[121]
 
 a) İlk derece mahkemesinin kararında usule veya esasa ilişkin herhangi
 bir hukuka aykırılığın bulunmadığını, delillerde veya işlemlerde herhangi bir
 eksiklik olmadığını, ispat bakımından değerlendirmenin yerinde olduğunu
-saptadığında istinaf başvurusunun esastan reddine, 303 üncü maddenin birinci
-fıkrasının (a), (c), (d), (e), (f), (g) ve (h) bentlerinde yer alan ihlallerin
-varlığı hâlinde hukuka aykırılığın düzeltilerek istinaf başvurusunun esastan
-reddine,
+saptadığında istinaf başvurusunun esastan reddine, 303 üncü maddenin birinci fıkrasının
+(a), (c), (d), (e), (f), (g) ve (h) bentlerinde yer alan ihlallerin varlığı
+hâlinde hukuka aykırılığın düzeltilerek istinaf başvurusunun esastan reddine,
 
 b)
 (Ek: 20/7/2017-7035/15 md.)
@@ -7149,20 +7146,20 @@ aykırılığın düzeltilerek istinaf başvurusunun esastan reddine,
 
 c)
 (Ek:17/10/2019-7188/27 md.)
-[122]
+[121]
 
 Başka bir araştırmaya ihtiyaç duyulmadan cezayı kaldıran veya cezada
 indirim yapılmasını gerektiren şahsî sebeplere ya da şahsî cezasızlık
 sebeplerine bağlı olarak daha az ceza verilmesini veya ceza verilmesine yer
-olmadığına karar verilmesini gerektiren hâllerde, hukuka aykırılığın
-düzeltilerek istinaf başvurusunun esastan reddine,
+olmadığına karar verilmesini gerektiren hâllerde, hukuka aykırılığın düzeltilerek
+istinaf başvurusunun esastan reddine,
 
 d)
 (Ek: 20/7/2017-7035/15 md.)
 Olayın daha fazla araştırılmasına
 ihtiyaç duyulmadan davanın reddine karar verilmesi veya güvenlik tedbirlerine
-ilişkin hatalı kararın düzeltilmesi gereken hâllerde hukuka aykırılığın
-düzeltilerek istinaf başvurusunun esastan reddine,
+ilişkin hatalı kararın düzeltilmesi gereken hâllerde hukuka aykırılığın düzeltilerek
+istinaf başvurusunun esastan reddine,
 
 e) İlk derece mahkemesinin kararında 289 uncu
 maddede
@@ -7171,18 +7168,18 @@ belirtilen bir hukuka aykırılık nedeninin bulunması hâlinde hükmün bozulm
 ve dosyanın yeniden incelenmek ve hükmolunmak üzere hükmü bozulan ilk derece
 mahkemesine veya kendi yargı çevresinde uygun göreceği diğer bir ilk derece
 mahkemesine gönderilmesine,
+[122]
 [123]
-[124]
 
 f)
 (Ek:17/10/2019-7188/27 md.)
 Soruşturma veya kovuşturma şartının
 gerçekleşmediğinin veya önödeme ve uzlaştırma
 usulünün uygulanmadığının anlaşılması ya da davanın ilk derece mahkemesinde
-görülmekte olan bir dava ile birlikte yürütülmesinin zorunlu olması hâlinde hükmün
-bozulmasına ve dosyanın yeniden incelenmek ve hükmolunmak üzere hükmü bozulan
-ilk derece mahkemesine veya kendi yargı çevresinde uygun göreceği diğer bir ilk
-derece mahkemesine gönderilmesine,
+görülmekte olan bir dava ile birlikte yürütülmesinin zorunlu olması hâlinde
+hükmün bozulmasına ve dosyanın yeniden incelenmek ve hükmolunmak üzere hükmü
+bozulan ilk derece mahkemesine veya kendi yargı çevresinde uygun göreceği diğer
+bir ilk derece mahkemesine gönderilmesine,
 
 g) Diğer hâllerde, gerekli tedbirleri aldıktan sonra davanın yeniden
 görülmesine ve duruşma hazırlığı işlemlerine başlanmasına,
@@ -7208,7 +7205,7 @@ Madde 281 –
 (1) Duruşma hazırlığı aşamasında bölge adliye
 mahkemesi daire başkanı veya görevlendireceği üye, 175 inci madde hükümlerine
 uygun olarak duruşma gününü saptar; gerekli çağrıları yapar.
-[125]
+[124]
 
 (Mülga ikinci cümle: 20/7/2017-7035/16 md.)
 
@@ -7221,7 +7218,7 @@ Madde 282 –
 (1) Duruşma açıldığında aşağıda gösterilen istisnalar
 dışında bu Kanunun duruşma hazırlığı, duruşma ve karara ilişkin hükümleri
 uygulanır:
-[126]
+[125]
 
 a) Duruşma, bu Kanunun öngördüğü genel hükümlere göre başladıktan sonra
 görevlendirilen üyenin inceleme raporu anlatılır.
@@ -7239,7 +7236,7 @@ d)
 Bölge adliye mahkemesi duruşma
 hazırlığı aşamasında toplanan delil ve belgeler, yapılmışsa keşif ve bilirkişi
 açıklamalarına ilişkin tutanak ve raporlar anlatılır.
-[127]
+[126]
 
 e) Bölge adliye mahkemesi duruşmasında dinlenilmeleri gerekli görülen
 tanık ve bilirkişiler çağrılır.
@@ -7248,10 +7245,10 @@ f)
 (Ek:17/10/2019-7188/28 md.)
 Sanık, müdafii, katılan ve
 vekilinin davetiye tebliğ edilmesine rağmen duruşmaya gelmemesi hâlinde
-duruşmaya devam edilerek sanığın sorgu tutanakları anlatılmak suretiyle dava
-yokluklarında bitirilebilir. Ancak, 195 inci madde hükümleri saklı kalmak
-üzere, sanık hakkında verilecek ceza, ilk derece mahkemesinin verdiği cezadan
-daha ağır ise, her hâlde sanığın dinlenmesi gerekir.
+duruşmaya devam edilerek sanığın sorgu tutanakları anlatılmak suretiyle dava yokluklarında
+bitirilebilir. Ancak, 195 inci madde hükümleri saklı kalmak üzere, sanık
+hakkında verilecek ceza, ilk derece mahkemesinin verdiği cezadan daha ağır ise,
+her hâlde sanığın dinlenmesi gerekir.
 
 Sanık lehine başvurma hâlinde verilecek hüküm
 
@@ -7259,7 +7256,7 @@ Madde 283 –
 (1) İstinaf yoluna yalnız sanık lehine başvurulmuşsa,
 yeniden verilen hüküm, önceki hükümle belirlenmiş olan cezadan daha ağır
 olamaz.
-[128]
+[127]
 
 Direnme yasağı
 
@@ -7278,7 +7275,7 @@ hükmü hariç; diğer kanunlarda temyiz edilebileceği veya haklarında Yargıt
 başvurulabileceği belirtilmiş olup da bölge adliye mahkemelerinin görev alanına
 giren dava ve işlere ilişkin ilk derece mahkemelerinin karar ve hükümlerine
 karşı istinaf yoluna başvurulur.
-[129]
+[128]
 
 ÜÇÜNCÜ
 BÖLÜM
@@ -7292,7 +7289,7 @@ Madde 286 –
 dışında kalan hükümleri temyiz edilebilir.
 
 (2) Ancak;
-[130]
+[129]
 
 a) İlk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları
 ile miktarı ne olursa olsun adlî para cezalarına karşı istinaf başvurusunun
@@ -7303,7 +7300,7 @@ cezalarını artırmayan bölge adliye mahkemesi kararları,
 
 c)
 (Ek: 20/7/2017-7035/20 md.)
-[131]
+[130]
 
 Hapis cezasından
 çevrilen seçenek yaptırımlara ilişkin ilk derece mahkemesi kararları ile ilgili
@@ -7369,7 +7366,7 @@ a) Türk Ceza Kanununda yer alan;
 
 7.
 (Ek:13/10/2022-7418/30 md.)
-[132]
+[131]
 
 Halkı yanıltıcı bilgiyi alenen yayma (madde 217/A),
 
@@ -7426,8 +7423,8 @@ aykırı olarak reddedilip hâkimin hükme katılması.
 d) Mahkemenin kanuna aykırı olarak davaya bakmaya kendini görevli veya
 yetkili görmesi.
 
-e) Cumhuriyet savcısı veya duruşmada kanunen mutlaka hazır bulunması gereken
-diğer kişilerin yokluğunda duruşma yapılması.
+e) Cumhuriyet savcısı veya duruşmada kanunen mutlaka hazır bulunması
+gereken diğer kişilerin yokluğunda duruşma yapılması.
 
 f) Duruşmalı olarak verilen hükümde açıklık kuralının ihlâl edilmesi.
 
@@ -7453,7 +7450,7 @@ verilmesi veya zabıt kâtibine bir beyanda bulunulması suretiyle yapılır; be
 tutanağa geçirilir ve tutanak hâkime onaylattırılır. Tutuklu bulunan sanık
 hakkında 263 üncü madde hükmü saklıdır.
 
-[133]
+[132]
 
 (2)
 (Mülga:2/3/2024-7499/19 md.)
@@ -7507,7 +7504,7 @@ bir karar ile temyiz istemini reddeder.
 kendisine tebliğinden itibaren iki hafta içinde Yargıtaydan bu hususta bir
 karar vermesini isteyebilir. Bu takdirde dosya Yargıtaya gönderilir. Ancak, bu
 nedenden dolayı hükmün infazı ertelenemez.
-[134]
+[133]
 
 Temyiz dilekçesinin tebliği ve
 cevabı, Yargıtay Cumhuriyet Başsavcılığının görevi
@@ -7517,19 +7514,19 @@ Madde 297 –
 mahkemesince reddedilmeyen temyiz istemine ilişkin dilekçesinin bir örneği
 karşı tarafa tebliğ olunur. Karşı taraf, tebliğ tarihinden itibaren iki hafta içinde
 yazılı olarak cevabını verebilir.
-[135]
+[134]
 
 (2) Cevap verildikten veya bunun için belirli süre bittikten sonra dava
 dosyası, bölge adliye mahkemesi tarafından Yargıtay Cumhuriyet Başsavcılığına
 gönderilir.
-[136]
+[135]
 
 (3) Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğname, hükmü
 temyiz etmeleri veya aleyhlerine sonuç doğurabilecek görüş içermesi hâlinde
 sanık veya müdafii ile katılan veya vekillerine ilgili dairesince tebliğ
 olunur. İlgili taraf tebliğden itibaren iki hafta içinde yazılı olarak cevap
 verebilir.
-135
+134
 
 (4) Üçüncü fıkra uyarınca yapılacak tebligatlar, ilgililerin dava
 dosyasından belirlenen son adreslerine yapılmasıyla geçerli olur.
@@ -7552,7 +7549,7 @@ hükümlerde, Yargıtay, incelemelerini uygun görmesi halinde duruşma yoluyla
 yapabilir. Duruşma gününden sanığa, katılana, müdafi ve vekile haber verilir.
 Sanık, duruşmada hazır bulunabileceği gibi, kendisini bir müdafi ile de temsil
 ettirebilir.
-[137]
+[136]
 
 (2) Sanık, tutuklu ise duruşmaya katılmak isteminde bulunamaz.
 
@@ -7604,9 +7601,8 @@ hukuka aykırılıktan dolayı hüküm bozulmuş ise, aşağıdaki hâllerde Yar
 davanın esasına hükmedebileceği gibi hükümdeki hukuka aykırılığı da
 düzeltebilir:
 
-a) Olayın daha ziyade aydınlanması gerekmeden beraate veya davanın
-düşmesine ya da alt ve üst sınırı olmayan sabit bir cezaya hükmolunması
-gerekirse.
+a) Olayın daha ziyade aydınlanması gerekmeden beraate veya davanın düşmesine
+ya da alt ve üst sınırı olmayan sabit bir cezaya hükmolunması gerekirse.
 
 b) Yargıtay Cumhuriyet Başsavcılığının iddiasına uygun olarak sanığa
 kanunda yazılı cezanın en alt derecesini uygulamayı uygun görürse.
@@ -7628,8 +7624,8 @@ ise.
 f) Artırma veya indirim sonucunda verilecek ceza süresi veya miktarının
 belirlenmesinde maddî hata yapılmış ise.
 
-g) Türk Ceza Kanununun 61 inci maddesindeki sıralamanın gözetilmemesi
-yüzünden eksik veya fazla ceza verilmiş ise.
+g) Türk Ceza Kanununun 61 inci maddesindeki sıralamanın gözetilmemesi yüzünden
+eksik veya fazla ceza verilmiş ise.
 
 h) Harçlar Kanunu ile yargılama giderlerine ilişkin hükümlere ve
 Avukatlık Kanununa göre düzenlenen ücret tarifesine aykırılık mevcutsa.
@@ -7690,19 +7686,18 @@ Davaya yeniden bakacak mahkemenin işlemleri
 
 Madde 307 –
 (1) Yargıtaydan verilen bozma kararı üzerine davaya
-yeniden bakacak bölge adliye veya ilk derece mahkemesi, ilgililere bozmaya
-karşı diyeceklerini sorar.
+yeniden bakacak bölge adliye veya ilk derece mahkemesi, ilgililere bozmaya karşı
+diyeceklerini sorar.
 
 (2) Sanık, müdafii, katılan ve vekilinin dosyada varolan adreslerine de
 davetiye tebliğ olunamaması veya davetiye tebliğ olunmasına rağmen duruşmaya
-gelmemeleri nedeniyle bozmaya karşı beyanları saptanmamış olsa da duruşmaya
-devam edilerek dava yokluklarında bitirilebilir. Ancak, sanık hakkında
-verilecek ceza, bozmaya konu olan cezadan daha ağır ise, her hâlde dinlenmesi
-gerekir.
+gelmemeleri nedeniyle bozmaya karşı beyanları saptanmamış olsa da duruşmaya devam
+edilerek dava yokluklarında bitirilebilir. Ancak, sanık hakkında verilecek
+ceza, bozmaya konu olan cezadan daha ağır ise, her hâlde dinlenmesi gerekir.
 
 (3)
 (Ek:20/2/2019-7165/9 md.)
-[138]
+[137]
 
 Yargıtaydan verilen bozma kararına uyulması hâlinde ilk derece mahkemesi
 tarafından verilen karara karşı, istinaf veya temyiz sınırlarına bakılmaksızın
@@ -7735,7 +7730,7 @@ BÖLÜM
 
 Cumhuriyet
 Başsavcısının İtiraz Yetkisi
-[139]
+[138]
 
 Yargıtay Cumhuriyet Başsavcısının itiraz yetkisi
 
@@ -7746,8 +7741,8 @@ Madde 308 –
 Yargıtay ceza dairelerinin yargı yeri
 belirlenmesi ve görevsizlik kararları hariç olmak üzere tüm kararlarına karşı
 Yargıtay Cumhuriyet Başsavcısı, re’sen veya istem üzerine, dosyanın kendisine
-teslim edildiği tarihten itibaren üç ay içinde Ceza Genel Kuruluna itiraz
-edebilir. Sanığın lehine itirazda süre aranmaz.
+teslim edildiği tarihten itibaren üç ay içinde Ceza Genel Kuruluna itiraz edebilir.
+Sanığın lehine itirazda süre aranmaz.
 
 (2)
 (Ek: 2/7/2012-6352/99 md.)
@@ -7803,11 +7798,11 @@ Kurulun itirazın kabulüne ilişkin kararları, gereği için dairesine gönder
 Kurulun verdiği kararlar kesindir. Dörtten fazla ceza dairesi olan bölge adliye
 mahkemelerinde Hâkimler ve Savcılar Kurulu tarafından daire başkanları
 arasından belirlenen ve dört üyeden oluşan başkanlar kurulu bu incelemeyi
-yapar. Başkanlar kurulunun bu maddeye ilişkin çalışma usul ve esasları, Hâkimler
-ve Savcılar Kurulu tarafından belirlenir.
-[140]
+yapar. Başkanlar kurulunun bu maddeye ilişkin çalışma usul ve esasları,
+Hâkimler ve Savcılar Kurulu tarafından belirlenir.
+[139]
 
-[141]
+[140]
 
 İKİNCİ
 BÖLÜM
@@ -7821,9 +7816,9 @@ Madde 309 –
 (1) Hâkim veya mahkeme tarafından verilen ve istinaf
 veya temyiz incelemesinden geçmeksizin kesinleşen karar veya hükümde hukuka
 aykırılık bulunduğunu öğrenen Adalet Bakanlığı, o karar veya hükmün Yargıtayca
-bozulması istemini, yasal nedenlerini belirterek Yargıtay Cumhuriyet
-Başsavcılığına yazılı olarak bildirir.
-[142]
+bozulması istemini, yasal nedenlerini belirterek Yargıtay Cumhuriyet Başsavcılığına
+yazılı olarak bildirir.
+[141]
 
 (2) Yargıtay Cumhuriyet Başsavcısı, bu nedenleri aynen yazarak karar veya
 hükmün bozulması istemini içeren yazısını Yargıtayın ilgili ceza dairesine
@@ -7862,7 +7857,7 @@ olarak re'sen Yargıtay Cumhuriyet Başsavcısı tarafından da kullanılabilir.
 
 (2) 309 uncu madde gereğince Adalet Bakanlığı tarafından başvurulduğunda
 bu yetki, artık Yargıtay Cumhuriyet Başsavcısı tarafından kullanılamaz.
-[143]
+[142]
 
 ÜÇÜNCÜ
 BÖLÜM
@@ -7901,14 +7896,14 @@ Sözleşmenin veya eki protokollerin ihlâli suretiyle verildiğinin ve hükmün
 aykırılığa dayandığının, Avrupa İnsan Hakları Mahkemesinin kesinleşmiş
 kararıyla tespit edilmiş olması veya ceza hükmü aleyhine Avrupa İnsan Hakları
 Mahkemesine yapılan başvuru hakkında dostane çözüm ya da tek taraflı
-deklarasyon sonucunda düşme kararı verilmesi. Bu hâlde yargılamanın yenilenmesi,
-Avrupa İnsan Hakları Mahkemesi kararının kesinleştiği tarihten itibaren bir yıl
-içinde istenebilir.
-[144]
+deklarasyon sonucunda düşme kararı verilmesi. Bu hâlde yargılamanın
+yenilenmesi, Avrupa İnsan Hakları Mahkemesi kararının kesinleştiği tarihten
+itibaren bir yıl içinde istenebilir.
+[143]
 
 (2) Birinci fıkranın (f) bendi hükümleri, 4.2.2003 tarihinde Avrupa İnsan
-Hakları Mahkemesinin kesinleşmiş kararları ile, 4.2.2003 tarihinden sonra Avrupa
-İnsan Hakları Mahkemesine yapılan başvurular üzerine verilecek kararlar
+Hakları Mahkemesinin kesinleşmiş kararları ile, 4.2.2003 tarihinden sonra
+Avrupa İnsan Hakları Mahkemesine yapılan başvurular üzerine verilecek kararlar
 hakkında uygulanır.
 
 İnfazın geri bırakılması veya durdurulması
@@ -7951,7 +7946,8 @@ Yargılamanın yenilenmesinin kabul edilmeyeceği hâl
 
 Madde 315 –
 (1) Kanunun aynı maddesinde yer almış sınır içinde
-olmak üzere cezanın değiştirilmesi amacıyla yargılamanın yenilenmesi kabul edilemez.
+olmak üzere cezanın değiştirilmesi amacıyla yargılamanın yenilenmesi kabul
+edilemez.
 
 (2) Hatanın giderilebilmesini sağlayacak başka bir yol varsa,
 yargılamanın yenilenmesi yoluna gidilemez.
@@ -7969,8 +7965,8 @@ hâlde uygulanmaz.
 Yenileme istemi hakkında uygulanacak hükümler
 
 Madde 317 –
-(1) Kanun yollarına başvurma hakkındaki genel
-hükümler, yargılamanın yenilenmesi istemi hakkında da uygulanır.
+(1) Kanun yollarına başvurma hakkındaki genel hükümler,
+yargılamanın yenilenmesi istemi hakkında da uygulanır.
 
 (2) Yargılamanın yenilenmesi istemi, bunun yasal nedenleri ile dayandığı
 delilleri içerir.
@@ -7999,7 +7995,7 @@ ise, bu istem kabule değer görülmeyerek reddedilir.
 
 (2) Aksi hâlde yargılamanın yenilenmesi istemi, bir diyeceği varsa iki
 hafta içinde bildirmek üzere Cumhuriyet savcısı ve ilgili tarafa tebliğ olunur.
-[145]
+[144]
 
 (3) Bu madde gereğince verilen kararlara itiraz edilebilir.
 
@@ -8017,7 +8013,7 @@ suretiyle toplanması sırasında, soruşturmaya ilişkin hükümler uygulanır.
 (3) Delillerin toplanması bittikten sonra Cumhuriyet savcısı ve hakkında
 hüküm kurulmuş olan kişiden iki haftalık süre içinde görüş ve düşüncelerini
 bildirmeleri istenir.
-[146]
+[145]
 
 Yenileme isteminin esassız olmasından dolayı reddi, aksi takdirde
 kabulü
@@ -8120,11 +8116,11 @@ hâlinde, bütün yargılama giderleri sanığa yüklenir.
 Hükmün açıklanmasının geri
 bırakılması ve cezanın ertelenmesi hallerinde de birinci fıkra hükmü uygulanır.
 
-(3) Yargılamanın değişik evrelerinde yapılan araştırma veya işlemler
-nedeniyle giderler meydana gelmiş olup da, sonuç sanık lehine ortaya çıkmış
-ise, bu giderlerin sanığa yüklenmesinin hakkaniyete aykırı olacağı
-anlaşıldığında mahkeme, bunların kısmen veya tamamen Devlet Hazinesine
-yüklenmesine karar verir.
+(3) Yargılamanın değişik evrelerinde yapılan araştırma veya işlemler nedeniyle
+giderler meydana gelmiş olup da, sonuç sanık lehine ortaya çıkmış ise, bu
+giderlerin sanığa yüklenmesinin hakkaniyete aykırı olacağı anlaşıldığında
+mahkeme, bunların kısmen veya tamamen Devlet Hazinesine yüklenmesine karar
+verir.
 
 (4) Hüküm kesinleşmeden sanık ölürse, mirasçılar giderleri ödemekle
 yükümlü tutulmazlar.
@@ -8161,8 +8157,8 @@ engel olmaz.
 Suç uydurma ve iftira gibi hâllerde gider
 
 Madde 329 –
-(1) Suç uydurup iftirada bulunduğu sabit olan kimse, bu
-nedenle yapılmış giderleri ödemeye mahkûm edilir.
+(1) Suç uydurup iftirada bulunduğu sabit olan kimse,
+bu nedenle yapılmış giderleri ödemeye mahkûm edilir.
 
 Kanun yollarına başvuru sonucunda gider
 
@@ -8243,8 +8239,8 @@ Ek Madde
 kullanma yetkisine ilişkin sınırın aşılması ve suç işlemek amacıyla örgüt kurma
 suçları ile örgüt faaliyeti çerçevesinde işlenen suçlarla ilgili iddialara
 ilişkin soruşturmaları Cumhuriyet savcıları bizzat ve öncelikle yapar. Bu
-suçlardan dolayı kolluk görevlileri hakkında açılan davalar, acele işlerden
-sayılır. Bu tür davaların kanun yolu incelemesi de öncelikli olarak yapılır.
+suçlardan dolayı kolluk görevlileri hakkında açılan davalar, acele işlerden sayılır.
+Bu tür davaların kanun yolu incelemesi de öncelikli olarak yapılır.
 
 Geçici Madde 1
 –
@@ -8271,15 +8267,15 @@ yargılamanın yenilenmesi talebinde bulunabilirler.
 
 Geçici Madde 3-
 
-(Ek: 15/8/2017-KHK-694/149 md.; Aynen kabul: 1/2/2018-7078/144
-md.)
+(Ek: 15/8/2017-KHK-694/149 md.; Aynen kabul:
+1/2/2018-7078/144 md.)
 
 Bu maddenin yürürlüğe girdiği tarihe
-kadar milletvekilleri hakkında açılmış olan davalarda, bu maddeyi ihdas eden
-Kanun Hükmünde Kararname ile bu Kanunun 161 inci maddesine eklenen dokuzuncu
-fıkra hükmü uyarınca yetkisizlik ve görevsizlik kararı verilemez; bu davalara
-kesin hükümle sonuçlandırılıncaya kadar bu mahkemelerce bakılmaya devam olunur.
-Bu maddenin yürürlüğe girdiği tarihe kadar milletvekilleri hakkında başlatılmış
+kadar milletvekilleri hakkında açılmış olan davalarda, bu maddeyi ihdas eden Kanun
+Hükmünde Kararname ile bu Kanunun 161 inci maddesine eklenen dokuzuncu fıkra
+hükmü uyarınca yetkisizlik ve görevsizlik kararı verilemez; bu davalara kesin
+hükümle sonuçlandırılıncaya kadar bu mahkemelerce bakılmaya devam olunur. Bu
+maddenin yürürlüğe girdiği tarihe kadar milletvekilleri hakkında başlatılmış
 soruşturmalarda da bu maddeyi ihdas eden Kanun Hükmünde Kararname ile bu
 Kanunun 161 inci maddesine eklenen dokuzuncu fıkra hükmü uyarınca yetkisizlik
 kararı verilemez.
@@ -8315,9 +8311,9 @@ bağlanmış
 veya kesinleşmiş dosyalarda seri muhakeme usulü ile basit
 yargılama usulü uygulanmaz.
 
+[146]
 [147]
 [148]
-[149]
 
 e) Bu maddenin yürürlüğe girdiği tarih itibarıyla, kovuşturma evresine
 geçilmiş dosyalarda kamu davasının açılmasının ertelenmesi hükümleri
@@ -8326,14 +8322,15 @@ uygulanmaz.
 f) 286 ncı maddenin üçüncü fıkrasında yapılan düzenleme, bu maddenin
 yayımlandığı tarihten itibaren on beş gün içinde talep etmek koşuluyla aynı
 suçlarla ilgili olarak bölge adliye mahkemelerince verilmiş kesin nitelikteki
-kararlar hakkında da uygulanır. Bu bendin uygulandığı hâlde, cezası infaz edilmekte
-olan hükümlülerin, 100 üncü madde uyarınca tutukluluğunun devam edip etmeyeceği
-hususu, hükmü veren ilk derece mahkemesince değerlendirilir.
+kararlar hakkında da uygulanır. Bu bendin uygulandığı hâlde, cezası infaz
+edilmekte olan hükümlülerin, 100 üncü madde uyarınca tutukluluğunun devam edip
+etmeyeceği hususu, hükmü veren ilk derece mahkemesince değerlendirilir.
 
 g) 308/A maddesinde yapılan
-değişiklikle bölge adliye mahkemesi Cumhuriyet başsavcılığınca yapılan itirazların
-incelenmesine ilişkin getirilen usul, bu maddenin yayımlandığı tarihten önce
-itiraz yoluna başvurulup reddedilmiş olan itirazlar hakkında uygulanmaz.
+değişiklikle bölge adliye mahkemesi Cumhuriyet başsavcılığınca yapılan
+itirazların incelenmesine ilişkin getirilen usul, bu maddenin yayımlandığı
+tarihten önce itiraz yoluna başvurulup reddedilmiş olan itirazlar hakkında
+uygulanmaz.
 
 h) Aile mahkemeleri ile çocuk ve çocuk ağır ceza mahkemelerinde görev
 yapan psikolog, pedagog ve sosyal çalışma görevlilerine ilişkin düzenlemeler,
@@ -8354,9 +8351,10 @@ hükümlerin uygulanmasına devam olunur.
 
 b) Kovuşturmaya yer olmadığına dair karara itiraz süresine ilişkin olarak
 173 üncü maddenin birinci fıkrasında yapılan
-değişiklik, 1/6/2024 tarihinde ve sonrasında verilen kararlar hakkında
-uygulanır. Bu tarihten önce verilen kararlar hakkında bu maddeyi ihdas eden
-Kanunla yapılan değişiklikten önceki hükümlerin uygulanmasına devam olunur.
+değişiklik, 1/6/2024 tarihinde ve sonrasında verilen kararlar
+hakkında uygulanır. Bu tarihten önce verilen kararlar hakkında bu maddeyi ihdas
+eden Kanunla yapılan değişiklikten önceki hükümlerin uygulanmasına devam
+olunur.
 
 c) Kanun yollarına başvuru şekli ve süreleri ile bu sürelerin tebliğden
 itibaren başlamasına ve cevap sürelerine ilişkin 268, 273, 276, 277, 291, 294,
@@ -8369,14 +8367,13 @@ kaldırılan hükümlerin uygulanmasına devam olunur.
 d) Temyiz süresi ile bu sürenin kararın tebliğinden itibaren işlemeye
 başlamasına ve cevap süresine ilişkin 291, 296 ve 297 nci maddelerde
 yapılan değişiklikler, 23/3/2005 tarihli ve 5320 sayılı Ceza
-Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 8 inci
-maddesinin birinci fıkrası kapsamında olup da 1/6/2024 tarihinde ve sonrasında
-verilen kararlar hakkında da uygulanır.
+Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 8 inci maddesinin
+birinci fıkrası kapsamında olup da 1/6/2024 tarihinde ve sonrasında verilen
+kararlar hakkında da uygulanır.
 
 e) Bu maddeyi ihdas eden Kanunla yürürlükten kaldırılan; 275 inci
-maddenin ikinci fıkrası, 293 üncü maddenin ikinci fıkrası ve 295 inci maddesi
-hükümlerinin, 1/6/2024 tarihinden önce verilen kararlar bakımından
-uygulanmasına devam olunur.
+maddenin ikinci fıkrası, 293 üncü maddenin ikinci fıkrası ve 295 inci maddesi hükümlerinin, 1/6/2024 tarihinden
+önce verilen kararlar bakımından uygulanmasına devam olunur.
 
 (2) a) Bu maddeyi ihdas eden Kanunla 231 inci
 maddenin onbirinci ve onikinci fıkrasında yapılan kanun
@@ -8392,8 +8389,9 @@ göre sonuçlandırılır.
 c) 1/6/2024 tarihinden önce verilen hükmün açıklanmasının geri
 bırakılması kararlarıyla ilgili olarak 231 inci
 maddenin onbirinci fıkrası gereğince hükmün açıklanması veya yeniden
-kurulması hâlinde, bu maddeyi ihdas eden Kanunla 231 inci maddenin onbirinci fıkrasında
-yapılan değişiklikten önceki kanun yoluna ilişkin hükümler uygulanır.
+kurulması hâlinde, bu maddeyi ihdas eden Kanunla 231 inci
+maddenin onbirinci fıkrasında yapılan değişiklikten önceki kanun
+yoluna ilişkin hükümler uygulanır.
 
 d) 1/6/2024 tarihinden önce verilen hükmün açıklanmasının geri
 bırakılması kararları bakımından sanığın kabul etmesi şartı aranmaya devam
@@ -8434,9 +8432,9 @@ halinde uzlaştırmacı siciline ve listelerine kaydedilebilir.
 
 (4) Bu maddenin yürürlüğe girdiği tarih itibarıyla 254 üncü maddenin
 ikinci fıkrası uyarınca hükmün açıklanmasının geri bırakılmasına karar verilen
-dosyalar bakımından bu maddeyi ihdas eden Kanunla 254 üncü maddenin ikinci
-fıkrasında yapılan değişiklik uygulanmaz. Bu dosyalar, 254 üncü maddenin ikinci
-fıkrasının değişiklikten önceki hükümlerine göre sonuçlandırılır.
+dosyalar bakımından bu maddeyi ihdas eden Kanunla 254 üncü maddenin ikinci fıkrasında
+yapılan değişiklik uygulanmaz. Bu dosyalar, 254 üncü maddenin ikinci fıkrasının
+değişiklikten önceki hükümlerine göre sonuçlandırılır.
 
 Geçici Madde 8-
 
@@ -8455,7 +8453,7 @@ Yürürlük
 Madde 334 –
 (1) Bu Kanun, 1 Haziran 2005 tarihinde yürürlüğe
 girer.
-[150]
+[149]
 
 Yürütme
 
@@ -8513,8 +8511,7 @@ işlem ve kararlar hukukî geçerliliklerini sürdürürler.
 
 GEÇİCİ MADDE 3-
 Bu Kanun hükümlerine
-göre suç karşılığı uygulanan yaptırımı idarî yaptırıma dönüşen fiiller
-nedeniyle;
+göre suç karşılığı uygulanan yaptırımı idarî yaptırıma dönüşen fiiller nedeniyle;
 
 a) Soruşturma evresinde Cumhuriyet başsavcılığınca,
 
@@ -8532,8 +8529,8 @@ mahkemeye gönderilir.
 
 GEÇİCİ MADDE 1 –
 Bu Kanunla, 5271 sayılı Kanunun 3 üncü ve 250 nci
-maddesinde yapılan değişiklik hükümleri, yürürlüğe girdiği tarihte devam etmekte
-olan soruşturma ve kovuşturmalarda da uygulanır.
+maddesinde yapılan değişiklik hükümleri, yürürlüğe girdiği tarihte devam
+etmekte olan soruşturma ve kovuşturmalarda da uygulanır.
 
 (4) 6008 sayılı Kanunun Geçici 2 nci Maddesi:
 
@@ -8862,8 +8859,8 @@ K.:2019/65 sayılı Kararı
 
 15/4/2020
 
-Anayasa Mahkemesinin 25/6/2020 tarihli ve E.:2020/16;
-K.:2019/33 sayılı Kararı
+Anayasa Mahkemesinin 25/6/2020 tarihli ve E.:2020/16; K.:2019/33
+sayılı Kararı
 
 Geçici Madde 5
 
@@ -9061,9 +9058,9 @@ ibaresi "bulunamayan" olarak değiştirilmiştir.
 bu fıkrada “yedi gün” ibaresi “iki hafta” şeklinde değiştirilmiştir.
 
 [4]
-Bu maddede yer alan tazminat miktarlarının 1/1/2026 tarihinden
-itibaren uygulanması ile ilgili olarak, 26/12/2025 tarihli ve 33119 sayılı
-Resmi Gazete’de yayımlanan 2026 yılı Tanıklık Ücret Tarifesine bakınız.
+Bu maddede yer alan tazminat miktarlarının 1/1/2026
+tarihinden itibaren uygulanması ile ilgili olarak, 26/12/2025 tarihli ve 33119
+sayılı Resmi Gazete’de yayımlanan 2026 yılı Tanıklık Ücret Tarifesine bakınız.
 
 [5]
 15/8/2017 tarihli ve 694 sayılı KHK’nin 140 ıncı
@@ -9087,59 +9084,51 @@ iken, 25/5/2005 tarihli ve 5353 sayılı Kanunun 3 üncü maddesiyle metne
 işlendiği şekilde değiştirilmiştir.
 
 [9]
-
-Anayasa
-Mahkemesinin 25/12/2025 tarihli ve E.: 2025/141, K.: 2025/274 sayılı Kararı ile
-bu madde “80. Maddenin (2) numaralı fıkrası” yönünden edilmiştir. Bu Karar
-Resmî Gazete’de yayımlanmasından başlayarak dokuz ay sonra (18/12/2026)
-yürürlüğe girer.
+21/2/2014 tarihli ve 6526 sayılı Kanunun 6 ncı
+maddesiyle bu fıkrada yer alan “işlediğini düşündürebilecek emarelerin” ibaresi
+“işlediği şüphesini gösteren somut delillerin” şeklinde değiştirilmiştir.
 
 [10]
-21/2/2014 tarihli ve 6526 sayılı Kanunun 6 ncı maddesiyle
-bu fıkrada yer alan “işlediğini düşündürebilecek emarelerin” ibaresi “işlediği
-şüphesini gösteren somut delillerin” şeklinde değiştirilmiştir.
-
-[11]
 
 27/3/2015 tarihli ve 6638 sayılı Kanunun 13
 üncü maddesiyle, bu maddenin üçüncü fıkrasından sonra gelmek üzere dördüncü
 fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiştir.
 
-[12]
-21/2/2014 tarihli ve 6526 sayılı Kanunun 8 inci
-maddesiyle bu fıkrada yer alan “olguların” ibaresi “somut delillerin” şeklinde
+[11]
+21/2/2014 tarihli ve 6526 sayılı Kanunun 8 inci maddesiyle
+bu fıkrada yer alan “olguların” ibaresi “somut delillerin” şeklinde
 değiştirilmiştir.
 
-[13]
+[12]
 8/7/2021 tarihli ve 7331 sayılı Kanunun 13 üncü
 maddesiyle, bu fıkraya “hususunda” ibaresinden sonra gelmek üzere “somut
 delillere dayanan” ibaresi eklenmiştir.
 
-[14]
+[13]
 Bu bende 6/12/2006 tarihli ve 5560 sayılı Kanunun 17
 nci maddesiyle, (2) ve (5) numaralı alt bentlerinden sonra gelmek üzere,
 sırasıyla (3) ve (7) numaralı alt bentler eklenmiş ve diğer alt bent numaraları
 buna göre teselsül ettirilmiştir.
 
-[15]
+[14]
 
 6/12/2019 tarihli ve 7196 sayılı Kanunun 58
 inci maddesiyle, (1) numaralı alt bentten sonra gelmek üzere (2) numaralı alt
 bent eklenmiş ve diğer alt bentler buna göre teselsül ettirilmiştir.
 
-[16]
+[15]
 12/5/2022 tarihli ve 7406 sayılı Kanunun 9 uncu
 maddesiyle bu bentte yer alan “Silahla işlenmiş kasten yaralama (madde 86,
 fıkra 3, bent e)” ibaresi “Kasten yaralama (madde 86, fıkra 3, bent b, e ve f)”
 şeklinde değiştirilmiştir.
 
-[17]
+[16]
 24/11/2016 tarihli ve 6763 sayılı Kanunun 22 nci
 maddesiyle, bu fıkrada yer alan “veya” ibaresi “suçlarda veya vücut
 dokunulmazlığına karşı kasten işlenenler hariç olmak üzere” şeklinde
 değiştirilmiştir.
 
-[18]
+[17]
 15/8/2017 tarihli ve 694 sayılı KHK’nin 141 inci
 maddesiyle, bu fıkrada yer alan “üç yılı” ibaresinden sonra gelmek üzere “,
 5237 sayılı Türk Ceza Kanununun İkinci Kitap Dördüncü Kısım Dördüncü, Beşinci,
@@ -9148,53 +9137,53 @@ sayılı Terörle Mücadele Kanunu kapsamına giren suçlarda beş yılı” iba
 eklenmiş, daha sonra bu hüküm 1/2/2018 tarihli ve 7078 sayılı Kanunun 136 ncı
 maddesiyle aynen kabul edilerek kanunlaşmıştır.
 
-[19]
+[18]
 20/11/2017 tarihli ve 696 sayılı KHK’nin 93 üncü
 maddesiyle bu fıkrada yer alan “Ret kararına” ibaresi “Bu kararlara” şeklinde
 değiştirilmiş, daha sonra bu hüküm 1/2/2018 tarihli ve 7079 sayılı Kanunun 88
 inci maddesiyle aynen kabul edilerek kanunlaşmıştır.
 
-[20]
+[19]
 11/4/2013 tarihli ve 6459 sayılı Kanunun 16 ncı
 maddesiyle, bu fıkrada yer alan “bulundurularak” ibaresinden sonra gelmek üzere
 “, şüpheli veya müdafii dinlenilmek suretiyle” ibaresi eklenmiştir.
 
-[21]
+[20]
 
 25/5/2005 tarihli ve 5353 sayılı Kanunun 14
 üncü maddesiyle, üçüncü fıkradan sonra gelmek üzere (4) numaralı fıkra eklenmiş
 ve diğer fıkralar buna göre teselsül ettirilmiştir.
 
-[22]
-8/7/2021 tarihli ve 7331 sayılı Kanunun 15 inci
-maddesiyle, bu fıkrada yer alan “(e) bendinde” ibaresi “(e) ve (j) bentlerinde”
-şeklinde değiştirilmiştir.
+[21]
+8/7/2021 tarihli ve 7331 sayılı Kanunun 15 inci maddesiyle,
+bu fıkrada yer alan “(e) bendinde” ibaresi “(e) ve (j) bentlerinde” şeklinde
+değiştirilmiştir.
 
-[23]
+[22]
 
 2/7/2012 tarihli ve 6352 sayılı Kanunun 98
 inci maddesiyle, bu fıkrada yer alan “birinci fıkradaki süre koşulu
 aranmaksızın” ibaresi madde metninden çıkarılmıştır.
 
-[24]
+[23]
 7331 sayılı Kanunun 16 ncı maddesiyle bu fıkrada yer
 alan “bu madde hükümleri,” ibaresi “bu maddenin birinci ve ikinci fıkra
 hükümleri,” şeklinde değiştirilmiştir.
 
-[25]
+[24]
 21/2/2014 tarihli ve 6526 sayılı Kanunun 9 uncu
 maddesiyle, bu fıkrada yer alan “makul” ibaresi “somut delillere dayalı
 kuvvetli” şeklinde değiştirilmiş, daha sonra 2/12/2014 tarihli ve 6572 sayılı
 Kanunun 40 ıncı maddesiyle bu fıkrada yer alan “somut delillere dayalı
 kuvvetli” ibaresi “makul” şeklinde değiştirilmiştir.
 
-[26]
+[25]
 21/2/2014 tarihli ve 6526 sayılı Kanunun 10 uncu
 maddesiyle, bu fıkrada yer alan “elde edildiğine dair” ibaresinden sonra gelmek
 üzere “somut delillere dayanan” ve “Elkonulabilir.” ibaresinden sonra gelmek
 üzere “Somut olarak belirlenen” ibareleri eklenmiştir.
 
-[27]
+[26]
 24/11/2016 tarihli ve 6763 sayılı Kanunun 25 inci
 maddesiyle, bu fıkranın (a) bendinin (2) numaralı alt bendine “(madde 79, 80)”
 ibaresinden sonra gelmek üzere “ ile organ veya doku ticareti (madde 91)”
@@ -9202,27 +9191,27 @@ ibaresi eklenmiş, aynı bende (12) numaralı alt bendinden sonra gelmek üzere
 (13) numaralı alt bent eklenmiş ve diğer alt bentler buna göre teselsül
 ettirilmiştir.
 
-[28]
+[27]
 20/11/2017 tarihli ve 696 sayılı KHK’nin 94 üncü
 maddesiyle 129 uncu maddeye bu fıkra eklenmiş ve diğer fıkralar buna göre
 teselsül ettirilmiş, daha sonra bu hüküm 1/2/2018 tarihli ve 7079 sayılı
 Kanunun 89 uncu maddesiyle aynen kabul edilerek kanunlaşmıştır.
 
-[29]
+[28]
 
 1/7/2016 tarihli ve 6723 sayılı Kanunun 32
 nci maddesiyle, bu fıkrada yer alan “yetkilerinin” ibaresinden sonra gelmek
 üzere “ya da yönetim organının yetkileri ile birlikte ortaklık payları veya
 menkul kıymetler idare yetkilerinin” ibaresi eklenmiştir.
 
-[30]
+[29]
 21/2/2014 tarihli ve 6526 sayılı Kanunun 11 inci
 maddesiyle, bu maddenin birinci fıkrasında yer alan “soruşturmada,” ibaresinden
 sonra gelmek üzere “somut delillere dayanan kuvvetli şüphe sebeplerinin varlığı
 ve” ibaresi eklenmiş ve dördüncü fıkrasında yer alan “İstemesi halinde, bu”
 ibaresi “Üçüncü fıkraya göre alınan” şeklinde değiştirilmiştir.
 
-[31]
+[30]
 25/7/2018 tarihli ve 7145 sayılı Kanunun 16 ncı
 maddesiyle, bu maddenin birinci fıkrasında yer alan “Cumhuriyet savcısının
 istemi üzerine” ibaresi “hâkim veya gecikmesinde sakınca bulunan hâllerde
@@ -9231,7 +9220,7 @@ tarafından” ibaresi madde metninden çıkarılmış, ikinci fıkrasına “bi
 ulaşılamaması” ibaresinden sonra gelmek üzere “ya da işlemin uzun sürecek
 olması” ibaresi eklenmiştir.
 
-[32]
+[31]
 
 Anayasa Mahkemesinin 12/2/2026 tarihli
 ve E: 2023/128, K: 2026/36 sayılı Kararı
@@ -9239,7 +9228,7 @@ ile bu madde iptal
 edilmiştir. Kararın Resmî Gazete’de yayımlanmasından başlayarak dokuz ay sonra
 (25/2/2027) yürürlüğe gireceği hüküm altına alınmıştır.
 
-[33]
+[32]
 21/2/2014 tarihli ve 6526 sayılı Kanunun 12 nci
 maddesiyle, bu maddeye birinci fıkrasından sonra gelmek üzere ikinci fıkra
 eklenmiş ve fıkra numaraları buna göre teselsül ettirilmiş; dördüncü fıkrasında
@@ -9248,14 +9237,14 @@ müteaddit defalar” ibareleri sırasıyla, “iki ay”, “bir ay” ve “ma
 yukarıdaki sürelere ek olarak her defasında bir aydan fazla olmamak ve toplam
 üç ayı geçmemek üzere” şeklinde değiştirilmiştir.
 
-[34]
+[33]
 24/11/2016 tarihli ve 6763 sayılı Kanunun 26 ncı
 maddesiyle, bu maddenin birinci birinci fıkrasında yer alan “ağır ceza
 mahkemesi” ibaresi “hâkim” şeklinde, “mahkemenin” ibaresi “hâkimin” şeklinde,
 “mahkeme” ibareleri “hâkim” şeklinde, aynı maddenin dördüncü fıkrasında yer
 alan “mahkeme” ibaresi “hâkim” şeklinde değiştirilmiştir.
 
-[35]
+[34]
 
 21/2/2014 tarihli ve 6526 sayılı Kanunun 12
 nci maddesiyle, bu maddenin beşinci fıkrasında yer alan “üç ay” ve “bir defa”
@@ -9266,7 +9255,7 @@ diğer alt bentler buna göre teselsül ettirilmiş ve yedinci fıkrasının (a)
 bendinin (10) numaralı alt bendinde yer alan “, fıkra 3” ibaresi madde
 metninden çıkarılmıştır.
 
-[36]
+[35]
 
 2/12/2014 tarihli ve 6572 sayılı Kanunun 42
 nci maddesiyle, bu maddeye beşinci fıkradan sonra gelmek üzere (6) numaralı
@@ -9275,52 +9264,51 @@ fıkranın (a) bendinin (14) numaralı alt bendi metne işlendiği şekilde
 değiştirilmiş, bu alt bentten sonra gelmek üzere (15) numaralı alt bent
 eklenmiş ve diğer alt bent buna göre teselsül ettirilmiştir.
 
-[37]
+[36]
 
 24/11/2016 tarihli ve 6763 sayılı Kanunun 26
 ncı maddesiyle, 135 inci maddenin altıncı fıkrasına “hâkim” ibaresinden sonra
 gelmek üzere “veya gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısı”
-ibaresi eklenmiş; sekizinci fıkrasının (a) bendinin (1) numaralı alt bendine “(madde
-79, 80)” ibaresinden sonra gelmek üzere “ile organ veya doku ticareti (madde
-91)” ibaresi eklenmiş, aynı bendin (6) numaralı alt bendine “(madde 148, 149)”
-ibaresinden sonra gelmek üzere “ile nitelikli dolandırıcılık (madde 158)”
+ibaresi eklenmiş; sekizinci fıkrasının (a) bendinin (1) numaralı alt bendine
+“(madde 79, 80)” ibaresinden sonra gelmek üzere “ile organ veya doku ticareti
+(madde 91)” ibaresi eklenmiş, aynı bendin (6) numaralı alt bendine “(madde 148,
+149)” ibaresinden sonra gelmek üzere “ile nitelikli dolandırıcılık (madde 158)”
 ibaresi eklenmiş, aynı bende (11) numaralı alt bendinden sonra gelmek üzere
-(12) numaralı bent eklenmiş ve diğer alt bentler buna göre teselsül
-ettirilmiştir.
+(12) numaralı bent eklenmiş ve diğer alt bentler buna göre teselsül ettirilmiştir.
 
-[38]
+[37]
 2/12/2014 tarihli ve 6572 sayılı Kanunun 42 nci
 maddesiyle, bu fıkrada yer alan “tespit edilebilir,” ibaresi madde metninden
 çıkarılmıştır.
 
-[39]
+[38]
 25/5/2005 tarihli ve 5353 sayılı Kanunun 17 nci
 maddesiyle; bu fıkrada geçen "Şüphelinin" ibaresi "Şüpheli veya
 sanığın" olarak değiştirilmiştir.
 
-[40]
+[39]
 
 25/5/2005 tarihli ve 5353 sayılı Kanunun 17
 nci maddesiyle; bu fıkrada geçen "kullanmakta olduğu" ve
 "kullanılan" ibareleri madde metninden çıkarılmıştır.
 
-[41]
+[40]
 25/5/2005 tarihli ve 5353 sayılı Kanunun 17 nci
 maddesiyle (b) bendinden sonra gelmek üzere (c) bendi eklenmiş ve diğer bentler
 buna göre teselsül ettirilmiştir.
 
-[42]
+[41]
 25/5/2005 tarihli ve 5353 sayılı Kanunun 18 inci
 maddesiyle bu fıkrada geçen "halinde" ibaresinden sonra gelmek üzere
 "soruşturma evresinin bitiminden itibaren" ibaresi eklenmiştir.
 
-[43]
+[42]
 8/7/2021 tarihli ve 7331 sayılı Kanunun 18 inci
 maddesiyle, bu fıkraya “soruşturma” ibaresinden sonra gelmek üzere “veya
 kovuşturma” ibaresi eklenmiş ve fıkrada yer alan “Başsavcılığı,” ibaresi
 “başsavcılığı veya mahkeme,” şeklinde değiştirilmiştir.
 
-[44]
+[43]
 24/11/2016 tarihli ve 6763 sayılı Kanunun 27 inci
 maddesiyle, bu maddenin birinci fıkrasında yer alan “ağır ceza mahkemesince oy
 birliğiyle” ibaresi “hâkim tarafından” şeklinde değiştirilmiş, aynı maddenin
@@ -9328,88 +9316,88 @@ yedinci fıkrasının (a) bendinin (1) numaralı alt bendinde yer alan “Uyuşt
 ibaresi “Örgüt faaliyeti çerçevesinde işlenip işlenmediğine bakılmaksızın
 uyuşturucu” şeklinde değiştirilmiştir.
 
-[45]
+[44]
 
 21/2/2014 tarihli ve 6526 sayılı Kanunun 14
 üncü maddesiyle, bu fıkrada yer alan “hususunda” ibaresinden sonra gelmek üzere
-“somut delillere dayanan” ibaresi eklenmiş; aynı fıkranın (a) bendinin (2) numaralı
-alt bendinden sonra gelmek üzere “3. Nitelikli hırsızlık (madde 142) ve yağma
-(madde 148, 149),” alt bendi eklenmiş, diğer alt bentler buna göre teselsül
-ettirilmiş, mevcut (5) numaralı alt bendi yürürlükten kaldırılmış, mevcut (6)
-numaralı alt bendinde yer alan “, fıkra 3” ibaresi madde metninden
+“somut delillere dayanan” ibaresi eklenmiş; aynı fıkranın (a) bendinin (2)
+numaralı alt bendinden sonra gelmek üzere “3. Nitelikli hırsızlık (madde 142)
+ve yağma (madde 148, 149),” alt bendi eklenmiş, diğer alt bentler buna göre
+teselsül ettirilmiş, mevcut (5) numaralı alt bendi yürürlükten kaldırılmış,
+mevcut (6) numaralı alt bendinde yer alan “, fıkra 3” ibaresi madde metninden
 çıkarılmıştır.
 
-[46]
+[45]
 
 24/11/2016 tarihli ve 6763 sayılı Kanunun 28
 inci maddesiyle, bu bendin (1) numaralı alt bendine “(madde 79, 80)”
-ibaresinden sonra gelmek üzere “ile organ veya doku ticareti (madde 91)” ibaresi,
-(3) numaralı alt bendine “(madde 148, 149)” ibaresinden sonra gelmek üzere “ile
-nitelikli dolandırıcılık (madde 158)” ibaresi eklenmiş, aynı bende (8) numaralı
-alt bendinden sonra gelmek üzere (9) numaralı alt bent eklenmiş ve diğer alt
-bentler buna göre teselsül ettirilmiştir.
+ibaresinden sonra gelmek üzere “ile organ veya doku ticareti (madde 91)”
+ibaresi, (3) numaralı alt bendine “(madde 148, 149)” ibaresinden sonra gelmek
+üzere “ile nitelikli dolandırıcılık (madde 158)” ibaresi eklenmiş, aynı bende
+(8) numaralı alt bendinden sonra gelmek üzere (9) numaralı alt bent eklenmiş ve
+diğer alt bentler buna göre teselsül ettirilmiştir.
 
-[47]
+[46]
 
 25/5/2005 tarihli ve 5353 sayılı Kanunun 19
 uncu maddesiyle, bu bente (5) numaralı alt bentten sonra gelmek üzere (6)
 numaralı alt bent eklenmiş, diğer alt bentler buna göre teselsül ettirilmiştir.
 
-[48]
+[47]
 
 2/12/2014 tarihli ve 6572 sayılı Kanunun 43
 üncü maddesiyle, (11) numaralı alt bentten sonra gelmek üzere alt bent eklenmiş
 ve diğer alt bent buna göre teselsül ettirilmiştir.
 
-[49]
+[48]
 24/11/2016 tarihli ve 6763 sayılı Kanunun 28 inci
 maddesiyle, bu fıkrada yer alan “mahkeme” ibaresi “hâkim” şeklinde
 değiştirilmiştir.
 
-[50]
+[49]
 2/3/2024 tarihli ve 7499 sayılı Kanunun
 12 nci maddesi ile bu maddenin birinci fıkrasının (k) bendinde yer alan
 “Yakalama” ibaresi “Yakalama, adli kontrol” şeklinde değiştirilmiş, ikinci
 fıkrasında yer alan “(e) ve (f) bentlerinde” ibaresi “(e), (f) ve (l)
 bentlerinde” şeklinde değiştirilmiştir.
 
-[51]
+[50]
 
 2/3/2024 tarihli ve 7499 sayılı Kanunun 13 üncü maddesi ile bu fıkrada yer
 alan “onbeş gün” ibaresi “iki hafta” şeklinde değiştirilmiştir.
 
-[52]
+[51]
 
-2/3/2024 tarihli ve 7499 sayılı Kanunun
-14 üncü maddesi ile birinci fıkrada yer alan “yakalanan” ibaresi “yakalanan,
-adli kontrol altına alınan” şeklinde ve fıkranın (e) bendinde yer alan
-“gözaltına alınmasına” ibaresi “gözaltına alınmasına, adli kontrol altına
+2/3/2024 tarihli ve 7499 sayılı
+Kanunun 14 üncü maddesi ile birinci fıkrada yer alan “yakalanan” ibaresi
+“yakalanan, adli kontrol altına alınan” şeklinde ve fıkranın (e) bendinde yer
+alan “gözaltına alınmasına” ibaresi “gözaltına alınmasına, adli kontrol altına
 alınmasına” şeklinde değiştirilmiştir.
 
-[53]
+[52]
 Bu madde başlığı “Şüpheli veya sanığın zorla
 getirilmesi “ iken, 6/12/2006 tarihli ve 5560 sayılı Kanunun 20 nci maddesiyle
 metne işlendiği şekilde değiştirilmiştir.
 
-[54]
+[53]
 Bu madde başlığı " Müdafi görevini yerine
 getirmediğinde yapılacak işlem" iken 25/5/2005 tarihli ve 5353 sayılı
 Kanunun 22 nci maddesiyle metne işlendiği şekilde değiştirilmiştir.
 
-[55]
+[54]
 3/10/2016 tarihli ve 676 sayılı KHK’nin 2 nci
 maddesiyle, bu fıkrada yer alan “tutuklu ve” ibaresi “şüpheli, sanık veya”
 şeklinde, “kovuşturma açılması halinde tutuklu veya hükümlünün müdafilik veya
 vekilliğini” ibaresi “soruşturma ya da kovuşturma bulunması halinde müdafilik
 veya vekillik görevini” şeklinde değiştirilmiştir.
 
-[56]
+[55]
 
 Anayasa Mahkemesinin 24/7/2019 tarihli ve
 E.:2018/73; K.:2019/65 sayılı Kararı ile bu fıkrada yer alan “soruşturma ya da”
 ibaresi iptal edilmiştir.
 
-[57]
+[56]
 3/10/2016 tarihli ve 676 sayılı KHK’nin 2 nci
 maddesiyle, bu fıkrada yer alan “müdafi veya vekil hakkında açılan
 kovuşturmanın yapıldığı” ibaresi “hâkim veya” şeklinde, “Kovuşturma sonunda”
@@ -9417,66 +9405,66 @@ ibaresi “Soruşturma sonunda kovuşturmaya yer olmadığına dair karar verilm
 veya kovuşturma sonunda” şeklinde değiştirilmiş, aynı fıkraya “Müdafilik
 görevinden yasaklama kararı,” ibaresinden sonra gelmek üzere “avukat hakkındaki
 soruşturma veya” ibaresi ve “Ancak,” ibaresinden sonra gelmek üzere “soruşturma
-veya” ibaresi eklenmiş, daha sonra bu hüküm 1/2/2018 tarihli ve 7070 sayılı
-Kanunun 2 nci maddesiyle aynen kabul edilerek kanunlaşmıştır.
+veya” ibaresi eklenmiş, daha sonra bu hüküm 1/2/2018 tarihli ve 7070 sayılı Kanunun
+2 nci maddesiyle aynen kabul edilerek kanunlaşmıştır.
 
-[58]
+[57]
 
 Anayasa Mahkemesinin 24/7/2019 tarihli ve
 E.:2018/73; K.:2019/65 sayılı Kararı ile bu fıkrada yer alan “avukat hakkındaki
 soruşturma veya” ibaresi ve “soruşturma veya” ibaresi iptal edilmiştir.
 
-[59]
+[58]
 3/10/2016 tarihli ve 676 sayılı KHK’nin 2 nci
 maddesiyle, bu fıkrada yer alan “tutuklu” ibaresi “şüpheli, sanık” şeklinde
 değiştirilmiş, daha sonra bu hüküm 1/2/2018 tarihli ve 7070 sayılı Kanunun 2
 nci maddesiyle aynen kabul edilerek kanunlaşmıştır.
 
-[60]
+[59]
 
 15/8/2017 tarihli ve 694 sayılı KHK’nin 145
-inci maddesiyle, bu fıkra eklenmiş ve diğer fıkra buna göre teselsül ettirilmiş,
-daha sonra bu hüküm 1/2/2018 tarihli ve 7078 sayılı Kanunun 140 ıncı maddesiyle
-aynen kabul edilerek kanunlaşmıştır.
+inci maddesiyle, bu fıkra eklenmiş ve diğer fıkra buna göre teselsül
+ettirilmiş, daha sonra bu hüküm 1/2/2018 tarihli ve 7078 sayılı Kanunun 140
+ıncı maddesiyle aynen kabul edilerek kanunlaşmıştır.
 
-[61]
+[60]
 Bu fıkraya 25/5/2005 tarihli ve 5353 sayılı Kanunun
 24 üncü maddesiyle; "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin
 Yargılanması Hakkında Kanun Hükümleri" ibaresinden sonra gelmek üzere
-", en üst dereceli kolluk amirleri hakkında ise, hâkimlerin görevlerinden
-dolayı tâbi oldukları yargılama usulü" ibaresi eklenmiştir.
+", en üst dereceli kolluk amirleri hakkında ise, hâkimlerin görevlerinden dolayı
+tâbi oldukları yargılama usulü" ibaresi eklenmiştir.
 
-[62]
+[61]
 25/5/2005 tarihli ve 5353 sayılı Kanunun 25 inci
 maddesiyle; bu fıkrada bulunan "3 üncü" ibaresi "4 üncü"
 olarak değiştirilmiştir.
 
-[63]
+[62]
 21/2/2014 tarihli ve 6526 sayılı Kanunun 16 ncı
 maddesiyle; bu fıkrada yer alan “zamanı” ibaresi “tarihi, başlama ve bitiş
 saatini” şeklinde değiştirilmiştir.
 
-[64]
+[63]
 8/7/2021 tarihli ve 7331 sayılı Kanunun 19 uncu
 maddesiyle, bu fıkrada yer alan “açıklanır.” ibaresi “açıklanır; yüklenen suçu
 oluşturan olaylar ve suçun delilleriyle ilgisi bulunmayan bilgilere yer
 verilmez.” şeklinde değiştirilmiştir.
 
-[65]
-17/10/2019 tarihli ve 7188 sayılı Kanunun
-19 uncu maddesiyle bu fıkrada yer alan “, uzlaşmaya ilişkin hükümler saklı
-kalmak üzere” ibaresi madde metninden çıkarılmış, (d) bendinde yer alan
+[64]
+17/10/2019 tarihli ve 7188 sayılı
+Kanunun 19 uncu maddesiyle bu fıkrada yer alan “, uzlaşmaya ilişkin hükümler
+saklı kalmak üzere” ibaresi madde metninden çıkarılmış, (d) bendinde yer alan
 “uğradığı zararın,” ibaresi “uğradığı ve Cumhuriyet savcısı tarafından tespit
 edilen zararın,” şeklinde değiştirilmiştir.
 
-[66]
+[65]
 25/7/2018 tarihli ve 7145 sayılı Kanunun 17 nci
 maddesiyle, bu fıkrada yer alan “tespit edilmesi” ibaresinden sonra gelmek
 üzere “veya bu karar aleyhine Avrupa İnsan Hakları Mahkemesine yapılan başvuru
 hakkında dostane çözüm ya da tek taraflı deklarasyon sonucunda düşme kararı
 verilmesi” ibaresi eklenmiştir.
 
-[67]
+[66]
 31/3/2011 tarihli ve 6217 sayılı Kanunun 22 nci
 maddesiyle, bu maddenin birinci fıkrasında yer alan “ağır ceza mahkemesi
 başkanına” ibaresi “ağır ceza mahkemesine”, üçüncü ve dördüncü fıkralarında yer
@@ -9484,36 +9472,36 @@ alan “Başkan” ibareleri “Mahkeme” ve altıncı fıkrasında yer alan �
 mahkemesi başkanının” ibaresi “ağır ceza mahkemesinin” şeklinde
 değiştirilmiştir.
 
-[68]
+[67]
 18/6/2014 tarihli ve 6545 sayılı Kanunun 71 inci
 maddesiyle, bu maddenin birinci fıkrasında yer alan “ağır ceza mahkemesine en
 yakın ağır ceza mahkemesine” ibaresi “ağır ceza mahkemesinin bulunduğu yerdeki
 sulh ceza hâkimliğine” şeklinde; dördüncü fıkrasında yer alan “Mahkeme” ibaresi
 “Sulh ceza hâkimliği” şeklinde değiştirilmiştir.
 
-[69]
+[68]
 
 2/3/2024 tarihli ve 7499 sayılı
 Kanunun 37 nci maddesi ile bu fıkrada yer alan “onbeş gün” ibaresi “iki
 hafta” şeklinde değiştirilmiştir.
 
-[70]
+[69]
 20/11/2017 tarihli ve 696 sayılı KHK’nin 96 ncı
 maddesiyle bu fıkrada yer alan “mazeretsiz olarak” ibaresinden sonra gelmek
 üzere “duruşmaya gelmemesi veya” ibaresi eklenmiştir.
 
-[71]
+[70]
 24/1/2013 tarihli ve 6411 sayılı Kanunun 1 inci
 maddesiyle, bu fıkrada yer alan “Bu madde hükümleri,” ibaresi “Birinci ve
 ikinci fıkra hükümleri,” şeklinde değiştirilmiştir.
 
-[72]
+[71]
 
 24/11/2016 tarihli ve 6763 sayılı Kanunun 30
 uncu maddesiyle, bu bentte yer alan “okunması” ibaresi “anlatılması” şeklinde
 değiştirilmiştir.
 
-[73]
+[72]
 20/11/2017 tarihli ve 696 sayılı KHK’nin 97 nci
 maddesiyle bu maddenin başlığında yer alan “okunması” ibaresi “anlatılması”
 şeklinde, birinci fıkrasında yer alan “okunur” ibaresi “anlatılır” şeklinde ve
@@ -9521,36 +9509,36 @@ ikinci fıkrasında yer alan “okunmasına” ibaresi “anlatılmasına” şe
 değiştirilmiş, daha sonra bu hüküm 1/2/2018 tarihli ve 7079 sayılı Kanunun 91
 inci maddesiyle aynen kabul edilerek kanunlaşmıştır.
 
-[74]
+[73]
 
 Anayasa Mahkemesinin 26/3/2026 tarihli
 ve E.:2025/18; K.:2026/66 sayılı Kararı ile bu fıkranın üçüncü cümlesi iptal
 edilmiştir. Kararın Resmî Gazete’de yayımlanmasından başlayarak dokuz ay sonra
 (16/4/2027) yürürlüğe gireceği hüküm altına alınmıştır.
 
-[75]
+[74]
 
 23/6/2022 tarihli ve 7413 sayılı Kanunun 21 inci
 maddesiyle bu fıkrada yer alan “mahkemesinde staj yapmakta olan hâkim ve”
 ibaresi “hâkim ve savcı yardımcıları ile mahkemesinde staj yapmakta olan”
 şeklinde değiştirilmiştir.
 
-[76]
+[75]
 Bu madde başlığı “Hükmün açıklanması” iken, 6/12/2006
 tarihli ve 5560 sayılı Kanunun 23 üncü maddesiyle metne işlendiği şekilde
 değiştirilmiştir
 
-[77]
+[76]
 24/11/2016 tarihli ve 6763 sayılı Kanunun 31 inci
 maddesiyle, bu fıkrada yer alan “Hükmün gerekçesi” ibaresinden sonra gelmek
 üzere “ve varsa karşı oy gerekçesi” ibaresi eklenmiştir.
 
-[78]
+[77]
 8/7/2021 tarihli ve 7331 sayılı Kanunun 21 inci
 maddesiyle bu fıkraya “yapılacak çağrı” ibaresinden sonra gelmek üzere “ve
 zorla getirme” ibaresi eklenmiştir.
 
-[79]
+[78]
 
 12/5/2022 tarihli ve 7406 sayılı Kanunun 10
 uncu maddesiyle, birinci fıkranın (a) bendinin (3) numaralı alt bendi ile (b)
@@ -9559,20 +9547,19 @@ bendinin (5) numaralı alt bendinde yer alan “cinsel saldırı suçu ile” ib
 kadına karşı işlenen kasten yaralama, işkence veya eziyet suçlarında ve”
 şeklinde değiştirilmiştir.
 
-[80]
+[79]
 
 Anayasa Mahkemesi’nin 17/5/2012 tarihli ve
 E.: 2011/37, K.: 2012/69 sayılı Kararı ile bu alt bentte yer alan “… vekili
 aracılığı ile…” ibaresi iptal edilmiştir.
 
-[81]
+[80]
 12/5/2022 tarihli ve 7406 sayılı Kanunun 11 inci
-maddesiyle bu fıkrada yer alan “cinsel saldırı suçu ile” ibaresi “cinsel
-saldırı, çocukların cinsel istismarı veya ısrarlı takip suçları ile kadına
-karşı işlenen kasten yaralama, işkence veya eziyet suçlarında ve” şeklinde
-değiştirilmiştir.
+maddesiyle bu fıkrada yer alan “cinsel saldırı suçu ile” ibaresi “cinsel saldırı,
+çocukların cinsel istismarı veya ısrarlı takip suçları ile kadına karşı işlenen
+kasten yaralama, işkence veya eziyet suçlarında ve” şeklinde değiştirilmiştir.
 
-[82]
+[81]
 24/11/2016 tarihli ve 6763 sayılı Kanunun 32 nci
 maddesiyle, bu maddenin birinci fıkrasına “Hakkındaki” ibaresinden sonra gelmek
 üzere “soruşturmanın veya” ibaresi, “bu nedenle” ibaresinden sonra gelmek üzere
@@ -9582,19 +9569,19 @@ gelmek üzere “soruşturma veya” ibaresi, “olan” ibaresinden sonra gelme
 “Cumhuriyet savcısı veya” ibaresi ve aynı fıkranın (a) bendine “gazete ile”
 ibaresinden sonra gelmek üzere “şüpheli veya” ibaresi eklenmiştir.
 
-[83]
+[82]
 
 Bu maddeye 25/5/2005 tarihli ve 5353 sayılı
 Kanunun 31 inci maddesiyle ikinci fıkra eklenmiş ve diğer fıkralar buna göre
 teselsül ettirilmiştir.
 
-[84]
+[83]
 2/1/2017 tarihli ve 680 sayılı KHK’nin 12 nci
 maddesiyle, bu bende “başvurmayan” ibaresinden sonra gelmek üzere “şüpheli
 veya” ibaresi eklenmiş, daha sonra bu hüküm 1/2/2018 tarihli ve 7072 sayılı
 Kanunun 11 inci maddesiyle aynen kabul edilerek kanunlaşmıştır.
 
-[85]
+[84]
 24/11/2016 tarihli ve 6763 sayılı Kanunun 33 üncü
 maddesiyle, bu maddenin birinci fıkrasına “sanığın” ibaresinden sonra gelmek
 üzere “Cumhuriyet savcısına başvurmasını veya” ibaresi ve “orantılı olarak”
@@ -9603,26 +9590,26 @@ hâkimi veya” ibaresi eklenmiş; ikinci fıkrasının (a) bendine (16) numaral
 bendinden sonra gelmek üzere (17) numaralı alt bent eklenmiş, diğer alt bentler
 buna göre teselsül ettirilmiştir.
 
-[86]
+[85]
 
 2/1/2017 tarihli ve 680 sayılı KHK’nin 13
 üncü maddesiyle, bu fıkrada yer alan “Kaçak sanığın” ibaresi “Kaçağın” şeklinde
 değiştirilmiş, daha sonra bu hüküm 1/2/2018 tarihli ve 7072 sayılı Kanunun 12
 nci maddesiyle aynen kabul edilerek kanunlaşmıştır.
 
-[87]
+[86]
 24/11/2016 tarihli ve 6763 sayılı Kanunun 33 üncü
 maddesiyle, bu fıkrada yer alan “ilânına” ibaresinden sonra gelmek üzere “sulh
 ceza hâkimince veya” ibaresi
 
 eklenmiştir.
 
-[88]
+[87]
 24/11/2016 tarihli ve 6763 sayılı Kanunun 33 üncü
 maddesiyle, bu fıkrada yer alan “Mahkeme” ibaresi “Sulh ceza hâkimi veya
 mahkeme” şeklinde değiştirilmiştir.
 
-[89]
+[88]
 24/12/2025 tarihli ve 7571 sayılı Kanunun 23 üncü
 maddesiyle bu alt bentte
 yer
@@ -9631,28 +9618,28 @@ madde 170, birinci ve
 üçüncü fıkra
 )” şeklinde değiştirilmiştir.
 
-[90]
+[89]
 21/11/2024 tarihli ve 7533 sayılı Kanunun 34 üncü
 maddesi ile bu bentte yer alan “birinci, üçüncü ve beşinci fıkraları” ibaresi
 “üçüncü fıkrası” şeklinde değiştirilmiştir.
 
-[91]
+[90]
 8/7/2021 tarihli ve 7331 sayılı Kanunun 22 nci
 maddesiyle, bu fıkraya “temel cezadan” ibaresinden sonra gelmek üzere “ve
 koşulları bulunduğu takdirde zincirleme suça ilişkin hükümler uygulandıktan
 sonra belirlenen cezadan” ibaresi eklenmiştir.
 
-[92]
+[91]
 8/7/2021 tarihli ve 7331 sayılı Kanunun 22 nci
 maddesiyle, bu fıkrada yer alan “şartların gerçekleştiği ve eylemin seri
 muhakeme usulü kapsamında olduğu kanaatine varırsa talepte belirlenen yaptırım
 doğrultusunda” ibaresi “şartların gerçekleştiği, eylemin seri muhakeme usulü
 kapsamında olduğu ve dosyadaki mevcut delillere göre mahkûmiyet kararı
 verilmesi gerektiği kanaatine varırsa talep yazısında belirtilen yaptırımdan
-daha ağır olmamak üzere dört ila yedinci fıkra hükümleri doğrultusunda”
-şeklinde değiştirilmiştir.
+daha ağır olmamak üzere dört ila yedinci fıkra hükümleri doğrultusunda” şeklinde
+değiştirilmiştir.
 
-[93]
+[92]
 
 Anayasa Mahkemesinin
 5/11/2024 Tarihli ve E: 2024/66, K: 2024/188 Sayılı Kararı ile bu fıkrada
@@ -9661,19 +9648,19 @@ yer alan "…
 ile sağır ve dilsizlik..." ibaresi
 iptal edilmiştir.
 
-[94]
+[93]
 
 Anayasa Mahkemesinin 10/9/2025 Tarihli ve E:
 2025/51, K: 2025/184 Sayılı Kararı ile bu fıkrada yer alan “ya da başka bir
 nedenle şüpheliye ulaşılamaması” ibaresi iptal edilmiştir.
 
-[95]
+[94]
 
 2/3/2024 tarihli ve 7499 sayılı
 Kanunun 37 nci maddesi ile bu fıkrada yer alan “on beş gün” ibaresi “iki
 hafta” şeklinde değiştirilmiştir.
 
-[96]
+[95]
 
 Anayasa Mahkemesinin 5/11/2024 Tarihli ve E:
 2024/66, K: 2024/188 Sayılı Kararı ile bu fıkrada
@@ -9681,36 +9668,36 @@ yer alan "…sağır ve dilsizlik..."
 ibaresi
 iptal edilmiştir.
 
-[97]
+[96]
 Bu madde başlığı “Uzlaşma” iken, 24/11/2016 tarihli
 ve 6763 sayılı Kanunun 34 üncü maddesiyle metne işlendiği şekilde
 değiştirilmiş, aynı maddenin birinci fıkrasının (b) bendine mevcut (2) ve (3)
 numaralı alt bentlerinden sonra gelmek üzere (3), (5) ve (6) numaralı alt
 bentler eklenmiş ve diğer alt bentler buna göre teselsül ettirilmiştir.
 
+[97]
+
+17/10/2019 tarihli
+ve 7188 sayılı Kanunun 26 ncı maddesiyle üçüncü fıkraya “birlikte” ibaresinden
+sonra gelmek üzere “aynı mağdura karşı” ibaresi eklenmiş, onikinci fıkrada yer
+alan “en çok yirmi gün daha” ibaresi “her defasında yirmi günü geçmemek üzere
+en fazla iki kez” şeklinde değiştirilmiştir.
+
 [98]
-
-17/10/2019
-tarihli ve 7188 sayılı Kanunun 26 ncı maddesiyle üçüncü fıkraya “birlikte”
-ibaresinden sonra gelmek üzere “aynı mağdura karşı” ibaresi eklenmiş, onikinci
-fıkrada yer alan “en çok yirmi gün daha” ibaresi “her defasında yirmi günü
-geçmemek üzere en fazla iki kez” şeklinde değiştirilmiştir.
-
-[99]
 
 24/11/2016 tarihli ve 6763 sayılı Kanunun 34 üncü
 maddesiyle, bu maddenin onbeşinci ve yirmibirinci fıkralarında yer alan
 “Cumhuriyet savcısına” ibareleri “uzlaştırma bürosuna” şeklinde
 değiştirilmiştir.
 
-[100]
+[99]
 
 17/10/2019 tarihli ve 7188 sayılı Kanunun 26 ncı
 maddesiyle, (b) bendinin mevcut (4), (5) ve (6) numaralı alt bentlerinden sonra
 gelmek üzere sırasıyla alt bentler eklenmiş ve bent numaraları buna göre
 teselsül ettirilmiştir.
 
-[101]
+[100]
 
 24/12/2025 tarihli ve 7571 sayılı Kanunun 24 üncü
 maddesiyle bu alt bentte
@@ -9718,7 +9705,7 @@ yer
 alan “(madde 155)” ibaresi “(üçüncü fıkra hariç, madde 155)” şeklinde
 değiştirilmiştir.
 
-[102]
+[101]
 
 8/8/2026 tarihli ve 7593 sayılı Kanunun 15 inci
 maddesiyle bu bentte
@@ -9728,18 +9715,18 @@ adli süreçteki
 ”
 şeklinde değiştirilmiştir.
 
-[103]
+[102]
 
 24/11/2016 tarihli ve 6763 sayılı Kanunun 34 üncü
 maddesiyle, bu fıkrada yer alan “etkin pişmanlık hükümlerine yer verilen suçlar
 ile” ibaresi madde metninden çıkarılmıştır.
 
-[104]
+[103]
 12/5/2022 tarihli ve 7406 sayılı Kanunun 12 nci
 maddesiyle bu fıkrada yer alan “suçlarda,” ibaresi “suçlarda ve ısrarlı takip
 suçunda (madde 123/A),” şeklinde değiştirilmiştir.
 
-[105]
+[104]
 
 7/11/2024 tarihli ve 7531 sayılı Kanunun 16 ncı
 maddesiyle üçüncü fıkrasında yer alan “suçlarda ve ısrarlı takip suçunda (madde
@@ -9748,7 +9735,7 @@ hakaret suçunda (125 inci maddenin ikinci fıkrası), uzlaştırma” şeklinde
 dördüncü fıkrasında yer alan “üç gün” ibaresi “yedi gün” şeklinde
 değiştirilmiştir.
 
-[106]
+[105]
 
 24/12/2025 tarihli ve 7571 sayılı Kanunun 24 üncü
 maddesiyle bu fıkrada
@@ -9756,7 +9743,7 @@ yer
 alan “(125 inci maddenin ikinci fıkrası),” ibaresi “(madde 125)” şeklinde
 değiştirilmiştir.
 
-[107]
+[106]
 24/11/2016 tarihli ve 6763 sayılı Kanunun 34 üncü
 maddesiyle, bu fıkrada yer alan “hâlinde, Cumhuriyet savcısı veya talimatı
 üzerine adlî kolluk görevlisi” ibaresi “ve kamu davası açılması için yeterli
@@ -9764,12 +9751,12 @@ maddesiyle, bu fıkrada yer alan “hâlinde, Cumhuriyet savcısı veya talimat�
 tarafından görevlendirilen uzlaştırmacı” şeklinde ve “Cumhuriyet savcısı”
 ibaresi “Uzlaştırmacı,” şeklinde değiştirilmiştir.
 
-[108]
+[107]
 24/11/2016 tarihli ve 6763 sayılı Kanunun 34 üncü
 maddesiyle, bu fıkrada yer alan “Cumhuriyet savcısı” ibaresi “Uzlaştırma
 bürosu” şeklinde değiştirilmiştir.
 
-[109]
+[108]
 Anayasa Mahkemesinin 26/7/2023 Tarihli ve E: 2023/43,
 K: 2023/141 Sayılı Kararı ile bu fıkrada
 yer alan "
@@ -9779,7 +9766,7 @@ nedeniyle tazminat davası açılamaz;
 ..." ibaresi
 iptal edilmiştir.
 
-[110]
+[109]
 
 7/11/2024 tarihli ve 7531 sayılı Kanunun 16 ncı
 maddesiyle bu fıkranın beşinci cümlesinin başına “Uzlaşmanın sağlanması
@@ -9787,13 +9774,13 @@ halinde, uzlaşma anında tespit edilemeyen veya uzlaşmadan sonra ortaya çıka
 zararlar hariç, soruşturma konusu suç nedeniyle tazminat davası açılamaz;”
 ibaresi eklenmiştir.
 
-[111]
+[110]
 
 7/11/2024 tarihli ve 7531 sayılı Kanunun 16 ncı maddesiyle bu fıkrada yer
 alan “avukatların veya hukuk öğrenimi görmüş kişilerin” ibaresi “hukuk
 fakültesi mezunlarının” şeklinde değiştirilmiştir.
 
-[112]
+[111]
 
 24/11/2016 tarihli ve 6763 sayılı Kanunun 35
 inci maddesiyle, bu maddenin birinci fıkrasında yer alan “uzlaştırma işlemleri”
@@ -9801,47 +9788,47 @@ ibaresi “kovuşturma dosyası, uzlaştırma işlemlerinin” şeklinde ve “g
 mahkeme tarafından yapılır.” ibaresi “göre yerine getirilmesi için uzlaştırma
 bürosuna gönderilir.” şeklinde değiştirilmiştir.
 
-[113]
+[112]
 
 2/3/2024 tarihli ve 7499 sayılı
 Kanunun 37 nci maddesi ile bu fıkrada yer alan “yedi gün” ibaresi “iki hafta”
 şeklinde değiştirilmiştir.
 
-[114]
+[113]
 
 2/3/2024 tarihli ve 7499 sayılı
 Kanunun 37 nci maddesi ile bu bentte yer alan “üçbin” ibaresi “onbeşbin”
 şeklinde değiştirilmiştir.
 
-[115]
+[114]
 2/3/2024 tarihli ve 7499 sayılı Kanunun
 18 inci maddesi ile birinci fıkrasında yer alan “hükmün açıklanmasından
 itibaren yedi gün” ibaresi “hükmün gerekçesiyle birlikte tebliğ edildiği
 tarihten itibaren iki hafta” şeklinde, üçüncü ve beşinci fıkralarında yer alan
 “yedi gün” ibareleri “iki hafta” şeklinde değiştirilmiştir.
 
-[116]
+[115]
 
 2/3/2024 tarihli ve 7499 sayılı
 Kanunun 37 nci maddesi ile bu fıkrada yer alan “yedi gün” ibaresi “iki hafta”
 şeklinde değiştirilmiştir.
 
-[117]
+[116]
 
 15/8/2016 tarihli ve 674 sayılı KHK’nin 15 inci
 maddesiyle, bu fıkrada yer alan “sunulmak üzere, Cumhuriyet Başsavcılığı
-tarafından bölge adliye mahkemesi Cumhuriyet Başsavcılığına” ibaresi yürürlükten
-kaldırılmış olup, daha sonra bu hüküm 10/11/2016 tarihli ve 6758 sayılı Kanunun
-15 inci maddesiyle aynen kabul edilerek kanunlaşmıştır.
+tarafından bölge adliye mahkemesi Cumhuriyet Başsavcılığına” ibaresi
+yürürlükten kaldırılmış olup, daha sonra bu hüküm 10/11/2016 tarihli ve 6758
+sayılı Kanunun 15 inci maddesiyle aynen kabul edilerek kanunlaşmıştır.
 
-[118]
+[117]
 Bu madde başlığı “Bölge adliye mahkemesi
 Cumhuriyet savcısının görevi” iken, 15/8/2016 tarihli ve 674 sayılı KHK’nin 14
 üncü maddesiyle metne işlendiği şekilde değiştirilmiş olup, daha sonra bu hüküm
 10/11/2016 tarihli ve 6758 sayılı Kanunun 14 üncü maddesiyle aynen kabul
 edilerek kanunlaşmıştır.
 
-[119]
+[118]
 
 20/7/2017 tarihli ve 7035 sayılı Kanunun 15
 inci maddesiyle, bu fıkranın (a) bendinde yer alan “(c)” ibaresi “(a), (c),
@@ -9849,7 +9836,7 @@ inci maddesiyle, bu fıkranın (a) bendinde yer alan “(c)” ibaresi “(a), (
 ve (c) bentleri eklenmiş, mevcut (b) ve (c) bentleri (d) ve (e) bentleri olarak
 teselsül ettirilmiştir.
 
-[120]
+[119]
 
 18/6/2014 tarihli ve
 6545 sayılı Kanunun 77 nci maddesiyle, bu fıkranın (a) bendine “303 üncü
@@ -9858,7 +9845,7 @@ ihlallerin varlığı hâlinde hukuka aykırılığın düzeltilerek istinaf ba�
 esastan reddine,” ibaresi eklenmiş; (c) bendinde yer alan “ilk derece
 mahkemesinin kararını kaldırarak” ibaresi madde metninden çıkarılmıştır.
 
-[121]
+[120]
 
 15/8/2016 tarihli ve 674
 sayılı KHK’nin 15 inci maddesiyle, bu fıkrada yer alan “Cumhuriyet
@@ -9866,13 +9853,13 @@ Başsavcılığının tebliğnamesini,” ibaresi yürürlükten kaldırılmış
 sonra bu hüküm 10/11/2016 tarihli ve 6758 sayılı Kanunun 15 inci maddesiyle
 aynen kabul edilerek kanunlaşmıştır.
 
-[122]
+[121]
 17/10/2019 tarihli ve 7188 sayılı Kanunun 27 nci
 maddesiyle (b) bendinden sonra gelmek üzere (c) bendi, mevcut (d) bendinden
 sonra gelmek üzere (f) bendi eklenmiş ve bentler buna göre teselsül
 ettirilmiştir.
 
-[123]
+[122]
 
 20/11/2017 tarihli ve 696 sayılı KHK’nin 98 inci
 maddesiyle, bu maddenin birinci fıkrasının (d) bendinde yer alan “maddede”
@@ -9880,7 +9867,7 @@ ibaresi “maddenin birinci fıkrasının (g) ve (h) bentleri hariç diğer
 bentlerinde” şeklinde değiştirilmiş, daha sonra bu hüküm 1/2/2018 tarihli ve
 7079 sayılı Kanunun 92 nci maddesiyle aynen kabul edilerek kanunlaşmıştır.
 
-[124]
+[123]
 
 24/12/2025 tarihli ve 7571 sayılı Kanunun 25 inci
 maddesiyle bu bentte
@@ -9888,13 +9875,13 @@ yer
 alan “maddenin birinci fıkrasının (g) ve (h) bentleri hariç diğer bentlerinde”
 ibaresi “maddede” şeklinde değiştirilmiştir.
 
-[125]
+[124]
 
 20/7/2017 tarihli ve 7035 sayılı Kanunun 16 ncı
 maddesiyle, bu fıkraya “mahkemesi” ibaresinden sonra gelmek üzere “daire”
 ibaresi eklenmiştir.
 
-[126]
+[125]
 
 20/7/2017 tarihli ve 7035 sayılı Kanunun 17
 nci maddesiyle, bu fıkranın (a) bendinde yer alan “okunur” ibaresi “anlatılır”
@@ -9902,27 +9889,27 @@ nci maddesiyle, bu fıkranın (a) bendinde yer alan “okunur” ibaresi “anla
 değiştirilmiş, aynı fıkraya (c) bendinden sonra gelmek üzere (d) bendi eklenmiş
 ve mevcut (d) bendi (e) bendi olarak teselsül ettirilmiştir.
 
-[127]
+[126]
 
 20/11/2017 tarihli ve 696 sayılı KHK’nin 99
 uncu maddesiyle, bu bentte yer alan “okunur” ibaresi “anlatılır” şeklinde
 değiştirilmiş, daha sonra bu hüküm 1/2/2018 tarihli ve 7079 sayılı Kanunun 93
 üncü maddesiyle aynen kabul edilerek kanunlaşmıştır.
 
-[128]
+[127]
 
 20/7/2017 tarihli ve 7035 sayılı Kanunun 18
 inci maddesiyle, bu fıkraya “yoluna” ibaresinden sonra gelmek üzere “yalnız”
 ibaresi eklenmiştir.
 
-[129]
+[128]
 
 20/7/2017 tarihli ve 7035 sayılı Kanunun 19
 uncu maddesiyle, bu fıkrada yer alan “Türk Ceza Kanununun” ibaresi “23/4/2016
 tarihli ve 6706 sayılı Cezaî Konularda Uluslararası Adlî İş Birliği Kanununun”
 şeklinde değiştirilmiştir.
 
-[130]
+[129]
 
 18/6/2014 tarihli ve
 6545 sayılı Kanunun 78 inci maddesiyle bu fıkranın (d) bendinde yer alan “suç
@@ -9930,74 +9917,79 @@ niteliğini değiştirmeyen” ibaresi “her türlü” şeklinde değiştirilm
 bendinde yer alan “bölge adliye mahkemesince verilen beraat kararları ile”
 ibaresi madde metninden çıkarılmıştır.
 
-[131]
+[130]
 
 20/7/2017 tarihli ve 7035 sayılı Kanunun 20
 nci maddesiyle, (b) bendinden sonra gelmek üzere (c) bendi eklenmiş ve diğer
 bentler buna göre teselsül ettirilmiştir.
 
-[132]
+[131]
 
 13/10/2022 tarihli ve 7418 sayılı Kanunun 30
 uncu maddesiyle, (6) numaralı alt bentten sonra gelmek üzere alt bent eklenmiş
 ve diğer alt bentler buna göre teselsül ettirilmiştir.
 
-[133]
+[132]
 2/3/2024 tarihli ve 7499 sayılı Kanunun
 19 uncu maddesi ile bu fıkrada yer alan “hükmün açıklanmasından itibaren on beş
 gün” ibaresi “hükmün gerekçesiyle birlikte tebliğ edildiği tarihten itibaren
 iki hafta” şeklinde değiştirilmiştir.
 
-[134]
+[133]
 
 2/3/2024 tarihli ve 7499 sayılı
 Kanunun 37 nci maddesi ile bu fıkrada yer alan “yedi gün” ibaresi “iki hafta”
 şeklinde değiştirilmiştir.
 
-[135]
+[134]
 
 2/3/2024 tarihli ve 7499 sayılı Kanunun 37 nci maddesi ile birinci fıkrada
 yer alan “yedi gün” ibaresi “iki hafta” ve üçüncü fıkrada yer alan “bir hafta”
 ibaresi “iki hafta” şeklinde değiştirilmiştir.
 
-[136]
+[135]
 
 15/8/2016 tarihli ve 674 sayılı KHK’nin 15 inci
 maddesiyle, bu fıkrada yer alan “Cumhuriyet Başsavcılığı” ibaresi yürürlükten
 kaldırılmış olup, daha sonra bu hüküm 10/11/2016 tarihli ve 6758 sayılı Kanunun
 15 inci maddesiyle aynen kabul edilerek kanunlaşmıştır.
 
-[137]
+[136]
 
 20/11/2017 tarihli ve 696 sayılı KHK’nin 100
 üncü maddesiyle, bu fıkranın birinci cümlesinde yer alan “sanığın veya
 katılanın temyiz başvurusundaki istemi üzerine veya re’sen duruşma yoluyla
 yapar” ibaresi “uygun görmesi halinde duruşma yoluyla yapabilir” şeklinde
-değiştirilmiş, daha sonra bu hüküm 1/2/2018 tarihli ve 7079 sayılı Kanunun 94 üncü
-maddesiyle aynen kabul edilerek kanunlaşmıştır.
+değiştirilmiş, daha sonra bu hüküm 1/2/2018 tarihli ve 7079 sayılı Kanunun 94
+üncü maddesiyle aynen kabul edilerek kanunlaşmıştır.
 
-[138]
+[137]
 
 20/2/2019 tarihli ve 7165 sayılı Kanunun 9 uncu
 maddesiyle, ikinci fıkradan sonra gelmek üzere fıkra eklenmiş ve diğer fıkralar
 buna göre teselsül ettirilmiştir.
 
-[139]
+[138]
 
 20/7/2017 tarihli ve 7035 sayılı Kanunun 23 üncü
 maddesiyle, bu bölüm başlığında yer alan “Yargıtay” ibaresi metinden
 çıkarılmıştır.
 
-[140]
+[139]
 Anayasa Mahkemesinin 26/1/2022 tarihli ve E.:2021/48;
 K.:2022/7 sayılı Kararı ile bu fıkranın birinci cümlesi “sanığın aleyhine
 itirazlar” yönünden iptal edilmiştir.
 
-[141]
+[140]
 
 2/3/2024 tarihli ve 7499 sayılı Kanunun 37 nci maddesi ile bu fıkrada yer
 alan “otuz gün” ibaresi “bir ay” ve “yedi gün” ibaresi “iki hafta” şeklinde
 değiştirilmiştir.
+
+[141]
+6/12/2006 tarihli ve 5560 sayılı Kanunun 26 ncı
+maddesiyle bu fıkrada yer alan "Adalet Bakanı" ibaresi, "Adalet Bakanlığı"
+olarak değiştirilmiştir.
 
 [142]
 6/12/2006 tarihli ve 5560 sayılı Kanunun 26 ncı
@@ -10005,50 +9997,45 @@ maddesiyle bu fıkrada yer alan "Adalet Bakanı" ibaresi, "Adalet Bakanlığı"
 olarak değiştirilmiştir.
 
 [143]
-6/12/2006 tarihli ve 5560 sayılı Kanunun 26 ncı
-maddesiyle bu fıkrada yer alan "Adalet Bakanı" ibaresi, "Adalet Bakanlığı"
-olarak değiştirilmiştir.
-
-[144]
 25/7/2018 tarihli ve 7145 sayılı Kanunun 18 inci
 maddesiyle, bu bentte yer alan “tespit edilmiş olması” ibaresinden sonra gelmek
 üzere “veya ceza hükmü aleyhine Avrupa İnsan Hakları Mahkemesine yapılan
 başvuru hakkında dostane çözüm ya da tek taraflı deklarasyon sonucunda düşme
 kararı verilmesi” ibaresi eklenmiştir.
 
-[145]
+[144]
 
 2/3/2024 tarihli ve 7499 sayılı
 Kanunun 37 nci maddesi ile bu fıkrada yer alan “yedi gün” ibaresi “iki hafta”
 şeklinde değiştirilmiştir.
 
-[146]
+[145]
 
 2/3/2024 tarihli ve 7499 sayılı Kanunun 37 nci maddesi ile bu fıkrada yer
 alan “yedi günlük” ibaresi “iki haftalık” şeklinde değiştirilmiştir.
 
-[147]
+[146]
 
 Anayasa Mahkemesinin 25/6/2020 tarihli ve
 E.:2020/16; K.:2020/33 sayılı Kararı ile bu fıkrada yer alan “kovuşturma
 evresine geçilmiş” ibaresinin aynı bentte yer alan "basit yargılama
 usulü" yönünden Anayasa'ya aykırı olduğuna ve iptaline karar verilmiştir.
 
-[148]
+[147]
 
 Anayasa Mahkemesinin 14/1/2021 tarihli ve
 E.:2020/81; K.:2021/4 sayılı Kararı ile bu fıkrada yer alan “…hükme bağlanmış…”
 ibaresinin aynı bentte yer alan "basit yargılama usulü" yönünden
 Anayasa'ya aykırı olduğuna ve iptaline karar verilmiştir.
 
-[149]
+[148]
 
 Anayasa Mahkemesinin 21/4/2022 tarihli ve
 E.:2020/87; K.:2022/44 sayılı Kararı ile bu bentte yer alan “…kovuşturma
 evresine geçilmiş, hükme bağlanmış…” ibaresinin "seri muhakeme usulü"
 yönünden Anayasa'ya aykırı olduğuna ve iptaline karar verilmiştir.
 
-[150]
+[149]
 Bu maddede yer alan "1 Nisan 2005“ ibaresi,
 31/3/2005 tarihli ve 5328 sayılı Kanunun Geçici 1 inci maddesiyle "1 Haziran
 2005“ şeklinde değiştirilmiştir.

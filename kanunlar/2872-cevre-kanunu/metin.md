@@ -178,13 +178,13 @@ vermek üzere tesis veya işletmelerin bünyesinde kurulan birimi,
 (Ek tanım: 10/6/2022-7410/4 md.) (İptal
 tanım: Anayasa Mahkemesinin 27/6/2024 Tarihli ve E: 2022/101, K: 2024/124
 Sayılı Kararı ile) (Yeniden Düzenleme:7/5/2026-7579/7 md.)
-Çevre danışmanlık firması: Çevre yönetimi
-hizmeti kapsamında usul ve esasları ilgili yönetmelikle belirlenen başvuruları
-yapan, her türlü rapor ve teknik belgeyi hazırlamaya yetkili ve bunlardan
-sorumlu olan, aylık faaliyet raporunda aykırılıkları tespit ederek Bakanlığa
-bildirmekle yükümlü olan, hizmet verdiği tesis ve işletme çalışanlarına ve
-sorumlularına çevresel konularda eğitim veren, nitelik ve nicelikleri ilgili
-yönetmelikle belirlenen mühendislik ve fen fakültesi mezunlarından çevre
+Çevre danışmanlık firması: Çevre
+yönetimi hizmeti kapsamında usul ve esasları ilgili yönetmelikle belirlenen
+başvuruları yapan, her türlü rapor ve teknik belgeyi hazırlamaya yetkili ve
+bunlardan sorumlu olan, aylık faaliyet raporunda aykırılıkları tespit ederek
+Bakanlığa bildirmekle yükümlü olan, hizmet verdiği tesis ve işletme
+çalışanlarına ve sorumlularına çevresel konularda eğitim veren, nitelik ve nicelikleri
+ilgili yönetmelikle belirlenen mühendislik ve fen fakültesi mezunlarından çevre
 yönetimi hizmeti yeterlik belgesine sahip olan kişileri bünyesinde çalıştıran,
 ortaklık payı bakımından ortaklarının yüzde ellisinden fazlası çevre yönetim
 hizmeti yeterlik belgesine sahip ve Bakanlık tarafından yetkilendirilen tüzel
@@ -296,26 +296,26 @@ md.)
 ,
 sıfır atığın yaygınlaştırılması, döngüsel ekonomi ilkelerinin uygulanması ve
 iklim değişikliği ile mücadele edilmesi
-için uyulması zorunlu standartlar ile vergi,
-harç, katılma payı, yenilenebilir enerji kaynaklarının ve temiz teknolojilerin
+için uyulması zorunlu standartlar ile
+vergi, harç, katılma payı, yenilenebilir enerji kaynaklarının ve temiz
+teknolojilerin teşviki,
+motorsuz veya elektrikli araçların
+teşviki, atıkların geri kazanımı ile arıtılmış atıksuların yeniden kullanımının
 teşviki,
-motorsuz veya elektrikli araçların teşviki, atıkların
-geri kazanımı ile arıtılmış atıksuların yeniden kullanımının teşviki,
-geri kazanım
-katılım payı,
-plastik içerikli poşet veya ambalaj ve tek kullanımlık
-materyallerin
-kullanımının azaltılması, depozito uygulaması, emisyon ücreti, kirletme
-bedeli ve kirliliğin önlenmesine yönelik teminat alınması ve
-sera
-gazı emisyonlarının takibine yönelik
-karbon ticareti gibi piyasaya dayalı
-mekanizmalar ile ekonomik araçlar ve teşvikler kullanılır.
-(Değişik
-cümle:24/12/2020-7261/12 md.)
+geri kazanım katılım payı,
+plastik içerikli poşet veya
+ambalaj ve tek kullanımlık materyallerin
+kullanımının azaltılması, depozito
+uygulaması, emisyon ücreti, kirletme bedeli ve kirliliğin önlenmesine yönelik
+teminat alınması ve
+sera gazı emisyonlarının takibine yönelik
+karbon ticareti
+gibi piyasaya dayalı mekanizmalar ile ekonomik araçlar ve teşvikler kullanılır.
 
-Bu bentteki uygulamalara ilişkin
-usul ve esaslar Bakanlıkça belirlenir
+(Değişik cümle:24/12/2020-7261/12 md.)
+
+Bu bentteki
+uygulamalara ilişkin usul ve esaslar Bakanlıkça belirlenir
 .
 [5]
 
@@ -794,12 +794,12 @@ Bakanlığın görüşünü alarak yasaklayabilir veya kontrole tâbi tutabilir.
 Tehlikeli atıkların ithalatı yasaktır.
 
 Tehlikeli
-atıkların tanımı ile tehlikeli atıkların oluşum aşamasından itibaren toplanması,
-ayrılması, geçici ve ara depolanması, geri kazanılması, yeniden kullanılması,
-taşınması, bertarafı, bertaraf sonrası kontrolü, ihracatı, transit geçişi,
-ambalajlanması, etiketlenmesi, denetimi ve atık yönetim plânlarının
-hazırlanması ile ilgili usûl ve esaslar Bakanlıkça yayımlanacak yönetmelikle
-belirlenir.
+atıkların tanımı ile tehlikeli atıkların oluşum aşamasından itibaren
+toplanması, ayrılması, geçici ve ara depolanması, geri kazanılması, yeniden
+kullanılması, taşınması, bertarafı, bertaraf sonrası kontrolü, ihracatı,
+transit geçişi, ambalajlanması, etiketlenmesi, denetimi ve atık yönetim
+plânlarının hazırlanması ile ilgili usûl ve esaslar Bakanlıkça yayımlanacak
+yönetmelikle belirlenir.
 
 Tehlikeli
 kimyasalların üretimi, satışı, depolanması, kullanılması ve taşınması
@@ -977,29 +977,29 @@ a)
 
 1) Ek 4 üncü madde uyarınca, egzoz gazı emisyon ölçümü
 yaptırmayan motorlu taşıt sahiplerine 1.250 Türk lirası
-(17.957 TL)
+(22.954 TL)
 ,
 ancak aynı aracın yönetmeliklerle belirlenen standartlara aykırı emisyona sebep
 olması durumunda motorlu taşıt sahibine 2.500 Türk lirası
-(35.936 TL),
+(45.936 TL),
 
 2) Taşıtın
 imalatında bulunan egzoz gazı emisyon kontrol sistemi olan katalitik konvertör/katalizör/dizel
 partikül filtresi olmadan kullanılan motorlu taşıt sahibine 1.250 Türk lirası
-(17.957 TL),
+(22.954 TL),
 
 3) Egzoz
 Gazı Emisyon Yetki Belgesi bulunan ancak yetkilendirme sonrasında ilgili
 yönetmelikle düzenlenen şartları kaybettiği tespit edildiği halde ölçüme devam
 eden ve/veya tekniğine ve belirlenen kurallara aykırı ölçümler yapanlara 5.000
 Türk lirası
-(71.879 TL),
+(91.882 TL),
 
 4) Bu Kanun
 kapsamında yapılan düzenlemelerle öngörülen belge olmadan emisyon ölçümü yapanlara
 ve/veya belgelerde tahrifat yapanlara ve/veya sahte belge düzenleyenlere diğer kanunlarda
 yazılı yaptırımlar saklı kalmak üzere 10.000 Türk lirası
-(143.791 TL),
+(183.808 TL),
 
 idari para cezası verilir.
 
@@ -1009,36 +1009,36 @@ makamlardan izin almadan kuran ve işleten veya iznin iptal edilmesine rağmen k
 ve işletmeye devam eden veya bu tesislerde izin almaksızın sonradan değişiklik yapan
 veya yetkili makamların gerekli gördükleri değişiklikleri tanınan sürede yapmayanlara
 24.000 Türk Lirası
-(839.122 TL)
+(1.072.649 TL)
 idarî para cezası verilir. Bu tesislerde
 emisyon miktarları yönetmelikle belirlenen sınırları aşıyorsa 48.000 Türk Lirası
 
-(1.678.359 TL)
+(2.145.446 TL)
 idarî para cezası verilir.
 
 İzne tâbi tesisleri, aldıkları izin belgesinde
 veya yönetmeliklerde öngörülen önlemleri almadan veya yönetmeliklerde belirlenen
 emisyon standartlarına ve sınırlamalarına aykırı olarak işletenlere 24.000 Türk
 Lirası
-(839.122 TL)
+(1.072.649 TL)
 idarî para cezası verilir.
 
 c) Hava
 kirliliği yönünden kurulması ve işletilmesi izne tâbi olmayan tesislerin
 işletilmesi sırasında yönetmelikle belirlenen standartlara aykırı emisyona
 neden olanlara 6.000 Türk Lirası
-(209.624 TL)
+(267.962 TL)
 idarî para cezası verilir.
 
 Bu Kanunun ek 9 uncu maddesine aykırı
 davrananlara 2.000 Türk Lirası
-(69.772 TL)
+(89.189 TL)
 idarî para cezası verilir.
 
 Bu bendin birinci paragrafında öngörülen
 fiilin konutlarla ilgili olarak işlenmesi halinde verilecek ceza toplu veya ferdî
 ısıtılan konutlarda her bağımsız bölüm için 300 Türk Lirasıdır
-(10.354 TL).
+(13.235 TL).
 Bu
 cezai sorumluluk toplu ısıtılan konutlarda yöneticiye, ferdî ısıtılan konutlarda
 ise konutu kullanana aittir.
@@ -1049,12 +1049,12 @@ ve tankerlerle nakliyesine ilişkin terminaller, dolum adaları veya akaryakıt 
 kullanılan her türlü düzenek, tesis ile tankerlerden salınan uçucu organik bileşiklerin
 kontrolüne ilişkin Bakanlıkça belirlenen esas ve kriterlere uymayan; terminaller
 veya dolum adaları için 60.000 Türk lirası
-(521.404 TL)
+(666.510 TL)
 , akaryakıt istasyonları
 için 30.000 Türk lirası
-(260.701 TL),
+(333.254 TL),
 tankerler için 3.000 Türk lirası
-(26.065
+(33.318
 TL)
 idari para cezası verilir.
 
@@ -1073,11 +1073,11 @@ yakıtlar için bu Kanun kapsamında yapılan düzenlemelerle öngörülen;
 veya satanlara; katı yakıtların depolanması, taşınması, yüklenmesi,
 boşaltılması veya torbalanmasına ilişkin düzenlemelere uymayanlara 10.000 Türk
 lirası
-(143.791 TL),
+(183.808 TL),
 
 2) Belgelerin
 veya izinlerin alınmaması durumunda 15.000 Türk lirası
-(215.693 TL)
+(275.720 TL)
 ,
 
 idari para cezası verilir.
@@ -1091,13 +1091,13 @@ alanını eski hale getirmekle yükümlüdür.
 Çevresel Etki Değerlendirmesi sürecinde
 verdikleri taahhütnameye aykırı davrananlara, her bir ihlal için 10.000 Türk Lirası
 
-(349.534 TL)
+(446.809 TL)
 idarî para cezası verilir.
 
 f) 11 inci maddeye göre kurulması zorunlu
 olan atık alım, ön arıtma, arıtma veya bertaraf tesislerini kurmayanlar ile kurup
 da çalıştırmayanlara 60.000 Türk Lirası
-(2.097.997 TL)
+(2.681.869 TL)
 idarî para cezası
 verilir.
 (Ek cümle:10/6/2022-7410/5 md.)
@@ -1108,22 +1108,22 @@ Bursa ve Kocaeli illerinin tamamında bu bentteki ceza iki kat olarak uygulanır
 g) 12 nci
 maddede öngörülen bildirim ve bilgi verme yükümlülüğünü yerine getirmeyenlere
 6.000 Türk Lirası
-(209.624 TL)
+(267.962 TL)
 idarî para cezası verilir.
 
 h) Bu Kanunun 14 üncü maddesine göre çıkarılan
 yönetmelikle belirlenen önlemleri veya gerekli izinleri almayan veya standartlara
 aykırı şekilde gürültü ve titreşime neden olanlara, konutlar için 400 Türk Lirası
 
-(13.847 TL)
+(17.700 TL)
 , ulaşım araçları için 1.200 Türk Lirası
-(41.820 TL)
+(53.458 TL)
 , işyerleri
 ve atölyeler için 4.000 Türk Lirası
-(139.746 TL)
+(178.637 TL)
 , fabrika, şantiye ve eğlence
 gürültüsü için 12.000 Türk Lirası
-(419.509 TL)
+(536.258 TL)
 idarî para cezası verilir.
 29
 
@@ -1138,26 +1138,26 @@ göller ve baraj gölleri ile akarsularda;
 Petrol ve petrol türevleri (ham petrol, akaryakıt, sintine, slaç, slop, rafine ürün,
 yağlı atık vb.) tahliyesi veya deşarjı yapan tankerlerden, bin (dahil) grostona
 kadar olanlar için groston başına 400 Türk lirası
-(5.752,34 TL)
+(7.353,22 TL)
 , bin ilâ
 beşbin (dahil) groston arasında olanlara, bu miktar ve ilave her groston başına
 100 Türk lirası
-(1.438,13 TL)
+(1.838,36 TL)
 , beşbin grostondan fazla olanlara ise, yukarıdaki
 miktarlar ve ilave her groston başına 10 Türk lirası
-(143,75 TL)
+(183,76 TL)
 ,
 
 2) Kirli balast tahliyesi yapan tankerlerden
 bin (dahil) gros tona kadar olanlar için gros ton başına 30 Türk Lirası
-(1.048,03
+(1.339,70
 TL)
 , bin ilâ beşbin (dahil) gros ton arasında olanlara bu miktar ve ilave her
 gros ton başına 6 Türk Lirası
-(209,08 TL)
+(267,27 TL)
 , beşbin gros tondan fazla olanlara
 ise, yukarıdaki miktarlar ve ilave her gros ton başına 100 Kuruş
-(33,18 TL)
+(42,41 TL)
 ,
 
 3)
@@ -1166,14 +1166,14 @@ Petrol türevleri (sintine,
 slaç, slop, akaryakıt, yağlı atık vb.) veya kirli balast tahliyesi yapan gemi ve
 diğer deniz vasıtalarından bin grostona kadar olanlar için groston başına 200 Türk
 lirası
-(2.876,16 TL)
+(3.676,60 TL)
 , bin ilâ beşbin (dahil)
 groston arasında olanlara bu miktar ve ilave her groston başına 40 Türk lirası
-(575,25 TL)
+(735,34 TL)
 , beşbin grostondan
 fazla olanlara ise, yukarıdaki miktarlar ve ilave her groston başına 10 Türk lirası
 
-(143,75 TL)
+(183,76 TL)
 ,
 
 4)
@@ -1183,29 +1183,29 @@ On sekiz (dâhil) grostona kadar olan tanker,
 gemi ve diğer deniz araçlarından kaynaklı evsel atıksuların, deterjanlı su, köpük,
 egzoz gazı yıkama sistemi suları vb. yıkama sularının veya katı atıkların denize
 boşaltılması durumunda 5.000 Türk lirası
-(31.898 TL)
+(40.775 TL)
 , on sekiz ilâ elli (dâhil)
 groston arasında olanlara 10.000 Türk lirası
-(63.802 TL)
+(81.558 TL)
 , elli ilâ yüz (dâhil)
 groston arasında olanlara 20.000 Türk lirası
-(127.605 TL)
+(163.117 TL)
 , yüz ilâ yüz elli
 (dâhil) groston arasında olanlara 30.000 Türk lirası
-(191.411 TL)
+(244.680 TL)
 idari para
 cezası uygulanır. Yüz elli groston ilâ bin (dahil) grostona kadar olanlar için groston
 başına 100 Türk lirası
-(1.438,13 TL)
+(1.838,36 TL)
 , bin ilâ beşbin (dahil) groston arasında
 olanlara bu miktar ve ilave her groston başına 20 Türk lirası
-(287,64 TL)
+(367,69 TL)
 ,
 beşbin grostondan fazla olanlara ise yukarıdaki miktarlar ve ilave her groston başına
 
 11,59 Türk lirası
 
-(33,18 TL)
+(42,41 TL)
 ,
 29
 [30]
@@ -1248,39 +1248,40 @@ veya izni iptal edilmesine rağmen kurmaya veya işletmeye devam eden veya bu
 tesislerde izin almaksızın sonradan değişiklik yapan veya yetkili makamların
 gerekli gördükleri değişiklikleri tanınan sürede yapmayanlara 24.000 Türk
 Lirası
-(839.122 TL)
-idarî para cezası verilir. Yukarıda öngörülen fiilin
-konutlarla ilgili olarak işlenmesi halinde her konut ve bağımsız bölüm için 600
-Türk Lirası
-(20.842 TL)
-idarî para cezası verilir. Bu cezai sorumluluk,
-müstakil konutlarda konutu kullanana, diğer konutlarda ise yöneticiye aittir.
+(1.072.649 TL)
+idarî para cezası verilir. Yukarıda öngörülen
+fiilin konutlarla ilgili olarak işlenmesi halinde her konut ve bağımsız bölüm
+için 600 Türk Lirası
+(26.642 TL)
+idarî para cezası verilir. Bu cezai
+sorumluluk, müstakil konutlarda konutu kullanana, diğer konutlarda ise
+yöneticiye aittir.
 [32]
 
 (Ek paragraf:24/12/2020-7261/17 md.)
 Su ürünleri yetiştiriciliği
 faaliyetleri ile ilgili olarak bu Kanunun 9 uncu maddesinin birinci fıkrasının
 (h) bendine aykırı davrananlara 100.000 Türk lirası
-(869.009 TL)
+(1.110.854 TL)
 idari
 para cezası verilir.
 
 i) Bu Kanunun ek 8 inci maddesi
 uyarınca yürürlüğe konulan yönetmelik hükümlerine aykırı davrananlara 1.000
 Türk Lirası
-(34.814 TL)
+(44.502 TL)
 idarî para cezası verilir.
 
 j) Kanunda ve
 yönetmelikte öngörülen yasaklara veya standartlara aykırı olarak veya önlemleri
 almadan atıkları toprağa verenlere 24.000 Türk Lirası
-(839.122 TL)
+(1.072.649 TL)
 idarî
 para cezası verilir.
 
 Bu fiilin konutlarla ilgili olarak
 işlenmesi halinde her konut ve bağımsız bölüm için 600 Türk Lirası
-(20.842
+(26.642
 TL)
 idarî para cezası verilir. Bu cezai sorumluluk, müstakil konutlarda
 konutu kullanana, diğer konutlarda ise yöneticiye aittir.
@@ -1293,17 +1294,16 @@ tespit edilen koruma ve kullanma esaslarına aykırı davrananlara ve (e) bendin
 ikinci paragrafı uyarınca sulak alanlar için yönetmelikle belirlenen koruma ve
 kullanım usûl ve esaslarına aykırı davrananlar ile (f) bendinde belirlenen
 esaslara ve yasaklamalara aykırı davrananlara 20.000 Türk Lirası
-(699.245 TL)
+(893.844 TL)
 ,
 (e) bendinin birinci paragrafına aykırı davrananlara 100.000 Türk Lirası
-(3.496.767
+(4.469.917
 TL)
 idarî para cezası verilir.
-[33]
 
 l) Bu Kanunun ek 1 inci maddesinin
 (c) bendine aykırı olarak anız yakanlara her dekar için 20 Türk Lirası
-(698,62
+(893,05
 TL)
 idarî para cezası verilir. Anız yakma fiilinin orman ve sulak alanlara
 bitişik yerler ile meskûn mahallerde işlenmesi durumunda ceza beş kat
@@ -1314,41 +1314,43 @@ paragraf:24/12/2020-7261/17 md.)
 Ek 1 inci maddenin (d) bendi uyarınca
 çıkarılan yönetmelik esaslarına aykırı olarak faaliyet gösterenlere 100.000
 Türk lirasından
-(869.009 TL)
+(1.110.854 TL)
 300.000 Türk lirasına
-(2.607.030 TL)
+(3.332.566 TL)
 kadar,
 bu faaliyetlerin sanat yapılarına zarar vermesi veya akarsuyun akış rejimini
 bozması halinde 300.000 Türk lirası
-(2.607.030 TL)
+(3.332.566 TL)
 , kum, çakıl ve
 benzeri maddeleri alanlara ise metreküp başına 450 Türk lirası
-(3.910,56 TL)
+(4.998,87 TL)
 
 idari para cezası verilir.
 
 m) Bu Kanunun ek
 2 nci maddesinde öngörülen çevre yönetimi hizmeti almayanlardan; çevre yönetim
 birimini kurmayanlara ya da çevre danışmanlık firmalarından hizmet almayanlara (…)
-[34]
+[33]
 6.000
 Türk Lirası
-(209.624 TL)
-, çevre mühendisi veya Bakanlıkça yetkilendirilen
-kişiyi (…)
-34
+(267.962 TL)
+, çevre mühendisi veya Bakanlıkça
+yetkilendirilen kişiyi (…)
+33
 bulundurmayanlara 4.000 Türk Lirası
-(139.746 TL)
+(178.637 TL)
 
 idarî para cezası verilir.
+[34]
 [35]
-[36]
 
 (Ek paragraf:7/5/2026-7579/8 md.)
 Ek 2 nci maddenin birinci
 fıkrasındaki bildirim yükümlülüğünü yerine getirmeyen ve/veya tespit edilen
 aykırılıkları aylık faaliyet raporunda belirtmeyen çevre danışmanlık
-firmalarına 75.000 Türk lirası idari para cezası verilir.
+firmalarına 75.000 Türk lirası
+(95.872 TL)
+idari para cezası verilir.
 
 (Ek paragraf:7/5/2026-7579/8 md.)
 Ayrıca çevre yönetimi hizmeti
@@ -1360,15 +1362,15 @@ durumunda yeterlik belgesi iki yıl süreyle iptal edilir.
 
 n) Bu Kanunun 9 uncu maddesi uyarınca
 belirlenen koruma esaslarına aykırı olarak içme ve kullanma suyu koruma
-alanlarına, kaynağın kendisine ve bu kaynağı besleyen yerüstü ve yeraltı sularına,
-sulama ve drenaj kanallarına atık boşaltanlara 48.000 Türk Lirası
-(1.678.359
+alanlarına, kaynağın kendisine ve bu kaynağı besleyen yerüstü ve yeraltı
+sularına, sulama ve drenaj kanallarına atık boşaltanlara 48.000 Türk Lirası
+(2.145.446
 TL)
 idarî para cezası verilir.
 
 Bu fiilin konutlarla ilgili olarak işlenmesi
 halinde her konut ve bağımsız bölüm için 1.200 Türk Lirası
-(41.820 TL)
+(53.458 TL)
 idarî
 para cezası verilir. Bu cezai sorumluluk, müstakil konutlarda konutu kullanana,
 diğer konutlarda ise yöneticiye aittir.
@@ -1382,13 +1384,13 @@ inci maddesinde öngörülen acil durum plânlarını yönetmelikle belirlenen u
 esaslara uygun olarak hazırlamayan ve bu plânların uygulanması için gerekli
 tedbirleri almayan, ekip ve ekipmanları bulundurmayanlar ile yerel, bölgesel ve
 ulusal acil durum plânlarına uymayanlara 12.000 Türk Lirası
-(419.509 TL)
+(536.258 TL)
 idarî
 para cezası verilir.
 
 p) Bu Kanunun 13
 üncü maddesinde öngörülen malî sorumluluk sigortasını yaptırmayanlara 24.000
-(839.122
+(1.072.649
 TL)
 Türk Lirası idarî para cezası verilir.
 
@@ -1396,33 +1398,33 @@ r) Bu Kanunda ve yönetmeliklerde öngörülen
 usûl ve esaslara, yasaklara veya sınırlamalara aykırı olarak atık toplayan, taşıyan,
 geçici ve ara depolama yapan, geri kazanan, geri dönüşüm sağlayan, tekrar kullanan
 veya bertaraf edenlere 90.000 Türk lirasından
-(782.106 TL)
+(999.766 TL)
 360.000 Türk lirasına
 kadar
-(3.128.439 TL)
+(3.999.083 TL)
 , ithal edenlere 300.000 Türk lirası
-(2.607.030 TL)
+(3.332.566 TL)
 
 idarî para cezası verilir.
-[37]
+[36]
 
 s) Umuma açık yerlerde her ne şekilde
 olursa olsun çevreyi kirletenlere 1.000 Türk lirası
-(8.687 TL)
+(11.104 TL)
 idarî
 para cezası verilir.
-37
+36
 
 t) Tehlikeli atıkların her ne şekilde
 olursa olsun ülkeye girişini sağlayanlara ayrı ayrı 2.000.000 Türk Lirası
-(69.937.946
+(89.401.676
 TL)
 idarî para cezası verilir.
 
 u) Tehlikeli atıkları ilgili
 mercilere ön bildirimde bulunmadan ihraç eden veya transit geçişini yapanlara
 2.000.000 Türk Lirası
-(69.937.946 TL)
+(89.401.676 TL)
 idarî para cezası verilir.
 
 v) Bu Kanunda ve ilgili
@@ -1431,21 +1433,21 @@ atıkları toplayan, ayıran, geçici ve ara depolama yapan, geri kazanan, yenid
 kullanan, taşıyan, ambalajlayan, etiketleyen,
 bertaraf eden ve ömrü dolan tehlikeli atık bertaraf tesislerini kurallara uygun
 olarak kapatmayanlara 100.000 Türk Lirasından
-(3.496.767 TL)
+(4.469.917 TL)
 1.000.000
 Türk Lirasına
-(34.968.882 TL)
+(44.700.721 TL)
 kadar idarî para cezası verilir.
 
-y) Tehlikeli kimyasallar
-ve bu kimyasalları içeren eşyayı bu Kanunda ve ilgili yönetmeliklerde
-belirtilen usûl ve esaslara, yasak ve sınırlamalara aykırı olarak üreten,
-işleyen, ithal ve ihraç eden, taşıyan, depolayan, kullanan, ambalajlayan,
-etiketleyen, satan ve satışa sunanlara, 100.000 Türk Lirasından
-(3.496.767
+y) Tehlikeli
+kimyasallar ve bu kimyasalları içeren eşyayı bu Kanunda ve ilgili
+yönetmeliklerde belirtilen usûl ve esaslara, yasak ve sınırlamalara aykırı
+olarak üreten, işleyen, ithal ve ihraç eden, taşıyan, depolayan, kullanan,
+ambalajlayan, etiketleyen, satan ve satışa sunanlara, 100.000 Türk Lirasından
+(4.469.917
 TL)
 1.000.000 Türk Lirasına
-(34.968.882 TL)
+(44.700.721 TL)
 kadar idarî para cezası
 verilir.
 
@@ -1455,14 +1457,14 @@ z)
 Bu Kanunun ek 11 inci maddesine aykırı olarak geri kazanım katılım payını
 ödemediği tespit edilenlere katılım payı tutarının %20’ si kadar idari para
 cezası olarak verilir.
-37
+36
 
 aa)
 (Ek:29/11/2018-7153/5 md.)
 Bu
 Kanunun ek 12 nci maddesine aykırı olarak depozito uygulanmadan yıllık piyasaya
 sürülen ambalaj için piyasaya sürenlere ton başına 100 Türk lirası
-(1.438,13
+(1.838,36
 TL)
 idari para cezası verilir.
 
@@ -1476,13 +1478,13 @@ Bu Kanunda geri kazanım katılım payına tabi olan ek
 üncü maddeye aykırı olarak ücretsiz verdiği veya Bakanlıkça belirlenen usul ve
 esaslara aykırı olarak plastik poşet verdiği tespit edilen satış noktalarına
 depo alanı hariç kapalı satış alanının her metrekaresi için 15,16 Türk lirası
-(143,75 TL)
+(183,76 TL)
 ,
 elektronik ortamda satış yapanlara
 ise 3.000 Türk lirasından
-(26.065 TL)
+(33.318 TL)
 30.000 Türk lirasına
-(260.701
+(333.254
 TL)
 kadar,
 
@@ -1490,12 +1492,12 @@ kadar,
 usul ve esaslara aykırı olarak plastik poşetleri üretene, tedarik edene;
 üreticinin Türkiye dışında olması halinde, üretici tarafından yetkilendirilen
 temsilciye ve/veya ithalatçıya 15.000 Türk lirası
-(130.348 TL)
+(166.623 TL)
 ,
 
 3) Geri kazanım katılım
 payına ilişkin belirlenen esaslara uymayanlara 1.500 Türk lirası
-(13.032 TL)
+(16.658 TL)
 ,
 
 idari para cezası verilir.
@@ -1506,7 +1508,7 @@ cc)
 11 inci maddede belirlenen sıfır atık
 yönetim sistemini kurmayanlara ve/veya kurduğunu belgeleyemeyenlere 20.000 Türk
 lirası
-(173.801 TL)
+(222.169 TL)
 idari para cezası verilir.
 
 çç)
@@ -1520,7 +1522,7 @@ belgesi bulunmaksızın motor yağı değişimi yapan işletmelere altmış gün
 yetki belgesi alınması için yazılı ihtarda bulunulur. Yazılı ihtara rağmen
 yetki belgesi bulunmaksızın motor yağı değişimi yapan işletmelere 10.000 Türk
 lirası
-(86.900 TL)
+(111.084 TL)
 idari para cezası verilir.
 
 ee)
@@ -1531,17 +1533,17 @@ ve esaslara aykırı olarak;
 
 1) Depozitoya tabi
 ürünleri piyasaya sürenlere 20.000 Türk lirası
-(173.801 TL)
+(222.169 TL)
 , satış noktaları dâhil
 depozitolu ürünleri kullanıcılara/tüketicilere sunanlara ise faaliyet alanının
 her metrekaresi için 15,16 Türk lirası
-(131,76 TL)
+(168,43 TL)
 ,
 
 2) Depozito uygulaması
 toplama sistemine katılım sağlama yükümlülüğünü ve şartlarını yerine getirmeyen
 satış noktalarına satış alanının her metrekaresi için 100 Türk lirası
-(869,01
+(1.110,86
 TL)
 ,
 
@@ -1553,18 +1555,18 @@ md.)
 11 inci madde uyarınca yükümlülük getirilen üreticiler,
 ithalatçılar ve piyasaya sürenlerden bu yükümlülüklere uymayanlara 10.000 Türk
 lirası
-(86.900 TL)
+(111.084 TL)
 , bu yükümlülüğe konu ürünlerin satışına
 ve dağıtımına ilişkin düzenlemelere aykırı hareket edenlere ise 5.000 Türk
 lirası
-(43.447 TL)
+(55.538 TL)
 idari para cezası verilir.
 
 gg)
 (Ek:24/12/2020-7261/17 md.)
 Ek 14 üncü maddenin ikinci
 fıkrasına aykırı faaliyette bulunanlara 300.000 Türk lirası
-(2.607.030 TL)
+(3.332.566 TL)
 idari para cezası verilir.
 
 ğğ)
@@ -1572,19 +1574,19 @@ idari para cezası verilir.
 md.)
 Liman, tersane, gemi bakım-onarım, gemi söküm, yat limanı gibi kıyı
 tesisi yönetimlerinin; bu Kanun ve bu Kanun uyarınca çıkarılan yönetmeliklere
-aykırı olarak, kendi yönetim sahaları içerisinde meydana gelen kirliliği
-yetkili mercilere bildirmemesi halinde kıyı tesis yönetimlerine 25.000 Türk
-lirası
-(159.506 TL)
-; deniz çöpleri, atıklar ve atıksuların toplanması ve
-yönetimine ilişkin gerekli tedbirleri almaması halinde bu yönetimlere 25.000
-Türk lirasından
-(159.506 TL)
+aykırı olarak, kendi yönetim sahaları içerisinde meydana gelen kirliliği yetkili
+mercilere bildirmemesi halinde kıyı tesis yönetimlerine 25.000 Türk lirası
+(203.896
+TL)
+; deniz çöpleri, atıklar ve atıksuların toplanması ve yönetimine ilişkin
+gerekli tedbirleri almaması halinde bu yönetimlere 25.000 Türk lirasından
+(203.896
+TL)
 100.000 Türk lirasına
-(638.038 TL)
-
-kadar idari para cezası uygulanır. Bu bentte yer alan idari para cezaları,
-balıkçı barınaklarına üçte bir oranında uygulanır.
+(815.603 TL)
+kadar idari para cezası
+uygulanır. Bu bentte yer alan idari para cezaları, balıkçı barınaklarına üçte
+bir oranında uygulanır.
 
 hh)
 (Ek:10/6/2022-7410/5 md.)
@@ -1593,14 +1595,14 @@ Taraf olunan uluslararası sözleşmelerde ve ilgili yönetmeliklerde belirlenen
 kükürt oranından daha fazla kükürt içeren akaryakıtı denizcilik yakıtı olarak
 kullanan gemi ve diğer deniz vasıtalarından bin (dâhil) grostona kadar olanlar
 için groston başına 200 Türk lirası
-(1.276,08 TL)
+(1.631,21 TL)
 , bin ilâ beşbin
 (dâhil) groston arasında olanlara bu miktar ve ilave her groston başına 25 Türk
 lirası
-(159,50 TL)
+(203,89 TL)
 , beşbin grostondan fazla olanlara ise, yukarıdaki miktarlar
 ve ilave her groston başına 5 Türk lirası
-(31,91 TL)
+(40,79 TL)
 idari para cezası verilir.
 
 ıı)
@@ -1610,7 +1612,7 @@ Günlük 1 kilogram veya daha az tıbbi atık üreten sağlık
 kuruluşlarından, tıbbi atıklarını bu Kanunda ve ilgili yönetmeliklerde
 öngörülen yasaklara veya sınırlamalara aykırı olarak biriktiren, sınıflandıran,
 depolayan, taşıyan, ambalajlayan ve bertaraf edenlere 10.000 Türk lirasına
-(63.802
+(81558
 TL)
 kadar idari para cezası verilir.
 
@@ -1618,7 +1620,7 @@ Bu maddenin (ı) bendinin (1), (2),
 (3) ve (4) numaralı alt bentleri ile (k), (l), (r), (s), (t), (u), (v) ve (y)
 bentlerinde öngörülen idarî para cezaları kurum, kuruluş ve işletmelere üç katı
 olarak verilir.
-[38]
+[37]
 
 (Ek fıkra:10/6/2022-7410/5 md.)
 Bu maddede öngörülen cezalar Özel Çevre
@@ -1626,7 +1628,7 @@ Koruma Bölgelerinde iki kat olarak uygulanır.
 
 Bu maddede öngörülen ceza miktarlarını
 on katına kadar artırmaya Cumhurbaşkanı yetkilidir.
-[39]
+[38]
 
 Bu maddenin uygulamasında Türk Ceza Kanunu
 ile diğer kanunların, fiilin suç oluşturması haline ilişkin hükümleri saklıdır.
@@ -1665,7 +1667,7 @@ kurum ve merciler tarafından da kullanılır.
 Bu Kanunda öngörülen idarî yaptırım kararları
 Bakanlık merkez teşkilâtında genel müdürler, taşra teşkilâtında çevre ve şehircilik
 il müdürlerince verilir.
-[40]
+[39]
 
 Bu Kanunun 12 nci maddesinin birinci fıkrası
 uyarınca denetim yetkisi verilen kurum ve merciler tarafından verilen idarî para
@@ -1694,12 +1696,12 @@ Doğa Koruma ve Milli Parklar Genel Müdürlüğü taşra teşkilatı birimleri
 tarafından idari yaptırım uygulanır ve yapılacak denetimlerle ilgili
 harcamalarda kullanılmak üzere Doğa Koruma ve Milli Parklar Genel Müdürlüğü
 bütçesine gereken ödenek konulur. Bu fıkra hükmü uyarınca uygulanacak idari
-yaptırımlara karşı açılacak davalar Doğa Koruma ve Milli Parklar Genel Müdürlüğüne
-karşı açılır.
+yaptırımlara karşı açılacak davalar Doğa Koruma ve Milli Parklar Genel
+Müdürlüğüne karşı açılır.
 
 İdarî yaptırımların uygulanması,
 tahsil usûlü ve itiraz:
-[41]
+[40]
 
 Madde 25 – (Değişik: 26/4/2006-5491/17
 md.)
@@ -1731,7 +1733,7 @@ usûl ve esaslar Maliye Bakanlığının görüşü alınarak Bakanlıkça çık
 yönetmelikle belirlenir.
 
 Adlî nitelikteki cezalar:
-[42]
+[41]
 
 Madde 26 – (Değişik: 26/4/2006-5491/18
 md.)
@@ -1774,11 +1776,11 @@ meydana gelen zararlardan ötürü genel hükümlere göre de tazminat sorumlulu
 
 (Ek fıkra:
 26/4/2006-5491/19 md.)
-Çevreye verilen zararların tazminine ilişkin talepler
-
-zarar görenin zararı ve
-tazminat yükümlüsünü öğrendiği tarihten itibaren beş yıl sonra zamanaşımına
-uğrar.
+Çevreye verilen zararların tazminine ilişkin
+talepler
+zarar görenin
+zararı ve tazminat yükümlüsünü öğrendiği tarihten itibaren beş yıl sonra
+zamanaşımına uğrar.
 
 Teşvik:
 
@@ -1788,7 +1790,7 @@ md.)
 önlenmesi ve giderilmesine ilişkin faaliyetler teşvik tedbirlerinden yararlandırılır.
 Bu amaçla her yılın başında belirlenen teşvik sistemine Bakanlığın görüşü alınmak
 sureti ile Hazine ve Maliye Bakanlığınca yeni esaslar getirilebilir.
-[43]
+[42]
 
 (Ek fıkra: 29/11/2018-7153/7 md.)
 Atıkların kaynağında ayrı biriktirilmesi
@@ -1804,9 +1806,10 @@ belirtilen yükümlülükleri yerine getiren kuruluşların arıtma tesislerinde
 kullandıkları elektrik enerjisi tarifesinin, sanayi tesislerinde kullanılan
 enerji tarifesinin yüzde ellisine kadar indirim uygulamaya ve ileri arıtma
 teknikleri ile arıtılmış atıksuyu yeniden kullanan kuruluşlara, yeniden
-kullanım oranına göre bu oranı yüzde yüze kadar artırmaya Cumhurbaşkanı yetkilidir.
+kullanım oranına göre bu oranı yüzde yüze kadar artırmaya Cumhurbaşkanı
+yetkilidir.
+[43]
 [44]
-[45]
 
 Teşvik
 tedbirleri ile ilgili esaslar yönetmelikle belirlenir. Bu Kanunda belirlenen cezalara
@@ -1816,7 +1819,7 @@ yararlanamazlar ve daha önce kendileri ile ilgili olarak uygulanmakta olan teş
 tedbirleri durdurulur.
 
 Bilgi edinme ve başvuru hakkı:
-[46]
+[45]
 
 Madde 30 – (Değişik: 26/4/2006-5491/21
 md.)
@@ -1840,7 +1843,7 @@ Bu Kanunun uygulanmasıyla ilgili olarak çıkarılacak
 yönetmelikler, ilgili Bakanlıkların görüşü alınarak Bakanlıkça hazırlanır.
 Kanunun yürürlüğe girmesinden başlayarak en geç beş ay içinde Resmi Gazede
 yayımlanarak yürürlüğe konulur.
-[47]
+[46]
 
 Uygulanmayacak Hükümler:
 
@@ -1878,25 +1881,24 @@ tahribi ve erozyona sebebiyet verecek her türlü faaliyet yasaktır. Ancak, iki
 ürün ekilen yörelerde valiliklerce hazırlanan eylem plânı çerçevesinde ve valiliklerin
 sorumluluğunda kontrollü anız yakmaya izin verilebilir.
 
-d) Ülkenin egemenlik
-alanlarındaki denizlerden, akar ve kuru dere yataklarından, göl yataklarından
-ve tarım arazilerinden kum, çakıl ve benzeri maddelerin alınması ile ilgili
-esaslar ilgili kurum ve kuruluşların görüşleri alınarak Bakanlıkça çıkarılacak
-yönetmelikle belirlenir.
+d) Ülkenin
+egemenlik alanlarındaki denizlerden, akar ve kuru dere yataklarından, göl
+yataklarından ve tarım arazilerinden kum, çakıl ve benzeri maddelerin alınması
+ile ilgili esaslar ilgili kurum ve kuruluşların görüşleri alınarak Bakanlıkça
+çıkarılacak yönetmelikle belirlenir.
 
 Ek Madde 2
 –
 (Ek: 26/4/2006-5491/23 md.)
 
-(Değişik birinci fıkra:7/5/2026-7579/9
-md.)
-Faaliyetleri
-sonucu çevre kirliliğine neden olacak veya çevreye zarar verecek kurum, kuruluş
-ve işletmeler çevre yönetimi hizmeti almakla, çevre danışmanlık firmaları ise
-çevre yönetimi hizmeti verdikleri kurum, kuruluş ve işletmelerin çevre
-mevzuatına aykırı fiillerini Bakanlığa bildirmekle yükümlüdür. Çevre
-danışmanlık firmasının asgari hizmet bedel tarifesi ile bu maddeye ilişkin usul
-ve esaslar Bakanlıkça çıkarılacak yönetmelikle belirlenir.
+(Değişik birinci
+fıkra:7/5/2026-7579/9 md.)
+Faaliyetleri sonucu çevre kirliliğine neden olacak veya çevreye zarar
+verecek kurum, kuruluş ve işletmeler çevre yönetimi hizmeti almakla, çevre
+danışmanlık firmaları ise çevre yönetimi hizmeti verdikleri kurum, kuruluş ve
+işletmelerin çevre mevzuatına aykırı fiillerini Bakanlığa bildirmekle
+yükümlüdür. Çevre danışmanlık firmasının asgari hizmet bedel tarifesi ile bu
+maddeye ilişkin usul ve esaslar Bakanlıkça çıkarılacak yönetmelikle belirlenir.
 
 (Ek fıkra:7/5/2026-7579/9 md.)
 Bu fıkranın yürürlük tarihinden önce
@@ -1914,9 +1916,9 @@ bir ücret ödenmez.
 Görevini kötüye
 kullandığı tespit edilen çevre gönüllülerinin bu görevleri sona erdirilir.
 
-Çevre gönüllülerinin
-çalışma ve eğitimlerine ilişkin usûl ve esaslar Bakanlıkça çıkarılacak
-yönetmelikle düzenlenir.
+Çevre
+gönüllülerinin çalışma ve eğitimlerine ilişkin usûl ve esaslar Bakanlıkça
+çıkarılacak yönetmelikle düzenlenir.
 
 Ek Madde 4
 –
@@ -2014,7 +2016,7 @@ değerleme oranında artırılarak uygulanır. Bu şekilde hesaplanan tutarları
 aşmayan kesirler dikkate alınmaz. Cumhurbaşkanı, bu listede yer alan veya bu fıkra
 uyarınca yeniden değerleme oranı uygulanmak suretiyle belirlenen tutarları iki katına
 kadar artırmaya veya yarısına kadar indirmeye yetkilidir.
-[48]
+[47]
 
 (Değişik fıkra:21/2/2019-7166/3
 md.)
@@ -2062,7 +2064,7 @@ uygulamasında depozito uygulanan miktar esas alınır.
 fıkra:24/12/2020-7261/18 md.)
 
 Bu
-maddeye ilişkin idari, mali ve istem usul ve esaslar Hazine ve Maliye
+maddeye ilişkin idari, mali ve teknik usul ve esaslar Hazine ve Maliye
 Bakanlığının görüşü alınarak Bakanlıkça çıkarılan yönetmelikle belirlenir.
 
 Depozito:
@@ -2077,19 +2079,19 @@ ambalajlar ve ürünler için depozito
 uygulamasını 1/1/2022
 tarihinden itibaren zorunlu tutar. Bu
 doğrultuda, depozito kapsamındaki (…)
-[49]
+[48]
 
 ürünlerin
 satışını gerçekleştiren satış noktaları depozito uygulaması toplama sistemine
 katılım sağlamakla yükümlüdür.
-49
+48
 
 Depozito sisteminin uygulanmasına yönelik usul ve esaslar
 ile sisteme ilişkin teminatlar ve ücretler
 
 Bakanlıkça çıkarılacak yönetmelikle
 belirlenir.
-49
+48
 
 (Ek
 fıkra:24/12/2020-7261/19 md.)
@@ -2108,8 +2110,8 @@ Ek Madde 13
 Kaynakların verimli yönetimi ve plastik poşetlerden
 kaynaklanan çevre kirliliğinin önlenmesi amacıyla plastik poşetler satış
 noktalarında kullanıcıya veya tüketiciye ücret karşılığı verilir. Uygulanacak
-taban ücret 25 kuruştan az olmamak üzere Bakanlıkça oluşturulacak komisyon aracılığı
-ile belirlenir ve her yıl için güncellenir.
+taban ücret 25 kuruştan az olmamak üzere Bakanlıkça oluşturulacak komisyon
+aracılığı ile belirlenir ve her yıl için güncellenir.
 
 Bu maddedeki düzenlemelere ilişkin
 usul ve esaslar Bakanlıkça belirlenir.
@@ -2125,7 +2127,7 @@ hedefleri doğrultusunda, ürün veya hizmetlerin doğal kaynak kullanımı ve
 hammadde temini aşamasından başlamak üzere yaşam döngüsünün bütün süreçlerinde,
 türlerin ve habitatların zarar görmesini ve ekosistemlerin bozulmasını önlemek,
 çevre, insan, sağlık, iklim ve doğal yaşamın üzerindeki olumsuz etkileri azaltmak
-amacıyla gönüllülük esaslı çevre etiket istemi oluşturulur. Çevre etiket sisteminin
+amacıyla gönüllülük esaslı çevre etiket sistemi oluşturulur. Çevre etiket sisteminin
 oluşturulması ve uygulanmasına ilişkin usul ve esaslar Bakanlıkça belirlenir.
 
 Bakanlık haricinde çevre etiketi
@@ -2159,9 +2161,9 @@ arıtma tesislerini kurup işletmeye almak zorundadır.
 Birinci fıkrada belirtilen sınırlar içerisindeki
 büyükşehir, il ve ilçe belediyeleri 11 inci maddenin altıncı fıkrasında
 belirtilen atıksu gelirlerinin yarısını birinci fıkrada belirtilen ileri atıksu
-arıtma tesislerinin kurulması ve işletilmesinde bu tesisler kurulana kadar kullanılmak
-üzere ayırmak zorundadır. Ayrılan bu gelirler bu maddede belirtilen amaç
-dışında kullanılamaz.
+arıtma tesislerinin kurulması ve işletilmesinde bu tesisler kurulana kadar
+kullanılmak üzere ayırmak zorundadır. Ayrılan bu gelirler bu maddede belirtilen
+amaç dışında kullanılamaz.
 
 Geçici
 Madde 1 – (2872 sayılı Kanunun numarasız geçici maddesi olup teselsül için numaralandırılmıştır.)
@@ -2185,7 +2187,7 @@ Madde 3 – (Ek: 21/5/2013 – 6486/12 md.)
 23/6/1997 tarihinden önce kamu
 yatırım programına alınmış olup, bu maddenin yürürlüğe girdiği tarih itibarıyla
 (…)
-[50]
+[49]
 
 üretim veya işletmeye başlamış olan projeler ile bunların gerçekleştirilmesi
 için zorunlu olan yapı ve tesisler Çevresel Etki Değerlendirmesi kapsamı
@@ -2205,8 +2207,8 @@ Geçici Madde 5-
 (Ek:7/5/2026-7579/29 md.)
 
 Türkiye’nin ev sahipliğinde ve
-başkanlığında gerçekleşecek Birleşmiş Milletler İklim Değişikliği Çerçeve Sözleşmesi’nin
-31. Taraflar Konferansı (COP31) kapsamında;
+başkanlığında gerçekleşecek Birleşmiş Milletler İklim Değişikliği Çerçeve
+Sözleşmesi’nin 31. Taraflar Konferansı (COP31) kapsamında;
 
 a) İklim Değişikliği Başkanlığı veya
 bu Başkanlıkça konferansın organizasyonu için yetkilendirilen yüklenicilerin
@@ -2271,9 +2273,9 @@ Geçici Madde 2 – (İptal birinci
 fıkra: Anayasa Mahkemesi’nin 15/1/2009 tarihli ve E.:2006/99, K.:2009/9 sayılı
 Kararı ile.)
 
-2872 sayılı Çevre Kanununun 9 uncu
-maddesinin (h) bendine aykırı tesisler, bu Kanunun yayımı tarihinden itibaren
-bir yıl içerisinde kapatılır.
+2872 sayılı Çevre Kanununun 9 uncu maddesinin
+(h) bendine aykırı tesisler, bu Kanunun yayımı tarihinden itibaren bir yıl
+içerisinde kapatılır.
 
 Geçici Madde 3 –
 Bu Kanunun yürürlüğe girmesinden
@@ -2286,18 +2288,18 @@ gösterir çevresel durum değerlendirme raporunu hazırlayarak Bakanlığa suna
 itibaren altı ay içinde karara bağlanır.
 
 Çevresel durum değerlendirme raporunu
-altı ay içinde Bakanlığa sunmayan ya da raporun Bakanlığa sunulmasından
-itibaren altı ay içerisinde gerekli çevre koruma önlemlerini almayan
-faaliyetler Bakanlıkça süre verilmeksizin durdurulur.
+altı ay içinde Bakanlığa sunmayan ya da raporun Bakanlığa sunulmasından itibaren
+altı ay içerisinde gerekli çevre koruma önlemlerini almayan faaliyetler
+Bakanlıkça süre verilmeksizin durdurulur.
 
 Yürürlükteki mevzuat uyarınca yer
 seçimi uygun olmayan faaliyetler için ilgili mevzuat hükümlerinin uygulanması
 esastır.
 
 Geçici Madde 4 –
-Atıksu arıtma ve evsel nitelikli katı
-atık bertaraf tesisini kurmamış belediyeler ile, halihazırda faaliyette olup,
-atıksu arıtma tesisini kurmamış organize sanayi bölgeleri, diğer sanayi
+Atıksu arıtma ve evsel nitelikli
+katı atık bertaraf tesisini kurmamış belediyeler ile, halihazırda faaliyette
+olup, atıksu arıtma tesisini kurmamış organize sanayi bölgeleri, diğer sanayi
 kuruluşları ile yerleşim birimleri, bu tesislerin kurulmasına ilişkin iş termin
 plânlarını bu Kanunun yürürlüğe girdiği tarihten itibaren bir yıl içinde
 Bakanlığa sunmak ve aşağıda belirtilen sürelerde işletmeye almak zorundadır.
@@ -2341,7 +2343,7 @@ dışında kalan endüstri tesislerine ve atıksu üreten her türlü tesise 60.
 Türk Lirası
 (241.424 TL)
 idarî para cezası verilir.
-[51]
+[50]
 
 Geçici Madde 5 –
 Bu Kanuna ekli (1) sayılı listede gösterilen
@@ -2361,7 +2363,7 @@ SAYILI LİSTE
 
 GERİ
 KAZANIM KATILIM PAYI TUTARI
-[52]
+[51]
 
 Ürün
 Cinsi
@@ -2372,177 +2374,177 @@ Plastik poşet (Plastik alışveriş
 torbaları)
 
 15 kr./adet
-(107 kr./adet)
-[53]
+(130 kr./adet)
+[52]
 
 Lastik (Binek araç)
 
 2 TL/adet
-(33
+(42
 TL/adet)
-53
+52
 
 Lastik (Otobüs, kamyon, kamyonet,
 yükleyici ve kazıcı lastikleri ve diğerleri)
 
 4 TL/adet
-(70
+(89
 TL/adet)
-53
+52
 
 Lastik (İş makinası lastikleri)
 
 10 TL/adet
-(170 TL/adet)
-53
+(210 TL/adet)
+52
 
 Dolgu lastikler
 
 5 TL/adet
-(80 TL/adet)
-53
+(100 TL/adet)
+52
 
 Akümülatör (Kurşun asitli olanlar)
 
 20 kr./kg
-(330 kr/kg)
-53
+(420 kr/kg)
+52
 
 Akümülatör (Nikel kadmiyumlu
 olanlar)
 
 50 kr./ kg
-(800 kr/kg)
-53
+(1000 kr/kg)
+52
 
 Akümülatör (Diğerleri)
 
 5 kr./kg
-(80 kr/kg)
-53
+(100 kr/kg)
+52
 
 Çinko karbon piller
 
 2 TL/kg
-(33 TL/kg)
-53
+(42 TL/kg)
+52
 
 Alkali silindirik piller
 
 2 TL/kg
-(33 TL/kg)
-53
+(42 TL/kg)
+52
 
 Alkali düğme piller
 
 3 TL/kg
-(53 TL/kg)
-53
+(67 TL/kg)
+52
 
 Düğme piller çinko-hava ve gümüş
 oksitli
 
 10 TL/kg
-(170 TL/kg)
-53
+(210 TL/kg)
+52
 
 Lityum düğme piller
 
 10 TL/kg
-(170 TL/kg)
-53
+(210 TL/kg)
+52
 
 Lityum
 silindirik şarjlı ve primer pil çeşitleri (Araç bataryaları hariç)
 
 5 TL/kg
-(80 TL/kg)
-53
+(100 TL/kg)
+52
 
 Otomotiv pilleri (Kurşun içerenler
 hariç)
 
 15 TL/kg
-(250 TL/kg)
-53
+(310 TL/kg)
+52
 
 Lityum içeren araç bataryaları
 
 15 TL/kg
-(250 TL/kg)
-53
+(310 TL/kg)
+52
 
 Diğer şarjlı piller
 
 5 TL/kg
-(80 TL/kg)
-53
+(100 TL/kg)
+52
 
 Madeni yağ
 
 50 kr./kg
-(800 kr/kg)
-53
+(1000 kr/kg)
+52
 
 Bitkisel yağ
 
 10 kr./kg
-(170 kr/kg)
+(210 kr/kg)
 
-53
+52
 
 Elektrikli ve elektronik eşya: Televizyon/Monitör
 
 20 kr./kg
-(330
+(420
 kr/kg)
-53
+52
 
 Elektrikli ve
 elektronik eşya: Bilişim telekomünikasyon ekipmanları (Televizyon ve
 monitörler hariç)
 
 20 kr./kg
-(330
+(420
 kr/kg)
-53
+52
 
 Elektrikli ve elektronik eşya: Aydınlatma
 ekipmanları
 
 10 kr./adet
-(170 kr/adet)
-53
+(210 kr/adet)
+52
 
 Elektrikli ve elektronik eşya: Küçük
 ev aletleri ve diğerleri
 
 20 kr./kg
-(330 kr/kg)
-53
+(420 kr/kg)
+52
 
 Elektrikli ve
 elektronik eşya: Beyaz eşyalar (Buzdolabı/Soğutucular/ İklimlendirme
 cihazları hariç)
 
 25 kr./kg
-(430 kr/kg)
-53
+(540 kr/kg)
+52
 
 Elektrikli ve
 elektronik eşya: Buzdolabı/Soğutucular/İklimlendirme cihazları
 
 30 kr./kg
-(530
+(670
 kr/kg)
-53
+52
 
 İlaç
 
 1 kr./kutu veya şişe
 
-(17 kr./kutu veya şişe)
-53
+(21 kr./kutu veya şişe)
+52
 
 Ürün Cinsi
 
@@ -2559,83 +2561,83 @@ PLASTİK AMBALAJ
 0,33 litreye kadar
 
 1
-(10,7)
-53
+(13)
+52
 
 0,3301-0,75 litre arası
 
 2
-(19)
-53
+(24)
+52
 
 0,7501-1,5 litre arası
 
 3
-(30)
-53
+(38)
+52
 
 1,501 litre üzeri
 
 4
-(42)
-53
+(53)
+52
 
 Diğerleri
 (Poşet Hariç) (kg)
 
 40
-(700)
-53
+(890)
+52
 
 METAL AMBALAJ
 
 İçecek Ambalajları (Adet)
 
 3
-(30)
-53
+(38)
+52
 
 Diğerleri (kg)
 
 50
-(800)
-53
+(1000)
+52
 
 KOMPOZİT AMBALAJ
 
-Kâğıt-Karton Ağırlıklı Kompozit
-İçecek Ambalajları (Adet)
+Kâğıt-Karton Ağırlıklı Kompozit İçecek
+Ambalajları (Adet)
 
 0,25 litreye kadar
 
 1
-(10,7)
-53
+(13)
+52
 
 0,2501-0,5 litre arası
 
 2
-(19)
-53
+(24)
+52
 
 0,501 litre üzeri
 
 4
-(42)
-53
+(53)
+52
 
 Diğerleri (kg)
 
 50
-(800)
-53
+(1000)
+52
 
 KÂĞIT KARTON
 AMBALAJ (kg)
 
 20
-(330)
-53
+(420)
+52
 
 CAM AMBALAJ
 
@@ -2644,46 +2646,46 @@ CAM AMBALAJ
 0,25 litreye kadar
 
 1
-(10,7)
-53
+(13)
+52
 
 0,2501-0,5 litre arası
 
 2
-(19)
-53
+(24)
+52
 
 0,501-1 litre arası
 
 3
-(30)
-53
+(38)
+52
 
 1,01-5 litre arası
 
 5
-(50)
-53
+(63)
+52
 
 5,01 litre üzeri
 
 10
-(107)
-53
+(130)
+52
 
 Diğerleri (kg)
 
 20
-(330)
-53
+(420)
+52
 
 AHŞAP AMBALAJ
 
 AHŞAP AMBALAJ (Adet)
 
 10
-(170)
-53
+(210)
+52
 
 2872 SAYILI KANUNA EK VE DEĞİŞİKLİK GETİREN
 MEVZUATIN VEYA
@@ -2747,7 +2749,8 @@ KHK/443
 17, 18,
 19
 
-1/1/2002 tarihinden geçerli olmak üzere 3/3/2001 tarihinde
+1/1/2002 tarihinden geçerli olmak üzere 3/3/2001
+tarihinde
 
 5177
 
@@ -2765,9 +2768,9 @@ KHK/443
 
 1, 2, 3, 4, 5, 9,10, 11,12,13, 14,15,16,18, 20, 21, 22,
 23, 24, 25, 26, 28, 29, 30, 31, Ek Madde 1, Ek Madde 2, Ek Madde 3, Ek Madde
-4, Ek Madde 5, Ek Madde 6, Ek Madde 7, Ek Madde 8, Ek Madde 9, İşlenemeyen Hüküm,
-Geçici Madde 1, Geçici Madde 2, Geçici Madde 3, Geçici Madde 4, Geçici Madde
-5, Geçici Madde 6
+4, Ek Madde 5, Ek Madde 6, Ek Madde 7, Ek Madde 8, Ek Madde 9, İşlenemeyen
+Hüküm, Geçici Madde 1, Geçici Madde 2, Geçici Madde 3, Geçici Madde 4, Geçici
+Madde 5, Geçici Madde 6
 
 13/5/2006
 
@@ -2879,8 +2882,8 @@ Koruma Kurumu Başkanlığına geçeceğini hüküm altına almıştır.
 9/8/1991 tarih ve 443 sayılı KHK'nin geçici 1 inci
 maddesi ile çeşitli mevzuatta geçen "Çevre Müsteşarlığı" ve
 "Çevreden Sorumlu Devlet Bakanlığı" ibareleri "Çevre
-Bakanlığı", "Çevreden Sorumlu Devlet Bakanı" ve "Çevre
-Müsteşarı" ibareleri "Çevre Bakanı" olarak değiştirilmiştir.
+Bakanlığı", "Çevreden Sorumlu Devlet Bakanı" ve "Çevre Müsteşarı"
+ibareleri "Çevre Bakanı" olarak değiştirilmiştir.
 
 [3]
 
@@ -2891,11 +2894,12 @@ firmaları…” ve “…veya Bakanlığın ilgili yönetmelikle belirlediği k
 ibareleri iptal edilmiştir.
 
 [4]
-7/5/2026 tarihli ve 7579 sayılı Kanunun 7 nci maddesiyle
-bu tanıma “çevre yönetim birimleri,” ibaresinden sonra gelmek üzere “
-çevre danışmanlık firmaları veya yetkilendirilmiş kişiler
-”
-ibaresi eklenmiştir.
+7/5/2026 tarihli ve 7579 sayılı Kanunun 7 nci
+maddesiyle bu tanıma “çevre yönetim birimleri,” ibaresinden sonra gelmek üzere
+“
+çevre danışmanlık firmaları veya yetkilendirilmiş
+kişiler
+” ibaresi eklenmiştir.
 
 [5]
 24/12/2020 tarihli ve 7261 sayılı Kanunun 12 nci
@@ -2962,9 +2966,9 @@ metne işlendiği şekilde değiştirilmiştir.
 29/11/2018 tarihli ve 7153 sayılı Kanunun 2 nci
 maddesiyle bu fıkranın (1) numaralı bendinde yer alan “İnşaat” ibaresi “Yapı”
 şeklinde, “inşaat” ibaresi “yapı” şeklinde, (2) numaralı bendinde yer alan
-“yapı kullanma ruhsatı” ibaresi “yapı kullanma izin belgesi” şeklinde, (3) numaralı
-bendinde yer alan “İnşaat” ibaresi “Yapı” şeklinde, “yapı kullanma veya”
-ibaresi “yapı kullanma izni veya” şeklinde değiştirilmiştir.
+“yapı kullanma ruhsatı” ibaresi “yapı kullanma izin belgesi” şeklinde, (3)
+numaralı bendinde yer alan “İnşaat” ibaresi “Yapı” şeklinde, “yapı kullanma
+veya” ibaresi “yapı kullanma izni veya” şeklinde değiştirilmiştir.
 
 [15]
 24/12/2020 tarihli ve 7261 sayılı Kanunun 13 üncü
@@ -3009,15 +3013,15 @@ Bu madde başlığı ”Zararlı kimyasal maddeler:” iken,
 şekilde değiştirilmiştir.
 
 [22]
-29/11/2018 tarihli ve 7153 sayılı Kanunun 3 üncü
-maddesiyle bu fıkrada yer alan “Başbakanlık Dış Ticaret Müsteşarlığı” ibaresi
-“Ticaret Bakanlığı” şeklinde değiştirilmiştir.
+29/11/2018 tarihli ve 7153 sayılı Kanunun 3 üncü maddesiyle
+bu fıkrada yer alan “Başbakanlık Dış Ticaret Müsteşarlığı” ibaresi “Ticaret
+Bakanlığı” şeklinde değiştirilmiştir.
 
 [23]
 24/12/2020 tarihli ve 7261 sayılı Kanunun 15 inci
-maddesiyle, bu fıkranın birinci cümlesinde yer alan “tehlikeli” ibaresi madde
-metninden çıkarılmış ve cümleye “bulunanlar” ibaresinden sonra gelmek üzere
-“ile atık yönetim sorumlusu firmalar” ibaresi eklenmiştir.
+maddesiyle, bu fıkranın birinci cümlesinde yer alan “tehlikeli” ibaresi madde metninden
+çıkarılmış ve cümleye “bulunanlar” ibaresinden sonra gelmek üzere “ile atık
+yönetim sorumlusu firmalar” ibaresi eklenmiştir.
 
 [24]
 24/12/2020 tarihli ve 7261 sayılı Kanunun 16 ncı
@@ -3040,9 +3044,9 @@ maddesiyle bu fıkrada yer alan “Maliye” ibaresi “Hazine ve Maliye” şek
 değiştirilmiştir.
 
 [28]
-30/12/2025 tarihli ve 33123 sayılı Resmî Gazete’de
-yayımlanan Çevre, Şehircilik ve İklim Değişikliği Bakanlığının 2026/1 sayılı
-Tebliği ile bu bentteki 1/1/2026 tarihinden itibaren uygulanacak idari para
+23/12/2026 tarihli ve 33469 sayılı Resmî Gazete’de
+yayımlanan Çevre, Şehircilik ve İklim Değişikliği Bakanlığının 2027/1 sayılı
+Tebliği ile bu bentteki 1/1/2027 tarihinden itibaren uygulanacak idari para
 cezaları metne parantez içinde siyah puntolarla işlenmiştir.
 
 [29]
@@ -3056,10 +3060,10 @@ değiştirilmiş, (h) bendine “belirlenen önlemleri” ibaresinden sonra gelm
 eklenmiştir.
 
 [30]
-10/6/2022 tarihli ve 7410 sayılı Kanunun 5 inci maddesiyle
-bu bentte yer alan “Katı atık bırakan veya evsel atıksu deşarjı yapan tanker,
-gemi ve diğer deniz araçlarından” ibaresi “Yüz elli groston ilâ” şeklinde
-değiştirilmiştir.
+10/6/2022 tarihli ve 7410 sayılı Kanunun 5 inci
+maddesiyle bu bentte yer alan “Katı atık bırakan veya evsel atıksu deşarjı
+yapan tanker, gemi ve diğer deniz araçlarından” ibaresi “Yüz elli groston ilâ”
+şeklinde değiştirilmiştir.
 
 [31]
 30/3/2023 tarihli ve 7446 sayılı Kanunun 2 nci
@@ -3077,30 +3081,24 @@ değişiklik yapan veya yetkili makamların gerekli gördükleri değişiklikler
 tanınan sürede yapmayanlara” ibaresi eklenmiştir.
 
 [33]
-27/12/2025 tarihli ve 33120 sayılı Resmî Gazete’de
-yayımlanan Tarım ve Orman Bakanlığının 2025/41 sayılı Tebliği ile bu bentteki
-1/1/2026 tarihinden itibaren uygulanacak idari para cezaları metne parantez
-içinde siyah puntolarla işlenmiştir.
-
-[34]
 
 Anayasa Mahkemesinin 27/6/2024 Tarihli ve E: 2022/101, K:
 2024/124 Sayılı Kararı
 
 ile bu bentte yer alan “…ya da çevre danışmanlık
-firmalarından hizmet almayanlara…” ve “…veya Bakanlıkça yetkilendirilen kişiyi…”
-ibareleri iptal edilmiştir.
+firmalarından hizmet almayanlara…” ve “…veya Bakanlıkça yetkilendirilen
+kişiyi…” ibareleri iptal edilmiştir.
 
-[35]
+[34]
 10/6/2022 tarihli ve 7410 sayılı Kanunun 5 inci
 maddesiyle bu bentte yer alan “çevre yönetim birimini kurmayanlara” ibaresi
 “çevre yönetimi hizmeti almayanlardan; çevre yönetim birimini kurmayanlara ya
 da çevre danışmanlık firmalarından hizmet almayanlara” şeklinde, “çevre
 görevlisi bulundurmayanlara ya da Bakanlıkça yetkilendirilmiş firmalardan
-hizmet almayanlara” ibaresi “çevre mühendisi veya Bakanlıkça yetkilendirilen kişiyi
-bulundurmayanlara” şeklinde değiştirilmiştir.
+hizmet almayanlara” ibaresi “çevre mühendisi veya Bakanlıkça yetkilendirilen
+kişiyi bulundurmayanlara” şeklinde değiştirilmiştir.
 
-[36]
+[35]
 
 7/5/2026
 tarihli ve 7579 sayılı Kanunun 8 inci maddesiyle
@@ -3112,7 +3110,7 @@ firmalarından hizmet almayanlara
 ” ibaresi, “çevre mühendisi” ibaresinden
 sonra gelmek üzere “veya Bakanlıkça yetkilendirilen kişiyi” ibaresi eklenmiştir.
 
-[37]
+[36]
 24/12/2020 tarihli ve 7261 sayılı Kanunun 17 nci
 maddesiyle, (r) bendinde yer alan “24.000 Türk Lirası” ibaresi “90.000 Türk
 lirasından 360.000 Türk lirasına kadar” şeklinde, “60.000 Türk Lirası” ibaresi
@@ -3120,66 +3118,68 @@ lirasından 360.000 Türk lirasına kadar” şeklinde, “60.000 Türk Lirası�
 “1.000 Türk lirası” şeklinde, (z) bendinde yer alan “%20 fazlası” ibaresi
 “%20’si kadar” şeklinde değiştirilmiştir.
 
-[38]
+[37]
 29/11/2018 tarihli ve 30621 sayılı Resmi Gazete’de
 yayımlanan 7153 sayılı Kanunun 5 inci maddesiyle bu fıkraya “Bu maddenin”
 ibaresinden sonra gelmek üzere “(ı) bendinin (1), (2), (3) ve (4) numaralı alt
 bentleri ile” ibaresi eklenmiştir.
 
-[39]
+[38]
 2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde
 Kararnamenin 187 nci maddesiyle bu fıkrada yer alan “Bakanlar Kurulu” ibaresi
 “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 
-[40]
+[39]
 29/11/2018 tarihli ve 7153 sayılı Resmi Gazete’de
-yayımlanan Kanunun 6 ncı maddesiyle bu fıkrada yer alan “il çevre ve orman müdürlerince”
-ibaresi “çevre ve şehircilik il müdürlerince” şeklinde değiştirilmiştir.
+yayımlanan Kanunun 6 ncı maddesiyle bu fıkrada yer alan “il çevre ve orman
+müdürlerince” ibaresi “çevre ve şehircilik il müdürlerince” şeklinde
+değiştirilmiştir.
 
-[41]
+[40]
 Bu madde başlığı "İdari cezalara itiraz:"
 iken, 26/4/2006 tarihli ve 5491 sayılı Kanunun 17 nci maddesiyle metne
 işlendiği şekilde değiştirilmiştir.
 
-[42]
+[41]
 Bu madde başlığı "Mahkemece verilecek
 cezalar:" iken, 26/4/2006 tarihli ve 5491 sayılı Kanunun 18 inci
 maddesiyle metne işlendiği şekilde değiştirilmiştir.
 
-[43]
+[42]
 29/11/2018 tarihli ve 7153 sayılı Kanunun 7 nci
 maddesiyle bu fıkrada yer alan “Hazine Müsteşarlığınca” ibaresi “Hazine ve
 Maliye Bakanlığınca” şeklinde değiştirilmiştir.
 
-[44]
+[43]
 2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde
 Kararnamenin 187 nci maddesiyle bu fıkrada yer alan “Bakanlar Kurulu” ibaresi
 “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 
-[45]
+[44]
 10/6/2022 tarihli ve 7410 sayılı Kanunun 6 ncı
 maddesiyle bu fıkraya “indirim uygulamaya” ibaresinden sonra gelmek üzere “ve
 ileri arıtma teknikleri ile arıtılmış atıksuyu yeniden kullanan kuruluşlara,
-yeniden kullanım oranına göre bu oranı yüzde yüze kadar artırmaya” ibaresi eklenmiştir.
+yeniden kullanım oranına göre bu oranı yüzde yüze kadar artırmaya” ibaresi
+eklenmiştir.
+
+[45]
+Bu madde başlığı "İdari makamlara
+başvurma:" iken, 26/4/2006 tarihli ve 5491 sayılı Kanunun 21 inci
+maddesiyle metne işlendiği şekilde değiştirilmiştir.
 
 [46]
-Bu madde başlığı "İdari makamlara başvurma:"
-iken, 26/4/2006 tarihli ve 5491 sayılı Kanunun 21 inci maddesiyle metne
-işlendiği şekilde değiştirilmiştir.
+26/4/2006 tarihli ve 5491 sayılı Kanunun 22 nci maddesiyle
+bu maddede yeralan “Çevre Genel Müdürlüğünce” ibaresi “Bakanlıkça” olarak
+değiştirilmiştir.
 
 [47]
-26/4/2006 tarihli ve 5491 sayılı Kanunun 22 nci
-maddesiyle bu maddede yeralan “Çevre Genel Müdürlüğünce” ibaresi “Bakanlıkça”
-olarak değiştirilmiştir.
-
-[48]
 14/7/2023 tarihli ve 7456 sayılı Kanunun 6 ncı
 maddesiyle bu fıkrada yer alan “bu suretle tespit edilen tutarları yarısına
-kadar artırmaya veya” ibaresi “bu listede yer alan veya bu fıkra uyarınca yeniden
-değerleme oranı uygulanmak suretiyle belirlenen tutarları iki katına kadar
-artırmaya veya yarısına kadar” şeklinde değiştirilmiştir.
+kadar artırmaya veya” ibaresi “bu listede yer alan veya bu fıkra uyarınca
+yeniden değerleme oranı uygulanmak suretiyle belirlenen tutarları iki katına
+kadar artırmaya veya yarısına kadar” şeklinde değiştirilmiştir.
 
-[49]
+[48]
 24/12/2020 tarihli ve 7261 sayılı Kanunun 19 uncu
 maddesiyle, birinci fıkranın birinci cümlesinde yer alan “ambalajlar için
 depozito uygulamasını 1/1/2021” ibaresi “ambalajlar ve ürünler için depozito
@@ -3188,26 +3188,26 @@ alan “ambalajlı” ibaresi madde metninden çıkarılmış, ikinci fıkraya �
 ibaresinden sonra gelmek üzere “ile sisteme ilişkin teminatlar ve ücretler”
 ibaresi eklenmiştir.
 
-[50]
+[49]
 Anayasa Mahkemesi’nin 3/7/2014 tarihli ve E.:
 2013/89, K.: 2014/116 sayılı Kararı ile, bu maddede yer alan “…planlama aşaması
 geçmiş ve ihale süreci başlamış olan veya …” ibaresi iptal edilmiştir.
 
-[51]
+[50]
 13/1/2021 tarihli ve 31363 sayılı Resmî Gazete’de
 yayımlanan Çevre ve Şehircilik Bakanlığının 2021/2 sayılı Tebliği ile bu
 maddedeki 1/1/2021 -31/12/2021 tarihleri arasında uygulanacak idari para
 cezaları metne parantez içinde siyah puntolarla işlenmiştir.
 
-[52]
+[51]
 29/11/2018 tarihli ve 7153 sayılı Kanunun 8 inci
 maddesinde “bu Kanuna ekli (1) sayılı liste” ibaresinin yer alması nedeniyle
 buraya işlenmiştir.
 
-[53]
+[52]
 Bu tabloda Kanunla getirilmiş olan miktarlar
-aynen bırakılmış olup, 30/12/2025 tarihli ve 33123 sayılı Resmî Gazete'de
+aynen bırakılmış olup, 18/12/2026 tarihli ve 33464 sayılı Resmî Gazete'de
 yayımlanan Çevre, Şehircilik ve İklim Değişikliği Bakanlığının 2872 Sayılı
 Çevre Kanunu Uyarınca Alınacak Geri Kazanım Katılım Payı Tutarlarına İlişkin
-Tebliğ (2026/1) ile 1/1/2026 tarihinden itibaren uygulanacak geri kazanım
+Tebliğ (2027/1) ile 1/1/2027 tarihinden itibaren uygulanacak geri kazanım
 katılım payı tutarları metne parantez içinde siyah puntolarla işlenmiştir.

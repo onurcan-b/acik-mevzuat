@@ -1618,9 +1618,9 @@ Kanun hükümlerini Bakanlar Kurulu yürütür.
 
 Miktarları ile İlgili Tablo
 
-(Enerji Piyasası Düzenleme Kurumunun 25/12/2025
-tarihli ve 33118 sayılı Resmî Gazete’de yayımlanan Tebliği ile 5015 sayılı Petrol
-Piyasası Kanununun 19 uncu maddesinde yer alan para cezası miktarları, 1/1/2026
+(Enerji Piyasası Düzenleme Kurumunun 25/12/2026
+tarihli ve 33471 sayılı Resmî Gazete’de yayımlanan Tebliği ile 5015 sayılı Petrol
+Piyasası Kanununun 19 uncu maddesinde yer alan para cezası miktarları, 1/1/2027
 tarihinden itibaren aşağıdaki tabloda gösterildiği gibi uygulanacaktır.)
 
 5015
@@ -1629,38 +1629,38 @@ SAYILI
 KANUNUN 19 UNCU MADDESİNİN
 İLGİLİ HÜKMÜ
 
-2026 YILINDA UYGULANACAK İDARİ PARA CEZALARININ ALT VE ÜST
+2027 YILINDA UYGULANACAK İDARİ PARA CEZALARININ ALT VE ÜST
 LİMİTLERİ
 
 (TL)
 
 19 uncu maddenin birinci fıkrasının (a) bendi
 
-23.245.542-116.227.751
+29.714.776-148.573.934
 
 19 uncu maddenin birinci fıkrasının (ç) bendi
 
-14.528.452-72.642.341
+18.571.720-92.858.704
 
 19 uncu maddenin birinci fıkrasının (d) bendi
 
-6.392.518-31.962.622
+8.171.555-40.857.819
 
 19 uncu maddenin birinci fıkrasının (f) bendi
 
-1.452.836-7.264.222
+1.857.160-9.285.854
 
 19 uncu maddenin birinci fıkrasının (g) bendi (ton başına)
 
-2.886
+3.689
 
 19 uncu maddenin birinci fıkrasının (ğ) bendi (metreküp başına)
 
-2.886
+3.689
 
 19 uncu maddenin birinci fıkrasının (ı) bendi
 
-1.278.489-6.392.518
+1.634.292-8.171.555
 
 5015 SAYILI KANUNA EK VE DEĞİŞİKLİK GETİREN MEVZUATIN VEYA
 
@@ -1972,9 +1972,9 @@ tarihinden başlayarak dokuz ay sonra
 maddesiyle bu maddede yer alan bent numaraları yeniden teselsül ettirilmiştir.
 
 [2]
-25/4/2013 tarihli ve 6462 sayılı Kanunun 1 inci
-maddesiyle bu bentte yer alan “sakatlanmasına” ibaresi “engelli hale gelmesine”
-şeklinde değiştirilmiştir.
+25/4/2013 tarihli ve 6462 sayılı Kanunun 1 inci maddesiyle
+bu bentte yer alan “sakatlanmasına” ibaresi “engelli hale gelmesine” şeklinde
+değiştirilmiştir.
 
 [3]
 14/2/2019 tarihli ve 7164 sayılı Kanunun 30 uncu
@@ -2028,7 +2028,7 @@ maddesiyle bu fıkrada yer alan “lisansı sahipleri ile serbest kullanıcılar
 ibaresi “lisansı sahiplerinin” şeklinde değiştirilmiştir.
 
 [11]
-Bu maddede yer alan para cezası miktarlarının 1/1/2026
+Bu maddede yer alan para cezası miktarlarının 1/1/2027
 tarihinden itibaren uygulanması ile ilgili olarak Kanunun sonundaki tabloya
 bakınız.
 
