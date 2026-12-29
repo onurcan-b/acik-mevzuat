@@ -2784,8 +2784,8 @@ maddesiyle bu madde başlığında yer alan “Anlaşma,” ibaresi madde başl�
 [4]
 
 Bu maddenin birinci fıkrasında yer alan idari para cezasının alt sınırının
-1/1/2026 tarihinden 31/12/2026 tarihine kadar uygulanması ile ilgili olarak, 12/12/2025
-tarihli ve 33105 sayılı Resmî Gazete’de yayımlanan Rekabet Kurumunun 2026/1
+1/1/2027 tarihinden 31/12/2027 tarihine kadar uygulanması ile ilgili olarak, 11/12/2026
+tarihli ve 33457 sayılı Resmî Gazete’de yayımlanan Rekabet Kurumunun 2027/1
 numaralı Tebliğine bakınız.
 
 [5]

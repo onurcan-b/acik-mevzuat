@@ -2133,8 +2133,8 @@ hesabında bin Türk Lirasının küsuru dikkate alınmaz.
 
 [22]
 
-(5) Bu madde tüketicilerin ilgili mevzuatına göre
-alternatif uyuşmazlık çözüm mercilerine başvurmasına engel değildir.
+(5) Bu madde tüketicilerin ilgili mevzuatına göre alternatif
+uyuşmazlık çözüm mercilerine başvurmasına engel değildir.
 
 İnceleme
 
@@ -2385,11 +2385,11 @@ edenler ile 8 inci maddesinin üçüncü fıkrası uyarınca malları süresinde
 veya monte etmeyenler hakkında aykırılığı tespit edilen her bir işlem veya
 sözleşme için iki bin iki yüz Türk Lirası,
 
-b) 6 ncı maddesine aykırı olarak bir mal
-veya hizmetin satışından kaçınanlar hakkında aykırılığı tespit edilen her bir
-işlem veya sözleşme için iki bin iki yüz Türk Lirasından az olmamak üzere
-satışından kaçınılan mal veya hizmetin tüm vergiler dahil toplam
-satış fiyatının yüzde onu kadar,
+b) 6 ncı maddesine aykırı olarak bir mal veya
+hizmetin satışından kaçınanlar hakkında aykırılığı tespit edilen her bir işlem
+veya sözleşme için iki bin iki yüz Türk Lirasından az olmamak üzere satışından
+kaçınılan mal veya hizmetin tüm vergiler dahil toplam satış fiyatının
+yüzde onu kadar,
 
 idari para cezası uygulanır.
 
@@ -2437,8 +2437,8 @@ işlenmesi hâlinde ayrıca bunlara özgü güvenlik tedbirlerine hükmolunur.
 (5) Bu Kanunun 40 ıncı maddesinin üçüncü fıkrası ile
 47 nci maddesinin ikinci fıkrasında belirtilen yükümlülüklere aykırı hareket
 edenler hakkında yüz bin Türk Lirası; 44 üncü maddesinde belirtilen
-yükümlülüklere aykırı hareket edenler hakkında teslim edilmeyen her konut için
-yetmiş bin Türk Lirası idari para cezası uygulanır.
+yükümlülüklere aykırı hareket edenler hakkında teslim edilmeyen her konut için yetmiş
+bin Türk Lirası idari para cezası uygulanır.
 
 (6) Bu Kanunun 55 inci ve 56 ncı maddelerinde
 belirtilen yükümlülüklere aykırı hareket eden üretici ve ithalatçı hakkında
@@ -2944,11 +2944,11 @@ KANUNUN 77 NCİ MADDESİNDEKİ İDARİ PARA CEZALARI
 
 MİKTARLARIYLA İLGİLİ TABLO
 
-(23/12/2025 tarihli ve 33116 sayılı
+(25/12/2026 tarihli ve 33471 sayılı
 Resmî Gazete’de yayımlanan 6502 Sayılı Tüketicinin Korunması Hakkında Kanunun
-77 nci Maddesine Göre 2026 Yılında Uygulanacak Olan İdari Para Cezalarına
+77 nci Maddesine Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına
 İlişkin Tebliği ile 6502 sayılı Tüketicinin Korunması Hakkında Kanunun 77 nci
-maddesinde düzenlenmiş olan idari para cezaları miktarları, 1/1/2026 tarihinden
+maddesinde düzenlenmiş olan idari para cezaları miktarları, 1/1/2027 tarihinden
 itibaren aşağıdaki şekilde uygulanacaktır.)
 
 6502 sayılı Kanunun 77 nci maddesinin;
@@ -2959,228 +2959,228 @@ Birinci fıkrasındaki ceza miktarı
 
 (a) bendi
 
-3.973
+5.078
 
 (b) bendi
 
-3.973
+5.078
 
 İkinci fıkrasındaki ceza miktarı
 
-3.922
+5.013
 
 Üçüncü fıkrasındaki ceza miktarı
 
-19.827
+25.344
 
 Dördüncü fıkrasındaki ceza miktarı
 
 (a) bendi
 
-31.902.048
+40.780.387
 
-22.329
+28.543
 
 Beşinci fıkrasındaki ceza miktarı
 
-1.987.014
+2.539.999
 
-446.627
+570.923
 
 Altıncı fıkrasındaki ceza miktarı
 
-3.922
+5.013
 
 Yedinci fıkrasındaki ceza miktarı
 
-1.987.014
+2.539.999
 
 Sekizinci fıkrasındaki ceza miktarları
 
-99.352.237
+127.001.964
 
-9.935.181
+12.700.141
 
 Dokuzuncu fıkrasındaki ceza miktarları
 
-99.315
+126.954
 
-1.987.014
+2.539.999
 
-198.656
+253.941
 
 Onuncu fıkrasındaki ceza miktarları
 
 (a) bendi
 
-3.190.204
+4.078.037
 
-3.187
+4.073
 
 (b) bendi
 
 1. alt bent
 
-2.013.887
+2.574.351
 
-32.510
+41.557
 
 2. alt bent
 
-32.510
+41.557
 
 3. alt bent
 
-223.965
+286.294
 
 (c) bendi
 
-3.973
+5.078
 
 On birinci fıkrasındaki ceza miktarı
 
-198.656
+253.941
 
 On ikinci fıkrasındaki ceza miktarı
 
 (a) bendi
 
-198.679
+253.971
 
-1.986.795
+2.539.720
 
 (b) bendi
 
-3.991.652
+5.102.528
 
-39.916.524
+51.025.292
 
 (c) bendi
 
-99.339
+126.985
 
-993.397
+1.269.860
 
-1.995.826
+2.551.264
 
-19.958.262
+25.512.646
 
 (ç) bendi
 
-108.370
+138.529
 
-1.083.706
+1.385.301
 
 (d) bendi
 
-1.083.706
+1.385.301
 
-10.837.065
+13.853.020
 
 (e) bendi
 
-1.083.706
+1.385.301
 
-10.837.065
+13.853.020
 
 (f) bendi
 
-505.729
+646.473
 
-5.057.297
+6.464.742
 
 (g) bendi
 
-108.370
+138.529
 
-1.083.706
+1.385.301
 
 On üçüncü fıkrasındaki ceza miktarları
 
-108.370
+138.529
 
-1.083.706
+1.385.301
 
-1.083.706
+1.385.301
 
-10.837.065
+13.853.020
 
 On dördüncü fıkrasındaki ceza miktarları
 
-6.380.408
+8.156.075
 
-1.987.014
+2.539.999
 
-99.315
+126.954
 
 On beşinci fıkrasındaki ceza miktarları
 
-510.430
+652.482
 
-10.837.065
+13.853.020
 
-1.806.177
+2.308.836
 
-90.308
+115.440
 
-19.141.229
+24.468.233
 
 On altıncı fıkrasındaki ceza miktarı
 
-3.922
+5.013
 
 On yedinci fıkrasındaki ceza miktarı
 
 (a) bendi
 
-6.274.500
+8.020.693
 
-2.760
+3.528
 
 (b) bendi
 
-1.254.900
+1.604.138
 
 On sekizinci fıkrasındaki ceza
 miktarının alt ve üst sınırları
 
-19.827-738.286
+25.344-943.750
 
 On dokuzuncu fıkrasındaki ceza
 miktarının alt ve üst sınırları
 
-510.430-765.649.243
+652.482-978.729.427
 
-01.04.2022 tarihli ve 31796 sayılı Resmi Gazetede
+1/4/2022 tarihli ve 31796 sayılı Resmi Gazetede
 yayımlanan 7392 sayılı Kanunun 17 nci maddesi ile 6502 sayılı Kanuna eklenen
 Geçici Madde 3 kapsamında, 6502 sayılı Kanunun söz konusu değişiklikten
 önceki düzenlemelerine göre idari para cezası uygulanması gereken durumlarda,
-6502 sayılı Kanunun bu değişiklik öncesindeki 77 maddesinin;
+6502 sayılı Kanunun bu değişiklik öncesindeki 77 nci maddesinin;
 
 TL
 
 Üçüncü fıkrasındaki ceza miktarı
 
-19.827
+25.344
 
 Dördüncü fıkrasındaki ceza miktarları
 
-397.376
+507.965
 
-19.827
+25.344
 
 Beşinci fıkrasındaki ceza miktarı
 
-1.987.014
+2.539.999
 
 Sekizinci fıkrasındaki ceza miktarları
 
-9.935.181
+12.700.141
 
 On dokuzuncu fıkrasındaki ceza
 miktarının alt sınırı
 
-496.719
+634.955
 
 6502 SAYILI KANUNA EK VE DEĞİŞİKLİK GETİREN MEVZUATIN
 VEYA ANAYASA MAHKEMESİ TARAFINDAN İPTAL EDİLEN HÜKÜMLERİN YÜRÜRLÜĞE GİRİŞ
@@ -3240,9 +3240,9 @@ Para Cezalarına İlişkin Tebliğ
 
 1/1/2017
 
-6502 Sayılı Tüketicinin Korunması
-Hakkında Kanunun 68 inci ve Tüketici Hakem Heyetleri Yönetmeliğinin 6 ncı
-Maddelerinde Yer Alan Parasal Sınırların Artırılmasına İlişkin Tebliğ
+6502 Sayılı Tüketicinin Korunması Hakkında
+Kanunun 68 inci ve Tüketici Hakem Heyetleri Yönetmeliğinin 6 ncı Maddelerinde
+Yer Alan Parasal Sınırların Artırılmasına İlişkin Tebliğ
 
 68
 
@@ -3450,8 +3450,8 @@ Kurumu” ibaresi “Türkiye Cumhuriyet Merkez Bankası” şeklinde değiştir
 
 24/3/2022 tarihli ve 7392 sayılı Kanunun 1 inci
 maddesiyle bu fıkrada “kalan borcun en az onda” ibaresi “sözleşmede yer alan
-bedelin en az onda” şeklinde değiştirilmiş ve “taksidi veya” ibaresinden
-sonra gelen “kalan borcun” ibaresi madde metninden çıkarılmıştır.
+bedelin en az onda” şeklinde değiştirilmiş ve “taksidi veya” ibaresinden sonra
+gelen “kalan borcun” ibaresi madde metninden çıkarılmıştır.
 
 [3]
 24/10/2024 tarihli ve 7529 sayılı Kanunun 1 inci
@@ -3577,8 +3577,8 @@ bu fıkranın
 birinci cümlesinde yer alan “on bir” ibaresi “on üç” şeklinde değiştirilmiştir.
 
 [21]
-Bu maddede yer alan parasal sınırların 1/1/2026 tarihinden
-itibaren uygulanması ile ilgili olarak 23/12/2025 tarihli ve 33116 sayılı Resmî
+Bu maddede yer alan parasal sınırların 1/1/2027 tarihinden
+itibaren uygulanması ile ilgili olarak 25/12/2026 tarihli ve 33471 sayılı Resmî
 Gazete’ de yayımlanan Ticaret Bakanlığının 6502 Sayılı Tüketicinin Korunması
 Hakkında Kanunun 68 inci ve Tüketici Hakem Heyetleri Yönetmeliğinin 6 ncı
 Maddelerinde Yer Alan Parasal Sınırların Artırılmasına İlişkin Tebliğ’e bakınız.
@@ -3604,7 +3604,7 @@ Kanunun 37 nci maddesi ile bu fıkrada yer alan “on beş gün” ibaresi “ik
 şeklinde değiştirilmiştir.
 
 [25]
-Bu maddede yer alan parasal sınırların 1/1/2026
+Bu maddede yer alan parasal sınırların 1/1/2027
 tarihinden itibaren uygulanması ile ilgili olarak metin sonundaki 6502 Sayılı
 Tüketicinin Korunması Hakkında Kanunun 77 nci Maddesindeki İdari Para Cezaları
 Miktarlarıyla İlgili Tabloya bakınız.
