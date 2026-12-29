@@ -2963,7 +2963,7 @@
       "type": "KANUN",
       "path": "kanunlar/4054-rekabetin-korunmasi-hakkinda-kanun",
       "source_mevzuat_id": "103055",
-      "content_sha256": "ce94bba3e486db845e44f0596009fb2641f1e95f76292f76a0aef332b29e23a9",
+      "content_sha256": "ce4bc9479b916f6b8ffc80f79a3e5c2cc8fb68713578da691c2a8566bf2f8721",
       "fetch_status": "ok"
     },
     {
@@ -4790,7 +4790,7 @@
       "type": "KANUN",
       "path": "kanunlar/5300-tarim-urunleri-lisansli-depoculuk-kanunu",
       "source_mevzuat_id": "102930",
-      "content_sha256": "b22da4c52847d53f8c181ed10a41a2a6960c9ea4831c18c2fba8fd7e74b7f00a",
+      "content_sha256": "5c9b3fddb9e643edb96d5b0419aa46554a626d83722b5b991172a8d35fd006d6",
       "fetch_status": "ok"
     },
     {
@@ -6626,7 +6626,7 @@
       "type": "KANUN",
       "path": "kanunlar/6502-tuketicinin-korunmasi-hakkinda-kanun",
       "source_mevzuat_id": "103101",
-      "content_sha256": "efab68007291df9c64a4858c49e45c0e02d983fa75859e3f6e496cbbdbf27edd",
+      "content_sha256": "5464b01faae9d9e1684e036e881969f14c4d55e9f4eb95ccfe394e8c4d4a1f82",
       "fetch_status": "ok"
     },
     {

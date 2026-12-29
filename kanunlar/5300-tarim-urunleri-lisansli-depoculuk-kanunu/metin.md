@@ -1012,44 +1012,45 @@ CEZALARI
 MİKTARLARIYLA
 İLGİLİ TABLO
 
-(17/12/2025 tarihli ve 33110 sayılı Resmî Gazete’de
+(11/12/2026 tarihli ve 33457 sayılı Resmî Gazete’de
 yayımlanan 5300 Sayılı Tarım Ürünleri Lisanslı Depoculuk Kanununun 34 üncü
-Maddesine Göre 2026 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ
-ile düzenlenmiş olan 1/1/2026 ile 31/12/2026 tarihleri arasında
+Maddesine Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ
+ile düzenlenmiş olan 1/1/2027 ile 31/12/2027 tarihleri arasında
 uygulanacak idari para cezası miktarları aşağıdaki şekilde uygulanacaktır.)
 
 5300 sayılı Kanunun 34 üncü maddesinin;
 
 TL
 
-Üçüncü fıkrasının (a) bendindeki ceza miktarı
+Üçüncü fıkrasının (a) bendindeki ceza
+miktarı
 
-88.997
+113.764
 
-Üçüncü fıkrasının (b) bendindeki ceza miktarının alt ve üst
-sınırları
+Üçüncü fıkrasının (b) bendindeki ceza
+miktarının alt ve üst sınırları
 
-361.235-1.806.177
+461.766-2.308.836
 
-Üçüncü fıkrasının (c) bendindeki ceza miktarının alt ve üst
-sınırları
+Üçüncü fıkrasının (c) bendindeki ceza
+miktarının alt ve üst sınırları
 
-361.235-1.806.177
+461.766-2.308.836
 
-Üçüncü fıkrasının (f) bendindeki ceza miktarının alt ve üst
-sınırları
+Üçüncü fıkrasının (f) bendindeki ceza
+miktarının alt ve üst sınırları
 
-361.235-1.806.177
+461.766-2.308.836
 
-Üçüncü fıkrasının (g) bendindeki ceza miktarının alt ve üst
-sınırları
+Üçüncü fıkrasının (g) bendindeki ceza
+miktarının alt ve üst sınırları
 
-361.235-1.806.177
+461.766-2.308.836
 
-Üçüncü fıkrasının (h) bendindeki ceza miktarının alt ve üst
-sınırları
+Üçüncü fıkrasının (h) bendindeki ceza
+miktarının alt ve üst sınırları
 
-361.235-1.806.177
+461.766-2.308.836
 
 5300
 SAYILI KANUNA EK VE DEĞİŞİKLİK GETİREN MEVZUATIN VEYA
@@ -1128,10 +1129,10 @@ depo kira ücreti talep edemez ve” ibaresi eklenmiştir.
 
 [4]
 
-Bu fıkrada yer alan parasal sınırların 1/1/2026 ile
-31/12/2026 tarihleri arasında uygulanacak idari para cezaları için metin
+Bu fıkrada yer alan parasal sınırların 1/1/2027 ile
+31/12/2027 tarihleri arasında uygulanacak idari para cezaları için metin
 sonundaki 5300 sayılı tarım ürünleri lisanslı depoculuk kanununun 34 üncü
-maddesine göre 2026 yılında uygulanacak olan idari para cezaları miktarlarıyla
+maddesine göre 2027 yılında uygulanacak olan idari para cezaları miktarlarıyla
 ilgili tabloya bakınız.
 
 [5]
