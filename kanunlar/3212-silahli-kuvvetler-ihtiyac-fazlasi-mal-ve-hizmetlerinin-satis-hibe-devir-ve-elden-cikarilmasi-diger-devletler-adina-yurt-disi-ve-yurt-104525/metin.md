@@ -482,8 +482,8 @@ Bakanlar Kurulu” ibaresi “Cumhurbaşkanı” şeklinde, “Bakanlar Kurulu�
 ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir.
 
 [12]
-Bu fıkranın uygulanması ile ilgili olarak, 10/1/2026
-tarihli ve 33133 sayılı Resmî Gazete’de yayımlanan 9/1/2026 tarihli ve 10850
+Bu fıkranın uygulanması ile ilgili olarak, 5/12/2026
+tarihli ve 33451 sayılı Resmî Gazete’de yayımlanan 4/12/2026 tarihli ve 12087
 sayılı Cumhurbaşkanı Kararına bakınız.
 
 [13]
