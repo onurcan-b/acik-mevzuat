@@ -442,7 +442,22 @@ cari pazarlama yılı başındaki A kotası satış fiyatı ülke ortalaması ü
 hesaplanacak tutarının yüzde üçüne kadar idari para cezası verilir. Bakanlık,
 idari para cezasını verirken, kusurun ağırlığı, ceza uygulanan gerçek ve tüzel
 kişilerin sektördeki hakim durumu ve muhtemel zararın ağırlığını dikkate alır.
-[11]
+
+(Ek fıkra:11/6/2026-7584/20 md.)
+Sözleşme yapılmadan şeker pancarı
+eken gerçek ve tüzel kişilere, tespitin yapıldığı ekim alanından üretilecek
+şeker pancarı için, tespitin yapıldığı pazarlama yılında kamu fabrikaları
+tarafından belirlenen %16 polar şeker ihtiva eden firesi düşürülmüş A kotası
+şeker pancarı baz alım fiyatı üzerinden hesaplanacak tutar kadar Bakanlıkça
+idari para cezası verilir.
+
+(Ek fıkra:11/6/2026-7584/20 md.)
+Şirketlerin kendi ekim alanları
+dışından Bakanlığın izni olmaksızın şeker pancarı temin etmeleri halinde,
+Bakanlıkça, şirketlere cari pazarlama yılı için tahsis edilen A kotası
+miktarının cari pazarlama yılı başındaki A kotası şeker satış fiyatı ülke
+ortalaması üzerinden hesaplanacak tutarının %2’si oranında idari para cezası
+verilir.
 
 İdarî
 para cezalarının verilmesini gerektiren fiillerin tekrarı halinde verilecek
@@ -683,7 +698,7 @@ Bu maddeyi ihdas eden
 Kanunla 4634 sayılı Kanunda yapılan düzenlemeler uyarınca A ve B kotalarına
 ilişkin Cumhurbaşkanı kararı ile yönetmelik çıkarılıncaya kadar mevcut
 düzenlemelerin uygulanmasına devam olunur.
-[12]
+[11]
 
 Türkiye Şeker Fabrikaları
 A.Ş.’ye ait şeker fabrikalarının özelleştirilmesi halinde özelleştirme
@@ -912,13 +927,6 @@ hüküm 1/2/2018 tarihli ve 7079 sayılı Kanunun 69 uncu maddesiyle aynen kabul
 edilerek kanunlaşmıştır.
 
 [11]
-11/6/2026 tarihli ve 7584 sayılı Kanunun 20
-nci maddesiyle 1/1/2027 tarihinde yürürlüğe girmek üzere maddeye bu fıkradan
-sonra gelmek üzere fıkralar eklenmiştir. Söz konusu düzenleme, yürürlüğe
-girdiği tarihte Mevzuat Bilgi Sistemine işlenecek olup mezkur düzenlemeyi
-görmek için 27/4/2021 tarihli ve 31467 sayılı Resmî Gazete’ye bakınız.
-
-[12]
 
 2/7/2018 tarihli ve 700 sayılı
 KHK’nin 132 nci maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu” ibaresi

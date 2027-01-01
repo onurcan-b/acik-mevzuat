@@ -3656,7 +3656,7 @@
       "type": "KANUN",
       "path": "kanunlar/4634-seker-kanunu",
       "source_mevzuat_id": "103529",
-      "content_sha256": "3c68e90eb06c91f104a6f346097361a57cc195036e6047b01363c091460d959f",
+      "content_sha256": "38b2c1f392516b59bbaf1a02a0033087c6c5ebf52a5a4f4d0fa6911764727f49",
       "fetch_status": "ok"
     },
     {
@@ -3962,7 +3962,7 @@
       "type": "KANUN",
       "path": "kanunlar/4760-ozel-tuketim-vergisi-kanunu",
       "source_mevzuat_id": "103107",
-      "content_sha256": "8562cfa1efa8e034487773c9526fbf09cca6717880f82f94f4ce7d61457a4281",
+      "content_sha256": "926659ca1e02446ab2a622cc1fc6b55c171cf7024bcfa767da1ce382535fb93d",
       "fetch_status": "ok"
     },
     {
@@ -5888,7 +5888,7 @@
       "type": "KANUN",
       "path": "kanunlar/5996-veteriner-hizmetleri-bitki-sagligi-gida-ve-yem-kanunu",
       "source_mevzuat_id": "103186",
-      "content_sha256": "47b6b429b97961e395807650ea7adabffe13de2d490395dde6965456a7373d51",
+      "content_sha256": "209b36c4de84616037f1bacf5da19575a20a9b59a24b5e190ccf4754149e8c30",
       "fetch_status": "ok"
     },
     {
@@ -6752,7 +6752,7 @@
       "type": "KANUN",
       "path": "kanunlar/6585-perakende-ticaretin-duzenlenmesi-hakkinda-kanun",
       "source_mevzuat_id": "102925",
-      "content_sha256": "f4b465f7d89b0962c6d4432f4acc704c34461cb0a892de1509e721775280d273",
+      "content_sha256": "430edb239be8e0dbdc870d3c2c6f171b8d309f216e5de3f50eb3d810678c567a",
       "fetch_status": "ok"
     },
     {
@@ -8102,7 +8102,7 @@
       "type": "KANUN",
       "path": "kanunlar/7552-iklim-kanunu",
       "source_mevzuat_id": "344872",
-      "content_sha256": "c8a54c01d8165fff8c474bc25b8fdd1cc339fa8dc6a1ac1de5cf41b5bb56104e",
+      "content_sha256": "e483cea28784eea20e79ef5e335550bf3333f7c04e8f50fdf6aa5ccb2f2b0961",
       "fetch_status": "ok"
     },
     {

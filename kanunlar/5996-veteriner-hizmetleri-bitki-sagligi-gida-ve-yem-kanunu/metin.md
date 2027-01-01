@@ -3183,7 +3183,7 @@ Hazır yemek, tabldot
 yemek ve meze üreten işyerleri
 
 Gıda mühendisi, ziraat mühendisi (gıda ve süt bölümü),
-kimya mühendisi, kimyager, diyetisten, ev ekonomisi yüksek okulu beslenme bölümü,
+kimya mühendisi, kimyager, diyetisyen, ev ekonomisi yüksek okulu beslenme bölümü,
 veteriner hekim
 
 Kombinalar, kesimhaneler,
@@ -3793,12 +3793,11 @@ endüstri mühendisi” ibaresi, dördüncü satırının ikinci sütununa “ve
 hekim” ibaresinden sonra gelmek üzere “su ürünleri mühendisi,” ibaresi ve “Ç. İTHALAT”
 kısmının birinci satırının ikinci sütununa “ziraat mühendisi” ibaresinden sonra
 gelmek üzere “gıda mühendisi” ibaresi eklenmiş, üçüncü satırından “ve hayvansal
-ürünler” ibaresi çıkarılmış, ikinci sütununa “veteriner hekim” ibaresinden
-sonra gelmek üzere “su ürünleri mühendisi,” ibaresi, dördüncü satır olarak
-“Hayvansal ürünler” satırı, bu satırın ikinci sütununa “Veteriner hekim, gıda
-mühendisi, ziraat mühendisi (gıda, süt ve su ürünleri bölümü), su ürünleri
-mühendisi (su ürünleri ithalatı)” ibaresi eklenmiş, “Yemler” satırının ikinci
-sütununa “veteriner hekim” ibaresinden sonra gelmek üzere “, su ürünleri
-mühendisi,” ibaresi, son satırının ikinci sütununa “kimya mühendisi”
-ibaresinden sonra gelmek üzere “, orman mühendisi, orman endüstri mühendisi”
-ibaresi eklenmiştir.
+ürünler” ibaresi çıkarılmış, ikinci sütununa “veteriner hekim” ibaresinden sonra
+gelmek üzere “su ürünleri mühendisi,” ibaresi, dördüncü satır olarak “Hayvansal
+ürünler” satırı, bu satırın ikinci sütununa “Veteriner hekim, gıda mühendisi,
+ziraat mühendisi (gıda, süt ve su ürünleri bölümü), su ürünleri mühendisi (su
+ürünleri ithalatı)” ibaresi eklenmiş, “Yemler” satırının ikinci sütununa
+“veteriner hekim” ibaresinden sonra gelmek üzere “, su ürünleri mühendisi,”
+ibaresi, son satırının ikinci sütununa “kimya mühendisi” ibaresinden sonra
+gelmek üzere “, orman mühendisi, orman endüstri mühendisi” ibaresi eklenmiştir.
