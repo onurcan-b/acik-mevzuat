@@ -1377,7 +1377,6 @@ litrede 0,013 gramı geçmeyenler)
 fazla fakat 98’den az olanlar)
 
 2710.12.45.00.11
-[48]
 
 Kurşunsuz benzin 95 oktan
 
@@ -1385,7 +1384,6 @@ Kurşunsuz benzin 95 oktan
 
 16,2777
 47
-48
 
 Litre
 
@@ -1396,7 +1394,6 @@ litrede 0,013 gramı geçmeyenler)
 fazla fakat 98’den az olanlar)
 
 2710.12.45.00.13
-48
 
 Kurşunsuz benzin 95 oktan
 (E10)
@@ -1405,7 +1402,6 @@ Kurşunsuz benzin 95 oktan
 
 16,2777
 47
-48
 
 Litre
 
@@ -1416,7 +1412,6 @@ litrede 0,013 gramı geçmeyenler)
 fazla fakat 98’den az olanlar)
 
 2710.12.45.00.18
-48
 
 Diğerleri
 
@@ -1424,7 +1419,6 @@ Diğerleri
 
 16,2777
 47
-48
 
 Litre
 
@@ -1435,7 +1429,6 @@ litrede 0,013 gramı geçmeyenler)
 fazla olanlar)
 
 2710.12.49.00.11
-[49]
 
 Kurşunsuz benzin 98 oktan
 
@@ -1443,7 +1436,6 @@ Kurşunsuz benzin 98 oktan
 
 16,9937
 47
-49
 
 Litre
 
@@ -1454,7 +1446,6 @@ litrede 0,013 gramı geçmeyenler)
 fazla olanlar)
 
 2710.12.49.00.12
-49
 
 Kurşunsuz benzin 98 oktan
 (E10)
@@ -1463,7 +1454,6 @@ Kurşunsuz benzin 98 oktan
 
 16,9937
 47
-49
 
 Litre
 
@@ -1474,7 +1464,6 @@ litrede 0,013 gramı geçmeyenler)
 fazla olanlar)
 
 2710.12.49.00.18
-49
 
 Diğerleri
 
@@ -1482,7 +1471,6 @@ Diğerleri
 
 16,9937
 47
-49
 
 Litre
 
@@ -1552,7 +1540,7 @@ Motorin
 1,7945
 
 16,0166
-[50]
+[48]
 
 Litre
 
@@ -1704,7 +1692,7 @@ Motorin
 1,7945
 
 16,0166
-50
+48
 
 Litre
 
@@ -2892,7 +2880,7 @@ Uygulanacak
 Vergi Oranı (%)
 
 87.01
-[51]
+[49]
 
 Traktörler
 (87.09 pozisyonuna
@@ -2910,7 +2898,7 @@ Yarı römorkler için çekiciler
 4
 
 4
-[52]
+[50]
 
 87.02
 
@@ -2922,21 +2910,21 @@ Yarı römorkler için çekiciler
 1
 
 1
-52
+50
 
 - Midibüs
 
 4
 
 4
-52
+50
 
 - Minibüs
 
 9
 
 9
-52
+50
 
 87.03
 
@@ -2967,7 +2955,7 @@ otomobilleri, steyşın vagonlar, yarış arabaları, arazi taşıtları hariç)
 15
 
 15
-52
+50
 
 -- İstiap haddi 850 kilogramı geçip
 motor silindir hacmi 2800 cm³’ün altında olanlar
@@ -2975,14 +2963,14 @@ motor silindir hacmi 2800 cm³’ün altında olanlar
 15
 
 15
-52
+50
 
 -- Sadece elektrik motorlu olanlar
 
 10
 
 10
-52
+50
 
 - Sürücü dahil
 9 kişilik oturma yeri olanlardan
@@ -2993,7 +2981,7 @@ silindir hacmi 3200 cm³’ü geçmeyenler
 15
 
 15
-52
+50
 
 -- Sadece elektrik motorlu olanlar
 
@@ -3007,87 +2995,87 @@ UTV (çok amaçlı hizmet aracı)
 10
 
 25
-[53]
+[51]
 
 45
-53
+51
 
 10
-52
+50
 
 - Diğerleri
 
 -- Motor
 silindir hacmi 1400 cm³'ü geçmeyenler
-[54]
+[52]
 
 --- Özel
 tüketim vergisi matrahı 650.000 TL’yi aşmayanlar
-54
+52
 
 70
-54
+52
 
 --- Özel
 tüketim vergisi matrahı 650.000 TL’yi aşıp, 900.000 TL’yi aşmayanlar
-54
+52
 
 75
-54
+52
 
 --- Özel
 tüketim vergisi matrahı 900.000 TL’yi aşıp, 1.100.000 TL’yi aşmayanlar
-54
+52
 
 80
-54
+52
 
 --- Diğerleri
-54
+52
 
 90
-54
+52
 
 -- Motor
 silindir hacmi 1400 cm³'ü geçen fakat 1600 cm³'ü geçmeyenler
-54
+52
 
 --- Özel
 tüketim vergisi matrahı 850.000 TL’yi aşmayanlar
-54
+52
 
 75
-54
+52
 
 --- Özel
 tüketim vergisi matrahı 850.000 TL’yi aşıp, 1.100.000 TL’yi aşmayanlar
-54
+52
 
 80
-54
+52
 
 --- Özel
 tüketim vergisi matrahı 1.100.000 TL’yi aşıp, 1.650.000 TL’yi aşmayanlar
-54
+52
 
 90
-54
+52
 
 --- Diğerleri
-54
+52
 
 100
-54
+52
 
 -- Motor
 silindir hacmi 1600 cm³’ü geçmeyenler
 
 --- Özel tüketim vergisi matrahı 600.000
 TL’yi aşmayanlar
-55
+53
 
 80
-[55]
+[53]
 
 --- Özel
 tüketim vergisi matrahı
@@ -3095,10 +3083,10 @@ tüketim vergisi matrahı
 
 TL’yi
 aşmayanlar
-55
+53
 
 80
-55
+53
 
 --- Özel
 tüketim vergisi matrahı
@@ -3108,10 +3096,10 @@ TL’yi aşıp, 800.000
 
 TL’yi
 aşmayanlar
-55
+53
 
 80
-55
+53
 
 --- Özel
 tüketim vergisi matrahı
@@ -3121,15 +3109,15 @@ TL’yi aşıp, 1.000.000
 
 TL’yi
 aşmayanlar
-55
+53
 
 80
-55
+53
 
 --- Diğerleri
 
 80
-55
+53
 
 -- Motor silindir hacmi 1600 cm³’ü
 geçen fakat 2000 cm³’ü geçmeyenler
@@ -3140,10 +3128,10 @@ elektrik motor gücü 50 kW’ı geçip motor silindir hacmi 1800 cm³’ü geç
 ---- Özel tüketim vergisi matrahı 600.000
 
 TL’yi aşmayanlar
-55
+53
 
 80
-55
+53
 
 ----
 Özel tüketim
@@ -3154,25 +3142,25 @@ TL’yi aşıp 1.000.000
 
 TL’yi
 aşmayanlar
-55
+53
 
 80
-55
+53
 
 ---- Özel
 tüketim vergisi matrahı 1.250.000 TL’yi aşmayanlar
-54
+52
 
 70
-54
+52
 
 ---- Diğerleri
 
 80
-55
+53
 
 80
-54
+52
 
 --- Diğerleri
 
@@ -3183,22 +3171,22 @@ tüketim vergisi matrahı 1.250.000 TL’yi aşmayanlar
 (1.650.000)
 
 TL’yi aşmayanlar
-54
-55
+52
+53
 
 150
-55
+53
 
 150
-54
+52
 
 ---- Diğerleri
 
 150
-55
+53
 
 170
-54
+52
 
 -- Motor silindir hacmi 2000 cm³’ü
 geçenler
@@ -3211,61 +3199,61 @@ geçmeyenler
 
 (1.650.000)
 TL’yi aşmayanlar
-54
-55
+52
+53
 
 150
-55
+53
 
 150
-54
+52
 
 ---- Diğerleri
 
 150
-55
+53
 
 170
-54
+52
 
 --- Diğerleri
 
 220
-55
+53
 
 220
-54
+52
 
 -- Elektrik motoru da bulunan araç
 dışından şarj edilebilir araçlardan, ağırlıklı birleşik kilometre başına karbondioksit
 emisyonu 25 gramın altında, eşdeğer elektrik enerjisiyle katedilebilir
 menzili 70 kilometre ve üzerinde olanlardan
-[56]
+[54]
 
 --- Motor silindir hacmi 1600 cm³’ü
 geçmeyenler
-56
+54
 
 ---- Özel tüketim vergisi matrahı
 1.350.000 TL’yi aşmayanlar
-56
+54
 
 45
-54
+52
 
 ---- Diğerleri
-56
+54
 
 75
-54
+52
 
 --- Motor silindir hacmi 1600 cm³’ü
 geçen fakat 1800 cm³’ü geçmeyenlerden özel tüketim vergisi matrahı 1.350.000
 TL’yi aşmayanlar
-56
+54
 
 85
-54
+52
 
 -- Sadece elektrik
 motorlu olanlar
@@ -3276,19 +3264,19 @@ motorlu olanlar
 tüketim vergisi matrahı 700.000
 (1.650.000)
 TL’yi aşmayanlar
-54
+52
 
 10
 
 25
-54
+52
 
 ---- Diğerleri
 
 40
 
 55
-54
+52
 
 --- Motor gücü 160 kW’ı geçenler
 
@@ -3298,19 +3286,19 @@ tüketim vergisi matrahı 750.000
 
 TL’yi
 aşmayanlar
-54
+52
 
 50
 
 65
-54
+52
 
 ---- Diğerleri
 
 60
 
 75
-54
+52
 
 8703.10.11.00.00
 
@@ -3322,7 +3310,7 @@ yanmalı pistonlu motorlu taşıtlar
 6,7
 
 6,7
-52
+50
 
 8703.10.18.00.00
 
@@ -3332,7 +3320,7 @@ Diğerleri
 6,7
 
 6,7
-52
+50
 
 87.04
 
@@ -3351,7 +3339,7 @@ hacmi 3000 cm³’ü geçmeyenler
 10
 
 10
-52
+50
 
 -- Motor silindir hacmi 3000 cm³’ü geçen
 fakat 4000 cm³’ü geçmeyenler
@@ -3359,14 +3347,14 @@ fakat 4000 cm³’ü geçmeyenler
 52
 
 52
-52
+50
 
 -- Motor silindir hacmi 4000 cm³’ü geçenler
 
 75
 
 75
-52
+50
 
 -- Sadece elektrik motorlu olanlar
 
@@ -3375,7 +3363,7 @@ fakat 4000 cm³’ü geçmeyenler
 37
 
 10
-52
+50
 
 --- Motor gücü 85 kW’ı geçen fakat 120
 kW’ı geçmeyenler
@@ -3383,14 +3371,14 @@ kW’ı geçmeyenler
 60
 
 52
-52
+50
 
 --- Motor gücü 120 kW’ı geçenler
 
 84
 
 75
-52
+50
 
 - Kapalı kasalı
 olup istiap haddi 620 kilogramın altında olanlar
@@ -3400,7 +3388,7 @@ olup istiap haddi 620 kilogramın altında olanlar
 10
 
 10
-52
+50
 
 -- Diğerleri
 
@@ -3408,20 +3396,20 @@ olup istiap haddi 620 kilogramın altında olanlar
 araç) ve
 
 UTV (çok amaçlı hizmet aracı)
-[57]
+[55]
 
 10
 
 25
 
 10
-52
+50
 
 - Diğerleri
 
 -- Azami yüklü kütlesi 3500
 kilogramı geçmeyen arazi taşıtları
-[58]
+[56]
 
 50
 
@@ -3430,14 +3418,14 @@ kilogramı geçmeyen arazi taşıtları
 4
 
 4
-52
+50
 
 -- Diğerleri
 
 4
 
 4
-52
+50
 
 87.05
 
@@ -3452,7 +3440,7 @@ seyyar radyoloji üniteleri)
 4
 
 4
-52
+50
 
 87.09
 
@@ -3466,7 +3454,7 @@ bu taşıtların aksam ve parçaları
 4
 
 4
-52
+50
 
 87.11
 
@@ -3480,7 +3468,7 @@ motorlu olanlar hariç)
 22
 
 0
-[59]
+[57]
 
 -
 Motor silindir hacmi 250 cm³’ü geçenler
@@ -3488,7 +3476,7 @@ Motor silindir hacmi 250 cm³’ü geçenler
 37
 
 37
-52
+50
 
 8711.60.10.00.00
 
@@ -3498,7 +3486,7 @@ motoru olan pedal yardımlı, iki, üç ve dört tekerlekli taşıtlar
 22
 
 0
-59
+57
 
 8711.60.90.00.11
 
@@ -3508,7 +3496,7 @@ gücü 20 kW’ı geçenler
 37
 
 37
-52
+50
 
 8711.60.90.00.12
 
@@ -3518,7 +3506,7 @@ gücü 20 kW’ı geçmeyenler
 22
 
 0
-59
+57
 
 88.02
 
@@ -3531,7 +3519,7 @@ uçaklar hariç)]
 0,5
 
 0,5
-52
+50
 
 8901.10.10.00.11
 
@@ -3541,7 +3529,7 @@ uçaklar hariç)]
 6,7
 
 8
-[60]
+[58]
 
 8901.10.90.00.11
 
@@ -3552,7 +3540,7 @@ mahsus olmayanlar)
 6,7
 
 8
-60
+58
 
 89.03
 
@@ -3564,13 +3552,13 @@ taşıtları; kürekli kayıklar ve kanolar
 8
 
 8
-60
+58
 
 - Yatlar, kotralar, tekneler ve gezinti gemileri
-52
+50
 
 8
-60
+58
 
 NOT: Bu listedeki malların aksam ve parçaları
 kapsama dahil değildir.
@@ -3623,10 +3611,10 @@ hariç)
 -
 
 10
-[61]
+[59]
 
 -
-61
+59
 
 22.02
 
@@ -3639,17 +3627,17 @@ ile üretilmiş, tatlandırılmış, aromalandırılmış meyveli gazlı içecek
 suyu; Türk Gıda Kodeksine göre çeşnili ve aromalı/aromalandırılmış içme sütleri,
 bebek ve devam sütleri sayılanlar ile 2202.10.00.00.11, 2202.10.00.00.12, 2202.10.00.00.13,
 2202.91.00.00.00 hariç)
-[62]
+[60]
 
 10
 
 -
 
 10
-61
+59
 
 -
-61
+59
 
 2202.10.00.00.11
 
@@ -3660,10 +3648,10 @@ Sade gazozlar
 -
 
 10
-61
+59
 
 -
-61
+59
 
 2202.10.00.00.12
 
@@ -3674,10 +3662,10 @@ Meyvalı gazozlar
 -
 
 10
-61
+59
 
 -
-61
+59
 
 2202.10.00.00.13
 
@@ -3688,10 +3676,10 @@ Kolalı gazozlar
 -
 
 35
-61
+59
 
 -
-61
+59
 
 2202.91.00.00.00
 
@@ -3703,10 +3691,10 @@ biralar
 -
 
 10
-61
+59
 
 -
-61
+59
 
 2203.00
 
@@ -3718,10 +3706,10 @@ biralar
 1,3498
 
 63
-61
+59
 
 17,8270
-[63]
+[61]
 
 22.04
 
@@ -3739,10 +3727,10 @@ yer alanlar hariç)
 6,6363
 
 0
-61
+59
 
 61,3914
-61
+59
 
 2204.10
 
@@ -3753,10 +3741,10 @@ Köpüklü şaraplar
 44,8351
 
 0
-61
+59
 
 414,7770
-61
+59
 
 22.05
 
@@ -3770,10 +3758,10 @@ hariç)
 67,6673
 
 0
-61
+59
 
 626,0018
-61
+59
 
 2205.10.10.00.00
 
@@ -3785,10 +3773,10 @@ hacim itibariyle %18 veya daha az olanlar
 53,7356
 
 0
-61
+59
 
 497,1163
-61
+59
 
 2205.10.90.00.12
 
@@ -3800,11 +3788,11 @@ hacim itibariyle %22 ve fazla olanlar
 197,5242
 
 0
-61
+59
 
 1.
 919,1384
-61
+59
 
 2206.00
 
@@ -3818,10 +3806,10 @@ ve fermente edilmiş içeceklerle alkolsüz içeceklerin karışımları
 6,6363
 
 0
-61
+59
 
 135,4355
-61
+59
 
 2207.20
 
@@ -3835,10 +3823,10 @@ ne olursa olsun tağyir (denatüre) edilmiş etil alkol hariç]
 197,5242
 
 0
-61
+59
 
 1.919,1384
-61
+59
 
 22.08
 
@@ -3854,10 +3842,10 @@ hacim itibariyle %80’den az olan tağyir (denatüre) edilmemiş etil alkol har
 197,5242
 
 0
-61
+59
 
 1.919,1384
-61
+59
 
 2208.20
 
@@ -3869,10 +3857,10 @@ veya üzüm cibresinin damıtılması yolu ile elde edilen alkollü içkiler
 197,5242
 
 0
-61
+59
 
 1.919,1384
-61
+59
 
 2208.50
 
@@ -3883,10 +3871,10 @@ Cin ve Geneva
 175,6630
 
 0
-61
+59
 
 1.919,1384
-61
+59
 
 2208.60
 
@@ -3899,10 +3887,10 @@ hariç)
 175,6630
 
 0
-61
+59
 
 1.919,1384
-61
+59
 
 2208.60.91.00.00
 
@@ -3915,10 +3903,10 @@ Muhtevası
 197,5242
 
 0
-61
+59
 
 1.919,1384
-61
+59
 
 2208.60.99.00.00
 
@@ -3931,10 +3919,10 @@ Muhtevası
 197,5242
 
 0
-61
+59
 
 1.919,1384
-61
+59
 
 2208.70
 
@@ -3945,10 +3933,10 @@ Likörler
 197,5242
 
 0
-61
+59
 
 1.919,1384
-61
+59
 
 2208.90
 
@@ -3962,10 +3950,10 @@ Diğerleri
 197,5242
 
 0
-61
+59
 
 1.919,1384
-61
+59
 
 2208.90.48.00.11
 
@@ -3978,10 +3966,10 @@ olanlar)
 171,2723
 
 0
-61
+59
 
 1.705,9025
-61
+59
 
 2208.90.71.00.11
 
@@ -3994,10 +3982,10 @@ olanlar)
 171,2723
 
 0
-61
+59
 
 1.705,9025
-61
+59
 
 (B) CETVELİ
 
@@ -4039,13 +4027,13 @@ purolar
 0,2429
 
 45
-61
+59
 
 1,8644
-61
+59
 
 2,6909
-61
+59
 
 2402.10.00.00.12
 
@@ -4057,13 +4045,13 @@ purolar
 0,2429
 
 45
-61
+59
 
 1,8644
-61
+59
 
 2,6909
-61
+59
 
 2402.10.00.00.19
 
@@ -4074,13 +4062,13 @@ Sigarillolar
 0,2429
 
 45
-61
+59
 
 1,8644
-61
+59
 
 2,6909
-61
+59
 
 2402.20
 
@@ -4093,13 +4081,13 @@ sigaralar
 
 4
 2
-[64]
+[62]
 
 2,2953
-64
+62
 
 23,7404
-64
+62
 
 2402.90.00.00.00
 
@@ -4115,13 +4103,13 @@ geçen maddelerden yapılmış purolar, uçları açık purolar ve sigarillolar
 0,2429
 
 45
-61
+59
 
 1,8644
-61
+59
 
 2,6909
-61
+59
 
 -Tütün yerine geçen maddelerden yapılmış sigaralar
 
@@ -4130,13 +4118,13 @@ geçen maddelerden yapılmış purolar, uçları açık purolar ve sigarillolar
 0,2429
 
 42
-64
+62
 
 2,2953
-64
+62
 
 23,7404
-64
+62
 
 24.03
 
@@ -4152,13 +4140,13 @@ Diğer mamul tütün ve mamul tütün yerine geçen maddeler;
 0,2429
 
 42
-64
+62
 
 2,2953
-64
+62
 
 23,7404
-64
+62
 
 2403.11.00.00.00
 
@@ -4170,13 +4158,13 @@ nargile tütünleri
 0,2429
 
 0
-61
+59
 
 0,7008
-61
+59
 
 2,6064
-61
+59
 
 2403.19.10.00.19
 
@@ -4189,13 +4177,13 @@ ambalajlarda olanlar)
 0,2429
 
 55
-61
+59
 
 0,2652
-61
+59
 
 2,6064
-61
+59
 
 2403.19.90.00.19
 
@@ -4208,13 +4196,13 @@ ambalajlarda olanlar)
 0,2429
 
 55
-61
+59
 
 0,2652
-61
+59
 
 2,6064
-61
+59
 
 2403.99.10.00.00
 
@@ -4226,13 +4214,13 @@ ve çiğnemeye mahsus tütün
 0,2429
 
 42
-64
+62
 
 2,2953
-64
+62
 
 23,7404
-64
+62
 
 4813.10.00.80.00
 
@@ -4244,13 +4232,13 @@ Diğerleri
 0,0994
 
 0
-61
+59
 
 0,2861
-61
+59
 
 -
-61
+59
 
 (4) Sayılı Cetvel
 
@@ -4759,17 +4747,17 @@ telsiz telefon cihazları
 vergisi matrahı 1.200 TL
 (4.500 TL
 )
-[65]
+[63]
 ’yi aşmayanlar
 
 - Özel tüketim
 vergisi matrahı 1.200 TL’yi
 (4.500 TL)
-65
+63
 ’yi aşıp, 2.400
 TL’yi
 (9.000 TL)
-65
+63
 ’yi
 
 aşmayanlar
@@ -7005,22 +6993,6 @@ yayımlanan 31/12/2025 tarihli ve 10799 sayılı Cumhurbaşkanı Kararı eki Kar
 
 [48]
 
-Bu kurşunsuz benzin 95
-oktan türü mallara ilişkin ÖTV tutarları 16/12/2026 tarihli ve 33462 sayılı
-Resmî Gazete’de yayımlanan 15/12/2026 tarihli ve 12131 sayılı Cumhurbaşkanı
-Kararı ile metne işlendiği şekilde tespit edilmiştir. Tutarları görmek için
-Kararın yayımlandığı Resmî Gazete’ye bakınız.
-
-[49]
-
-Bu kurşunsuz benzin 98
-oktan türü mallara ilişkin ÖTV tutarları 16/12/2026 tarihli ve 33462 sayılı
-Resmî Gazete’de yayımlanan 15/12/2026 tarihli ve 12131 sayılı Cumhurbaşkanı
-Kararı ile metne işlendiği şekilde tespit edilmiştir. Tutarları görmek için
-Kararın yayımlandığı Resmî Gazete’ye bakınız.
-
-[50]
-
 Bu mallara ilişkin ÖTV tutarı 16/12/2026 tarihli ve 33462 sayılı
 Resmî Gazete’de yayımlanan 15/12/2026 tarihli ve 12131 sayılı Cumhurbaşkanı
 Kararı ile metne işlendiği şekilde tespit edilmiştir.
@@ -7028,25 +7000,25 @@ Kararı ile metne işlendiği şekilde tespit edilmiştir.
 Tutarları
 görmek için Kararın yayımlandığı Resmî Gazete’ye bakınız.
 
-[51]
+[49]
 14/10/2021 tarihli ve 7338 sayılı
 Kanunun 57 nci maddesiyle 8701.20 G.T.İ.P. numaralı malın yer aldığı satırdan
 önce gelmek üzere bu sıra eklenmiştir.
 
-[52]
+[50]
 Bu mallara ilişkin ÖTV tutarları
 27/3/2018 tarihli ve 30373 (3. Mükerrer) sayılı Resmî Gazete’de yayımlanan
 27/3/2018 tarihli ve 2018/11542 sayılı Bakanlar Kurulu Kararı eki Kararın 2 nci
 maddesiyle yayımı tarihinde yürürlüğe girmek üzere metne işlendiği şekilde
 tespit edilmiştir.
 
-[53]
+[51]
 14/10/2021
 tarihli ve 7338 sayılı Kanunun 57 nci maddesiyle 87.03 G.T.İ.P. numaralı
 sıranın “-Diğerleri” satırından önce gelmek üzere karşılarında gösterilen
 oranlarıyla birlikte bu satırlar eklenmiştir.
 
-[54]
+[52]
 
 24/7/2025 tarihli ve 10115
 sayılı Cumhurbaşkanı Kararı eki karar ile bu satırlarda yer alan bazı mallar
@@ -7055,7 +7027,7 @@ oluşturulmuş ve malların özel tüketim vergisi oranlarına esas özel tüket
 vergisi matrahları ile özel tüketim vergisi oranları metne işlendiği şekilde
 tespit edilmiştir.
 
-[55]
+[53]
 
 20/7/2025 tarihli ve 7555
 sayılı Kanunun 15 inci maddesiyle 87.03 G.T.İ.P. numarasında yer alan “-
@@ -7063,56 +7035,55 @@ Diğerleri” satırı altındaki bazı malların özel tüketim vergisi oranlar
 özel tüketim vergisi oranlarına esas özel tüketim vergisi matrahları metne
 işlendiği şekilde tespit edilmiştir.
 
-[56]
+[54]
 18/7/2024 tarihli ve 7521 sayılı
 Kanunun 11 inci maddesiyle 87.03 G.T.İ.P. numaralı sırasının “- Diğerleri”
 satırında yer alan “-- Sadece elektrik motorlu olanlar” alt satırından önce
 gelmek üzere karşılarında gösterilen oranlarıyla birlikte bu alt satırlar
 eklenmiştir.
 
-[57]
+[55]
 14/10/2021 tarihli ve 7338 sayılı
-Kanunun 57 nci maddesiyle 87.04 G.T.İ.P. numaralı sıranın “-Diğerleri”
-satırından önce gelmek üzere karşısında gösterilen oranıyla birlikte bu satır
-eklenmiştir.
+Kanunun 57 nci maddesiyle 87.04 G.T.İ.P. numaralı sıranın “-Diğerleri” satırından
+önce gelmek üzere karşısında gösterilen oranıyla birlikte bu satır eklenmiştir.
 
-[58]
+[56]
 20/7/2025 tarihli ve 7555 sayılı
-Kanunun 15 inci maddesiyle “- Diğerleri” satırından sonra gelmek üzere karşısında
-gösterilen oranıyla birlikte satır eklenmiştir.
+Kanunun 15 inci maddesiyle “- Diğerleri” satırından sonra gelmek üzere
+karşısında gösterilen oranıyla birlikte satır eklenmiştir.
 
-[59]
+[57]
 Bu mallara ilişkin ÖTV tutarları
 31/12/2018 tarihli ve 30642 (4. Mükerrer) sayılı Resmî Gazete’de yayımlanan
 31/12/2018 tarihli ve 540 sayılı Cumhurbaşkanı Kararı eki Kararın 2 nci
 maddesiyle 1/1/2019 tarihinde yürürlüğe girmek üzere metne işlendiği şekilde
 tespit edilmiştir.
 
-[60]
+[58]
 
 6/9/2025 tarihli ve 33009
 sayılı Resmî Gazete’de yayımlanan 10363 sayılı Cumhurbaşkanı Kararının 1 inci
 maddesiyle bu malların özel tüketim vergisi oranları metne işlendiği şekilde
 değiştirilmiştir.
 
-[61]
+[59]
 Bu mala ilişkin asgari maktu vergi
 tutarları ile maktu vergi tutarları 31/12/2025 tarihli ve 33124 (5.Mükerrer)
 sayılı Resmî Gazete’de yayımlanan 31/12/2025 tarihli ve 10799 sayılı
 Cumhurbaşkanı Kararının 1 inci maddesiyle yayımı tarihinde yürürlüğe girmek
 üzere metne işlendiği şekilde tespit edilmiş, aynı Karar ile vergi oran ve
 tutarları yeniden tespit edilen bu malların asgari maktu ve maktu vergi
-tutarları hakkında bu Kanunun 12 nci maddesinin (3) numaralı fıkrası hükmünün 2026
-yılı Ocak-Haziran dönemi için uygulanmayacağı hükme bağlanmıştır.
+tutarları hakkında bu Kanunun 12 nci maddesinin (3) numaralı fıkrası hükmünün
+2026 yılı Ocak-Haziran dönemi için uygulanmayacağı hükme bağlanmıştır.
 
-[62]
+[60]
 17/1/2019
 tarihli ve 7161 sayılı Kanunun 37 nci maddesiyle beşinci parantez içi hükümde
 yer alan “meyveli gazlı içecekler” ibaresi “meyveli gazlı içecekler; şalgam
-suyu; Türk Gıda Kodeksine göre çeşnili ve aromalı/aromalandırılmış içme
-sütleri, bebek ve devam sütleri sayılanlar” şeklinde değiştirilmiştir.
+suyu; Türk Gıda Kodeksine göre çeşnili ve aromalı/aromalandırılmış içme sütleri,
+bebek ve devam sütleri sayılanlar” şeklinde değiştirilmiştir.
 
-[63]
+[61]
 
 Bu
 mala ilişkin asgari maktu vergi tutarları 13/12/2026 tarihli ve 33459 sayılı
@@ -7120,7 +7091,7 @@ Resmî Gazete’de yayımlanan 12/12/2026 tarihli ve 12129 sayılı Cumhurbaşka
 Kararının 1 inci maddesiyle yayımı tarihinde yürürlüğe girmek üzere metne
 işlendiği şekilde tespit edilmiştir.
 
-[64]
+[62]
 
 Bu mallara ilişkin asgari
 maktu vergi tutarları ile maktu vergi tutarları 3/7/2026 tarihli ve 33299 (Mükerrer)
@@ -7131,7 +7102,7 @@ tutarları yeniden tespit edilen bu malların asgari maktu ve maktu vergi
 tutarları hakkında bu Kanunun 12 nci maddesinin (3) numaralı fıkrası hükmünün
 2026 yılı Temmuz-Aralık dönemi için uygulanmayacağı hükme bağlanmıştır.
 
-[65]
+[63]
 24/10/2025 tarihli ve 33057 sayılı
 Resmî Gazete’de yayımlanan 23/10/2025 tarihli ve 10521 sayılı Cumhurbaşkanı
 Kararının 1 inci maddesiyle bu malların özel tüketim vergisi oranlarına esas

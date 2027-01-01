@@ -578,14 +578,13 @@ yönetmelikle belirlenir.
 
 Ceza hükümleri
 [5]
-[6]
 
 MADDE 18 –
 (1) Bu Kanunun;
-[7]
+[6]
 
 a) 6 ncı maddesinin ikinci fıkrasının;
-[8]
+[7]
 
 1)
 (Ek:26/1/2023-7435/16 md.)
@@ -605,7 +604,7 @@ bendine aykırı hareket edenlere, yansıtılan maliyet tutarında,
 
 b)
 (Ek:26/1/2023-7435/16 md.)
-[9]
+[8]
 
 7 nci maddesinin ikinci ve üçüncü fıkralarına aykırı hareket
 edenlere; süresinde ödenmeyen tutarı geçmemek üzere otuz güne kadar süre
@@ -653,17 +652,16 @@ g)
 maddesinin altıncı fıkrasında belirtilen ortak gelir ve gider raporunu usulüne
 uygun hazırlamayanlara veya perakende işletmelere göndermeyenlere, alışveriş
 merkezindeki her bir perakende işletme için yirmi bin
-(73.171
-)
+(73.171)
 
 Türk
 lirası,
 
 ğ) 12 nci maddesinin birinci ve ikinci fıkralarına
 aykırı hareket eden alışveriş merkezlerine, ayrılması gereken yerden ayrılmayan
-her bir metrekare için metrekare başına düşen rayiç kira bedeli tutarında, aykırılığın
-otuz günden az olmamak üzere Bakanlıkça verilen süre içinde giderilmemesi
-hâlinde bu tutarın iki katı,
+her bir metrekare için metrekare başına düşen rayiç kira bedeli tutarında,
+aykırılığın otuz günden az olmamak üzere Bakanlıkça verilen süre içinde
+giderilmemesi hâlinde bu tutarın iki katı,
 
 h) 12 nci maddesinin üçüncü fıkrasına aykırı hareket
 edenlere, her bir mağazası ya da şubesi için yirmi bin
@@ -689,7 +687,7 @@ on bin Türk lirasından üç yüz bin
 (36.584-1.097.573)
 Türk lirasına
 kadar,
-[10]
+[9]
 
 j) Denetime yetkili olanlarca istenilen defter, belge
 ve diğer kayıtlar ile bunlara ilişkin bilgileri vermeyenlere veya eksik
@@ -698,7 +696,7 @@ bin Türk lirasından iki yüz elli bin
 (182.927-914.644)
 Türk lirasına
 kadar,
-[11]
+[10]
 
 k)
 (Ek:16/4/2020-7244/13 md.)
@@ -721,12 +719,12 @@ idari para cezası verilir.
 öngörülen cezalar; fiilin büyük mağaza ve zincir mağaza tarafından işlenmesi
 hâlinde beş katı, alışveriş merkezi tarafından işlenmesi hâlinde ise on katı
 uygulanır.
-[12]
+[11]
 
 (3) Birinci fıkranın (ı) bendinde öngörülen ceza;
 fiilin büyük mağaza ve zincir mağaza tarafından işlenmesi hâlinde yirmi katı,
 alışveriş merkezi tarafından işlenmesi hâlinde ise elli katı uygulanır.
-[13]
+[12]
 
 (4)
 (Değişik:16/4/2020-7244/13 md.)
@@ -735,7 +733,7 @@ birinci fıkrasının (k) bendinde öngörülen idari para cezalarını uygulama
 yetkisi Haksız Fiyat Değerlendirme Kuruluna, bu maddede öngörülen diğer idari
 para cezalarını uygulama yetkisi ise Bakanlığa aittir. Bakanlığa ait olan idari
 para cezası uygulama yetkisi taşra birimlerine devredilebilir.
-[14]
+[13]
 
 (5)
 (Değişik:26/1/2023-7435/16 md.)
@@ -753,7 +751,7 @@ işletmelerin iş yerlerini altı güne kadar kapatmaya yetkilidir.
 
 (6)
 (Ek:3/11/2022-7420/34 md.)
-[15]
+[14]
 
 Bu maddede alt ve üst sınırları belirtilen idari para cezalarının
 uygulanmasında Bakanlıkça ceza tutarı belirlenirken, işlenen kabahatin
@@ -763,7 +761,7 @@ hususlar dikkate alınır.
 
 (7)
 (Ek:26/1/2023-7435/16 md.)
-[16]
+[15]
 
 Bu maddede belirtilen idari para cezalarının bir takvim yılına ilişkin toplam
 tutarı; işletmenin küçük ölçekli olması durumunda yirmi milyon
@@ -780,7 +778,7 @@ tarafından bir önceki yıla ilişkin olarak 4/1/1961 tarihli ve 213
 sayılı Vergi Usul Kanununun mükerrer 298 inci maddesi uyarınca tespit ve ilân
 edilen yeniden değerleme oranında, takvim yılı başından geçerli olmak üzere
 artırılır.
-[17]
+[16]
 
 (8) Bu Kanuna göre verilen idari para cezaları, tebliğ
 tarihinden itibaren bir ay içinde ödenir.
@@ -839,12 +837,12 @@ bulunulamaz.
 
 (3) Üretici, tedarikçi ve
 perakende işletmelerin fahiş fiyat artışı ve stokçuluk uygulamalarına yönelik (…)
-[18]
+[17]
 
 gerektiğinde denetim ve incelemelerde bulunarak
-idari para cezası uygulamak ve her türlü tedbiri almak amacıyla Haksız Fiyat
-Değerlendirme Kurulu oluşturulur. Başkanlığı, İç Ticaret Genel Müdürü
-tarafından yürütülen Kurul;
+idari para cezası uygulamak ve her türlü tedbiri almak amacıyla Haksız Fiyat Değerlendirme
+Kurulu oluşturulur. Başkanlığı, İç Ticaret Genel Müdürü tarafından yürütülen
+Kurul;
 
 a) Tüketicinin Korunması ve Piyasa Gözetimi Genel
 Müdürü,
@@ -894,13 +892,13 @@ gerekli diğer hususları PERBİS kuruluncaya kadar tamamlayarak bilgi
 sistemlerini PERBİS’le uyumlu hâle getirir.
 
 (3) Perakende işletmelere ait gerekli bütün bilgiler,
-kurulmasından itibaren en geç bir yıl içinde Bakanlığın koordinasyonunda yetkili
-idare tarafından PERBİS’e aktarılır. Bakanlık, bu süreyi birer yılı geçmemek
-üzere en fazla iki defa uzatmaya yetkilidir.
+kurulmasından itibaren en geç bir yıl içinde Bakanlığın koordinasyonunda
+yetkili idare tarafından PERBİS’e aktarılır. Bakanlık, bu süreyi birer yılı
+geçmemek üzere en fazla iki defa uzatmaya yetkilidir.
 
 (4) Bu Kanunun yürürlüğe girdiği tarih itibarıyla yapı
-ruhsatı almış olmakla birlikte işyeri açma ve çalışma ruhsatı almamış olan alışveriş
-merkezleri hakkında 5 inci maddenin yedinci fıkrası hükmü uygulanmaz.
+ruhsatı almış olmakla birlikte işyeri açma ve çalışma ruhsatı almamış olan
+alışveriş merkezleri hakkında 5 inci maddenin yedinci fıkrası hükmü uygulanmaz.
 
 (5) Bu Kanunun yürürlüğe girdiği tarihten önce
 perakende işletmelerin almış olduğu işyeri açma ve çalışma ruhsatları
@@ -911,9 +909,9 @@ işletmeler, bu Kanunun yürürlüğe girdiği tarihten itibaren iki yıl içind
 durumlarını 10 uncu maddeye uygun hâle getirir.
 
 (7) Bu Kanunun yürürlüğe girdiği tarihten önce işyeri
-açma ve çalışma ruhsatı almış olan alışveriş merkezlerinde, 11 inci maddede öngörülen
-ortak kullanım alanları, Kanunun yürürlüğe girdiği tarihten itibaren bir yıl
-içinde oluşturulur.
+açma ve çalışma ruhsatı almış olan alışveriş merkezlerinde, 11 inci maddede
+öngörülen ortak kullanım alanları, Kanunun yürürlüğe girdiği tarihten itibaren
+bir yıl içinde oluşturulur.
 
 (8) Bu Kanunun yürürlüğe girdiği tarihten itibaren,
 alışveriş merkezlerinde boşalan satış alanları 12 nci maddenin birinci
@@ -927,8 +925,8 @@ değeri olan kaybolmaya yüz tutmuş meslekleri icra edenlere kiralanır.
 
 (10) 12 nci maddenin üçüncü fıkrasında, hızlı tüketim
 mallarının satışının yapıldığı büyük mağaza ve zincir mağazalarda yöresel
-ürünler için öngörülen raf tahsisi, bu Kanunun yürürlüğe girdiği tarihten
-itibaren bir yıl içinde yapılır.
+ürünler için öngörülen raf tahsisi, bu Kanunun yürürlüğe girdiği tarihten itibaren
+bir yıl içinde yapılır.
 
 (11) Bu maddenin altıncı, yedinci, sekizinci,
 dokuzuncu ve onuncu fıkralarına aykırı hareket edenlere, bu Kanunun 18 inci
@@ -980,98 +978,6 @@ Yürütme
 MADDE 27 –
 (1) Bu Kanun hükümlerini Bakanlar
 Kurulu yürütür.
-
-6585 SAYILI PERAKENDE TİCARETİN DÜZENLENMESİ HAKKINDA
-
-KANUNUN 18 İNCİ MADDESİNE GÖRE 2026 YILINDA
-
-UYGULANACAK OLAN İDARİ PARA
-
-CEZALARINA İLİŞKİN TABLO
-
-6585 sayılı Kanunun 18 inci maddesinde düzenlenen 1/1/2026 ile
-31/12/2026 tarihleri arasında uygulanacak idari para cezası miktarları; Ticaret
-Bakanlığının 20/12/2025 tarihli ve 33113 sayılı Resmî Gazete’de yayımlanan
-Tebliği ile aşağıdaki şekilde düzenlenmiştir.
-
-6585 sayılı Kanunun 18 inci maddesinin;
-
-TL
-
-Birinci fıkrasındaki ceza tutarları
-
-(a) bendinin (1)
-numaralı
-alt
-bendi
-
-57.241
-
-(c) bendi
-
-180.429
-
-(ç) bendi
-
-90.195
-
-(d) bendi
-
-360.884
-
-(e) bendi
-
-902.256
-
-(g) bendi
-
-57.241
-
-(h) bendi
-
-360.884
-
-(ı) bendi
-
-17.988
-
-Birinci fıkrasının (i) bendindeki ceza
-tutarının alt ve üst sınırları
-
-28.620-858.620
-
-Birinci fıkrasının (j) bendindeki ceza
-tutarının alt ve üst sınırları
-
-143.102-715.516
-
-Birinci fıkrasının (k) bendindeki ceza
-tutarlarının alt ve üst sınırları
-
-Ek 1 inci maddenin,
-
-Birinci fıkrasına aykırılık
-
-180.617-1.806.177
-
-İkinci fıkrasına aykırılık
-
-1.806.177-21.674.130
-
-Yedinci fıkrasındaki toplam ceza
-tutarlarının üst sınırları
-
-Küçük ölçekli işletme
-
-36.123.551
-
-Orta ölçekli işletme
-
-361.235.514
-
-Büyük ölçekli işletme
-
-1.806.177.570
 
 6585 SAYILI KANUNA EK VE DEĞİŞİKLİK GETİREN MEVZUATIN
 VEYA
@@ -1155,8 +1061,8 @@ uygulanmak üzere yayımı tarihinde
 
 (1/2/2023)
 
-Anayasa Mahkemesinin 1/6/2023 tarihli
-ve E.:2020/56, K.:2023/108 sayılı Kararı
+Anayasa Mahkemesinin 1/6/2023
+tarihli ve E.:2020/56, K.:2023/108 sayılı Kararı
 
 Ek Madde 1
 
@@ -1197,30 +1103,21 @@ ibaresi madde metninden çıkarılmıştır.
 
 [5]
 
-Bu maddedeki
-1/1/2026 ile 31/12/2026 tarihleri arasında
-uygulanacak idari para cezası tutarları
-ile ilgili olarak Kanunun sonundaki
-tabloya
-bakınız.
+16/12/2026 tarihli ve
+33462 sayılı Resmî Gazete’de yayımlanan Ticaret Bakanlığının 6585 sayili
+Perakende Ticaretin Düzenlenmesi Hakkinda Kanunun 18 inci Maddesine Göre 2027
+Yilinda Uygulanacak Olan İdari Para Cezalarina İlişkin Tebliğ ile bu maddedeki
+1/1/2027 ile 31/12/2027 tarihleri arasında uygulanacak idari para cezaları
+miktarı metne parantez içinde siyah puntolarla işlenmiştir.
 
 [6]
 
-16/12/2026 tarihli ve 33462
-sayılı Resmî Gazete’de yayımlanan Ticaret Bakanlığının 6585 sayili Perakende Ticaretin
-Düzenlenmesi Hakkinda Kanunun 18 inci Maddesine Göre 2027 Yilinda Uygulanacak
-Olan İdari Para Cezalarina İlişkin Tebliğ ile bu maddedeki 1/1/2027 ile
-31/12/2027 tarihleri arasında uygulanacak idari para cezaları miktarı metne
-parantez içinde siyah puntolarla işlenmiştir.
-
-[7]
-
 26/1/2023
 tarihli ve 7435 sayılı Kanunun 16 ncı maddesiyle bu fıkrada yer alan “Diğer
-kanunlara göre daha ağır bir cezayı gerektirmediği takdirde, bu Kanunun;” ibaresi
-“Bu Kanunun;” şeklinde değiştirilmiştir.
+kanunlara göre daha ağır bir cezayı gerektirmediği takdirde, bu Kanunun;”
+ibaresi “Bu Kanunun;” şeklinde değiştirilmiştir.
 
-[8]
+[7]
 
 26/1/2023 tarihli ve
 7435 sayılı Kanunun 16 ncı maddesiyle bu bentte yer alan
@@ -1229,26 +1126,26 @@ kanunlara göre daha ağır bir cezayı gerektirmediği takdirde, bu Kanunun;”
 tutarında,” ibaresi “6 ncı maddesinin ikinci fıkrasının;” şeklinde
 değiştirilmiştir.
 
-[9]
+[8]
 
 26/1/2023
 tarihli ve 7434 sayılı Kanunun 16 ncı maddesiyle fıkraya (a) bendinden sonra
 gelmek üzere bent eklenmiş, diğer bentler buna göre teselsül ettirilmiştir.
 
-[10]
+[9]
 
 26/1/2023 tarihli ve 7435 sayılı Kanunun 16 ncı
 maddesiyle bu bende “aynı fıkranın (ç) bendine” ibaresinden sonra gelmek üzere
 “veya bu Kanunun diğer maddelerine” ibaresi eklenmiştir.
 
-[11]
+[10]
 3/11/2022 tarihli ve 7420 sayılı Kanunun 34 üncü
 maddesiyle bu bentte yer alan “Bu Kanun çerçevesinde Bakanlıkça alınan
 tedbirlere ve yapılan ikincil düzenlemelere uymayanlara ve denetime” ibaresi
 “Denetime” şeklinde, “iki bin Türk lirası” ibaresi “elli bin Türk lirasından
 iki yüz elli bin Türk lirasına kadar” şeklinde değiştirilmiştir.
 
-[12]
+[11]
 
 26/1/2023 tarihli ve 7435 sayılı Kanunun 16
 ncı maddesiyle
@@ -1257,7 +1154,7 @@ bu fıkrada yer alan
 zincir mağaza, bayi işletme ve özel yetkili işletme” ibaresi “büyük mağaza ve
 zincir mağaza” şeklinde değiştirilmiştir.
 
-[13]
+[12]
 
 26/1/2023 tarihli ve 7435 sayılı Kanunun 16
 ncı maddesiyle
@@ -1266,26 +1163,26 @@ bu fıkrada yer alan “(g)” ibaresi “(ı)” şeklinde,
 “büyük mağaza, zincir mağaza, bayi işletme ve özel yetkili işletme” ibaresi
 “büyük mağaza ve zincir mağaza” şeklinde değiştirilmiştir.
 
-[14]
+[13]
 
 26/1/2023 tarihli ve
 7435 sayılı Kanunun 16 ncı maddesiyle
 
-bu
-fıkrada yer alan “(ı)” ibaresi “(k)” şeklinde değiştirilmiştir.
+bu fıkrada
+yer alan “(ı)” ibaresi “(k)” şeklinde değiştirilmiştir.
 
-[15]
+[14]
 3/11/2022 tarihli ve 7420 sayılı Kanunun 34 üncü
 maddesiyle bu maddeye beşinci fıkrasından sonra gelmek üzere fıkra eklenmiş,
 diğer fıkra buna göre teselsül ettirilmiştir.
 
-[16]
+[15]
 
 26/1/2023 tarihli ve 7435 sayılı Kanunun 16 ncı
 maddesiyle bu maddeye altıncı fıkrasından sonra gelmek üzere yedinci fıkra
 eklenmiş ve diğer fıkra buna göre teselsül ettirilmiştir.
 
-[17]
+[16]
 
 23/5/2024
 tarihli 7511 sayılı Kanunun 21 nci maddesi ile bu fıkranın birinci cümlesinde
@@ -1293,7 +1190,7 @@ yer alan “beş” ibaresi “yirmi” şeklinde, “durumunda elli” ibaresi 
 iki yüz” şeklinde ve “iki yüz elli milyon” ibaresi “bir milyar” şeklinde
 değiştirilmiştir.
 
-[18]
+[17]
 
 Anayasa Mahkemesinin 1/6/2023 tarihli ve E.:2020/56, K.:2023/108
 sayılı Kararı ile bu fıkrada yer alan “düzenlemeler yapmak,” ibaresi iptal
