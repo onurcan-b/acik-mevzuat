@@ -188,8 +188,8 @@ ile İlgili Bazı Düzenlemeler Hakkında Kanunun ek 1 inci maddesinde Düzenlen
 
 7060 sayılı Kanunun ek 1 inci
 maddesinde düzenlenen idari para cezaları 31/12/2026 tarihine kadar geçerli
-olmak üzere belirlenen alt ve üst limitleri; Ticaret Bakanlığının 3/1/2026
-tarihli ve 33126 sayılı Resmî Gazete’de yayımlanan 2026 Yılı Helal Akreditasyon
+olmak üzere belirlenen alt ve üst limitleri; Ticaret Bakanlığının 30/12/2026
+tarihli ve 33476 sayılı Resmî Gazete’de yayımlanan 2027 Yılı Helal Akreditasyon
 Kurumu İdari Para Cezalarının Yeniden Değerlemesine İlişkin Tebliğ ile
 aşağıdaki şekilde düzenlenmiştir.
 
@@ -203,12 +203,12 @@ Alt Limit
 
 (TL)
 
-Ek 1 inci maddesinin birinci fıkrasında öngörülen
-ceza miktarı
+Ek 1 inci maddesinin birinci fıkrasında
+öngörülen ceza miktarı
 
-286.206,9
+365.858,3
 
-2.862.069
+3.658.583
 
 7060 SAYILI KANUNA EK VE DEĞİŞİKLİK GETİREN MEVZUATIN VEYA
 
